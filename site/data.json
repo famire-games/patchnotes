@@ -3649,14 +3649,14 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Hearthstone 37.2 Patch Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
+     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
+     "summary": "Battlegrounds Season 15 begins on December 1 with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds Rating reset",
-      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Misha (Hero Power 'Sharpened Strategy')",
-      "Timewarp Tavern returns: Purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword excluded from bonus pools",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1, Battlegrounds Rating reset",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize with Elementals)",
+      "New heroes: Eternus, Boss Varian (Hero Power: 'Sharp Strategy')",
+      "Return of Timewarp Tavern: Purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -11523,10 +11523,10 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Umamusume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Ines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Uma Musume October 30 Update",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fushigin and new support card pickups, alongside the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Ines Fujin",
+      "★3 Aines Fushigin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
       "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
@@ -11534,8 +11534,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home screen voices and training events",
-      "Fixed line break errors in Tamamo Cross SSR episodes"
+      "Fixed mistranslations and spacing issues in home voice lines and training events",
+      "Fixed line break issues in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -15751,7 +15751,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed various bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -18715,23 +18715,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data on the selection screen.",
+     "summary": "Pokémon and held items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and team preview battle data.",
      "highlights": [
-      "Added Regulation M-C Pokémon and held items",
-      "New Feature: Battle Log (records all actions in the current battle)",
-      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "Added Pokémon and held items for Regulation M-C",
+      "New feature: Battle Log (records all actions from the current battle)",
+      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Pound",
-      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP reduced from 12 to 8",
-      "Strength Sap PP reduced from 12 to 8"
+      "Politoed: Cannot use Pound",
+      "Archaludon: Cannot use Mirror Coat and Metal Burst",
+      "Wish PP changed from 12 to 8",
+      "Strength Sap PP changed from 12 to 8"
      ],
      "fixes": [
-      "Fixed various bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -26159,6 +26159,177 @@
    }
   },
   {
+   "gid": "1816215235353907",
+   "appid": 4000,
+   "game": "개리 모드",
+   "date": 1762959563,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1816215235353907",
+   "origTitle": "November 2025 Update",
+   "title": "2025년 11월 업데이트",
+   "summary": "개리 모드(Garry's Mod) 2025년 11월 업데이트가 적용되었습니다. 새로운 물 시각 효과, 4방향 블렌드 셰이더, NPC 무기 사용 및 애니메이션 개선, 샌드박스 편의 기능 등이 추가되었습니다. 일부 기존 맵의 물 표현에 영향이 있을 수 있으며 개발자들은 머티리얼을 수정해야 할 수 있습니다.",
+   "highlights": [
+    "최신 소스 엔진 게임의 새로운 물 렌더링 기능 추가",
+    "최신 소스 엔진 게임의 4방향 블렌드 셰이더 도입",
+    "NPC가 비기본 무기를 사용할 때 T포즈를 취하던 문제 해결 및 무기 사용 가능한 NPC 범위 확대",
+    "저항군이 해킹한 콤바인 지뢰 및 플레셰트 건을 모든 플레이어가 마운트 게임과 무관하게 사용 가능",
+    "Faceposer 슬라이더 개별 카테고리 무작위화 및 초기화 기능 추가",
+    "스폰 메뉴 및 컨텍스트 메뉴 키를 토글로 작동시키는 옵션 추가"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "NPC가 비기본 무기를 사용할 때 T포즈를 취하던 문제 수정",
+    "시민이 웅크린 상태에서 사격할 때 일어서던 문제 수정",
+    "기타 내부 수정 및 최적화 진행"
+   ],
+   "i18n": {
+    "en": {
+     "title": "November 2025 Update",
+     "summary": "The November 2025 Update for Garry's Mod is now live. It brings new water visuals and a 4-way blend shader from newer Source Engine games, major improvements to NPC weapon animations and behavior, and sandbox quality-of-life additions. Note that water appearance changes may require minor material adjustments from map makers.",
+     "highlights": [
+      "Added new water rendering features like flow maps, lightmaps, and 3D skybox reflections",
+      "Introduced the 4-way blend shader from newer Source Engine games",
+      "Fixed NPC T-posing with non-default weapons and allowed more NPCs to use weapons",
+      "Resistance-hacked Combine Mines and Flechette Gun available to all players regardless of mounted games",
+      "Faceposer now allows randomizing or clearing specific categories of sliders",
+      "Added a toggle option for Spawn Menu and Context Menu keys in the Utilities panel"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed NPCs T-posing when trying to use non-default weapons",
+      "Fixed Citizens standing up to shoot when crouched",
+      "Various under-the-hood fixes and optimizations"
+     ]
+    },
+    "ja": {
+     "title": "2025年11月アップデート",
+     "summary": "Garry's Mod（ゲリーズモッド）の2025年11月アップデートが配信開始されました。新しい水の視覚効果や4方向ブレンドシェーダーの追加、NPCの武器アニメーションの大幅な改善、サンド박スの利便性向上が含まれています。一部の既存マップで水の見た目が変わる場合があり、マップ制作者によるマテリアル修正が必要になることがあります。",
+     "highlights": [
+      "最新のソースエンジンゲームから新しい水レンダリング機能を追加",
+      "最新のソースエンジンゲームから4方向ブレンドシェーダーを導入",
+      "NPCがデフォルト以外の武器を使う際にTポーズになる問題を修正し、より多くのNPCが武器を使用可能に",
+      "マウントゲームに関係なく、レジスタンス製コンバインマインとフレシェットガンを全プレイヤーが使用可能に",
+      "Faceposerで特定のカテゴリのスライダーのみをランダム化またはクリアする機能を追加",
+      "ユーティリティパネルに、スポーンメニューとコンテキストメニューキーをトグルにするオプションを追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "NPCがデフォルト以外の武器を使おうとしたときにTポーズになる問題を修正",
+      "市民がしゃがんだ状態で撃つときに立ち上がる問題を修正",
+      "その他の内部的な修正と最適化"
+     ]
+    },
+    "zh": {
+     "title": "2025年11月更新",
+     "summary": "盖瑞模组（Garry's Mod）2025年11月更新现已上线。本次更新带来了来自更新源引擎游戏的新水体视觉效果和4向混合着色器、对NPC武器动画与行为的大幅改进，以及沙盒模式的实用功能。部分现有地图的水体外观可能会受到影响，地图制作者可能需要调整材质。",
+     "highlights": [
+      "添加了来自较新源引擎游戏的新水体渲染功能（流向图、光照图及3D天空盒反射）",
+      "引入了来自较新源引擎游戏的4向混合着色器",
+      "修复了NPC使用非默认武器时摆出T-Pose的问题，并允许更多NPC使用武器",
+      "无论是否挂载游戏，所有玩家现在都可以使用反抗军破解的联合军地雷和标枪枪",
+      "Faceposer新增了随机化或清除特定类别滑块的功能",
+      "在实用工具面板中添加了将生成菜单和上下文菜单键设置为切换开关的选项"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了NPC尝试使用非默认武器时出现T-Pose的问题",
+      "修复了公民蹲伏时站起来射击的问题",
+      "各种底层修复和优化"
+     ]
+    },
+    "pt": {
+     "title": "Atualização de Novembro de 2025",
+     "summary": "A atualização de novembro de 2025 do Garry's Mod já está disponível. Ela traz novos visuais de água e o shader de mistura de 4 vias de jogos mais recentes da Source Engine, grandes melhorias no comportamento e animações de armas de NPCs, além de melhorias na qualidade de vida do modo sandbox. Note que a aparência da água em alguns mapas existentes pode ser alterada, exigindo ajustes de materiais por parte dos criadores.",
+     "highlights": [
+      "Adicionados novos recursos de renderização de água de jogos mais recentes da Source Engine",
+      "Introduzido o shader de mistura de 4 vias (4-way blend)",
+      "NPCs não ficam mais em pose de T ao usar armas não padrão e mais NPCs podem usar armas",
+      "Minas da Combine hackeadas pela Resistência e a Flechette Gun disponíveis para todos os jogadores",
+      "Faceposer atualizado com a capacidade de randomizar ou limpar categorias específicas de seletores",
+      "Adicionada opção no painel de utilitários para as teclas do menu de Spawn e Contexto agirem como alternância"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido o problema em que NPCs ficavam em pose de T ao usar armas não padrão",
+      "Corrigido o problema em que Cidadãos se levantavam para atirar ao agachar",
+      "Várias correções e otimizações internas"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1815580768232239",
+   "appid": 4000,
+   "game": "개리 모드",
+   "date": 1762358042,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1815580768232239",
+   "origTitle": "November 2025 Update is coming soon",
+   "title": "게리 모드 11월 업데이트 예고",
+   "summary": "게리 모드의 다음 업데이트가 11월 12일 오후 3시(GMT)에 출시될 예정입니다. 이번 업데이트는 기존 서버와 호환되지만, 모든 신기능과 수정 사항을 이용하려면 업데이트가 권장됩니다. 현재 프리릴리즈, 개발, x86-64 베타 브랜치를 통해 사전 테스트에 참여할 수 있습니다.",
+   "highlights": [
+    "11월 12일 오후 3시(GMT) 출시 예정",
+    "기존 서버와 역호환성 유지",
+    "Pre-Release, Dev, x86-64 베타 브랜치에서 사전 테스트 가능"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Garry's Mod November Update Coming Soon",
+     "summary": "The next Garry's Mod update is scheduled for release on November 12th at 3 PM GMT. While it is backwards compatible with existing servers, players and server owners are encouraged to test the update early via beta branches. You can preview upcoming changes and report any issues on GitHub or Discord.",
+     "highlights": [
+      "Scheduled for release on November 12 at 3 PM GMT",
+      "Backwards compatible with existing servers",
+      "Pre-release available on Pre-Release, Dev, and x86-64 beta branches"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "Garry's Mod 11月アップデート予告",
+     "summary": "Garry's Modの次期アップデートが11月12日午後3時（GMT）に配信予定です。既存のサーバーと互換性がありますが、新機能や修正を利用するには早めのアップデートが推奨されます。Pre-Release、Dev、x86-64の各ベータブランチにて事前テストへの協力が呼びかけられています。",
+     "highlights": [
+      "11月12日午後3時（GMT）配信予定",
+      "既存サーバーと後方互換性を維持",
+      "ベータブランチ（Pre-Release、Devなど）で事前テストが可能"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "盖瑞模组 11 月更新即将推出",
+     "summary": "盖瑞模组的下一次更新计划于 11 月 12 日下午 3 点（GMT）发布。该更新与现有服务器向下兼容，但建议尽快更新以体验新功能。玩家可以通过 Pre-Release、Dev 和 x86-64 测试分支参与提前测试并协助反馈问题。",
+     "highlights": [
+      "计划于 11 月 12 日下午 3 点（GMT）发布",
+      "与现有服务器保持向下兼容",
+      "可通过 Pre-Release、Dev 和 x86-64 测试分支进行预先测试"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização de Novembro do Garry's Mod em Breve",
+     "summary": "A próxima atualização do Garry's Mod está programada para ser lançada em 12 de novembro às 15h GMT. Ela será compatível com servidores existentes, mas os jogadores são convidados a testar a prévia através dos ramos beta disponíveis. Os bugs encontrados podem ser relatados no GitHub ou Discord oficiais.",
+     "highlights": [
+      "Lançamento agendado para 12 de novembro às 15h GMT",
+      "Retrocompatível com servidores existentes",
+      "Disponível para testes antecipados nos ramos beta Pre-Release, Dev e x86-64"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1815580768224213",
    "appid": 2668080,
    "game": "스노우 브레이크: 포비든 존",
@@ -26489,6 +26660,89 @@
       "Fixed a crash that occurred after failing a specific Arcana check in Moonrise Towers",
       "Fixed freezing issues on Xbox when resuming from a suspended state or leveling up",
       "Fixed a bug where save games could not be loaded due to corrupted data"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1806064758579742",
+   "appid": 4000,
+   "game": "개리 모드",
+   "date": 1753282824,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1806064758579742",
+   "origTitle": "July 2025 Update",
+   "title": "2025년 7월 업데이트",
+   "summary": "개리 모드의 2025년 7월 업데이트가 적용되었습니다. 이제 카운터 스트라이크: 소스와 하프 라이프 2 에피소드 콘텐츠가 기본 포함되어 해당 게임을 보유하지 않아도 커뮤니티 맵을 원활히 즐길 수 있습니다. 단, 원본 게임의 맵, 음성, 음악은 포함되지 않으며 기타 오류 수정 및 최적화가 진행되었습니다.",
+   "highlights": [
+    "CS:S 및 HL2 에피소드 콘텐츠 기본 포함",
+    "원작 게임 보유 불필요 (맵, 음성, 음악 제외)",
+    "HL2: 에피소드 2 콘텐츠 기본 스폰메뉴 제공",
+    "각종 충돌 수정 및 최적화 진행"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "게임 내 각종 충돌 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "July 2025 Update",
+     "summary": "The July 2025 Update is now live for Garry's Mod. Most Counter-Strike: Source and Half-Life 2 Episodic content is now included by default, meaning you no longer need those games installed for community maps. Additionally, various crash fixes, optimizations, and general improvements have been made.",
+     "highlights": [
+      "CS:S and HL2 Episodic content included by default",
+      "No longer need original games installed (excluding maps, voice, and music)",
+      "HL2: Episode 2 content added to spawnmenu by default",
+      "Various crash fixes and optimizations"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed various crashes and technical issues"
+     ]
+    },
+    "ja": {
+     "title": "2025年7月アップデート",
+     "summary": "Garry's Modの2025年7月アップデートが配信開始されました。Counter-Strike: SourceおよびHalf-Life 2 Episodicのコンテンツがデフォルトで含まれるようになり、該当ゲームを所持していなくてもコミュニティマップをプレイできるようになりました。",
+     "highlights": [
+      "CS:SおよびHL2エピソードのコンテンツをデフォルトで同梱",
+      "ゲームの所持が不要に（マップ、音声、音楽を除く）",
+      "HL2: エピソード2のコンテンツがスポーンメニューに追加",
+      "クラッシュ修正と最適化を実施"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "各種クラッシュの修正"
+     ]
+    },
+    "zh": {
+     "title": "2025年7月更新",
+     "summary": "盖瑞模组 2025年7月更新现已上线。多数《反恐精英：起源》与《半条命2：分章》的内容现在已默认包含在内，这意味着玩家无需安装这些游戏即可游玩社区地图。此外还包含了各种崩溃修复与优化。",
+     "highlights": [
+      "默认包含 CS:S 与 HL2 分章内容",
+      "无需安装原版游戏即可游玩（地图、语音和音乐除外）",
+      "默认在生成菜单中提供 HL2 第二章内容",
+      "各种崩溃修复与性能优化"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了各种崩溃问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização de Julho de 2025",
+     "summary": "A atualização de Julho de 2025 já está disponível para Garry's Mod. A maioria do conteúdo de Counter-Strike: Source e Half-Life 2 Episodic agora vem incluída por padrão, o que significa que você não precisa mais ter esses jogos instalados para jogar mapas da comunidade.",
+     "highlights": [
+      "Conteúdo de CS:S e HL2 Episodic incluído por padrão",
+      "Não é mais necessário possuir os jogos originais (exceto mapas, vozes e músicas)",
+      "Conteúdo de HL2: Episode 2 adicionado ao menu de spawn por padrão",
+      "Várias correções de falhas e otimizações"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Correções de diversos erros e falhas de travamento"
      ]
     }
    }
@@ -27054,6 +27308,104 @@
    }
   },
   {
+   "gid": "maplestoryworlds:2730100",
+   "appid": "maplestoryworlds",
+   "game": "메이플스토리 월드",
+   "date": 1739347200,
+   "url": "https://forum.nexon.com/maplestoryworlds/board_view?board=5633&thread=2730100",
+   "origTitle": "2/13(목) 업데이트 패치 내역 안내",
+   "maint": {
+    "s": 1739487600,
+    "e": 1739494800
+   },
+   "img": "https://dszw1qtcnsa5e.cloudfront.net/community/20250211/608a4c37-e6b1-4fd8-9198-544babdf4d9a/%ED%8C%A8%EC%B9%98%EB%85%B8%ED%8A%B8740120.png",
+   "title": "2월 13일(목) 업데이트 패치 및 점검 안내",
+   "summary": "메이플스토리 월드 1.23.0 점검 패치가 2월 13일(목) 오전 8시부터 10시까지 진행됩니다. iOS 기기 권장/최소 사양 변경, 공식 홈페이지 및 클라이언트 편의성 개선, 그리고 여러 오류가 수정됩니다.",
+   "highlights": [
+    "iOS 기기 권장 및 최소 사양 변경 (iOS 15 이상 등)",
+    "공식 홈페이지 공지사항 알림 표시 및 검색 필터 개선",
+    "아바타 상품 상세 정보 확인 기능 개선 (옷장 및 상점)",
+    "동일 계정의 동시 월드 접속 제한 (1개로 제한)"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "Ctrl + R 입력 시 mlua 변환 오류 팝업 현상 수정",
+    "배경음악 볼륨 0 상태에서 소리가 들리던 현상 수정",
+    "채팅창 비노출 시 채팅 메시지 클릭으로 신고 메뉴가 나타나던 현상 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Feb 13 (Thu) Update Patch and Maintenance Notice",
+     "summary": "MapleStory Worlds maintenance patch (v1.23.0) will take place on Thursday, Feb 13, from 08:00 to 10:00. This update brings changes to iOS requirements, platform and client usability improvements, and bug fixes.",
+     "highlights": [
+      "Changes to iOS recommended and minimum specs (iOS 15+)",
+      "Official website notice alert and search filter improvements",
+      "Improved avatar item details checking feature in closets and shops",
+      "Restricted simultaneous world access per account (limited to 1)"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed mlua conversion error popup when pressing Ctrl + R in worlds",
+      "Fixed background music playing despite volume set to 0",
+      "Fixed hidden chat messages being clickable to show the report menu"
+     ]
+    },
+    "ja": {
+     "title": "2月13日(木)アップデートパッチおよびメンテナンスのご案内",
+     "summary": "『メイプルストーリーワールド』のメンテナンスパッチ(1.23.0)が2月13日(木)8:00から10:00まで実施されます。iOS機器の推奨・最低スペックの変更、公式サイトやクライアントの利便性改善、および不具合の修正が行われます。",
+     "highlights": [
+      "iOS端末の推奨・最低スペックの変更（iOS 15以上など）",
+      "公式サイトのお知らせ通知表示および検索フィルターの改善",
+      "クローゼットやショップでのアバター商品詳細確認機能の改善",
+      "同一アカウントによるワールド同時接続の制限（1つに制限）"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "ワールドプレイ中のCtrl + Rキーによるmlua変換エラーポップアップ現象の修正",
+      "BGM音量が0の状態でも音が聞こえる現象の修正",
+      "チャットウィンドウ非表示状態でもチャットメッセージがクリックされ通報メニューが表示される現象の修正"
+     ]
+    },
+    "zh": {
+     "title": "2月13日(四)更新补丁及维护公告",
+     "summary": "《冒险岛世界》1.23.0版本维护补丁将于2月13日(四)上午8点至10点进行。本次更新包含iOS设备推荐/最低配置调整、官网与客户端便利性优化以及多项错误修复。",
+     "highlights": [
+      "iOS设备推荐及最低配置变更（iOS 15及以上等）",
+      "官方网站公告红点提示及搜索筛选器优化",
+      "优化衣橱与商城中Avatar商品的详细信息查看功能",
+      "限制同一账号同时连接的世界数量（限制为1个）"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复在世界中按下 Ctrl + R 时出现 mlua 转换错误弹窗的问题",
+      "修复背景音量为 0 时仍能听到声音的问题",
+      "修复聊天窗隐藏状态下点击聊天消息会弹出举报菜单的问题"
+     ]
+    },
+    "pt": {
+     "title": "Aviso de Manutenção e Patch de Atualização (13/02)",
+     "summary": "O patch de manutenção (1.23.0) do MapleStory Worlds ocorrerá em 13 de fevereiro (quinta-feira), das 08:00 às 10:00. A atualização traz alterações nos requisitos do iOS, melhorias de usabilidade na plataforma e cliente, além de correções de bugs.",
+     "highlights": [
+      "Alterações nas especificações recomendadas e mínimas para iOS (iOS 15+)",
+      "Melhorias nos avisos de novos posts e filtros de busca no site oficial",
+      "Melhoria no recurso de verificação de detalhes de itens de avatar no guarda-roupa e loja",
+      "Restrição de acesso simultâneo amundos por conta (limitado a 1)"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido o pop-up de erro de conversão mlua ao pressionar Ctrl + R nos mundos",
+      "Corrigido o som da música de fundo reproduzindo mesmo com o volume em 0",
+      "Corrigido o menu de denúncia aparecendo ao clicar em mensagens de chat ocultas"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1786573930663336",
    "appid": 413150,
    "game": "스타듀 밸리",
@@ -27103,6 +27455,104 @@
       "Fixed a crash that occurred when collecting from empty fish traps",
       "Fixed a crash that occurred when farm animals existed in multiple locations simultaneously",
       "Fixed a crash that occurred when a farmhand passed out while changing locations"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1786409468847070",
+   "appid": 1696810,
+   "game": "레일로드 온라인",
+   "date": 1734538175,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1786409468847070",
+   "origTitle": "Railroads Online - Hotfix Update: Build 52150",
+   "title": "레일로드 온라인 빌드 52150 핫픽스 업데이트",
+   "summary": "레일로드 온라인에 정식 출시 이후 보고된 여러 버그와 문제를 해결하는 핫픽스 빌드 52150이 배포되었습니다. 철도 운행 안정성, 멀티플레이 동기화, 각종 그래픽 및 조작 관련 오류가 수정되었습니다.",
+   "highlights": [
+    "철도 운행 및 탈선 유발 문제 수정",
+    "멀티플레이어 날씨 및 페인트 동기화 수정",
+    "컨트롤러 조작 및 UI 관련 오류 개선"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "철공소 파이프 미표시 문제 해결",
+    "말레트 기관차 무게 중심 수정으로 전진 시 안정성 향상",
+    "텐더 페인트 색상 불일치 문제 해결",
+    "석탄 삽 환불 오류 수정",
+    "지하 터널 입구 진입 오류 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Railroads Online Hotfix Update Build 52150",
+     "summary": "A hotfix update (Build 52150) has been released for Railroads Online to address various issues reported by the community since the full release. This update improves train stability, multiplayer synchronization, and fixes numerous bugs.",
+     "highlights": [
+      "Fixed issues causing train movement from a stop and random derailments",
+      "Fixed multiplayer sync issues for weather and paint colors",
+      "Improved controller mapping and UI elements"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed iron works output not displaying pipes",
+      "Fixed center of mass on the Mallet for better stability",
+      "Fixed tender paint matching issues",
+      "Fixed coal shovel refund amounts",
+      "Fixed tunnel portals blocking certain cars"
+     ]
+    },
+    "ja": {
+     "title": "レ일로드 オンライン ホットフィックスアップデート ビルド52150",
+     "summary": "レイル로드 オンラインに、正式リリース以降に報告された様々な問題を修正するホットフィックス「ビルド52150」が配信されました。列車の安定性、マルチ플레이同期、各種UIやバグが修正されています。",
+     "highlights": [
+      "列車発進時の困難さとランダムな脱線問題を修正",
+      "マルチ플레이ヤーでの天候やペイントの同期を修正",
+      "コントローラーのマッピングとUIを改善"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "鉄工所の出力パイプが表示されない問題を修正",
+      "マレット機関車の重心を修正し前進時の安定性を向上",
+      "テンダーのペイントが一致しない問題を修正",
+      "石炭シャベルの払い戻し量を修正",
+      "トンネルポータルが一部車両の侵入を阻む問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "铁路在线热修更新 Build 52150",
+     "summary": "《铁路在线》现已发布 Build 52150 热修更新，修复了自正式发布以来社区反馈的大量问题。本次更新提升了列车运行稳定性、多人同步并修复了各种图形与操作错误。",
+     "highlights": [
+      "修复了列车起步困难及随机脱轨的问题",
+      "修复了多人游戏中的天气和涂装同步问题",
+      "改进了手柄映射与UI界面"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了铁工厂产出不显示管道的问题",
+      "修复了Mallet机车的重心以提升前行稳定性",
+      "修复了煤水车涂装不匹配的问题",
+      "修复了煤炭铲退款数量错误的问题",
+      "修复了隧道入口阻挡部分车辆的问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização Hotfix Build 52150 de Railroads Online",
+     "summary": "Uma atualização hotfix (Build 52150) foi lançada para Railroads Online para resolver vários problemas relatados pela comunidade desde o lançamento oficial. Esta atualização melhora a estabilidade dos trens, a sincronização multijogador e corrige diversos bugs.",
+     "highlights": [
+      "Corrigidos problemas de dificuldade ao mover trens parados e desregramentos aleatórios",
+      "Corrigida a sincronização de clima e pinturas para clientes no multijogador",
+      "Melhorias no mapeamento de controles e interface"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido o problema em que a saída da siderurgia não exibia tubos",
+      "Corrigido o centro de massa na Mallet para maior estabilidade",
+      "Corrigido problema de correspondência de pintura da tender",
+      "Corrigidas quantidades de reembolso de pás de carvão",
+      "Corrigido problema em que portais de túneis impediam a entrada de alguns vagões"
      ]
     }
    }
@@ -27196,9 +27646,77 @@
      ]
     }
    }
+  },
+  {
+   "gid": "6146943657173872971",
+   "appid": 2144740,
+   "game": "고스트러너 2",
+   "date": 1730308386,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6146943657173872971",
+   "origTitle": "Ghostrunner 2 Anniversary Pack Launch & New Patch with Free skins!",
+   "title": "고스트러너 2 기념 패키지 출시 및 무료 스킨 업데이트",
+   "summary": "고스트러너 2가 출시 4주년을 맞아 새로운 유료 기념 패키지와 모든 플레이어를 위한 무료 콘텐츠 업데이트를 선보입니다. 이번 업데이트에는 다양한 검, 손, 그리고 모터사이클 스킨이 포함되어 있습니다.",
+   "highlights": [
+    "고스트러너 2 애니버서리 패키지 출시",
+    "무료 애니버서리 업데이트 제공",
+    "새로운 검, 손, 모터사이클 스킨 추가"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Ghostrunner 2 Anniversary Pack Launch & Free Skins Update",
+     "summary": "Ghostrunner 2 celebrates its anniversary with the launch of the new Anniversary Pack and a free content update for all players. The update introduces fresh sword, hand, and motorcycle skins to customize your cybervoid experience.",
+     "highlights": [
+      "Ghostrunner 2 Anniversary Pack now available",
+      "Free Anniversary Update released for all owners",
+      "New weapon, hand, and motorcycle skins added"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "ゴーストランナー2 アニバーサリーパック配信＆無料スキンアプデ",
+     "summary": "『ゴーストランナー2』の周年を記念して、新しいアニバーサリーパックの発売とすべてのプレイヤー向けの無料コンテンツアップデートが配信されます。新たな剣、手、バイクのスキンが追加されます。",
+     "highlights": [
+      "ゴーストランナー2 アニバーサリーパックが発売",
+      "全プレイヤー向けの無料アニバーサリーアップデートを配信",
+      "新しい剣、手、バイクのスキンを追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "幽灵行者2 周年纪念包发售与免费皮肤更新",
+     "summary": "为庆祝《幽灵行者2》系列周年，官方推出了全新的周年纪念包以及面向全体玩家的免费内容更新。本次更新带来了多款全新的剑、手部和摩托车皮肤。",
+     "highlights": [
+      "幽灵行者2 周年纪念包现已推出",
+      "向所有玩家发放免费周年更新",
+      "新增剑、手部及摩托车皮肤"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Lançamento do Pacote de Aniversário de Ghostrunner 2 e Atualização Gratuita",
+     "summary": "Ghostrunner 2 celebra seu aniversário com o lançamento do novo Pacote de Aniversário e uma atualização de conteúdo gratuita para todos os jogadores. A atualização traz novas skins de espada, mãos e motocicleta.",
+     "highlights": [
+      "Pacote de Aniversário de Ghostrunner 2 já disponível",
+      "Atualização gratuita de aniversário lançada para todos os donos",
+      "Adicionadas novas skins de espada, mãos e motocicleta"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
   }
  ],
- "updated": 1795880702115,
+ "updated": 1795902074667,
  "merged": [
   "1849827110445079",
   "1849827110428767",
