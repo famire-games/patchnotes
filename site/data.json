@@ -3650,13 +3650,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also open. (Based on the official preview; final details are subject to change.)",
+     "summary": "Battlegrounds Season 15 begins on December 1 with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final details are subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' launches December 1st; Battlegrounds rating reset",
-      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Genesis (Tavern spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Vancleef (Hero Power 'Sharp Strategy')",
-      "Return of Timewarp Tavern: Buy special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword excluded from bonus pools",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1, Battlegrounds Rating reset",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New heroes: Eternus, Boss Vanescula (Hero Power 'Sharpened Strategy')",
+      "Timewarp Tavern returns: Purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword excluded from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -11585,18 +11585,18 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Umamusume October 30 Update",
-     "summary": "In a maintenance-free update, new playable ★3 Umamusume Agnes Digital... wait, Ines Fujin and new support card banners were released, alongside the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Uma Musume October 30 Update",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Ines Fujin",
+      "★3 Aines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
+      "Event \"Agnes Tachyon's Factor Research\" (10/30–11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home screen voice lines and training events",
+      "Fixed mistranslations and spacing errors in home screen voices and training events",
       "Fixed line breaks in Tamamo Cross SSR episodes"
      ]
     }
@@ -18777,11 +18777,11 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and held items for Regulation M-C have been added, and battle balance has been adjusted. New features include viewing battle logs and displaying battle data on the Pokémon selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
      "highlights": [
       "Added Pokémon and held items for Regulation M-C",
-      "New Feature: Battle Log (records all actions from the current battle)",
-      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "New feature: Battle Log (records all actions in the current battle)",
+      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Can now use Slash"
@@ -27778,7 +27778,7 @@
    }
   }
  ],
- "updated": 1795966862688,
+ "updated": 1795988595469,
  "merged": [
   "1849827110445079",
   "1849827110428767",
