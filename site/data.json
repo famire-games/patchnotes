@@ -1,6 +1,124 @@
 {
  "items": [
   {
+   "gid": "1850460852997301",
+   "appid": 1422450,
+   "game": "데드락",
+   "date": 1796004268,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852997301",
+   "origTitle": "Minor Update - 11-29-2026",
+   "title": "11월 29일 데드락 소규모 업데이트",
+   "summary": "이번 데드락 업데이트는 등급전 영웅 해제 점수 완화, 기본 능력치 조정, 그리고 정글과 미드 보스 메커니즘 변경을 포함합니다. 또한 아폴로, 바바, 켈빈, 워든, 레이스 등 일부 영웅들의 상하향 조정이 이루어졌습니다.",
+   "highlights": [
+    "등급전 영웅 해제 요구 점수 35점에서 30점으로 감소",
+    "대다수 영웅의 기본 총기 피해량 4% 및 기본 체력 25 증가",
+    "미드 보스 로어 체력 임계값과 재생 수정자 드롭 타이머가 팀 순자산 격차에 따라 연동",
+    "켈빈의 이동 속도 및 아틱 빔 성능 조정",
+    "워든의 스태미나 및 라스트 스탠드 능력치 하향 조정"
+   ],
+   "buffs": [
+    "대다수 영웅 기본 총기 피해량 4% 증가 및 기본 체력 25 증가",
+    "바바: 할멈의 긴 다리 가벼운 근접 공격에 영혼 피해 추가",
+    "레이스: 카드 트릭 3단계 카드 생성 속도 8% 증가"
+   ],
+   "nerfs": [
+    "켈빈: 이동 속도 6.7m에서 6.5m로 감소",
+    "워든: 스태미나 쿨다운 증가 및 라스트 스탠드 범위, DPS, 영웅 생명력 흡수 감소",
+    "아폴로: 리포스트 넉백 수평 거리 감소"
+   ],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Deadlock Minor Update - 11-29-2026",
+     "summary": "This Deadlock update reduces ranked unlock requirements, adjusts base stats, and reworks economy and Mid-Boss mechanics. It also brings various balance changes to heroes like Apollo, Baba, Kelvin, Warden, and Wraith.",
+     "highlights": [
+      "Ranked hero unlock points reduced from 35 to 30",
+      "Base gun damage increased by 4% and base health increased by 25 for most heroes",
+      "Mid-Boss roar threshold and crystal drop timer now scale with net worth lead",
+      "Kelvin's movement speed and Arctic Beam mechanics adjusted",
+      "Warden's stamina cooldown increased and Last Stand nerfed"
+     ],
+     "buffs": [
+      "Base gun damage +4% and base health +25 for most heroes",
+      "Baba: Granny Long Legs light melee now deals spirit damage",
+      "Wraith: Card Trick T3 now increases card generation rate by 8%"
+     ],
+     "nerfs": [
+      "Kelvin: Move speed reduced from 6.7m to 6.5m",
+      "Warden: Increased stamina cooldown and reduced Last Stand stats",
+      "Apollo: Riposte horizontal knockback distance reduced"
+     ],
+     "fixes": []
+    },
+    "ja": {
+     "title": "デッドロック 11月29日マイナーアップデート",
+     "summary": "今回のデッドロックのアップデートでは、ランクマッチの解放ポイント緩和、基本ステータスの調整、中立モンスターおよびミッドボスのメカニクス変更が行われました。また、アポロ、ババ、ケルビン、ウォーデン、レイスなどのヒーローにバランス調整が実施されました。",
+     "highlights": [
+      "ランクマッチのヒーロー解放に必要なポイントが35から30に減少",
+      "大半のヒーローの基本銃ダメージが4%、基本HPが25増加",
+      "ミッドボスのロア閾値とクリスタルドロップタイマーがチームの純資産差に連動",
+      "ケルビンの移動速度とア틱ビームの性能を調整",
+      "ウォーデンのスタミナクールダウン増加とラスト ス탠드의 하향 조정"
+     ],
+     "buffs": [
+      "大半のヒーローの基本銃ダメージ4%増、基本HP25増",
+      "ババ：グラニー・ロング・レッグの軽い近接攻撃にスピリットダメージ追加",
+      "レイス：カード・トリックのT3でカード生成率が8%上昇"
+     ],
+     "nerfs": [
+      "ケルビン：移動速度が6.7mから6.5mに減少",
+      "ウォーデン：スタミナのクールダウン増加およびラスト・スタンドの性能低下",
+      "アポロ：リポストのノックバック水平距離減少"
+     ],
+     "fixes": []
+    },
+    "zh": {
+     "title": "《Deadlock》11月29日小型更新",
+     "summary": "本次《Deadlock》更新降低了排位赛解锁英雄所需积分，调整了基础属性，并重做了野怪和中立首领机制。同时，对阿波罗、芭芭、凯尔文、沃登和 Wraith 等英雄进行了平衡性调整。",
+     "highlights": [
+      "排位赛解锁英雄所需积分从 35 点降至 30 点",
+      "多数英雄的基础枪械伤害增加 4%，基础生命值增加 25",
+      "中立首领的怒吼血量阈值和晶体掉落计时器现在根据经济差动态调整",
+      "调整了凯尔文的移动速度和极地光束机制",
+      "沃登的体力冷却时间增加，最后坚守能力被削弱"
+     ],
+     "buffs": [
+      "多数英雄基础枪械伤害 +4%，基础生命值 +25",
+      "芭芭：长腿奶奶轻近战现在造成灵能伤害",
+      "Wraith：纸牌戏法 3 级现在使纸牌生成速度提高 8%"
+     ],
+     "nerfs": [
+      "凯尔文：移动速度从 6.7m 减少至 6.5m",
+      "沃登：增加体力冷却时间，并削弱最后坚守的各项数值",
+      "阿波罗：反击的击退水平距离减少"
+     ],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização Menor de Deadlock - 29-11-2026",
+     "summary": "Esta atualização de Deadlock reduz os requisitos para desbloquear heróis nas ranqueadas, ajusta atributos base e altera mecânicas de objetivos e do Chefe do Meio. Além disso, traz várias mudanças de balanceamento para heróis como Apollo, Baba, Kelvin, Warden e Wraith.",
+     "highlights": [
+      "Pontos necessários para desbloquear heróis nas ranqueadas reduzidos de 35 para 30",
+      "Dano base da arma aumentado em 4% e vida base aumentada em 25 para a maioria dos heróis",
+      "O limite de rugido do Chefe do Meio e o tempo de queda do cristal agora escalam com a vantagem de patrimônio líquido",
+      "Velocidade de movimento de Kelvin e mecânicas do Feixe Ártico ajustadas",
+      "O tempo de recarga de estamina de Warden foi aumentado e Última Batalha foi enfraquecida"
+     ],
+     "buffs": [
+      "Dano base da arma +4% e vida base +25 para a maioria dos heróis",
+      "Baba: O ataque corpo a corpo leve de Pernas Longas agora causa dano espiritual",
+      "Wraith: Truque de Cartas Nível 3 agora aumenta a taxa de geração de cartas em 8%"
+     ],
+     "nerfs": [
+      "Kelvin: Velocidade de movimento reduzida de 6.7m para 6.5m",
+      "Warden: Tempo de recarga de estamina aumentado e estatísticas de Última Batalha reduzidas",
+      "Apollo: Distância horizontal do empurrão de Riposte reduzida"
+     ],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1850460852992316",
    "appid": 4115450,
    "game": "팬텀 블레이드 제로",
@@ -3650,13 +3768,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1 with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final details are subject to change.)",
+     "summary": "Battlegrounds Season 15 begins on December 1 with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
      "highlights": [
       "Battlegrounds Season 15 'Twisted Empire' begins December 1, Battlegrounds Rating reset",
       "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Vanescula (Hero Power 'Sharpened Strategy')",
-      "Timewarp Tavern returns: Purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword excluded from the bonus pool",
+      "New heroes: Eternus, Boss Mharasa (Hero Power 'Sharp Strategy')",
+      "Return of the Timewarp Tavern: Purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -11586,18 +11704,18 @@
    "i18n": {
     "en": {
      "title": "Uma Musume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fushigin and new support card pickups, along with the 'Agnes Tachyon's Factor Research' event.",
      "highlights": [
-      "★3 Aines Fujin",
+      "★3 Aines Fushigin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event \"Agnes Tachyon's Factor Research\" (10/30–11/10)"
+      "Event 'Agnes Tachyon's Factor Research' (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home screen voices and training events",
-      "Fixed line breaks in Tamamo Cross SSR episodes"
+      "Fixed mistranslations and spacing errors in home voices and training events",
+      "Fixed line breaks in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -18777,17 +18895,17 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
+     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features such as battle log viewing and battle data on the selection screen have been added.",
      "highlights": [
-      "Added Pokémon and held items for Regulation M-C",
-      "New feature: Battle Log (records all actions in the current battle)",
+      "Added Regulation M-C Pokémon and held items",
+      "New feature: Log View (records all actions in the current battle)",
       "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Can now use Slash"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Scratch",
+      "Politoed: Can no longer use Pound",
       "Archaludon: Can no longer use Mirror Coat and Metal Burst",
       "Wish PP changed from 12 to 8",
       "Strength Sap PP changed from 12 to 8"
@@ -23170,7 +23288,24 @@
    ],
    "buffs": [],
    "nerfs": [],
-   "fixes": []
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "June 25 Update Overview",
+     "summary": "A new limited-time event allows players to obtain the elite Doll \"Harpy\" for free. Pickups for Dolls and their exclusive weapons—such as Lorelei, Rainy, and Louis—along with various new costumes, have been added.",
+     "highlights": [
+      "Obtain Collapse Pieces and rewards by participating in the limited-time event",
+      "Get the elite Doll 'Harpy' for free by completing event missions",
+      "Rate-ups for Lorelei, Rainy, Louis, and their exclusive weapons",
+      "Custom pickups for 7 Dolls including Vector and Springfield, and 7 weapons",
+      "New outfits for Lorelei and Macchiato, with discounts on Macchiato and Krolik outfits",
+      "Discounted sale for the weapon skin 'Eternal Wish'"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
   },
   {
    "gid": "1836506165544997",
@@ -23288,7 +23423,38 @@
     "고행 전 난이도의 전쟁 계획에서 지옥불 군세로 순간이동하기가 실패하던 문제 수정",
     "도적 질주가 암행 변화형 사용 시 비정상적인 피해를 주던 문제 수정",
     "신화 고유 아이템을 재활용할 수 없었던 문제 수정"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "title": "Diablo IV Patch 3.1 Notes",
+     "summary": "Diablo IV Patch 3.1 introduces the 'Awakening of the Dead' season update, a rework of niche content, guaranteed affixes on Unique items, and changes to enchanting. In addition, various class balance adjustments and bug fixes have been applied.",
+     "highlights": [
+      "Improved completion conditions and rewards for seasonal goals and niche content",
+      "Changed all Unique and Mythic Unique items to drop with 2 guaranteed affixes",
+      "Unique item affixes can now be changed via enchanting",
+      "Reduced crafting costs for upgrading items to Mythic quality",
+      "Improved the Echo of Mephisto encounter and Fallen Reaper-related bosses",
+      "Fixed various class-specific skill and interaction bugs"
+     ],
+     "buffs": [
+      "Affixes added when enchanting Unique and Mythic Unique items will always roll at their maximum values",
+      "The Weight of Death chambers in high Torment difficulties will now always reward at least 1 Advanced Den Key",
+      "Chaos Realm Shards can now be reliably obtained as repeatable reputation rewards",
+      "Reduced the Mythic upgrade crafting cost from 5 to 4 Chaos Realm Shards"
+     ],
+     "nerfs": [
+      "Removed the Chaos Reset and Focused Reset features for Unique items",
+      "Removed the fifth core affix from Splinterplate items (keeping only guaranteed affixes 1-4)"
+     ],
+     "fixes": [
+      "Fixed an issue where the Fallen Reaper's wing shape would break when Druid cast Petrify",
+      "Fixed an issue where the Fallen Reaper was hard to see when Necromancer used dark skills",
+      "Fixed an issue where teleporting to Hellsweep in War Plans across all pre-Torment difficulties failed",
+      "Fixed an issue where Rogue Dash dealt abnormal damage when using Shadow Step variants",
+      "Fixed an issue where Mythic Unique items could not be salvaged"
+     ]
+    }
+   }
   },
   {
    "gid": "1835871199314748",
@@ -23518,7 +23684,27 @@
     "과거 시즌 유물 접근 권한 부여"
    ],
    "nerfs": [],
-   "fixes": []
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Monument to Triumph Update",
+     "summary": "Destiny 2 has received the Monument to Triumph update, featuring a new Pathfinders feature, the return of Pantheon, and the debut of the Sparrow Racing League (SRL). Distortions, Heavy Metal mode, and a unified Director have been added, alongside subclass updates and armor set bonuses.",
+     "highlights": [
+      "Added new Pathfinders and rewards",
+      "Pantheon returns featuring a rotating pool of raid bosses and modifiers",
+      "Sparrow Racing League (SRL) debut featuring classic tracks and new maps",
+      "Introduced Distortions returning players to major destinations and Heavy Metal mode featuring vehicular mayhem with Cabal Behemoths",
+      "Added a unified Director to streamline activities into a single hub",
+      "Introduced new subclass updates, armor set bonuses, and access to past season artifacts"
+     ],
+     "buffs": [
+      "Enhanced build-crafting diversity through subclass updates and armor set bonuses",
+      "Granted access to past season artifacts"
+     ],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
   },
   {
    "gid": "1834602721196870",
@@ -23539,7 +23725,24 @@
    ],
    "buffs": [],
    "nerfs": [],
-   "fixes": []
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Wuthering Waves Ver. 3.4 Update Notice",
+     "summary": "Wuthering Waves Version 3.4 'The Dream Not Dreamed' features a Cyberpunk: Edgerunners collaboration, introducing new Resonators, weapons, story chapters, and gameplay optimizations. Collaboration characters such as Lucy and Rebecca join the roster, alongside improvements to weekly activities and quality-of-life features.",
+     "highlights": [
+      "Cyberpunk: Edgerunners collaboration (featuring new Resonators Lucy, Rebecca, and more)",
+      "Added new 5-star Resonator Lucilla and new weapons",
+      "Added collaboration area 'Somnoire: Night City', new Echoes, and enemies",
+      "Added Chapter III side stories and main quest Segu",
+      "Gameplay optimizations including the weekly activities tab and batch skill enhancement",
+      "Various collaboration and special events"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
   },
   {
    "gid": "maplestoryworlds:3453367",
@@ -23567,7 +23770,30 @@
     "창모드 최대화 후 월드 진입 시 양쪽 빈 공간이 생기던 현상 수정",
     "세로 모드 월드에서 이벤트 화면이 부자연스럽게 표시되던 현상 수정",
     "타인의 프로필을 통해 월드 플레이 시 실행되지 않던 현상 수정"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "title": "June 4 (Thu) Update Patch Notice",
+     "summary": "The MapleStory Global Development Contest has been hosted, and a service withdrawal feature has been added to the official website. Additionally, various bugs related to world detail page badge filters, the client screen, and the lobby have been fixed.",
+     "highlights": [
+      "MapleStory Global Development Contest hosted",
+      "Added service withdrawal feature on the official website",
+      "Fixed world detail page badge filter errors",
+      "Fixed profile name display errors",
+      "Corrected screen margins when maximizing windowed mode",
+      "Fixed abnormal client behavior during network instability"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed an issue where world detail page badge filters did not apply correctly",
+      "Fixed an issue where profile names were displayed as banned users regardless of the ban type",
+      "Fixed an issue where blank spaces appeared on both sides when entering a world after maximizing windowed mode",
+      "Fixed an issue where the event screen was displayed unnaturally in vertical mode worlds",
+      "Fixed an issue where playing a world via another user's profile failed to launch"
+     ]
+    }
+   }
   },
   {
    "gid": "1834602721184118",
@@ -23670,7 +23896,24 @@
    ],
    "buffs": [],
    "nerfs": [],
-   "fixes": []
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Ver. 4.5 Patch Notice",
+     "summary": "A new character \"Lucia: Pyroath\", along with her exclusive weapon, CUB, and memory set, have been added. A new story chapter \"Voyage of Return\" and various new costumes and events are now available.",
+     "highlights": [
+      "New Character: Lucia: Pyroath",
+      "New Weapon: Lightless Dusk",
+      "New CUB: Allos",
+      "New Memory Sets: Pavlichenko, Clusius",
+      "New Story: Voyage of Return",
+      "Added new and returning coatings, and Commandant attire"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
   },
   {
    "gid": "1833968530898688",
@@ -23848,7 +24091,30 @@
     "차분화 우주 및 허구 이야기 진행 중 발생하던 일부 예외 상황 수정",
     "한국어, 일본어, 영어 등 다국어 음성 및 대화 텍스트 오류 수정",
     "일부 캐릭터 모델링, 이펙트, 모션 표현 비정상 문제 수정"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "title": "Version 4.3 \"Sinking into the Dreamless River of the Living\" Update Notice",
+     "summary": "Honkai: Star Rail Version 4.3 \"Sinking into the Dreamless River of the Living\" is now live, introducing a new Trailblaze Mission, new character \"A Thousand Nights • Blade\", and various events and content. A total of 600 Stellar Jades will be distributed as server maintenance and bug fix compensation.",
+     "highlights": [
+      "Opened new Trailblaze Mission \"Ideal Paradise\" - \"Sinking into the Dreamless River of the Living\"",
+      "Added new 5-Star character \"A Thousand Nights • Blade (Nihility: Fire)\" and Light Cone \"A New Body Forged in Purgatory\"",
+      "Hosted new events such as \"Pixel Airplane Rampage\" and \"Zing-Ling Amusement Park\"",
+      "Added \"Stairise Mode\" challenging the highest difficulty of permanent content with 3 teams",
+      "Warp history record retention period extended to 12 months",
+      "Added mobile desktop widget feature and [Language Resource Management] feature"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed abnormal enhanced basic attack and idle animation visual effects for Silver Wolf Lv.999 (Elation: Imaginary)",
+      "Fixed abnormal Skill Point consumption occurring when equipping Elation Emblems in Currency Wars content",
+      "Fixed several exception errors occurring during Simulated Universe and Pure Fiction gameplay",
+      "Fixed multilingual voiceover and dialogue text errors in Korean, Japanese, English, and other languages",
+      "Fixed abnormal character modeling, visual effects, and motion expressions"
+     ]
+    }
+   }
   },
   {
    "gid": "1833334318577151",
@@ -23990,7 +24256,37 @@
     "방어구가 음수(-) 값으로 내려가던 문제 수정",
     "레이치의 '확산 사격 모드(Spread Shot Mode)' 조준 시 총알이 모이지 않던 문제 수정",
     "업그레이드 텍스트 오표기 수정 (Multi Fire Modes -> Spread Shot Mode)"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "title": "Strinova May 21, 2026 Update",
+     "summary": "The new season 'Shadow Divergence' has begun, featuring the addition of Lebrun City to Ranked Demolition, along with map and Map Workshop updates. Balance adjustments were also made to characters such as Cyan, Bai Mo, Madelaine, and Chiyo, accompanied by various events and shop items.",
+     "highlights": [
+      "Added Lebrun City map to Ranked Demolition mode",
+      "Added creation points for transparent zones and minion kits to the Map Workshop",
+      "Season 26 SP3 'Shadow Divergence' kickoff",
+      "Character skill and awakening balance adjustments for Cyan, Bai Mo, Madelaine, Chiyo, and others",
+      "Introduced legendary skin glide effect engraving system and engraving chips",
+      "New events including Legendary Selection II and 'Forged in Flame'"
+     ],
+     "buffs": [
+      "Relaxed Dark Note EXP acquisition limits (maximum level increase raised by up to 3)",
+      "Cyan - String Energy Network Awakening II: Buffed temporary armor duration and cooldown refund, reduced charge time",
+      "Madelaine - String Energy Network: Buffed base damage and fire rate",
+      "Chiyo - Buffed Active, Tactical, and Ultimate skill damage"
+     ],
+     "nerfs": [
+      "Cyan - Added a 1.5s delay before re-deploying armor after recalling it",
+      "Bai Mo - Nerfed active skill cooldown refund rate per projectile",
+      "Madelaine - String Energy Network: Nerfed headshot damage multiplier"
+     ],
+     "fixes": [
+      "Fixed an issue where armor values could drop into negative (-) numbers",
+      "Fixed an issue where bullets failed to converge when aiming in Reil's 'Spread Shot Mode'",
+      "Fixed an incorrect upgrade text description (Multi Fire Modes -> Spread Shot Mode)"
+     ]
+    }
+   }
   },
   {
    "gid": "1833334318567737",
@@ -27778,7 +28074,7 @@
    }
   }
  ],
- "updated": 1795988595469,
+ "updated": 1796011353947,
  "merged": [
   "1849827110445079",
   "1849827110428767",
