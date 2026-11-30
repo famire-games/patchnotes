@@ -1,6 +1,157 @@
 {
  "items": [
   {
+   "gid": "1850460852999375",
+   "appid": 1422450,
+   "game": "데드락",
+   "date": 1796052223,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852999375",
+   "origTitle": "Minor Update - 11-30-2026",
+   "title": "데드락 소규모 업데이트",
+   "summary": "데드락의 2026년 11월 30일 소규모 업데이트가 적용되었습니다. 미드 보스의 재생성자 수정체 드롭 시간이 팀 간 순자산 격차와 무관하게 변경되고 7.5초에서 6.5초로 단축되었습니다. 또한 불안정한 균열에서 뒤처진 팀이 더 이상 저항력을 얻지 않도록 수정되었습니다.",
+   "highlights": [
+    "미드 보스 재생성자 수정체 드롭 시간 고정 및 단축 (6.5초)",
+    "불안정한 균열의 뒤처진 팀 저항력 효과 제거"
+   ],
+   "buffs": [],
+   "nerfs": [
+    "불안정한 균열: 뒤처진 팀의 저항력 획득 효과 삭제"
+   ],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Deadlock Minor Update",
+     "summary": "A minor update for Deadlock has been released. The Mid-Boss Rejuvenator crystal drop time is now independent of net worth lead and has been reduced from 7.5 seconds to 6.5 seconds. Additionally, the trailing team in the Unstable Rift no longer gains resists.",
+     "highlights": [
+      "Mid-Boss Rejuvenator crystal drop time reduced to 6.5s and decoupled from net worth lead",
+      "Trailing team no longer gains resists in Unstable Rift"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "Unstable Rift: Trailing team no longer gains resists"
+     ],
+     "fixes": []
+    },
+    "ja": {
+     "title": "デッドロック マイナーアップデート",
+     "summary": "『Deadlock（デッドロック）』のマイナーアップデートが配信されました。ミッドボスのリジュベネータークリスタルのドロップ時間がチームの純資産の差に依存しなくなり、7.5秒から6.5秒に短縮されました。さらに、不安定なリフトで遅れを取っているチームがレジストを獲得しなくなりました。",
+     "highlights": [
+      "ミッドボスのリジュベネータークリスタルのドロップ時間が6.5秒に短縮され、チームの資産差に非依存化",
+      "不安定なリフトで遅れを取っているチームのレジスト獲得を削除"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "不安定なリフト：遅れを取っているチームがレジストを獲得しなくなりました"
+     ],
+     "fixes": []
+    },
+    "zh": {
+     "title": "Deadlock 小幅更新",
+     "summary": "《Deadlock》发布了小幅更新。中期首领（Mid-Boss）的复苏者水晶掉落时间不再取决于团队的净资产领先优势，并且从 7.5 秒缩短至 6.5 秒。此外，动荡裂隙（Unstable Rift）中落后的队伍不再获得抗性。",
+     "highlights": [
+      "中期首领复苏者水晶掉落时间缩短至 6.5 秒且与净资产优势无关",
+      "动荡裂隙中落后队伍不再获得抗性"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "动荡裂隙：落后队伍不再获得抗性"
+     ],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização Menor de Deadlock",
+     "summary": "Uma atualização menor para Deadlock foi lançada. O tempo de queda do cristal Rejuvenator do Mid-Boss não depende mais da vantagem de patrimônio líquido da equipe e foi reduzido de 7,5s para 6,5s. Além disso, a equipe em desvantagem no Unstable Rift não ganha mais resistências.",
+     "highlights": [
+      "Tempo de queda do cristal Rejuvenator do Mid-Boss reduzido para 6,5s e independente da vantagem de ouro",
+      "Equipe em desvantagem no Unstable Rift não ganha mais resistências"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "Unstable Rift: Equipe em desvantagem não ganha mais resistências"
+     ],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1850460852999237",
+   "appid": 892970,
+   "game": "발헤임",
+   "date": 1796050350,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852999237",
+   "origTitle": "Hotfix 1.0.32",
+   "title": "핫픽스 1.0.32 배포",
+   "summary": "발헤임 핫픽스 1.0.32가 배포되었습니다. 평화로운 초원이 어두운 초원으로 변하던 지역 생태계 관련 문제가 수정되었습니다.",
+   "highlights": [
+    "평화로운 초원과 어두운 초원 위치 복원",
+    "1.0.30 이상 버전과 네트워크 호환 유지"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "평화로운 초원이 어두운 초원으로 변하던 문제 수정",
+    "(Xbox 전용) 빠른 재개(Quick Resume) 중 발생하는 크래시 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Hotfix 1.0.32 Released",
+     "summary": "Valheim Hotfix 1.0.32 has been released. This update addresses an issue where Peaceful Meadows incorrectly turned into Dark Meadows.",
+     "highlights": [
+      "Restored Peaceful Meadows and Dark Meadows to their previous locations",
+      "Network compatible with version 1.0.30 and later"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed issue where Peaceful Meadows turned into Dark Meadows",
+      "(Xbox only) Fixed a crash occurring on Quick Resume"
+     ]
+    },
+    "ja": {
+     "title": "ホットフィックス 1.0.32配信",
+     "summary": "ヴァルヘイムのホットフィックス 1.0.32が配信されました。平和な草原が暗い草原に変わってしまう問題が修正されました。",
+     "highlights": [
+      "平和な草原と暗い草原の位置を元通りに復元",
+      "バージョン1.0.30以降とネットワーク互換性を維持"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "平和な草原が暗い草原に変わっていた問題を修正",
+      "(Xbox限定) クイックレジューム時に発生するクラッシュを修正"
+     ]
+    },
+    "zh": {
+     "title": "热修复 1.0.32 发布",
+     "summary": "英灵神殿 (Valheim) 发布了 1.0.32 热修复补丁。本次更新修复了和平草地意外变成暗黑草地的问题。",
+     "highlights": [
+      "将和平草地和暗黑草地恢复至原本的位置",
+      "与 1.0.30 及更高版本保持网络兼容"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了和平草地变成暗黑草地的问题",
+      "（仅限 Xbox）修复了快速恢复（Quick Resume）时发生的崩溃问题"
+     ]
+    },
+    "pt": {
+     "title": "Hotfix 1.0.32 Lançado",
+     "summary": "O hotfix 1.0.32 de Valheim foi lançado. Esta atualização corrige problemas com biomas alternativos onde os Prados Pacífico se transformavam em Prados Sombrios.",
+     "highlights": [
+      "Prados Pacífico e Prados Sombrios retornaram aos locais anteriores",
+      "Compatível em rede com a versão 1.0.30 e posteriores"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido o problema em que os Prados Pacífico viravam Prados Sombrios",
+      "(Apenas Xbox) Corrigido um travamento ocorrido na Retomada Rápida (Quick Resume)"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1850460852997856",
    "appid": 1868140,
    "game": "데이브 더 다이버",
@@ -3876,13 +4027,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotating out this season. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final details are subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' launches on December 1st, Battlegrounds Rating reset",
+      "Battlegrounds Season 15 'Twisted Empire' launches December 1st, Battlegrounds Rating reset",
       "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
       "New heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
-      "Return of Timewarp Tavern: Use Chronum on turns 6 and 9 to purchase special cards",
-      "Trinkets rotate out, Stealth keyword removed from bonus pool",
+      "Timewarp Tavern returns: Purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -11811,18 +11962,18 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Umamusume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Ines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Uma Musume October 30 Update",
+     "summary": "In a maintenance-free update, a new 3-star playable Uma Musume, Agnes Digital, along with new support card pickups, were released, and the \"Agnes Tachyon's Factor Research\" event began.",
      "highlights": [
-      "★3 Ines Fujin",
+      "3-Star Agnes Digital",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
+      "Event \"Agnes Tachyon's Factor Research\" (10/30–11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home voices and training events",
+      "Fixed mistranslations and spacing issues in Home voice lines and training events",
       "Fixed line break issues in Tamamo Cross SSR episodes"
      ]
     }
@@ -14401,6 +14552,68 @@
    }
   },
   {
+   "gid": "1846651706688981",
+   "appid": 2170050,
+   "game": "울프팀: 리부트",
+   "date": 1792391636,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846651706688981",
+   "origTitle": "Maintenance Announcement: 2026 October 21st",
+   "maint": {
+    "s": 1792544400,
+    "e": 1792558800
+   },
+   "title": "정기 점검 안내: 10월 21일",
+   "summary": "울프팀: 리부트 서버가 Windows 보안 업데이트를 위해 정기 점검을 진행합니다. 점검 시간 동안 게임 접속이 제한됩니다.",
+   "highlights": [
+    "Windows 보안 업데이트 진행"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Maintenance Announcement: October 21",
+     "summary": "Wolfteam: Reboot will undergo scheduled maintenance to perform Windows security updates. Game access will be restricted during this time.",
+     "highlights": [
+      "Windows security updates performed"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "メンテナンスのお知らせ：10月21日",
+     "summary": "ウルフトーム：リブートはWindowsセキュリティアップデートのため、定期メンテナンスを実施します。メンテナンス中はゲームへのアクセスが制限されます。",
+     "highlights": [
+      "Windowsセキュリティアップデートの実施"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "维护公告：10月21日",
+     "summary": "《狼队：重启》将进行定期维护以执行Windows安全更新。维护期间将无法访问游戏。",
+     "highlights": [
+      "执行Windows安全更新"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Aviso de Manutenção: 21 de Outubro",
+     "summary": "O Wolfteam: Reboot realizará manutenção agendada para aplicar atualizações de segurança do Windows. O acesso ao jogo será restrito durante este período.",
+     "highlights": [
+      "Atualizações de segurança do Windows realizadas"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1846651706677729",
    "appid": 359550,
    "game": "레인보우 식스 시즈",
@@ -16039,7 +16252,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -19003,23 +19216,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
+     "summary": "Pokémon and held items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the lead selection screen.",
      "highlights": [
       "Added Pokémon and held items for Regulation M-C",
-      "New feature: Battle Log (records all actions in the current battle)",
-      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "New feature: Battle Log (records all actions from the current battle)",
+      "New feature: Lead Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Pound",
-      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
+      "Politoed: Cannot use Pound",
+      "Archaludon: Cannot use Mirror Coat and Metal Burst",
       "Wish PP reduced from 12 to 8",
       "Strength Sap PP reduced from 12 to 8"
      ],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -28182,7 +28395,7 @@
    }
   }
  ],
- "updated": 1796033831299,
+ "updated": 1796054303883,
  "merged": [
   "1849827110445079",
   "1849827110428767",
