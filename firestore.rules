@@ -42,7 +42,7 @@ service cloud.firestore {
     match /nicks/{n} {
       allow read: if true;
       allow create: if request.auth != null && request.resource.data.keys().hasOnly(['uid']) && request.resource.data.uid == request.auth.uid
-        && n.matches('[^/A-Z]{2,20}');
+        && n.matches('[^/A-Z]{2,20}') && !banned();
       allow delete: if request.auth != null && resource.data.uid == request.auth.uid;
     }
     // 국가: 본인만 읽기, 쓰기는 서버만 (서버는 규칙을 거치지 않음)
@@ -104,6 +104,13 @@ service cloud.firestore {
         && request.resource.data.stars.diff(resource.data.stars).affectedKeys().hasOnly([request.auth.uid])
         && (!(request.auth.uid in request.resource.data.stars) || (okStar(request.resource.data.stars[request.auth.uid]) && hasReview()))
         && okCtry(request.resource.data.get('ctry', {}), resource.data.get('ctry', {}));
+      // 관리자: 지운 평가의 별점·국가 칸을 빼기만 함(더하거나 바꾸지 못함)
+      allow update: if isAdmin()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['stars', 'ctry'])
+        && request.resource.data.stars.diff(resource.data.stars).addedKeys().size() == 0
+        && request.resource.data.stars.diff(resource.data.stars).changedKeys().size() == 0
+        && request.resource.data.get('ctry', {}).diff(resource.data.get('ctry', {})).addedKeys().size() == 0
+        && request.resource.data.get('ctry', {}).diff(resource.data.get('ctry', {})).changedKeys().size() == 0;
       function okStar(n) { return n is int && n >= 1 && n <= 5; }
       // 별점은 내 평가글과 함께만 (같은 묶음으로 쓰므로 '쓴 뒤' 기준으로 확인)
       function hasReview() { return existsAfter(/databases/$(database)/documents/patches/$(pid)/comments/$(request.auth.uid)); }

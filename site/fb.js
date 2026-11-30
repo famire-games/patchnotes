@@ -88,7 +88,13 @@ window.FB = {
   delRequest: (id) => deleteDoc(doc(db, 'requests', id)),
   upRequest: (id, on) => updateDoc(doc(db, 'requests', id), { ['up.' + uid]: on ? true : deleteField() }),
   setRequestStatus: (id, status) => updateDoc(doc(db, 'requests', id), { status }),
-  delComment: (pid, cid) => deleteDoc(doc(db, 'patches', pid, 'comments', cid)),
+  // 관리자: 평가 삭제 = 글 + 그 사람 별점(평가 문서 이름 = 작성자 uid). 글을 먼저 지워서, 별점 지우기가 막혀도 글은 지워짐
+  delComment: async (pid, cid) => {
+    await deleteDoc(doc(db, 'patches', pid, 'comments', cid));
+    try {
+      if ((await getDoc(doc(db, 'patches', pid))).data()?.stars?.[cid]) await updateDoc(doc(db, 'patches', pid), { ['stars.' + cid]: deleteField(), ['ctry.' + cid]: deleteField() });
+    } catch (e) { console.error('star cleanup failed', e); }
+  },
   // v = 1 좋아요, -1 싫어요, 0 취소 (한 사람은 둘 중 하나만)
   vote: (pid, cid, v) => updateDoc(doc(db, 'patches', pid, 'comments', cid), { ['up.' + uid]: v === 1 ? true : deleteField(), ['down.' + uid]: v === -1 ? true : deleteField() })
 };
