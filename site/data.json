@@ -1,6 +1,282 @@
 {
  "items": [
   {
+   "gid": "1850460853001781",
+   "appid": 2157560,
+   "game": "그랑블루 판타지 버서스 라이징",
+   "date": 1796098032,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853001781",
+   "origTitle": "Battle Season 15 begins today!",
+   "title": "배틀 시즌 15 개막",
+   "summary": "그랑블루 판타지 버서스 라이징의 배틀 시즌 15가 시작되었습니다. 시즌 14 그랜드 마스터 보상은 순위 확정 후 선물 상자로 지급됩니다.",
+   "highlights": [
+    "배틀 시즌 15 시작",
+    "시즌 14 그랜드 마스터 보상 순차 지급 예정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Battle Season 15 Begins",
+     "summary": "Battle Season 15 for Granblue Fantasy Versus: Rising is now underway. Grand Master rewards for Season 14 will be distributed after rankings are finalized.",
+     "highlights": [
+      "Battle Season 15 has started",
+      "Season 14 Grand Master rewards to be distributed"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "バトルシーズン15開幕",
+     "summary": "『グランブルーファンタジーヴァーサス -ライジング-』のバトルシーズン15が開始されました。シーズン14のグランドマスター報酬は、ランキング確定後に順次配布されます。",
+     "highlights": [
+      "バトルシーズン15開始",
+      "シーズン14グランドマスター報酬の配布"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "对战赛季 15 现已开启",
+     "summary": "《碧蓝幻想 Versus：崛起》对战赛季 15 现已正式开启。第 14 赛季的宗师奖励将在排名确定后发放。",
+     "highlights": [
+      "对战赛季 15 开启",
+      "第 14 赛季宗师奖励发放"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "A Batalha da Temporada 15 Começou",
+     "summary": "A Temporada 15 de Batalha de Granblue Fantasy Versus: Rising já começou. As recompensas de Grande Mestre da Temporada 14 serão distribuídas após a finalização das classificações.",
+     "highlights": [
+      "Início da Temporada 15 de Batalha",
+      "Distribuição das recompensas de Grande Mestre da Temporada 14"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1850460853001639",
+   "appid": 2157560,
+   "game": "그랑블루 판타지 버서스 라이징",
+   "date": 1796094357,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853001639",
+   "origTitle": "Version 2.63 Now Live",
+   "title": "버전 2.63 업데이트 배포",
+   "summary": "그랑블루 판타지 버서스 라이징 버전 2.63 업데이트가 11월 30일(PT)에 적용되었습니다. 자세한 패치 내역은 공식 웹사이트를 통해 확인할 수 있습니다.",
+   "highlights": [
+    "버전 2.63 업데이트 적용"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Version 2.63 Update Released",
+     "summary": "Granblue Fantasy Versus: Rising has been updated to Version 2.63 on November 30 (PT). Players can check the official website for more details on the patch.",
+     "highlights": [
+      "Version 2.63 update applied"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "Ver.2.63アップデート配信",
+     "summary": "『グランブルーファンタジーヴァーサス -ライジング-』のVer.2.63アップデートが11月30日(PT)に配信されました。詳細は公式サイトのパッチノートをご確認ください。",
+     "highlights": [
+      "Ver.2.63アップデートの適用"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "版本 2.63 更新发布",
+     "summary": "《碧蓝幻想 Versus：崛起》已于 11 月 30 日（PT）更新至版本 2.63。玩家可通过官方网站查看详细的更新说明。",
+     "highlights": [
+      "应用版本 2.63 更新"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização da Versão 2.63 Lançada",
+     "summary": "Granblue Fantasy Versus: Rising foi atualizado para a Versão 2.63 em 30 de novembro (PT). Os jogadores podem conferir os detalhes completos da atualização no site oficial.",
+     "highlights": [
+      "Atualização da versão 2.63 aplicada"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1850460853001514",
+   "appid": 2139460,
+   "game": "원스 휴먼",
+   "date": 1796091177,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853001514",
+   "origTitle": "Dev Blog | Custom Servers: December Update Preview",
+   "title": "원스 휴먼 개발자 블로그: 커스텀 서버 12월 업데이트 미리보기",
+   "summary": "12월 업데이트를 통해 커스텀 서버 호스트가 이벤트, 트리거 조건, 건축물, 순위표를 결합하여 자신만의 게임 모드와 콘텐츠를 제작할 수 있는 기능이 도입됩니다. 플레이어는 맞춤형 보급 상자, 버프, 날씨 변경, 적 스폰 및 난이도 조절 등을 통해 완전히 새로운 탐험과 도전 과제를 즐길 수 있습니다. 또한 영지 한도가 상향되고 40개 이상의 신규 건축 아이템이 추가되어 서버 제작의 자율성이 대폭 강화됩니다.",
+   "highlights": [
+    "커스텀 게임 모드 제작: 보급 상자 스폰, 버프 적용, 날씨 변경, 커스텀 적 및 난이도 설정 기능 추가",
+    "시간 및 지역 기반 트리거를 통해 이벤트 자동 시작 및 특정 구역 설정 가능",
+    "최대 10개의 영지 한도 및 서버당 총 2,500개로 영지 한도 상향",
+    "40개 이상의 신규 건축 아이템(주택, 컨테이너, 자연물 등) 추가",
+    "커스텀 보급 상자 수집 및 커스텀 적 처치 순위표 도입"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Once Human Dev Blog: Custom Servers December Update Preview",
+     "summary": "The December update introduces powerful new tools for Custom Server hosts to create unique gameplay modes by combining events, triggers, building structures, and leaderboards. Hosts can now spawn custom loot crates, apply buffs, change weather, and configure custom enemies and difficulties for players. Additionally, the update raises territory limits, introduces over 40 new building items, and adds custom leaderboards.",
+     "highlights": [
+      "Custom Game Modes: Spawn loot crates, apply buffs, change weather, and configure custom enemies and difficulties",
+      "Custom Scheduling and Region Rules: Trigger events automatically by time or within specific regional boundaries",
+      "Higher Territory Limits: Up to 10 territories per member and 2,500 per server",
+      "New Building Items: Over 40 exclusive items including houses, containers, and nature props",
+      "Leaderboard Challenges: New tracking for custom loot crate collections and custom enemy kills"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "원스 휴먼 開発者ブログ：カスタムサーバー12月アップデートプレビュー",
+     "summary": "12月アップデートでは、カスタムサーバーのホストがイベント、トリガー条件、建築物、ランキングを組み合わせて独自のゲームモードを作成できる機能が導入されます。ホストはカスタム補給物資のスポーン、バフの付与、天候の変更、敵のスポーンや難易度調整を行うことで、プレイヤーに新しい体験を提供できるようになります。さらに、領地の上限引き上げや40種類以上の新しい建築アイテムの追加も行われます。",
+     "highlights": [
+      "カスタムゲームモード：補給物資のスポーン、バフ付与、天候変更、カスタム敵や難易度の設定が可能",
+      "時間および地域ベースのトリガーでイベントの自動化や特定エリアの設定が可能",
+      "領地制限の引き上げ：1人あたり最大10、サーバー全体で最大2,500まで拡張",
+      "40種類以上の新しい建築アイテム（建物、コンテナ、自然物など）を追加",
+      "カスタム補給物資の収集数やカスタム敵の討伐数に基づくランキング機能を追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "Once Human 开发日志：自定义服务器 12 月更新预览",
+     "summary": "12 月更新将引入一系列自定义游戏模式功能，允许服务器房主结合事件、触发条件、建筑结构和排行榜来打造独特的游戏体验。房主可以自定义生成物资箱、施加增益效果、改变天气以及配置自定义敌人和难度。此外，本次更新还提高了领地上限，新增了 40 多种建筑道具，并加入了专属排行榜。",
+     "highlights": [
+      "自定义游戏模式：可配置生成物资箱、施加增益、改变天气、生成自定义敌人及调整难度",
+      "自定义时间与区域规则：支持通过时间和区域触发器自动启动事件",
+      "领地限额提升：每位服务器成员最多可达 10 个领地，全服总计 2500 个",
+      "新增建筑道具：引入 40 多种房屋、容器、植物和石头等专属建筑物品",
+      "排行榜挑战：新增自定义物资箱收集和自定义敌人击杀排行榜"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Dev Blog de Once Human: Prévia da Atualização de Dezembro de Servidores Customizados",
+     "summary": "A atualização de dezembro introduz recursos avançados para os anfitriões de Servidores Customizados criarem modos de jogo únicos combinando eventos, gatilhos, estruturas e placares. Os anfitriões poderão gerar caixas de saque personalizadas, aplicar bônus, alterar o clima e configurar inimigos e dificuldades customizados. Além disso, o limite de territórios foi aumentado e mais de 40 novos itens de construção foram adicionados.",
+     "highlights": [
+      "Modos de Jogo Customizados: Gere caixas de saque, aplique bônus, altere o clima e configure inimigos e dificuldades",
+      "Regras de Agendamento e Região: Defina horários e limites geográficos para iniciar eventos automaticamente",
+      "Aumento no Limite de Territórios: Até 10 territórios por membro e 2.500 por servidor",
+      "Novos Itens de Construção: Mais de 40 itens exclusivos, incluindo casas, recipientes e elementos naturais",
+      "Desafios de Placares: Acompanhamento de caixas de saque coletadas e inimigos derrotados"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1850460853001414",
+   "appid": 3950020,
+   "game": "듀엣 나이트 어비스",
+   "date": 1796089043,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853001414",
+   "origTitle": "December 1, 2026 [Where the Whistle Calls] Version Update Notes",
+   "maint": {
+    "s": 1796083200,
+    "e": 1796108400
+   },
+   "title": "듀엣 나이트 어비스 '기적이 울리는 곳' 버전 업데이트 안내",
+   "summary": "듀엣 나이트 어비스가 신규 캐릭터 '카티아'와 무기, 스토리 퀘스트 및 다양한 이벤트를 포함한 '기적이 울리는 곳' 버전으로 업데이트됩니다. 점검은 2026년 12월 1일 08:00부터 15:00(UTC+8)까지 진행됩니다.",
+   "highlights": [
+    "신규 화염 속성 캐릭터 '카티아'(채찍검, 권총) 추가",
+    "신규 무기 '권총 - 천재의 광시곡', '유탄 발사기 - 철중의 화염', 재앙 무기 '카타나 - 측량할 수 없는 절정' 추가",
+    "신규 스토리 퀘스트 및 페이지의 시간 여정(카티아) 추가",
+    "임머시브 시어터 및 보물찾기 시련 등 신규 이벤트 진행"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Duet Night Abyss 'Where the Whistle Calls' Version Update Notice",
+     "summary": "Duet Night Abyss is releasing the 'Wherethe Whistle Calls' version update, featuring the new character Katya, new weapons, story quests, and multiple events. Maintenance is scheduled from 08:00 to 15:00 (UTC+8) on December 1, 2026.",
+     "highlights": [
+      "New Pyro character Katya (Whipblade, Pistol) added",
+      "New weapons: Pistol - The Genius's Rhapsody, Grenade Launcher - Flame Within Iron, and Calamity Weapon Katana - Unfathomed Zenith",
+      "New Story Quests and Sojourns of the Pages of Time: Katya added",
+      "New events including Immersive Theatre and Treasure Hunt Trials"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "デュエット 나이트 어비스 「汽笛響く場所」バージョンアップのお知らせ",
+     "summary": "デュエット ナ이트 어비스にて、新キャラクター「カティア」や武器、ストーリークエスト、各種イベントを含む「汽笛響く場所」バージョンアップデートを実施いたします。メンテナンスは2026年12月1日08:00〜15:00（UTC+8）に行われます。",
+     "highlights": [
+      "新炎属性キャラクター「カティア」（鞭剣、ピストル）を追加",
+      "新武器「ピストル - 天才の狂詩曲」「グレネードランチャー - 鉄中の炎」、災厄武器「カタナ - 底知れぬ極点」を追加",
+      "新ストーリークエストおよび「時のページの旅：カティア」を追加",
+      "「イマーシブシアター」や「宝探し試練」などの新イベントを開催"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "《双生视界：深空之眼》（注：使用游戏名 듀엣 나이트 어비스 对应官方中文译名）“鸣笛 F处”版本更新公告",
+     "summary": "《듀엣 나이트 어비스》（Duet Night Abyss）推出“鸣笛之处”版本更新，带来全新角色卡蒂娅、武器、剧情任务及多项活动。维护时间为2026年12月1日 08:00 至 15:00（UTC+8）。",
+     "highlights": [
+      "新增炎属性角色“卡蒂娅”（鞭刃、手枪）",
+      "新增武器“手枪 - 天才狂想曲”、“榴弹发射器 - 铁中焰”及灾厄武器“太刀 - 渊深极境”",
+      "新增剧情任务及“时光之页游历：卡蒂娅”",
+      "开启沉浸剧场与寻宝试炼等全新活动"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização de Versão de Duet Night Abyss 'Onde o Apito Chama'",
+     "summary": "Duet Night Abyss está recebendo a atualização de versão 'Onde o Apito Chama', trazendo a nova personagem Katya, novas armas, missões de história e múltiplos eventos. A manutenção ocorrerá das 08:00 às 15:00 (UTC+8) em 1 de dezembro de 2026.",
+     "highlights": [
+      "Nova personagem Pyro Katya (Espada Chicote, Pistola) adicionada",
+      "Novas armas: Pistola - Rapsódia do Gênio, Lança-Granadas - Chama no Ferro e Arma de Calamidade Katana - Zênite Insondável",
+      "Novas missões de história e Jornadas das Páginas do Tempo: Katya adicionadas",
+      "Novos eventos incluindo Teatro Imersivo e Provas de Caça ao Tesouro"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1850460852999375",
    "appid": 1422450,
    "game": "데드락",
@@ -4026,14 +4302,14 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Hearthstone 37.2 Patch Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins with the 37.2 patch on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview, final content is subject to change)",
+     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change.)",
      "highlights": [
       "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds Rating reset",
       "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Mharasa (Hero Power 'Sharpened Strategy')",
-      "Timewarp Tavern returns: Purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword excluded from bonus pool",
+      "New heroes: Eternus, Boss Misha (Hero Power 'Sharp Strategy')",
+      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -11963,7 +12239,7 @@
    "i18n": {
     "en": {
      "title": "Umamusume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Ines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
+     "summary": "A maintenance-free update introduced the new ★3 playable Umamusume Ines Fujin, new Support Card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
       "★3 Ines Fujin",
       "SSR Mejiro Ryan",
@@ -11973,8 +12249,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing issues in home voice lines and training events",
-      "Fixed line breaks in Tamamo Cross SSR episodes"
+      "Fixed mistranslations and spacing issues in home voices and training events",
+      "Fixed line break issue in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -16252,7 +16528,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -19216,23 +19492,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include viewing battle logs and battle data on the selection screen.",
+     "summary": "Regulation M-C Pokémon and items have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
      "highlights": [
-      "Added Pokémon and held items for Regulation M-C",
-      "New feature: Log View (records all actions in the current battle)",
+      "Added Regulation M-C Pokémon and Held Items",
+      "New feature: Battle Log (records all actions in the current battle)",
       "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Can no longer use False Swipe",
-      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP 12 -> 8",
-      "Strength Sap PP 12 -> 8"
+      "Politoed: Can no longer use Pound",
+      "Archaludon: Can no longer use Mirror Coat or Metal Burst",
+      "Wish PP reduced from 12 to 8",
+      "Strength Sap PP reduced from 12 to 8"
      ],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -28395,7 +28671,7 @@
    }
   }
  ],
- "updated": 1796075557707,
+ "updated": 1796100926086,
  "merged": [
   "1849827110445079",
   "1849827110428767",
