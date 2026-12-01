@@ -1,6 +1,278 @@
 {
  "items": [
   {
+   "gid": "1850460853002763",
+   "appid": 1868140,
+   "game": "데이브 더 다이버",
+   "date": 1796119557,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002763",
+   "origTitle": "12/1 Hotfix",
+   "title": "데이브 더 다이버 12/1 핫픽스 안내",
+   "summary": "'감동적인 지라시스시' 임무 진행 중 발생하던 오류를 수정하는 핫픽스가 배포되었습니다. 이번 업데이트를 통해 게임을 더 안정적으로 즐기실 수 있습니다.",
+   "highlights": [
+    "'감동적인 지라시스시' 임무 관련 오류 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "'감동적인 지라시스시' 임무 진행 중 mxmtoon 호출 후 다이빙 시 다른 바다로 이동하고 시간 스킵이나 초밥집 방문이 불가능하던 현상 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Dave the Diver 12/1 Hotfix",
+     "summary": "A hotfix has been released to fix an issue that occurred during the 'Inspiring Chirashi Sushi' mission. Please update your game to the latest version to apply the changes.",
+     "highlights": [
+      "Fixed an issue in the 'Inspiring Chirashi Sushi' mission"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed an issue where diving after calling mxmtoon in the 'Inspiring Chirashi Sushi' mission took players to a different sea without mxmtoon and prevented time-skipping or visiting the Sushi Restaurant that evening"
+     ]
+    },
+    "ja": {
+     "title": "デイヴ・ザ・ダイバー 12/1ホットフィックス",
+     "summary": "「感動のちらし寿司」ミッションで発生していた不具合を修正するホットフィックスが配信されました。最新バージョンにアップデートしてご利用ください。",
+     "highlights": [
+      "「感動のちらし寿司」ミッションの不具合修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "「感動のちらし寿司」ミッションでmxmtoonを呼んだ後、ダイビングするとmxmtoonのいない別の海に移動し、その日の夜に時間スキップや寿司屋への移動ができなくなる現象を修正"
+     ]
+    },
+    "zh": {
+     "title": "戴梦德 12/1 热修公告",
+     "summary": "本次更新修复了“令人感动的散寿司”任务中出现的问题。请更新至最新版本以应用修复。",
+     "highlights": [
+      "修复“令人感动的散寿司”任务相关问题"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了在“令人感动的散寿司”任务中呼叫 mxmtoon 后潜水会去到没有 mxmtoon 的不同海洋，且当晚无法跳过时间或前往寿司餐厅的问题"
+     ]
+    },
+    "pt": {
+     "title": "Hotfix de 1/12 de Dave the Diver",
+     "summary": "Uma correção rápida foi lançada para resolver um problema ocorrido na missão 'Sushi de Chirashi Inspirador'. Atualize seu jogo para a versão mais recente para aplicar as alterações.",
+     "highlights": [
+      "Correção na missão 'Sushi de Chirashi Inspirador'"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um problema em que, após chamar a mxmtoon durante a missão 'Sushi de Chirashi Inspirador', o mergulho levava a um mar diferente sem a mxmtoon e impedia de pular o tempo ou ir ao Restaurante de Sushi naquela noite"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1850460853002545",
+   "appid": 1056640,
+   "game": "판타시 스타 온라인 2 뉴 제네시스",
+   "date": 1796116017,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002545",
+   "origTitle": "12/1 Server maintenance announcement",
+   "maint": {
+    "s": 1796166000,
+    "e": 1796198400
+   },
+   "title": "12월 1일 서버 점검 및 업데이트 안내",
+   "summary": "판타시 스타 온라인 2 뉴 제네시스 서버 점검이 2026년 12월 1일 23:00부터 12월 2일 08:00(UTC)까지 진행되며, 점검 중에는 게임 접속 및 관련 이벤트 이용이 불가능합니다. 이번 업데이트에서는 적 및 퀘스트 조정, 창고 및 크리에이티브 스페이스 편의성 개선, 그리고 다양한 버그 수정이 적용됩니다.",
+   "highlights": [
+    "너클 포톤 아트 설명 조정 및 적 서치 범위 및 다운 시 약점 피격 판정 개선",
+    "ARKS 훈련 센터 퀘스트 개편 및 무기 장비 기기 추가",
+    "액세서리 코스트 상한이 18에서 23으로 상향",
+    "스페셜 스크래치 및 교환소 상품 추가",
+    "크리에이티브 스페이스 C-Space 이름 검색 기능 및 창고 추가 기능 개선"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "Barta Blot의 얼음 인장 표시 오류 수정",
+    "메인 태스크 '초보자의 콕핏 탐색' 중 예기치 않은 컷신 재생 오류 수정",
+    "클리어 보상 아이템 목록 정렬 순서 오류 수정",
+    "EX 어그먼트(Critical Enliven, Tri-Shield 등) 관련 버그 수정",
+    "헤어스타일, 의류, 액세서리 그래픽 표시 오류 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "12/1 Server Maintenance and Update Notice",
+     "summary": "Server maintenance for Phantasy Star Online 2 New Genesis is scheduled from 12/1/2026 at 23:00 UTC to 12/2/2026 at 08:00 UTC, during which players will be unable to log in. This update brings enemy and quest adjustments, quality-of-life improvements for storage and Creative Spaces, and various bug fixes.",
+     "highlights": [
+      "Adjustments to Knuckles Photon Art descriptions and enemy hit boxes/search ranges",
+      "ARKS Training Center updates including Mobile Cannon ALR devices and party limits",
+      "Accessory cost cap increased from 18 to 23",
+      "New items added to Special Scratch and Exchange Shop",
+      "Creative Space C-Space search and storage feature improvements"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed Barta Blot ice sigils not appearing correctly",
+      "Fixed unexpected cutscenes in Main Task: Explore the Cocoon First Step",
+      "Fixed reward item list ordering bug at quest completion",
+      "Fixed bugs related to EX Augments such as Critical Enliven and Tri-Shield",
+      "Fixed graphic display errors for various hairstyles, wear, and accessories"
+     ]
+    },
+    "ja": {
+     "title": "12/1 メンテナンスおよびアップデートのお知らせ",
+     "summary": "『ファンタシースターオンライン2 ニューヨークジェネシス』のサーバーメンテナンスが2026年12月1日23:00から12月2日08:00（UTC）まで実施され、期間中はログインやイベントの利用ができなくなります。今回のアップデートでは、敵やクエストの調整、ストレージやクリエイティブスペースの機能改善、各種不具合の修正が行われます。",
+     "highlights": [
+      "ナックル Photon Artの説明文調整およびエネミーの索敵範囲・ダウン時の弱点攻撃しやすさの調整",
+      "ARKS訓練センターの改修（モバイルキャノンALR設置、4人パーティ対応など）",
+      "アクセサリーコスト上限を18から23に変更",
+      "スペシャルスクラッチおよび交換所に新アイテムを追加",
+      "クリエイティブスペースのC-Space名検索やストレージ機能の利便性向上"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Barta Blotの氷の刻印が正しく表示されない不具合の修正",
+      "メインタスク「コクーン『ファーストステップ』の探索」での予期せぬカットシーン再生の修正",
+      "クエストクリア時の報酬アイテムリストの並び順の不具合修正",
+      "EXオーグメント（Critical Enliven、Tri-Shieldなど）に関連する不具合の修正",
+      "ヘアスタイル、ウェア、アクセサリーのグラフィック表示不具合の修正"
+     ]
+    },
+    "zh": {
+     "title": "12/1 服务器维护与更新公告",
+     "summary": "《梦幻之星Online2：新起源》将于2026年12月1日23:00至12月2日08:00（UTC）进行服务器维护，维护期间将无法登录游戏及参与相关活动。本次更新包含敌人与任务调整、仓库及创意空间功能优化，以及多项错误修复。",
+     "highlights": [
+      "调整拳套Photon Art说明及敌人的搜索范围与击倒弱点判定",
+      "ARKS训练中心任务调整，新增Mobile Cannon ALR设备与4人组队支持",
+      "饰品COST上限从18提升至23",
+      "特别刮刮乐与交换所新增道具阵容",
+      "创意空间C-Space名称搜索与仓库功能优化"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复Barta Blot冰印记显示不正确的问题",
+      "修复主线任务“探索第一步茧”中偶尔播放意外过关动画的问题",
+      "修复任务完成时奖励道具列表排序错误的问题",
+      "修复EX Augment（如Critical Enliven、Tri-Shield等）相关异常",
+      "修复发型、服装及饰品的图形显示错误"
+     ]
+    },
+    "pt": {
+     "title": "Aviso de Manutenção de Servidor e Atualização de 01/12",
+     "summary": "A manutenção do servidor de Phantasy Star Online 2 New Genesis está agendada de 01/12/2026 às 23:00 UTC até 02/12/2026 às 08:00 UTC, período em que o acesso ao jogo ficará indisponível. Esta atualização traz ajustes em inimigos e missões, melhorias de qualidade de vida no armazenamento e no Creative Space, além de diversascorreções de bugs.",
+     "highlights": [
+      "Ajustes nas descrições de Photon Arts de Knuckles, alcance de busca de inimigos e pontos fracos",
+      "Atualizações no ARKS Training Center com dispositivos Mobile Cannon ALR e limite de grupo",
+      "Limite de custo de acessórios aumentado de 18 para 23",
+      "Adicionados novos itens ao Special Scratch e à Exchange Shop",
+      "Melhorias na busca de C-Space no Creative Space e funções de armazenamento"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido bug em que os selos de gelo de Barta Blot não apareciam corretamente",
+      "Corrigida cena inesperada ao explorar a Main Task: Explore the Cocoon First Step",
+      "Corrigida a ordem da lista de itens de recompensa ao concluir missões",
+      "Corrigidos bugs relacionados a EX Augments como Critical Enliven e Tri-Shield",
+      "Corrigidos erros de exibição gráfica em penteados, vestimentas e acessórios"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1850460853001949",
+   "appid": 1049590,
+   "game": "이터널 리턴",
+   "date": 1796103866,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853001949",
+   "origTitle": "13.2c Hotfix",
+   "maint": {
+    "s": 1770186600,
+    "e": null
+   },
+   "title": "13.2c 핫픽스 안내",
+   "summary": "이터널 리턴 13.2c 핫픽스가 적용되었습니다. 메이사가 이제 랭크 대전에 등장하며, 일부 특성과 캐릭터 수치가 조정되었습니다.",
+   "highlights": [
+    "메이사 랭크 대전 추가",
+    "아시아 1 서버 랭크 최상위큐 제한 변경 (메테오라이트 1 이상)"
+   ],
+   "buffs": [],
+   "nerfs": [
+    "붉은 정령(혼돈) 특성 피해량 조정",
+    "메이사 기본 공격력 및 에너지 트레이스(W) 피해량 하향"
+   ],
+   "fixes": [
+    "메이사의 에너지 시프트(E)가 최대 사거리 설정 옵션의 의도치 않은 영향을 받던 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "13.2c Hotfix Notice",
+     "summary": "The 13.2c Hotfix has been released for Eternal Return. Meissa is now available in Ranked, and several character and augment adjustments were made.",
+     "highlights": [
+      "Meissa added to Ranked",
+      "Asia 1 top-tier Ranked queue restricted to Meteorite 1+"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "Chaos Red Sprite damage adjusted",
+      "Meissa Base Attack Power and Energy Trace(W) damage decreased"
+     ],
+     "fixes": [
+      "Fixed an issue where Meissa's Energy Shift (E) was unintentionally affected by the max range skill cast option"
+     ]
+    },
+    "ja": {
+     "title": "13.2cホットフィックス案内",
+     "summary": "『エターナルリターン』13.2cホットフィックスが適用されました。マイサがランクマッチで使用可能になり、一部の特性やキャラクターが調整されました。",
+     "highlights": [
+      "マイサがランクマッチに追加",
+      "アジア1のランク最高峰キューがメテオライト1以上に制限"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "混沌の赤い精霊のダメージ調整",
+      "マイサの基礎攻撃力およびエネルギートレース(W)のダメージ減少"
+     ],
+     "fixes": [
+      "マイサのエネールギシフト(E)が最大射程キャスト設定の影響を意図せず受けていた不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "13.2c 热修复公告",
+     "summary": "《永恒轮回》13.2c热修复已上线。梅萨现已加入排位赛，并对部分特性和角色进行了调整。",
+     "highlights": [
+      "梅萨加入排位赛",
+      "亚洲1服排位赛顶尖队列限制为陨石1段及以上"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "混乱红色精灵伤害调整",
+      "梅萨基础攻击力和能量追踪(W)伤害下调"
+     ],
+     "fixes": [
+      "修复了梅萨的能量转移(E)受施法距离上限设置非预期影响的问题"
+     ]
+    },
+    "pt": {
+     "title": "Aviso de Hotfix 13.2c",
+     "summary": "O Hotfix 13.2c foi lançado para Eternal Return. Meissa agora está disponível nas partidas Ranqueadas e vários ajustes de personagens e aprimoramentos foram feitos.",
+     "highlights": [
+      "Meissa adicionada às Ranqueadas",
+      "Fila de alto nível da ranqueada da Ásia 1 restrita a Meteorito 1+"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "Dano do Espírito Vermelho (Caos) ajustado",
+      "Poder de Ataque Base e dano do Rastro de Energia (W) da Meissa reduzidos"
+     ],
+     "fixes": [
+      "Corrigido um problema onde a Mudança de Energia (E) da Meissa era afetada indesejadamente pela opção de elenco de habilidade de alcance máximo"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1850460853001781",
    "appid": 2157560,
    "game": "그랑블루 판타지 버서스 라이징",
@@ -4302,14 +4574,14 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change.)",
+     "title": "Hearthstone 37.2 Patch Preview — Battlegrounds Season 15: Twisted Empire",
+     "summary": "Battlegrounds Season 15 begins with the 37.2 patch on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are removed for this season. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview, final content is subject to change)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds Rating reset",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds ratings reset",
       "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Misha (Hero Power 'Sharp Strategy')",
-      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword removed from bonus pool",
+      "New heroes: Murozond's chronal avatar, Eudora (Hero Power 'Sharp Strategy')",
+      "Timewarp Tavern returns: Purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotated out of the season, Stealth keyword excluded from bonus pools",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -12239,9 +12511,9 @@
    "i18n": {
     "en": {
      "title": "Umamusume October 30 Update",
-     "summary": "A maintenance-free update introduced the new ★3 playable Umamusume Ines Fujin, new Support Card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
+     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Aines Fujin, new Support Card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Ines Fujin",
+      "★3 Aines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
       "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
@@ -12249,8 +12521,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing issues in home voices and training events",
-      "Fixed line break issue in Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing errors in home screen voices and training events",
+      "Fixed line-break issues in the Tamamo Cross SSR episode"
      ]
     }
    }
@@ -19492,18 +19764,18 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Regulation M-C Pokémon and items have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
+     "summary": "Pokémon and held items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
      "highlights": [
-      "Added Regulation M-C Pokémon and Held Items",
-      "New feature: Battle Log (records all actions in the current battle)",
-      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "Added Pokémon and held items for Regulation M-C",
+      "New feature: Battle Log (records all actions from the current battle)",
+      "New feature: Selection support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Slash can now be used"
+      "Now able to use Slash"
      ],
      "nerfs": [
       "Politoed: Can no longer use Pound",
-      "Archaludon: Can no longer use Mirror Coat or Metal Burst",
+      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
       "Wish PP reduced from 12 to 8",
       "Strength Sap PP reduced from 12 to 8"
      ],
@@ -28671,7 +28943,7 @@
    }
   }
  ],
- "updated": 1796100926086,
+ "updated": 1796123850292,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -28756,6 +29028,7 @@
   "1273400": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1273400/header.jpg?t=1795513648",
   "1282270": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282270/e585ce95e0326a6ef1ae8c7e48017fe2b62ad1bf/header.jpg?t=1795401049",
   "1295660": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1295660/header.jpg?t=1792718077",
+  "1329410": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329410/header.jpg?t=1794973576",
   "1363080": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363080/header.jpg?t=1795530200",
   "1364780": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/header.jpg?t=1791866175",
   "1407200": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1407200/819fc92f7ddb96ef10792a6d72382c5b814d671a/header.jpg?t=1795004013",
