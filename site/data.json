@@ -1,6 +1,669 @@
 {
  "items": [
   {
+   "gid": "1850460853004159",
+   "appid": 2437170,
+   "game": "스마이트 2",
+   "date": 1796143081,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004159",
+   "origTitle": "The Vigilant Update",
+   "title": "경계의 업데이트 패치 노트",
+   "summary": "신규 클래식 신인 헤임달이 추가되었으며, 완더링 마켓 여행자와 어썰트 모드 및 매치메이킹 시스템이 개편되었습니다. 또한 다수의 신들과 아이템에 대한 버프, 너프 및 버그 수정이 적용되었습니다.",
+   "highlights": [
+    "신규 신 헤임달 출시",
+    "어썰트 모드 및 매치메이킹 밸런스 조정",
+    "완더링 마켓 신규 여행자 추가"
+   ],
+   "buffs": [
+    "아폴로",
+    "단자부루",
+    "헤라클레스",
+    "징웨이",
+    "녹스",
+    "라바나",
+    "소벡"
+   ],
+   "nerfs": [
+    "아프로디테",
+    "바커스",
+    "하데스",
+    "호루스",
+    "이자나미",
+    "라타토스크",
+    "컨테이젼",
+    "립탈론"
+   ],
+   "fixes": [
+    "자동 스킬 레벨업 관련 오류 수정",
+    "파이어 자이언트가 반격하지 않던 문제 수정",
+    "봇 AI의 갱킹 및 전투 행동 개선",
+    "접속 해제 재참가 관련 버그 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "The Vigilant Update Patch Notes",
+     "summary": "The Vigilant update introduces the new Classic God Heimdallr, new Wandering Market travelers, and various gameplay and matchmaking adjustments for Assault and other modes. Numerous god balances, item changes, and bug fixes have also been implemented.",
+     "highlights": [
+      "New Classic God Heimdallr added",
+      "Assault mode and matchmaking improvements",
+      "New Wandering Market travelers available"
+     ],
+     "buffs": [
+      "Apollo",
+      "Danzaburou",
+      "Hercules",
+      "Jing Wei",
+      "Nox",
+      "Ravana",
+      "Sobek"
+     ],
+     "nerfs": [
+      "Aphrodite",
+      "Bacchus",
+      "Hades",
+      "Horus",
+      "Izanami",
+      "Ratatoskr",
+      "Contagion",
+      "Riptalon"
+     ],
+     "fixes": [
+      "Fixed auto-skill level-up issues for multiple gods",
+      "Fixed Fire Giant occasionally stopping its attacks",
+      "Improved bot AI for ganks and combat decisions",
+      "Fixed connection issues when reconnecting"
+     ]
+    },
+    "ja": {
+     "title": "「警戒のアップデート」パッチノート",
+     "summary": "新クラシック神のヘイムダルが追加され、ワンダリングマーケットの旅人やアサルトモード、マッチメイキングシステムの調整が行われました。さらに、多数の神のバランス調整、アイテム変更、不具合修正が実施されています。",
+     "highlights": [
+      "新クラシック神「ヘイムダル」追加",
+      "アサルトモードおよびマッチメイキングの改善",
+      "ワンダリングマーケットに新しい旅人が登場"
+     ],
+     "buffs": [
+      "アポロン",
+      "ダンザブル",
+      "ヘラクレス",
+      "チョン・ウェイ",
+      "ノックス",
+      "ラヴァーナ",
+      "ソベク"
+     ],
+     "nerfs": [
+      "アフロディテ",
+      "バッカス",
+      "ハデス",
+      "ホルス",
+      "イザナミ",
+      "ラタトスク",
+      "コンテイジョン",
+      "リップタロン"
+     ],
+     "fixes": [
+      "一部の神の自動スキル習得に関する不具合を修正",
+      "ファイアジャイアントが反撃しなくなる問題の修正",
+      "ボットのガンクや戦闘判断のAIを改善",
+      "再接続時の切断関連の不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "“警惕者”更新公告",
+     "summary": "推出了全新经典神明海姆达尔，更新了漫游市集旅行者，并对突袭模式及匹配系统进行了调整。同时，针对多位神明、装备进行了平衡性调整以及错误修复。",
+     "highlights": [
+      "新增经典神明海姆达尔",
+      "突袭模式与匹配系统改进",
+      "新增漫游市集旅行者"
+     ],
+     "buffs": [
+      "阿波罗",
+      "檀三藏",
+      "海格力斯",
+      "精卫",
+      "诺克斯",
+      "罗波那",
+      "索贝克"
+     ],
+     "nerfs": [
+      "阿佛洛狄忒",
+      "巴克斯",
+      "哈迪斯",
+      "荷鲁斯",
+      "伊邪那美",
+      "拉塔托斯克",
+      "传染",
+      "撕裂之爪"
+     ],
+     "fixes": [
+      "修复了部分神明的自动技能升级问题",
+      "修复了火焰巨人有时停止反击的问题",
+      "改进了机器人AI的gank与战斗决策",
+      "修复了重新连接时的断开连接卡死问题"
+     ]
+    },
+    "pt": {
+     "title": "Notas da Atualização O Vigilante",
+     "summary": "A atualização traz o novo Deus Clássico Heimdallr, novos viajantes do Mercado Errante e ajustes de jogabilidade e matchmaking para o modo Assalto e outros. Vários balances de deuses, alterações de itens e correções de bugs também foram implementados.",
+     "highlights": [
+      "Adicionado o novo Deus Clássico Heimdallr",
+      "Melhorias no modo Assalto e no matchmaking",
+      "Novos viajantes do Mercado Errante disponíveis"
+     ],
+     "buffs": [
+      "Apolo",
+      "Danzaburou",
+      "Hércules",
+      "Jing Wei",
+      "Nox",
+      "Ravana",
+      "Sobek"
+     ],
+     "nerfs": [
+      "Afrodite",
+      "Baco",
+      "Hades",
+      "Hórus",
+      "Izanami",
+      "Ratatoskr",
+      "Contágio",
+      "Riptalon"
+     ],
+     "fixes": [
+      "Corrigido problemas de progressão automática de habilidades de deuses",
+      "Corrigido o Gigante de Fogo parando de revidar ocasionalmente",
+      "Melhoria na IA de bots para emboscadas e combates",
+      "Corrigido problema de conexão ao reconectar"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1850460853004040",
+   "appid": 381210,
+   "game": "데드 바이 데이라이트",
+   "date": 1796141010,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004040",
+   "origTitle": "10.3.1 | Bugfix Patch",
+   "title": "데드 바이 데이라이트 10.3.1 패치 노트",
+   "summary": "데드 바이 데이라이트 10.3.1 패치에서는 신규 생존자 기술 '최고의 선물'의 성능이 조정되었으며, 디스코드 연동 기능이 개선되었습니다. 또한 캐릭터, 맵, 기술, 시스템 전반에 걸친 다양한 버그가 수정되었습니다.",
+   "highlights": [
+    "신규 생존자 기술 '최고의 선물'의 손전등 관련 효과가 이제 판자 기절 시에만 발동하도록 변경되었습니다.",
+    "디스코드 친구 링크 상태 초대 예외 처리 등 시스템 기능이 개선되었습니다.",
+    "전염병, 애니메 트로닉, 지옥의 유령 등 여러 살인마 및 생존자 관련 오디오 및 애니메이션 버그가 수정되었습니다.",
+    "신나는 공원, 하트쇼른 몰, 망자의 물가 양조장 등의 맵에서 발생하던 지형 오류가 수정되었습니다.",
+    "음흉함, 광기 어린 투지 등 여러 기술 관련 오류가 해결되었습니다."
+   ],
+   "buffs": [],
+   "nerfs": [
+    "'최고의 선물' 기술의 손전등 효과가 판자 기절 시로 제한되었습니다."
+   ],
+   "fixes": [
+    "전염병의 헌신의 연못 물 소리가 반복되지 않던 문제 수정",
+    "닉 케이지의 치아가 끄라수의 모리 도중 윗입술을 뚫고 나오던 문제 수정",
+    "생존자가 높은 지연 시간으로 인해 지하실 사물함 안에 영구적으로 끼이던 문제 수정",
+    "음흉함이 감지 불가 효과가 활성화된 동안 추격 시작을 방해하던 문제 수정",
+    "살인마가 연결을 끊었을 때 생존자가 온라인 로비 화면에 갇히던 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Dead by Daylight 10.3.1 Bugfix Patch",
+     "summary": "The Dead by Daylight 10.3.1 update adjusts the new Survivor perk 'Best Gift Ever', polishes Discord integration, and resolves numerous bug fixes across characters, maps, perks, and systems.",
+     "highlights": [
+      "Adjusted the 'Best Gift Ever' perk so the Flashlight blinding effect only applies on pallet-stuns.",
+      "Polished Discord friend link status invite edge cases.",
+      "Fixed various audio and animation issues for Killers and Survivors including The Plague and The Animatronic.",
+      "Resolved environment and collision issues on maps like Garden of Joy, Hartshorne Mall, and Dead Dawg Saloon.",
+      "Fixed perk issues involving Insidious and Mad Grit."
+     ],
+     "buffs": [],
+     "nerfs": [
+      "The 'Best Gift Ever' perk's Flashlight blinding effect was restricted to pallet-stuns only."
+     ],
+     "fixes": [
+      "Fixed an issue where The Plague's Pools of Devotion water sound effect stopped looping.",
+      "Fixed an issue where Nicolas Cage's teeth clipped through his top lip during The Krasue's Mori.",
+      "Fixed an issue where Survivors with high latency got permanently stuck inside Basement lockers.",
+      "Fixed an issue where Insidious prevented chases from starting while Undetectable.",
+      "Fixed an issue where Survivors got stuck in the lobby when the Killer disconnected."
+     ]
+    },
+    "ja": {
+     "title": "デッド・バイ・デイライト 10.3.1パッチノート",
+     "summary": "『Dead by Daylight』の10.3.1アップデートでは、新規サバイバーパーク「最高の贈り物」の調整が行われ、Discord連携機能が改善されました。さらに、キャラクター、マップ、パーク、システムに関する多数のバグが修正されました。",
+     "highlights": [
+      "新サバイバーパーク「最高の贈り物」の懐中電灯による目くらまし効果が、パレットスタン時にのみ発動するように変更されました。",
+      "Discordのフレンドリンクステータスの招待に関するエッジケースが改善されました。",
+      "「 Plague」や「The Animatronic」をはじめとする殺人鬼とサバイバーの音声・アニメーションの不具合が修正されました。",
+      "「狂気の庭」、「ハートショーン・モール」、「死者の水飲場」などのマップにおける環境・コリジョン問題が修正されました。",
+      "「潜伏」や「狂気のグリット」などのパークに関する不具合が修正されました。"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "「最高の贈り物」の懐中電灯の効果がパレットスタン時に限定されました。"
+     ],
+     "fixes": [
+      "疫病の「献身の泉」の水音ループが停止していた問題を修正",
+      "ニコラス・ケイジの歯がクラスエのモリ中に上唇を貫通していた問題を修正",
+      "高遅延のサバイバーが地下のロッカー内に恒久的に挟まってしまう問題を修正",
+      "「潜伏」が探知不可の効果中にチェイスの開始を妨げていた問題を修正",
+      "殺人鬼が切断した際、サバイバーがオンラインロビー画面から動けなくなる問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "《黎明杀机》10.3.1 更新补丁",
+     "summary": "《黎明杀机》10.3.1 更新调整了全新幸存者长处“最好的礼物”，优化了 Discord 集成功能，并修复了角色、地图、长处及系统中的大量错误。",
+     "highlights": [
+      "调整了全新幸存者长处“最好的礼物”，使其手电筒致盲效果仅在击晕木板时生效。",
+      "优化了 Discord 好友链接状态邀请的边缘情况。",
+      "修复了瘟疫、机械木偶等杀手及幸存者的多项音频与动画问题。",
+      "解决了喜悦花园、哈茨霍恩商场、亡者饮水处等地图的环境和碰撞问题。",
+      "修复了阴险与狂暴冲动等长处相关的问题。"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "“最好的礼物”长处的手电筒效果现在仅在木板击晕时触发。"
+     ],
+     "fixes": [
+      "修复了瘟疫的献身之池水流音效停止循环的问题",
+      "修复了尼古拉斯·凯奇在克拉苏的处决动画中牙齿穿透上唇的问题",
+      "修复了高延迟的幸存者会永久卡在地下室储藏柜里的问题",
+      "修复了阴险在激活不留痕迹效果时阻止追逐开始的问题",
+      "修复了杀手断开连接时幸存者卡在在线大厅界面的问题"
+     ]
+    },
+    "pt": {
+     "title": "Nota de Atualização 10.3.1 de Dead by Daylight",
+     "summary": "A atualização 10.3.1 de Dead by Daylight ajusta a nova perk de Sobrevivente 'Melhor Presente de Todos', aprimora a integração com o Discord e corrige diversos bugs em personagens, mapas, perks e sistemas.",
+     "highlights": [
+      "Ajustada a perk de Sobrevivente 'Melhor Presente de Todos' para que o efeito de cegar com a Lanterna ocorra apenas ao atordoar com palete.",
+      "Aprimoramento nos casos de borda de convites de status de link de amigo do Discord.",
+      "Correção de vários problemas de áudio e animação para Assassinos e Sobreviventes, incluindo A Peste e O Animatronic.",
+      "Resolvidos problemas de ambiente e colisão em mapas como Jardim da Alegria, Shopping Hartshorne e Salão Dead Dawg.",
+      "Corrigidos problemas com as perks Insidioso e Garra Louca."
+     ],
+     "buffs": [],
+     "nerfs": [
+      "O efeito de lanterna da perk 'Melhor Presente de Todos' foi restrito apenas a atordoamentos com palete."
+     ],
+     "fixes": [
+      "Corrigido um problema em que o efeito sonoro de água das Poças de Devoção da Peste parava de repetir",
+      "Corrigido um problema em que os dentes de Nicolas Cage atravessavam o lábio superior durante o Mori da Krasue",
+      "Corrigido um problema em que Sobreviventes com alta latência ficavam presos permanentemente dentro de armários no Porão",
+      "Corrigido um problema em que Insidioso impedia que perseguições começassem enquanto Indetectável",
+      "Corrigido um problema em que Sobreviventes ficavam presos no lobby online quando o Assassino se desconectava"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1850460853003813",
+   "appid": 739630,
+   "game": "페스모포비아",
+   "date": 1796137398,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853003813",
+   "origTitle": "Announcing - Phasmophobia's December Update",
+   "title": "페스모포비아 12월 업데이트 안내",
+   "summary": "페스모포비아의 올해 마지막 업데이트가 12월 8일에 출시되며, 엣지필드 로드 맵 리워크, 플레이어 캐릭터 시각적 업데이트, 그리고 '윈터스 제스트' 이벤트가 포함됩니다.",
+   "highlights": [
+    "42 엣지필드 로드 맵 리워크 진행",
+    "플레이어 캐릭터 시각적 업데이트 및 50개의 새로운 꾸미기 아이템 추가",
+    "커스터마이징 샵 UI 개선",
+    "겨울 이벤트 '윈터스 제스트' 개최 (12월 8일 ~ 1월 5일)",
+    "이벤트 기간 동안 크람푸스 등장 및 커뮤니티 도전 과제 보상 지급",
+    "이벤트 기간 동안 주말마다 2배 경험치 이벤트 진행"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Phasmophobia's December Update Announcement",
+     "summary": "Phasmophobia's final update of the year launches on December 8th, bringing the 42 Edgefield Road rework, a player character visual update, and the Winter's Jest event.",
+     "highlights": [
+      "42 Edgefield Road map rework",
+      "Player character visual update with 50 new cosmetics",
+      "Improved customisation shop UI",
+      "Winter's Jest event running from December 8th to January 5th",
+      "Krampus will appear during the event with community challenge rewards",
+      "Double XP events running each weekend throughout the event"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "フェスモフォビア 12月アップデートのお知らせ",
+     "summary": "フェスモフォビアの今年最後となるアップデートが12月8日に配信され、エッジフィールドロード42番地のリワーク、プレイヤーキャラクターのビジュアルアップデート、そして「ウィンターズ・ジェスト」イベントが開催されます。",
+     "highlights": [
+      "42 Edgefield Road（エッジフィールドロード42番地）マップのリワーク",
+      "50種類の新しい装飾アイテムを追加したプレイヤーキャラクターのビジュアルアップデート",
+      "カスタマイズショップのUI改善",
+      "冬のイベント「ウィンターズ・ジェスト」開催（12月8日〜1月5日）",
+      "イベント期間中のクランプスの登場とコミュニティチャレンジ報酬",
+      "イベント期間中の週末に2倍XPイベントを実施"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "恐鬼症 12月更新公告",
+     "summary": "恐鬼症今年最后一次更新将于12月8日上线，带来42 Edgefield Road地图重制、玩家角色视觉更新以及“凛冬闹剧”活动。",
+     "highlights": [
+      "42 Edgefield Road地图重制",
+      "玩家角色视觉更新并新增50种外观饰品",
+      "优化自定义商店的用户界面",
+      "“凛冬闹剧”活动于12月8日至1月5日举行",
+      "活动期间将有坎卜斯出没及社区挑战奖励",
+      "活动期间每个周末举行双倍经验值活动"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Anúncio da Atualização de Dezembro de Phasmophobia",
+     "summary": "A última atualização do ano de Phasmophobia será lançada em 8 de dezembro, trazendo a reformulação do mapa 42 Edgefield Road, uma atualização visual do personagem do jogador e o evento Winter's Jest.",
+     "highlights": [
+      "Reformulação do mapa 42 Edgefield Road",
+      "Atualização visual do personagem do jogador com 50 novos cosméticos",
+      "Interface aprimorada para a loja de personalização",
+      "Evento Winter's Jest de 8 de dezembro a 5 de janeiro",
+      "Krampus aparecerá durante o evento com recompensas de desafios da comunidade",
+      "Eventos de XP em dobro a cada fim de semana durante o evento"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "val:/ko-kr/news/game-updates/valorant-patch-notes-13-11",
+   "appid": "val",
+   "game": "발로란트",
+   "date": 1796133600,
+   "url": "https://playvalorant.com/ko-kr/news/game-updates/valorant-patch-notes-13-11",
+   "origTitle": "발로란트 13.11 패치 노트",
+   "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/251811e3a630dfc25ed619104f37d072fd18910f-1920x1080.jpg?accountingTag=VAL?w=1200&h=630&fm=webp&fit=crop&crop=center",
+   "title": "발로란트 13.11 패치 노트",
+   "summary": "발로란트 13.11 패치에서는 워든이 상향되었으며, PC 버전에서 초월자 이상 플레이어를 대상으로 TPM 및 보안 부팅이 필수가 됩니다. 또한 신규 요원 허시를 비롯한 다양한 요원 스킬 및 UI 버그가 수정되었습니다.",
+   "highlights": [
+    "워든 연사 속도 및 벽 관통력 상향",
+    "PC 버전 초월자 이상 TPM 및 보안 부팅 요구 사항 도입 (12월 11일~)",
+    "허시 관련 다양한 버그 수정",
+    "요루 및 레이즈 관련 버그 수정"
+   ],
+   "buffs": [
+    "워든"
+   ],
+   "nerfs": [],
+   "fixes": [
+    "허시의 염력 사거리 및 애니메이션 버그 수정",
+    "요루의 기만이 아군 투사체를 막던 버그 수정",
+    "레이즈 폭발 팩 음향 버그 및 UI 스킬 지도 가림 현상 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "VALORANT Patch Notes 13.11",
+     "summary": "Patch 13.11 buffs Outlaw and introduces mandatory TPM and Secure Boot requirements for Ascendant+ players on PC. Various bug fixes for Hush, Yoru, Raze, and UI elements are also included.",
+     "highlights": [
+      "Outlaw rate of fire and wall penetration buffed",
+      "Mandatory TPM and Secure Boot for Ascendant+ on PC starting Dec 11",
+      "Hush bug fixes and performance improvements",
+      "Yoru and Raze bug fixes"
+     ],
+     "buffs": [
+      "Outlaw"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "Fixed Hush telekinesis range and animation bugs",
+      "Fixed Yoru's Fakeout blocking ally projectiles",
+      "Fixed Raze Satchel audio bug and UI map overlap issues"
+     ]
+    },
+    "ja": {
+     "title": "VALORANT パッチノート 13.11",
+     "summary": "パッチ13.11ではアウトローが強化され、PC版のイモータル以上を対象にTPMおよびセキュアブートが必須となります。さらに、新エージェントのハッシュやヨル、レイズなどの各種バグ修正が行われました。",
+     "highlights": [
+      "アウトローの連射速度と壁貫通力が向上",
+      "PC版のアセンダント以上でTPMおよびセキュアブートが必須化（12月11日～）",
+      "ハッシュに関する多数のバグ修正",
+      "ヨルとレイズのバグ修正"
+     ],
+     "buffs": [
+      "アウトロー"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "ハッシュの念動力の射程やアニメーションのバグを修正",
+      "ヨルのフェイクアウトが味方のスキルをブロックするバグを修正",
+      "レイズのブラストパックの音声バグやUIの不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "VALORANT 13.11 版本说明",
+     "summary": "在 13.11 版本中， outlaw 得到了增强，PC 端超凡入圣及以上段位的玩家需开启 TPM 和安全启动。同时，修复了关于哈什、夜洛、雷兹及 UI 的多项Bug。",
+     "highlights": [
+      "outlaw 射速与墙体穿透力增强",
+      "PC端超凡入圣及以上段位强制要求 TPM 和安全启动（12月11日起）",
+      "修复哈什相关Bug",
+      "修复夜洛与雷兹相关Bug"
+     ],
+     "buffs": [
+      "outlaw"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "修复哈什念动力距离与动画Bug",
+      "修复夜洛的虚假脚步阻挡队友投掷物Bug",
+      "修复雷兹爆破包音效Bug及UI地图遮挡问题"
+     ]
+    },
+    "pt": {
+     "title": "Notas do Atualização VALORANT 13.11",
+     "summary": "A atualização 13.11 traz melhorias para a Outlaw e introduz requisitos obrigatórios de TPM e Inicialização Segura para jogadores Imortal+ no PC. Diversas correções de bugs envolvendo a Hush, Yoru, Raze e a interface também foram aplicadas.",
+     "highlights": [
+      "Aumento da cadência de tiro e penetração de parede da Outlaw",
+      "Exigência de TPM e Inicialização Segura para Ascendente+ no PC (a partir de 11 de dez.)",
+      "Correções de bugs da Hush",
+      "Correções de bugs da Yoru e da Raze"
+     ],
+     "buffs": [
+      "Outlaw"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "Correção de bugs de alcance e animação da telecinese da Hush",
+      "Correção do bug onde o Finta do Yoru bloqueava projéteis aliados",
+      "Correção do bug de áudio do Carga de Satchels da Raze e sobreposição de interface"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1850460853003545",
+   "appid": 236390,
+   "game": "워 썬더",
+   "date": 1796133510,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853003545",
+   "origTitle": "Update 2.61.0.55",
+   "title": "워 썬더 2.61.0.55 업데이트",
+   "summary": "항공기 미사일 발사 시 위치 오류와 지상 차량의 대전차미사일 통과 현상 등이 수정되었습니다. 또한 Xbox Series 콘솔의 과열 현상과 Z43 함정의 사격 오류가 해결되었습니다.",
+   "highlights": [
+    "항공기 미사일 발사 시 뒤에 나타나던 현상 수정",
+    "지상 차량 장애물 근접 발사 시 대전차미사일 통과 오류 수정",
+    "Xbox Series 콘솔 과열 문제 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "미사일 발사 시 위치 오류 수정",
+    "대전차미사일 장애물 통과 오류 수정",
+    "Z43 함포 선행사격 오류 수정",
+    "Xbox Series 콘솔 과열 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "War Thunder Update 2.61.0.55",
+     "summary": "This update fixes various visual and gameplay bugs including aircraft missile positioning, ground vehicle ATGM wall-clipping, and console overheating issues. Additionally, an aiming lead bug for the Z43 naval vessel has been resolved.",
+     "highlights": [
+      "Fixed aircraft missiles appearing behind the aircraft upon launch",
+      "Fixed barrel-launched ATGMs passing through obstacles when fired close up",
+      "Fixed overheating issue on Xbox Series consoles"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed missile spawn position issue",
+      "Fixed ATGM obstacle clipping bug",
+      "Fixed Z43 incorrect lead in Arcade Battles",
+      "Fixed Xbox Series console overheating issue"
+     ]
+    },
+    "ja": {
+     "title": "ウォーサンダー アップデート 2.61.0.55",
+     "summary": "航空機のミサイル発射時の位置ズレや、地上の対戦車ミサイルが障害物をすり抜ける不具合などが修正されました。さらに、Xbox Seriesコンソールにおける過熱問題や、Z43艦艇の照準不良も解決されています。",
+     "highlights": [
+      "航空機のミサイル発射時に機体の背後に表示される不具合を修正",
+      "障害物に密着して発射した対戦車ミサイルがすり抜ける不具合を修正",
+      "Xbox Seriesコンソールの過熱問題を修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "ミサイル発射時の位置不具合を修正",
+      "対戦車ミサイルの障害物すり抜けを修正",
+      "Z43のアーケードバトルにおける誤った先行射撃を修正",
+      "Xbox Seriesコンソールの過熱問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "战争雷霆 2.61.0.55 更新",
+     "summary": "本次更新修复了多项游戏问题，包括飞机导弹发射位置异常、地面载具发射反坦克导弹穿透障碍物等。同时还解决了Xbox Series主机过热以及Z43驱逐舰的射击提前量错误。",
+     "highlights": [
+      "修复了飞机发射导弹时导弹出现在机体后面的问题",
+      "修复了地面载具紧贴障碍物发射导弹时穿透障碍物的问题",
+      "修复了Xbox Series主机在战斗中过热的问题"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复导弹发射位置错误问题",
+      "修复反坦克导弹穿透障碍物问题",
+      "修复Z43在街机模式下主炮射击提前量错误问题",
+      "修复Xbox Series主机过热问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização 2.61.0.55 do War Thunder",
+     "summary": "Esta atualização corrige vários bugs de jogo e visuais, incluindo a posição de mísseis em aeronaves e mísseis antitanque atravessando obstáculos em veículos terrestres. O superaquecimento nos consoles Xbox Series e um erro de mira no navio Z43 também foram corrigidos.",
+     "highlights": [
+      "Corrigido o erro de mísseis aparecerem atrás da aeronave no lançamento",
+      "Corrigido mísseis antitanque atravessando obstáculos ao disparar colado neles",
+      "Corrigido problema de superaquecimento nos consoles Xbox Series"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido erro de posição de mísseis",
+      "Corrigido bug de mísseis antitanque atravessando obstáculos",
+      "Corrigido erro de mira antecipada no Z43 em Batalhas Arcade",
+      "Corrigido superaquecimento nos consoles Xbox Series"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1850460853003049",
+   "appid": 4162040,
+   "game": "젠레스 존 제로",
+   "date": 1796125204,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853003049",
+   "origTitle": "Version 3.4 \"The Finality of the Day\" Update Announcement",
+   "maint": {
+    "s": 1796187600,
+    "e": 1796205600
+   },
+   "title": "젠레스 존 제로 버젼 3.4 업데이트",
+   "summary": "젠레스 존 제로 버젼 3.4 '일몰의 종착점' 업데이트가 적용되었습니다. 신규 S급 에이전트 선브링어, 로빈, 카프카와 신규 지역, 메인 스토리 및 다양한 이벤트가 추가되었습니다.",
+   "highlights": [
+    "신규 S급 에이전트 선브링어, 로빈, 카프카 추가",
+    "메인 스토리 시즌 3 제5장 '일몰의 종착점' 오픈",
+    "신규 지역 '로스카엘리퍼 - 어퍼 상크툼' 추가",
+    "신규 W-엔진 및 방부 추가",
+    "특별 이벤트 '특급 방문객'을 통해 S급 로빈 무료 획득 가능",
+    "신규 콘텐츠 '미궁의 비밀: 경매 타이쿤' 진행"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Zenless Zone Zero Version 3.4 Update",
+     "summary": "The Version 3.4 'The Finality of the Day' update for Zenless Zone Zero is now live. New S-Rank Agents Sunbringer, Robin, and Kafka have been added along with new areas, main story chapters, and events.",
+     "highlights": [
+      "Added S-Rank Agents Sunbringer, Robin, and Kafka",
+      "Unlocked Main Story Season 3 Chapter 5 'The Finality of the Day'",
+      "Added new area Roscaelifer - Upper Sanctum",
+      "Added new W-Engines and Bangboos",
+      "Obtain S-Rank Agent Robin for free through the 'Special Visitor' event",
+      "New gameplay modes including Auction Tycoon and Processing Gold"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "ゼンレスゾーンゼロ Ver.3.4アップデート",
+     "summary": "『ゼンレスゾーンゼロ』バージョン3.4「黄昏の終着点」アップデートが配信されました。新S級エージェントのサンブリンガー、ロビン、カフカや新エリア、メインストーリー、各種イベントが追加されました。",
+     "highlights": [
+      "新S級エージェント「サンブリンガー」「ロビン」「カフカ」を追加",
+      "メインストーリー第3章 幕間・第5幕「黄昏の終着点」を実装",
+      "新エリア「ロスケリフェル - アッパー・サンクタム」を追加",
+      "新W-エンジンおよびボンプを追加",
+      "イベント「特別来訪者」でS級エージェント「ロビン」を無料で獲得可能",
+      "新コンテンツ「迷宮の謎：オークションタイクーン」を開催"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "绝区零 3.4版本更新公告",
+     "summary": "《绝区零》3.4版本“白日之终”更新现已上线。本次更新推出了全新S级代理人日耀、罗宾、卡夫卡，以及新区域、主线剧情和丰富活动。",
+     "highlights": [
+      "新增S级代理人日耀、罗宾、卡夫卡",
+      "开放主线剧情第三章第五幕“白日之终”",
+      "新增区域“罗斯凯利费尔 - 上层圣所”",
+      "新增多款W-引擎与邦布",
+      "通过“特邀访客”活动可免费获取S级代理人罗宾",
+      "推出全新玩法“迷宫迷题：拍卖大亨”与“黄金处理”"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização da Versão 3.4 de Zenless Zone Zero",
+     "summary": "A atualização da Versão 3.4 'A Finalidade do Dia' de Zenless Zone Zero já está disponível. Novos agentes de Classe S Sunbringer, Robin e Kafka foram adicionados junto com novas áreas, capítulos da história principal e eventos.",
+     "highlights": [
+      "Adicionados os Agentes Classe S Sunbringer, Robin e Kafka",
+      "Disponibilizado o Capítulo 5 da 3ª Temporada da História Principal 'A Finalidade do Dia'",
+      "Adicionada a nova área Roscaelifer - Santuário Superior",
+      "Novos motores-W e Bangboos adicionados",
+      "Obtenha o Agente Classe S Robin de graça através do evento 'Visitante Especial'",
+      "Novo modo de jogo 'Mistério do Labirinto: Magnata dos Leilões'"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1850460853002763",
    "appid": 1868140,
    "game": "데이브 더 다이버",
@@ -4575,13 +5238,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone 37.2 Patch Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins with the 37.2 patch on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are removed for this season. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview, final content is subject to change)",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds ratings reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Murozond's chronal avatar, Eudora (Hero Power 'Sharp Strategy')",
-      "Timewarp Tavern returns: Purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotated out of the season, Stealth keyword excluded from bonus pools",
+      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds Rating reset",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Element Genesis (Tavern Spells that synergize well with Elementals)",
+      "New heroes: Eternus, Boss Misha (Hero Power 'Sharp Strategy')",
+      "Return of the Timewarp Tavern: purchase special cards with Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -6500,6 +7163,73 @@
       "Adicionadas tatuagens e adesivos do conjunto ORCA",
       "Adicionados BlueLight Scratch e caixas mensais de dezembro",
       "Reinicialização do servidor e atualizações de conveniência do sistema"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1849827110422958",
+   "appid": 389430,
+   "game": "나이트 온라인",
+   "date": 1794983788,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110422958",
+   "origTitle": "[Server Maintenance] November 18th 2026, 21:00 EST",
+   "maint": {
+    "s": 1795050000,
+    "e": null
+   },
+   "title": "서버 점검 안내",
+   "summary": "나이트 온라인 서버 안정화를 위한 정기 점검이 진행됩니다. 점검 시간 동안 게임 접속이 일시적으로 중단됩니다.",
+   "highlights": [
+    "서버 연결 개선을 위한 정기 점검 진행",
+    "완료 시간 미정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Server Maintenance Notice",
+     "summary": "Routine maintenance will be performed on Knight Online servers to improve connectivity. Game access will be temporarily unavailable during this period.",
+     "highlights": [
+      "Routine maintenance to improve server connectivity",
+      "Completion time is uncertain"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "サーバーメンテナンスのご案内",
+     "summary": "ナイトオンラインのサーバー接続改善のため、定期メンテナンスを実施いたします。メンテナンス期間中はゲームにアクセスできません。",
+     "highlights": [
+      "サーバー接続改善のための定期メンテナンス実施",
+      "終了時刻は未定"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "服务器维护公告",
+     "summary": "为了改善服务器连接，将对《骑士在线》服务器进行例行维护。维护期间游戏服务将暂时不可用。",
+     "highlights": [
+      "进行例行维护以改善服务器连接",
+      "完成时间不确定"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Aviso de Manutenção do Servidor",
+     "summary": "A manutenção de rotina será realizada nos servidores do Knight Online para melhorar a conectividade. O acesso ao jogo ficará temporariamente indisponível.",
+     "highlights": [
+      "Manutenção de rotina para melhorar a conectividade",
+      "O horário de término é incerto"
      ],
      "buffs": [],
      "nerfs": [],
@@ -12511,7 +13241,7 @@
    "i18n": {
     "en": {
      "title": "Umamusume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Aines Fujin, new Support Card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
+     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Aines Fujin and new Support Card pickup banners, along with the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
       "★3 Aines Fujin",
       "SSR Mejiro Ryan",
@@ -12521,8 +13251,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home screen voices and training events",
-      "Fixed line-break issues in the Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing issues in home voices and training events",
+      "Fixed line break issue in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -19764,14 +20494,14 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and held items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
      "highlights": [
       "Added Pokémon and held items for Regulation M-C",
-      "New feature: Battle Log (records all actions from the current battle)",
-      "New feature: Selection support (displays battle data on the Pokémon selection screen)"
+      "New feature: Battle Log (records all actions in the current battle)",
+      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Now able to use Slash"
+      "Can now use Slash"
      ],
      "nerfs": [
       "Politoed: Can no longer use Pound",
@@ -28943,7 +29673,7 @@
    }
   }
  ],
- "updated": 1796123850292,
+ "updated": 1796143935253,
  "merged": [
   "1849827110445079",
   "1849827110428767",
