@@ -1,6 +1,330 @@
 {
  "items": [
   {
+   "gid": "tft:/ko-kr/news/game-updates/teamfight-tactics-patch-19-1",
+   "appid": "tft",
+   "game": "전략적 팀 전투",
+   "date": 1796151600,
+   "url": "https://teamfighttactics.leagueoflegends.com/ko-kr/news/game-updates/teamfight-tactics-patch-19-1",
+   "origTitle": "전략적 팀 전투 19.1 패치",
+   "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2d4421dccbeccae802de94be809a4d8a19ce1859-1920x1080.jpg?accountingTag=TFT?w=1200&h=630&fm=webp&fit=crop&crop=center",
+   "title": "전략적 팀 전투 19.1 패치 노트",
+   "summary": "전략적 팀 전투 신규 세트 '프리즘 투어'가 출시되며 94명의 챔피언과 해금 체계가 돌아옵니다. 또한 투어 컬렉션, 신호 기능, 그리고 아이템과 체계에 대한 대규모 조정이 이루어졌습니다.",
+   "highlights": [
+    "신규 세트 '프리즘 투어' 출시 (94명의 챔피언 및 해금 체계 복귀)",
+    "나만의 공간을 꾸미는 '투어 컬렉션' 추가",
+    "점수판에서 확인할 수 있는 신호 기능 복귀",
+    "피바라기, 푸른 파수꾼, 거인의 결의 등 핵심 아이템 개편",
+    "7레벨에서 8레벨 필요 경험치 변경 (56 -> 60)",
+    "훈련 봇 체력 상향 및 일부 조우자 추가 및 조정"
+   ],
+   "buffs": [
+    "훈련 봇 체력: 550 -> 650",
+    "대출 선지급 골드: 22 -> 24",
+    "추가 선물 발동 확률: 25% -> 35%",
+    "문제가 두 배 모든 능력치: 25 -> 30",
+    "피바라기 보호막 발동 후 추가 모든 피해 흡혈 15% 제공",
+    "죽음의 검 공격력: 55% -> 60% 및 모든 요소 공격력 15% 증가"
+   ],
+   "nerfs": [
+    "유연함 상징당 체력: 30 -> 18",
+    "영혼 각성 최대 중첩 고정 피해량: 12% -> 10%",
+    "구원의 영혼 체력 회복량: 9% -> 8%",
+    "고단수 공격력/주문력 및 방어력/마법 저항력 조정",
+    "피바라기 공격력/주문력: 18% -> 15%",
+    "크라운가드 주문력: 20 -> 10"
+   ],
+   "fixes": [
+    "기절이나 이동 경로 차단 후 챔피언이 정지해 보이던 버그 수정",
+    "유일하게 생존한 적이 대상 지정 불가일 때 대기석을 바라보던 현상 수정",
+    "찬란한 마법공학 총검이 정상적으로 마나 재생을 제공하도록 수정",
+    "대기석에 있는 챔피언에게 수은 및 찬란한 수은이 적용되지 않도록 수정",
+    "황금 알이 승리 시 진척도를 정상 획득하도록 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Teamfight Tactics Patch 19.1 Notes",
+     "summary": "Teamfight Tactics Patch 19.1 introduces the new set 'Prism Tour' featuring 94 champions and the return of the unlock system. It also brings the Tour Collection, ping features, and major item and system adjustments.",
+     "highlights": [
+      "New set 'Prism Tour' launch with 94 champions and the unlock system",
+      "New 'Tour Collection' customization feature",
+      "Return of the ping feature on the scoreboard",
+      "Core item reworks including Bloodthirster, Blue Buff, and Titan's Resolve",
+      "Level 7 to 8 XP requirement adjusted from 56 to 60",
+      "Dummy health buff and various encounter updates"
+     ],
+     "buffs": [
+      "Target Dummy Health: 550 -> 650",
+      "Prism Ticket / Advance Loan Gold: 22 -> 24",
+      "Rich Get Richer / Additional Gifts proc chance: 25% -> 35%",
+      "Double Trouble all stats: 25 -> 30",
+      "Bloodthirster grants an additional 15% omnivamp after shield triggers",
+      "Death Blade Attack Damage: 55% -> 60% and 15% increased AD from all sources"
+     ],
+     "nerfs": [
+      "Hyper-roll / Flexible health per emblem: 30 -> 18",
+      "Reap the Whirlwind / Soul Awakening max stack true damage: 12% -> 10%",
+      "Salvation / Redeemed Soul health heal: 9% -> 8%",
+      "High Roller AD/AP and armor/MR adjustments",
+      "Bloodthirster AD/AP: 18% -> 15%",
+      "Crownguard AP: 20 -> 10"
+     ],
+     "fixes": [
+      "Fixed a bug where champions appeared frozen after stuns or path-blocking",
+      "Fixed champions looking toward the bench when the last surviving enemy is untargetable",
+      "Radiant Hextech Gunblade now correctly grants mana regeneration",
+      "Quicksilver and Radiant Quicksilver no longer apply to champions on the bench",
+      "Golden Egg now correctly grants progress upon PvE victory"
+     ]
+    },
+    "ja": {
+     "title": "チームファイイト・タクティクス パッチ19.1ノート",
+     "summary": "『チームファイイト・タクティクス』パッチ19.1では、新セット「プリズムツアー」がリリースされ、94体のチャンピオンとアンロックシステムが復活します。また、ツアーコレクション、シグナル機能、アイテムやシステムの大型調整が行われました。",
+     "highlights": [
+      "新セット「プリズムツアー」開幕（94体のチャンピオンとアンロックシステム）",
+      "自分だけの空間を飾る「ツアーコレクション」の追加",
+      "スコアボードで確認できるシグナル機能の復活",
+      "ブラッドサースター、ブルーバフ、タイ탄ズ・リゾルブなどの主要アイテム改編",
+      "レベル7からレベル8に必要な経験値の変更（56 -> 60）",
+      "訓練用ロボットの体力増加および一部遭遇（エンカウンター）の調整"
+     ],
+     "buffs": [
+      "訓練用ロボットの体力: 550 -> 650",
+      "ローン（アドバンスローン）のゴールド: 22 -> 24",
+      "追加の贈り物の発動確率: 25% -> 35%",
+      "トラブル（問題が二倍）の全ステータス: 25 -> 30",
+      "ブラッドサースター：シールド発動後に追加のオムニバンプ15%を付与",
+      "デスブレードの攻撃力: 55% -> 60%、すべての効果による攻撃力が15%増加"
+     ],
+     "nerfs": [
+      "フレキシブル（柔軟性）の紋章ごとの体力: 30 -> 18",
+      "ソウル・アウェイクニング（魂の覚醒）の最大スタック確定ダメージ: 12% -> 10%",
+      "リディーミング・ソウル（救済の魂）の体力回復量: 9% -> 8%",
+      "ハイローラーの攻撃力/魔力および物理/魔法防御力の調整",
+      "ブラッドサースターの攻撃力/魔力: 18% -> 15%",
+      "クラウンガードの魔力: 20 -> 10"
+     ],
+     "fixes": [
+      "スタンや移動経路妨害の後にチャンピオンが停止したように見えたバグを修正",
+      "最後の一人の敵が対象指定不可の際、チャンピオンがベンチ側を向かないように修正",
+      "ケヴェティックガンスラッシュ（ブラッドサースター等の記述）の修正、およびケプティックガンスラッシュ（発動）の修正",
+      "クイックシルバーおよびケプティック（ラディアント）クイックシルバーがベンチのチャンピオンに適用されないように修正",
+      "ゴールデンエッグが PvE 勝利時に正常に進捗を獲得するように修正"
+     ]
+    },
+    "zh": {
+     "title": "云顶之弈 19.1 版本公告",
+     "summary": "《云顶之弈》19.1版本推出了全新赛季“棱彩巡回赛”，包含94位英雄及回归的解锁机制。此外，还加入了巡回赛收藏、信号功能，并对装备和系统进行了大规模调整。",
+     "highlights": [
+      "推出全新赛季“棱彩巡回赛”，包含94位英雄与解锁机制",
+      "新增可自定义空间的“巡回赛收藏”系统",
+      "记分板上的信号功能回归",
+      "对饮血剑、蓝霸符、泰坦的坚决等核心装备进行重做",
+      "调整了7级升8级所需的经验值（56 -> 60）",
+      "训练机器人生命值提升及遭遇战更新"
+     ],
+     "buffs": [
+      "训练机器人生命值：550 -> 650",
+      "提前贷款金币：22 -> 24",
+      "额外礼物触发几率：25% -> 35%",
+      "双胞胎全属性：25 -> 30",
+      "饮血剑：护盾触发后额外提供15%全能吸血",
+      "死亡之剑攻击力：55% -> 60%，所有来源攻击力提升15%"
+     ],
+     "nerfs": [
+      "极客/灵活每层纹章生命值：30 -> 18",
+      "灵魂觉醒最大层数真实伤害：12% -> 10%",
+      "救赎之魂生命值恢复量：9% -> 8%",
+      "高风险玩法攻击力/法术强度及双抗调整",
+      "饮血剑攻击力/法术强度：18% -> 15%",
+      "冕卫法术强度：20 -> 10"
+     ],
+     "fixes": [
+      "修复了英雄在受到眩晕或路径受阻后看起来卡住的bug",
+      "修复了当最后幸存的敌人不可选定时，英雄不会面向备战席的问题",
+      "光明海克斯科技枪刃现在能正确提供法力回复",
+      "水银和光明水银不再对备战席上的英雄生效",
+      "金蛋现在可以在PvE胜利时正确获得进度"
+     ]
+    },
+    "pt": {
+     "title": "Notas da Atualização 19.1 do Teamfight Tactics",
+     "summary": "A atualização 19.1 do Teamfight Tactics lança o novo conjunto 'Tour Prismático', trazendo 94 campeões e o retorno do sistema de desbloqueio. Ela também apresenta a Coleção do Tour, o retorno dos pings e grandes ajustes em itens e sistemas.",
+     "highlights": [
+      "Lançamento do novo conjunto 'Tour Prismático' com 94 campeões e o sistema de desbloqueio",
+      "Adição da 'Coleção do Tour' para personalização",
+      "Retorno da funcionalidade de pings no placar",
+      "Reformulações em itens principais como Sedenta por Sangue, Azulão e Determinação do Titã",
+      "Custo de XP do nível 7 para o 8 alterado (56 -> 60)",
+      "Aumento de Vida do Boneco de Treinamento e novos encontros"
+     ],
+     "buffs": [
+      "Vida do Boneco de Treinamento: 550 -> 650",
+      "Ouro de Empréstimo Antecipado: 22 -> 24",
+      "Chance de ativação de Presentes Adicionais: 25% -> 35%",
+      "Problema in Dobro (Problemas em Dobro) todos os atributos: 25 -> 30",
+      "Sedenta por Sangue concede 15% adicional de Onívamp após o escudo ativar",
+      "Dano de Ataque da Espada da Morte: 55% -> 60% e aumento de 15% de DA de todas as fontes"
+     ],
+     "nerfs": [
+      "Flexível (por emblema) Vida: 30 -> 18",
+      "Despertar Espiritual (Dano Verdadeiro do acúmulo máximo): 12% -> 10%",
+      "Cura de Vida de Alma Redimida: 9% -> 8%",
+      "Ajustes de DA/PH e Armadura/Resistência Mágica do High Roller",
+      "DA/PH da Sedenta por Sangue: 18% -> 15%",
+      "PH da Guarda-Princesa (Crownguard): 20 -> 10"
+     ],
+     "fixes": [
+      "Correção de um bug em que campeões pareciam travados após atordoamentos ou bloqueio de caminho",
+      "Corrigido para que os campeões não olhem para o banco quando o último inimigo sobrevivente estiver inalvejável",
+      "A Pistola Hextech Radiante agora concede regeneração de mana corretamente",
+      "Mercúrio e Mercúrio Radiante não se aplicam mais a campeões no banco",
+      "O Ovo de Ouro agora concede progresso corretamente após vitórias em PvE"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1850460853004534",
+   "appid": 1938090,
+   "game": "콜 오브 듀티",
+   "date": 1796148268,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004534",
+   "origTitle": "Call of Duty: Modern Warfare 4 and Warzone - Season 1 Reloaded",
+   "title": "콜 오브 듀티: 모던 워페어 4 시즌 1 리로드 업데이트 안내",
+   "summary": "콜 오브 듀티: 모던 워페어 4 및 워존의 시즌 1 리로드 업데이트가 12월 2일 진행됩니다. 멀티플레이어 신규 맵, 모드, DMZ 중립 PvE 로비 선택 기능, 그리고 워존 신규 모드와 이벤트가 추가됩니다.",
+   "highlights": [
+    "멀티플레이어 신규 맵 '미니스트리' 및 '오버플로우' 추가",
+    "킬스트릭을 퍽으로 대체하는 '스페셜리스트 모드' 복귀",
+    "DMZ 모드에서 PvP 없는 중립 PvE 로비 선택 가능",
+    "워존에 '로켓 앤 스나이퍼' 및 '익스트림 리서전스' 모드 추가",
+    "신규 무기 JAK 12 샷건 및 ZLR 탈론하크 근접 무기 추가"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Call of Duty: Modern Warfare 4 Season 1 Reloaded Update",
+     "summary": "Call of Duty: Modern Warfare 4 and Warzone Season 1 Reloaded arrives on December 2 with new multiplayer maps and modes, a neutral PvE deployment option for DMZ, and holiday-themed Warzone events. Players can also unlock new weapons like the JAK 12 Shotgun and ZLR Talonhawk.",
+     "highlights": [
+      "New multiplayer maps Ministry and Overflow",
+      "Return of Specialist Mode replacing Killstreaks with additional Perks",
+      "Neutral PvE lobby option for DMZ deployments in Hajin",
+      "New Warzone modes Rockets and Snipers and Extreme Resurgence",
+      "New weapons including JAK 12 Shotgun and ZLR Talonhawk Melee"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "コール オブ デューティ モダン・ウォーフェア 4 シーズン1 リ로드 アップデート",
+     "summary": "「コール オブ デューティ モダン・ウォーフェア 4」および「ウォーゾーン」のシーズン1 リ로드が12月2日に配信されます。マルチプレイヤーの新マップやモード、DMZでのPvE専用ロビークリック機能、ウォーゾーンの新モードなどが追加されます。",
+     "highlights": [
+      "マルチプレイヤーに新マップ「Ministry」「Overflow」を追加",
+      "キルストリークをパークに置き換える「スペシャリストモード」が復活",
+      "DMZモードでPvPなしのニュートラルPvEロビーの選択が可能に",
+      "ウォーゾーンに「Rockets and Snipers」「Extreme Resurgence」モードを追加",
+      "新武器「JAK 12」ショットガンや「ZLR Talonhawk」近接武器を追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "使命召唤：现代战争4 第一赛季重装上阵更新",
+     "summary": "《使命召唤：现代战争4》与《战区》第一赛季重装上阵将于12月2日上线，带来全新的多人游戏地图与模式、DMZ中立PvE部署选项，以及战区限时模式与节日活动。玩家还可以解锁JAK 12霰弹枪和ZLR Talonhawk近战武器等全新内容。",
+     "highlights": [
+      "新增多人游戏地图Ministry和Overflow",
+      "专家模式回归，可用额外特长替换连杀奖励",
+      "DMZ模式新增无PvP的中立PvE大厅选项",
+      "战区新增“火箭与狙击”及“极限复活”模式",
+      "新增JAK 12霰弹枪和ZLR Talonhawk近战武器"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização Recarregada da Temporada 1 de Call of Duty: Modern Warfare 4",
+     "summary": "A atualização Recarregada da Temporada 1 de Call of Duty: Modern Warfare 4 e Warzone chega em 2 de dezembro com novos mapas e modos multijogador, uma opção de lobby PvE neutro no DMZ e novos modos no Warzone. Os jogadores também podem desbloquistar novas armas como a escopeta JAK 12 e a arma corpo a corpo ZLR Talonhawk.",
+     "highlights": [
+      "Novos mapas multijogador Ministry e Overflow",
+      "Retorno do Modo Especialista substituindo Sequências de Baixas por Vantagens",
+      "Opção de lobby PvE neutro para implantações no DMZ",
+      "Novos modos no Warzone: Rockets and Snipers e Extreme Resurgence",
+      "Novas armas incluindo a escopeta JAK 12 e a arma corpo a corpo ZLR Talonhawk"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1850460853004504",
+   "appid": 3889960,
+   "game": "워페이스",
+   "date": 1796148037,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004504",
+   "origTitle": "Maintenance [ December 2]",
+   "maint": {
+    "s": 1733112000,
+    "e": 1733140800
+   },
+   "title": "서버 점검 안내 (12월 2일)",
+   "summary": "워페이스 서버 점검이 진행됩니다. 점검 시간 동안 게임 접속이 제한됩니다.",
+   "highlights": [
+    "서버 정기 점검 진행"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Server Maintenance [December 2]",
+     "summary": "Server maintenance will be performed for Warface. Game access will be unavailable during this period.",
+     "highlights": [
+      "Scheduled server maintenance"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "サーバーメンテナンスのお知らせ（12月2日）",
+     "summary": "Warfaceのサーバーメンテナンスが実施されます。メンテナンス中はゲームにアクセスできなくなります。",
+     "highlights": [
+      "サーバーの定期メンテナンス"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "服务器维护公告（12月2日）",
+     "summary": "《战争前线》将进行服务器维护。维护期间将无法登录游戏。",
+     "highlights": [
+      "进行服务器例行维护"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Manutenção do Servidor [2 de dezembro]",
+     "summary": "Uma manutenção do servidor será realizada no Warface. O acesso ao jogo ficará indisponível durante esse período.",
+     "highlights": [
+      "Manutenção programada do servidor"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1850460853004159",
    "appid": 2437170,
    "game": "스마이트 2",
@@ -5237,14 +5561,14 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Hearthstone 37.2 Patch Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change.)",
+     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
+     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are removed for this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on official preview, final details may vary)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds Rating reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Element Genesis (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Misha (Hero Power 'Sharp Strategy')",
-      "Return of the Timewarp Tavern: purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword removed from the bonus pool",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds rating reset",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New heroes: Eternus, Boss Vaneasa (Hero Power 'Sharp Strategy')",
+      "Timewarp Tavern returns: Purchase special cards with Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -13241,9 +13565,9 @@
    "i18n": {
     "en": {
      "title": "Umamusume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Aines Fujin and new Support Card pickup banners, along with the \"Agnes Tachyon's Factor Research\" event.",
+     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Ines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fujin",
+      "★3 Ines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
       "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
@@ -13251,8 +13575,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing issues in home voices and training events",
-      "Fixed line break issue in Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing in home voices and training events",
+      "Fixed line breaks in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -20494,20 +20818,20 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added and battle balance has been adjusted. New features include viewing battle logs and battle data on the selection screen.",
      "highlights": [
-      "Added Pokémon and held items for Regulation M-C",
-      "New feature: Battle Log (records all actions in the current battle)",
+      "Regulation M-C Pokémon and held items added",
+      "New feature: View Log (records all actions of the current battle)",
       "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Can now use Slash"
+      "Now able to use Slash"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Pound",
-      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP reduced from 12 to 8",
-      "Strength Sap PP reduced from 12 to 8"
+      "Politoed: Unable to use Pound",
+      "Archaludon: Unable to use Mirror Coat and Metal Burst",
+      "Wish PP 12 → 8",
+      "Strength Sap PP 12 → 8"
      ],
      "fixes": [
       "Fixed several bugs"
@@ -29673,7 +29997,7 @@
    }
   }
  ],
- "updated": 1796143935253,
+ "updated": 1796164733216,
  "merged": [
   "1849827110445079",
   "1849827110428767",
