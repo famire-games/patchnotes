@@ -1,6 +1,668 @@
 {
  "items": [
   {
+   "gid": "1851095567567772",
+   "appid": 2139460,
+   "game": "원스 휴먼",
+   "date": 1796205026,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567772",
+   "origTitle": "Version 3.2.2 Update Announcement (December 3)",
+   "maint": {
+    "s": 1770073200,
+    "e": 1770080400
+   },
+   "title": "원스 휴먼 버전 3.2.2 업데이트 안내",
+   "summary": "원스 휴먼이 1인칭 전투 및 생존 시스템 개선, 사진 모드 기능 확장, 의상 커스텀 염색 추가 등 다양한 신규 콘텐츠와 개선 사항을 적용하는 3.2.2 업데이트를 진행했습니다. 서버 점검 후 접속 시 별의 무늬와 미츠코의 증표 등의 보상이 지급됩니다.",
+   "highlights": [
+    "1인칭 시점(FPP) 전투 및 생존 상태 연출 확장",
+    "사진 모드 시간대 세밀 조절 및 클라우드 앨범 관리 추가",
+    "다양한 의상 부위 커스텀 염색 기능 지원",
+    "대기 동작 최대 3개 장착 및 조합 기능 추가",
+    "휴대용 제작 아이템 자동 회수 및 상태 알림 기능 개선",
+    "커스텀 서버 대규모 업데이트 및 신규 모드 추가"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "최근 발견된 버그 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Once Human Version 3.2.2 Update Announcement",
+     "summary": "Once Human has released the Version 3.2.2 update, featuring first-person combat and survival improvements, photo system upgrades, custom outfit dyeing, and a major quarterly Custom Server update. Maintenance rewards including Starchrom and Mitsuko's Mark will be distributed after the update.",
+     "highlights": [
+      "Expanded first-person perspective (FPP) support for combat and survival animations",
+      "Photo system upgrades with time-of-day fine-tuning and cloud album management",
+      "Custom dye options added for numerous fashion items",
+      "Ability to equip and combine up to 3 standing actions",
+      "Portable Crafting improvements with automatic backpack collection and notifications",
+      "Major Custom Server quarterly update with custom game modes and building tools"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixes for recent bugs"
+     ]
+    },
+    "ja": {
+     "title": "원스 휴먼 バージョン3.2.2アップデートのお知らせ",
+     "summary": "원스 휴먼は、一人称視点の戦闘およびサバイバルシステムの拡張、フォト機能のアップグレード、衣装のカスタム染色機能、カスタムサーバーの大規模アップデートなどを実装するバージョン3.2.2アップデートを実施しました。メンテナンス後にはスタークロムなどの報酬が配布されます。",
+     "highlights": [
+      "戦闘やサバイバル状態における一人称視点(FPP)のサポート拡張",
+      "時間帯の微調整やクラウドアルバム管理が可能なフォト機能のアップグレード",
+      "多数のファッションアイテムに対応したカスタム染色機能",
+      "最大3つの待機アクションを装備・組み合わせ可能な機能",
+      "ポータブルクラフトの自動回収とステータ스通知の改善",
+      "カスタムサーバーの大型アップデートと新ゲームモードの追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "最近の不具合の修正"
+     ]
+    },
+    "zh": {
+     "title": "원스 휴먼 3.2.2版本更新公告",
+     "summary": "원스 휴먼推出了3.2.2版本更新，带来了第一人称战斗与生存体验优化、拍照系统升级、时装自定义染色功能以及自定义服务器的大型季度更新。维护后将向玩家发放星之彩和米津코的印记等奖励。",
+     "highlights": [
+      "大幅扩展第一人称视角(FPP)下的战斗与生存动作支持",
+      "拍照系统升级，支持精确调整时间和云端相册管理",
+      "众多时装部位新增自定义染色选项",
+      "支持装备最多3个待机动作并自由组合",
+      "便携制造新增背包满载自动收集与状态提示功能",
+      "自定义服务器迎来大型季度更新，支持自定义游戏模式与建筑"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复近期Bug"
+     ]
+    },
+    "pt": {
+     "title": "Atualização da Versão 3.2.2 de 원스 휴먼",
+     "summary": "O 원스 휴먼 lançou a atualização da versão 3.2.2, trazendo melhorias de combate e sobrevivência em primeira pessoa, melhorias no sistema de fotos, opções de tingimento personalizado para roupas e uma grande atualização trimestral para servidores personalizados. Recompensas de manutenção serão distribuídas após a atualização.",
+     "highlights": [
+      "Suporte expandido à perspectiva em primeira pessoa (FPP) para combate e sobrevivência",
+      "Melhorias no sistema de fotos com ajuste fino da hora do dia",
+      "Opções de tingimento personalizado adicionadas a vários itens de moda",
+      "Capacidade de equipar e combinar até 3 ações estáticas",
+      "Melhorias na Fabricação Portátil com coleta automática e notificações",
+      "Grande atualização trimestral de servidores personalizados com novos modos de jogo"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Correções de bugs recentes"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1851095567567746",
+   "appid": 3889960,
+   "game": "워페이스",
+   "date": 1796204614,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567746",
+   "origTitle": "The Ice Frontier Season Is Now Live!",
+   "title": "워페이스 '아이스 프론티어' 시즌 업데이트",
+   "summary": "새로운 아이스 프론티어 시즌이 시작되며 배틀 패스, 랭크 매치, PvE 임무, 명성 시스템 및 다양한 무기 및 장비 개선이 적용되었습니다.",
+   "highlights": [
+    "신규 '아이스 프론티어' 시즌 및 배틀 패스 출시",
+    "플레이어 간 매너를 평가하는 신규 '명성 시스템' 도입",
+    "신규 PvE 미션 '아이스 벙커' 추가",
+    "경기 중 장비 프리셋 변경 기능 추가",
+    "폭탄전 모드에서 폭탄 외형 커스텀 가능"
+   ],
+   "buffs": [
+    "KS-23 탄창 및 예비 탄약 증가, 반동 부드러움 개선",
+    "Dentler DR21 조준 시간 단축 및 스코프 조준 애니메이션 개선",
+    "Buckled Lupara 연사력 증가",
+    "AK-15 Custom 반동 부드러움 개선"
+   ],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Warface: The Ice Frontier Season Update",
+     "summary": "The Ice Frontier season is now live, bringing a new Battle Pass, Ranked Matches, PvE missions, a Reputation System, and various weapon and equipment balance changes.",
+     "highlights": [
+      "New Ice Frontier season and Battle Pass released",
+      "New Reputation System added to rate player behavior",
+      "New Ice Bunker PvE mission added",
+      "Ability to change equipment presets during a match",
+      "New bomb customization options in Plant the Bomb mode"
+     ],
+     "buffs": [
+      "Increased magazine capacity and reserve ammo for KS-23, and improved recoil smoothness",
+      "Reduced aim-down-sights time and improved sniper scope animation for Dentler DR21",
+      "Increased rate of fire for Buckled Lupara",
+      "Improved recoil smoothness for AK-15 Custom"
+     ],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "Warface「アイス・フロンティア」シーズンアップデート",
+     "summary": "「アイス・フロンティア」シーズンが開幕し、新しいバトルパス、ランクマッチ、PvEミッション、名誉システム、および様々な武器や装備の調整が実装されました。",
+     "highlights": [
+      "新シーズン「アイス・フロンティア」とバトルパスの登場",
+      "プレイヤーの振る舞いを評価する新しい「名誉システム」の追加",
+      "新PvEミッション「アイスバンカー」の実装",
+      "試合中の装備プリセット変更機能の追加",
+      "「爆破」モードでのボンプの外観カスタマイズ機能"
+     ],
+     "buffs": [
+      "KS-23の弾倉および予備弾薬が増加し、反動の滑らかさが向上",
+      "Dentler DR21の照準時間が短縮され、スコープの照準アニメーションが改善",
+      "Buckled Luparaの連射速度が上昇",
+      "AK-15 Customの反動の滑らかさが向上"
+     ],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "《战地之王》冰封前线赛季更新",
+     "summary": "冰封前线赛季现已上线，带来了全新的战斗通行证、排位赛、PvE任务、声誉系统以及多项武器和装备平衡性调整。",
+     "highlights": [
+      "全新“冰封前线”赛季与战斗通行证发布",
+      "新增用于评估玩家行为的“声誉系统”",
+      "新增PvE任务“冰封地堡”",
+      "现在可以在比赛中更改装备预设",
+      "爆破模式中新增炸弹外观自定义功能"
+     ],
+     "buffs": [
+      "提升KS-23的弹匣容量与备弹量，并优化后坐力平滑度",
+      "减少Dentler DR21的开镜时间并优化狙击镜瞄准动画",
+      "提升Buckled Lupara的射速",
+      "优化AK-15 Custom的后坐力平滑度"
+     ],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização da Temporada A Fronteira de Gelo em Warface",
+     "summary": "A temporada A Fronteira de Gelo já está no ar, trazendo um novo Passe de Batalha, Partidas Ranqueadas, missões JvE, um Sistema de Reputação e várias melhorias em armas e equipamentos.",
+     "highlights": [
+      "Nova temporada 'A Fronteira de Gelo' e Passe de Batalha lançados",
+      "Adicionado novo 'Sistema de Reputação' para avaliar o comportamento dos jogadores",
+      "Nova missão JvE 'Bunker de Gelo' adicionada",
+      "Capacidade de alterar predefinições de equipamentos durante uma partida",
+      "Nova opção de customização de aparência da bomba no modo Colocar a Bomba"
+     ],
+     "buffs": [
+      "Aumento da capacidade do carregador e munição reserva para a KS-23, com melhoria na suavidade do recuo",
+      "Redução do tempo de mira e melhora na animação da mira telescópica da Dentler DR21",
+      "Aumento da cadência de tiro da Buckled Lupara",
+      "Melhoria na suavidade do recuo da AK-15 Custom"
+     ],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "mabinogimobile:3592472",
+   "appid": "mabinogimobile",
+   "game": "마비노기 모바일",
+   "date": 1796202000,
+   "url": "https://forum.nexon.com/mabinogimobile/board_view?board=4559&thread=3592472",
+   "origTitle": "12/3(목) 업데이트 노트",
+   "img": "https://dszw1qtcnsa5e.cloudfront.net/community/20260623/1198e421-8b5a-4772-a5b2-410f8e0d39eb/%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8.png",
+   "title": "12월 3일(목) 업데이트 노트",
+   "summary": "마비노기 모바일 12월 3일 업데이트가 진행되었습니다. 신규 커스터마이징 외형과 헤어 패키지, 신규 상품 및 이벤트가 추가되었으며, 필드 보스 미션 미달성 현상을 비롯한 각종 버그가 수정되었습니다.",
+   "highlights": [
+    "환생 시 신규 외형 및 헤어 3종 추가",
+    "신규 패션 럭키박스 및 출석 미션 패키지 추가",
+    "마족 토벌 미션 이벤트 추가",
+    "필드 보스 '앙그르바한' 클리어 미션 수정",
+    "게임 패드 및 퀘스트 대사 오류 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "필드 보스 '앙그르바한' 클리어 시 미션 미달성 현상 수정",
+    "NPC 대화 시 게임 패드 버튼 조작 불가 현상 수정",
+    "여신강림 4장 외전 퀘스트 대사 미표시 현상 수정",
+    "도감 내 '봄바람 운동복' 일부 아이템 색상 오표기 수정",
+    "메인 퀘스트 진행 중 일부 기기 종료 현상 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "December 3 (Thu) Update Notes",
+     "summary": "An update for Mabinogi Mobile has been released on December 3. New customization options, hair packages, products, and events have been added, alongside bug fixes such as the field boss clear mission issue.",
+     "highlights": [
+      "Added new appearance options and 3 new hair styles for rebirth",
+      "Added new Fashion Lucky Box and Attendance Mission Package",
+      "Added Demon Subjugation Mission Event",
+      "Fixed field boss 'Angrboda' clear mission bug",
+      "Fixed game pad controls and quest dialogue bugs"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed field boss 'Angrboda' clear mission not completing",
+      "Fixed game pad button operation failure during NPC dialogue",
+      "Fixed dialogue not displaying properly in Generation 4 Side Stories",
+      "Fixed incorrect color display for 'Spring Breeze' fashion items in Collection",
+      "Fixed crash issue on certain devices during main quest progress"
+     ]
+    },
+    "ja": {
+     "title": "12月3日(木)アップデートノート",
+     "summary": "マビノギモバイルの12月3日アップデートが実施されました。新規カスタマイズやヘアパッケージ、新商品やイベントが追加され、フィールドボスミッションの不具合をはじめとする各種修正が行われました。",
+     "highlights": [
+      "転生時の新規外見およびヘア3種を追加",
+      "新規ファッションラッキーボックスおよび出席ミッションパッケージを追加",
+      "魔族討伐ミッションイベントを追加",
+      "フィールドボス「アングラバハン」クリアミッションの修正",
+      "ゲームパッドおよびクエスト台詞の不具合修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "フィールドボス「アングラバハン」クリア時にミッションが達成されない現象を修正",
+      "NPC会話進行時のゲームパッドボタン操作不可現象を修正",
+      "女神降臨4章外伝クエストの台詞が正常に表示されない現象を修正",
+      "図鑑の「春風運動着」の一部アイテム色違い表示を修正",
+      "メインクエスト進行中の一部機器強制終了現象を修正"
+     ]
+    },
+    "zh": {
+     "title": "12月3日(周四)更新说明",
+     "summary": "《洛奇Mobile》已于12月3日进行更新。本次更新添加了新的自定义外观、发型礼包、新商品及活动，并修复了野外首领任务未达成等各项bug。",
+     "highlights": [
+      "转生时新增外观及3种发型",
+      "新增时尚幸运箱及出勤任务礼包",
+      "新增魔族讨伐任务活动",
+      "修复野外首领“安格尔巴罕”通关任务",
+      "修复手柄操作及任务台词异常"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复野外首领“安格尔巴罕”通关时未达成任务的现象",
+      "修复NPC对话时手柄按钮无法操作的现象",
+      "修复女神降临第4章外传任务台词显示异常的现象",
+      "修复图鉴中“春风运动服”部分道具颜色显示错误的问题",
+      "修复主线任务进行中部分设备闪退的现象"
+     ]
+    },
+    "pt": {
+     "title": "Notas de Atualização de 3 de dezembro (Qui)",
+     "summary": "A atualização de Mabinogi Mobile foi lançada em 3 de dezembro. Foram adicionadas novas opções de personalização, pacotes de cabelo, novos produtos e eventos, além de correções de bugs, como o problema na missão do chefe de campo.",
+     "highlights": [
+      "Adicionadas novas opções de aparência e 3 novos penteados para a renascença",
+      "Adicionados novos pacotes de Caixa da Sorte Fashion e Missão de Presença",
+      "Adicionado Evento de Missão de Subjugação de Demônios",
+      "Corrigido o bug da missão de conclusão do chefe de campo 'Angrboda'",
+      "Corrigidos problemas de controle de gamepad e diálogos de missões"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido o problema da missão do chefe de campo 'Angrboda' não ser concluída",
+      "Corrigido o erro de operação do gamepad durante o diálogo com NPCs",
+      "Corrigido o erro de exibição de diálogos nas Histórias Paralelas da Geração 4",
+      "Corrigida a exibição incorreta de cores de itens de moda na Coleção",
+      "Corrigido o fechamento do jogo em certos dispositivos durante a missão principal"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "trickcal:8535207",
+   "appid": "trickcal",
+   "game": "트릭컬 리바이브",
+   "date": 1796198464,
+   "url": "https://game.naver.com/lounge/Trickcal/board/detail/8535207",
+   "origTitle": "[업데이트] 주말 콘텐츠 「무럭 무럭! 파워 타워!」 정규 시즌 오픈 안내",
+   "img": "https://nng-phinf.pstatic.net/MjAyNjEyMDJfMTcz/MDAxNzk2MTk0MTMxMTIx.xts6YrWgdBB4GOQarl4lJoVyHJDBqm_hy4B8UU7I2Log.SeHec4aESZlTqh6x2wff16YuxeBr8DXDBM8rZCCMurog.PNG/2_2.png",
+   "title": "무럭 무럭! 파워 타워! 정규 시즌 오픈",
+   "summary": "트릭컬 리바이브의 주말 콘텐츠 「무럭 무럭! 파워 타워!」 정규 시즌이 시작됩니다. 교주님들과 실시간 매칭을 통해 사도를 쌓아 올리는 대결을 펼치고 다양한 보상을 획득해 보세요.",
+   "highlights": [
+    "순한맛 1-10 클리어 시 콘텐츠 활성화",
+    "진행 기간: 12/04(금) 12:00 ~ 12/07(월) 03:59",
+    "보상 획득 기간: 12/07(월) 04:00 ~ 12/10(목) 10:59",
+    "로비의 대결 신청을 통해 접속 중인 친구와 대결 가능 (시즌 점수/업적 미반영)",
+    "시즌 특별 주민의 특별 능력 활용 가능",
+    "일일 퀘스트 및 업적 달성 보상 제공"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Grow Grow! Power Tower! Regular Season Open",
+     "summary": "The regular season for the weekend content 「Grow Grow! Power Tower!」 in Trickcal Revive has begun. Stack Apostles in real-time matches against other Saviors and earn various rewards.",
+     "highlights": [
+      "Unlocked upon clearing Mild 1-10",
+      "Event Period: 12/04 (Fri) 12:00 ~ 12/07 (Mon) 03:59",
+      "Reward Period: 12/07 (Mon) 04:00 ~ 12/10 (Thu) 10:59",
+      "Challenge online friends via lobby match requests (does not affect season score/achievements)",
+      "Utilize special seasonal residents with unique abilities",
+      "Complete daily quests and achievements for rewards"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "すくすく！パワータワー！レギュラーシーズンオープン",
+     "summary": "トリカルリバイブの週末コンテンツ「すくすく！パワータワー！」レギュラーシーズンが開催されます。他の教主様とリアルタイムでマッチングして使徒を積み上げる対決を楽しんで報酬を獲得しましょう。",
+     "highlights": [
+      "マイルド1-10クリアでコンテンツ解放",
+      "開催期間：12/04(金) 12:00 ～ 12/07(月) 03:59",
+      "報酬受取期間：12/07(月) 04:00 ～ 12/10(木) 10:59",
+      "ロビーの対戦申請から接続中のフレンドと対戦可能（シーズンポイントや実績には未反映）",
+      "シーズンの特別な住民の能力を活用可能",
+      "デイリークエストや実績達成で報酬を獲得"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "茁壮成长！力量之塔！常规赛季开启",
+     "summary": "《Trickcal Revive》周末内容「茁壮成长！力量之塔！」常规赛季现已开启。与其他教主进行实时匹配，堆叠使徒展开精彩对决并赢取各种奖励吧。",
+     "highlights": [
+      "通关温和难度 1-10 后解锁内容",
+      "进行期间：12/04(周五) 12:00 ~ 12/07(周一) 03:59",
+      "奖励获取期间：12/07(周一) 04:00 ~ 12/10(周四) 10:59",
+      "通过大厅对决申请与在线好友切磋（不计入赛季积分及成就）",
+      "可善用赛季特殊居民的特殊能力",
+      "完成每日任务及各项成就以获取奖励"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Abertura da Temporada Regular da Torre de Poder Cresce Cresce!",
+     "summary": "A temporada regular do conteúdo de fim de semana 「Torre de Poder Cresce Cresce!」 em Trickcal Revive foi aberta. Empilhe Apóstolos em partidas em tempo real contra outros Salvadores e obtenha várias recompensas.",
+     "highlights": [
+      "Desbloqueado ao concluir o modo Suave 1-10",
+      "Período do evento: 04/12 (Sex) 12:00 ~ 07/12 (Seg) 03:59",
+      "Período de recompensas: 07/12 (Seg) 04:00 ~ 10/12 (Qui) 10:59",
+      "Desafie amigos online pelo lobby (não afeta pontos de temporada/conquistas)",
+      "Utilize habilidades de residentes especiais da temporada",
+      "Complete missões diárias e conquistas para obter recompensas"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "trickcal:8535197",
+   "appid": "trickcal",
+   "game": "트릭컬 리바이브",
+   "date": 1796198432,
+   "url": "https://game.naver.com/lounge/Trickcal/board/detail/8535197",
+   "origTitle": "[업데이트] 12월 3일(목) 업데이트 예정 내역 안내",
+   "img": "https://nng-phinf.pstatic.net/MjAyNjEyMDJfMTgg/MDAxNzk2MTkzODY4ODEw.FENFX9NkOYnSxdtxd-tBe-1ZxNaNQCZICRJpRoLe8jgg.SgnT66axRTku29AL-mPnYiXfR5UxnZKywcHmrhG-xywg.PNG/2_2.png",
+   "title": "12월 3일(목) 업데이트 안내",
+   "summary": "트릭컬 리바이브 12월 3일 업데이트를 통해 평일 농장 펫 심부름 지역이 요정 왕국으로 변경되고 PvP 승자의 줘팸터 신규 정규 시즌이 시작됩니다. 또한 침략 45 및 46월드 개방, 머피 사도 면접 및 신규 어사이드 등이 추가됩니다.",
+   "highlights": [
+    "평일 농장 펫 심부름 지역 '요정 왕국' 변경",
+    "PvP 승자의 줘팸터 신규 정규 시즌 시작 (엘다인 덱 제한 해제 및 고학년 스킬 사용 가능)",
+    "침략 45, 46월드 및 관련 피규어 추가",
+    "사도 면접 시스템 내 사도 '머피'로 변경",
+    "신규 어사이드 및 생산 랩 포스터 4종 추가",
+    "신규 테마극장, 머피 픽업 모집 및 펫 상품 추가"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "특정 상황에서 일부 월드 해금 보상이 누락되는 현상 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Dec 3 (Thu) Update Notice",
+     "summary": "The Trickcal Revive update on December 3 introduces the Fairy Kingdom as the new Pet Errand region and starts a new regular season for the PvP Arena. It also opens Worlds 45 and 46, adds new Asides, and updates the Apostle Interview to Murphy.",
+     "highlights": [
+      "Pet Errand region changed to 'Fairy Kingdom'",
+      "New PvP Arena season starts (Elldain deck limit removed, High-grade skills usable)",
+      "Worlds 45 & 46 opened with new trophy figures",
+      "Apostle Interview changed to Murphy",
+      "New Asides and production lab posters added",
+      "New theme theater, Murphy pickup recruitment, and pet product"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed an issue where certain world unlock rewards were omitted in specific situations"
+     ]
+    },
+    "ja": {
+     "title": "12月3日(木)アップデートのご案内",
+     "summary": "「트릭컬 리바이브（トリックカル リバイブ）」の12月3日アップデートでは、平日の農場のペットお使いエリアが「妖精王国」に変更され、PvPアリーナの新規レギュラーシーズンが開始されます。また、侵略ワールド45・46の開放やマーフィの使徒面談、新規アサイドなどが追加されます。",
+     "highlights": [
+      "平日の農場のペットお使いエリアが「妖精王国」に変更",
+      "PvPアリーナの新レギュラーシーズン開始（エルダイン編成制限解除、高学年スキル使用可能）",
+      "侵略ワールド45・46および記念フィギュアの追加",
+      "使徒面談の対象が「マーフィ」に変更",
+      "新規アサイドおよび生産ラボポスター4種の追加",
+      "新テーマ劇場、マーフィピックアップ募集、ペット商品の追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "特定状況で一部ワールド解放報酬が漏れる不具合の修正"
+     ]
+    },
+    "zh": {
+     "title": "12月3日(木)更新公告",
+     "summary": "在《Trickcal Revive》12月3日的更新中，平日农场的宠物跑腿地区变更为“妖精王国”，并且开启了PvP竞技场的新常规赛季。此外，还开放了侵略第45、46关卡，更新了墨菲使徒面试及新增阿赛德等内容。",
+     "highlights": [
+      "平日农场宠物跑腿地区变更为“妖精王国”",
+      "PvP竞技场开启新常规赛季（取消爱尔琳队伍限制，可使用高年级技能）",
+      "开放第45、46关卡及新增相关公仔",
+      "使徒面试对象变更为“墨菲”",
+      "新增阿赛德及生产研究所海报4种",
+      "新增主题剧场、墨菲PICKUP招募及宠物商品"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了特定情况下部分世界解锁奖励遗漏的现象"
+     ]
+    },
+    "pt": {
+     "title": "Aviso de Atualização (03/12)",
+     "summary": "A atualização de Trickcal Revive em 3 de dezembro traz a região do Reino das Fadas para as Missões de Pet na Fazenda dos Dias de Semana e inicia uma nova temporada regular na Arena PvP. Além disso, abre os Mundos 45 e 46, adiciona novos Asides e atualiza a Entrevista de Apóstolo para Murphy.",
+     "highlights": [
+      "Região de Missão de Pet alterada para o 'Reino das Fadas'",
+      "Início da nova temporada da Arena PvP (limite de deck de Elldain removido e uso de habilidades avançadas)",
+      "Abertura dos Mundos 45 e 46 com novas figuras de troféu",
+      "Entrevista de Apóstolo alterada para Murphy",
+      "Adicionados novos Asides e cartazes no laboratório de produção",
+      "Novo teatro temático, recrutamento da Murphy e novo item de pet"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um problema onde algumas recompensas de desbloqueio de mundo eram omitidas em situações específicas"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1851095567567223",
+   "appid": 1049590,
+   "game": "이터널 리턴",
+   "date": 1796194989,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567223",
+   "origTitle": "13.2d Hotfix",
+   "maint": {
+    "s": 1769844600,
+    "e": null
+   },
+   "title": "13.2d 핫픽스",
+   "summary": "이터널 리턴 13.2d 핫픽스가 적용되었습니다. 메이사의 스킬 위력이 하향 조정되었습니다.",
+   "highlights": [
+    "메이사 Q 스킬 집중 화살 피해량 감소",
+    "메이사 R 스킬 완벽한 10점 1, 2타 피해량 감소"
+   ],
+   "buffs": [],
+   "nerfs": [
+    "메이사"
+   ],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "13.2d Hotfix",
+     "summary": "The 13.2d Hotfix for Eternal Return has been released. Meissa's skill damage has been nerfed.",
+     "highlights": [
+      "Meissa Q - Focus Arrow damage decreased",
+      "Meissa R - Perfect Ten 1st and 2nd hit damage decreased"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "Meissa"
+     ],
+     "fixes": []
+    },
+    "ja": {
+     "title": "13.2dホットフィックス",
+     "summary": "이터널 리턴(Eternal Return) 13.2dホットフィックスが適用されました。メイ사의 スキルダメージが下方修正されました。",
+     "highlights": [
+      "メイ사 Qスキルのフォーカスアローダメージ減少",
+      "メイ사 Rスキルのパーフェクトテン1・2打ダメージ減少"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "メイ사"
+     ],
+     "fixes": []
+    },
+    "zh": {
+     "title": "13.2d热修",
+     "summary": "《永恒轮回》13.2d热修已上线。梅莎的技能伤害得到了削弱。",
+     "highlights": [
+      "梅莎 Q技能 专注箭 伤害降低",
+      "梅莎 R技能 完美十分 1、2段伤害降低"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "梅莎"
+     ],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Hotfix 13.2d",
+     "summary": "O Hotfix 13.2d de Eternal Return foi lançado. O dano das habilidades da Meissa foi reduzido.",
+     "highlights": [
+      "Meissa Q - Flecha Focada dano reduzido",
+      "Meissa R - Dez Perfeito 1º e 2º dano de acerto reduzidos"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "Meissa"
+     ],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1851095567567075",
+   "appid": 386180,
+   "game": "크로스아웃",
+   "date": 1796191227,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567075",
+   "origTitle": "Small update, December 2, 2026",
+   "title": "12월 2일 소규모 업데이트",
+   "summary": "크로스아웃에 여러 버그를 수정하는 소규모 업데이트가 적용되었습니다. 시즌 배너 로고, 에이잭스 운전석 사운드, 조립 도우미 조합 문제 등이 해결되었습니다.",
+   "highlights": [
+    "시즌 배너 로고 표기 오류 수정",
+    "에이잭스 운전석 사운드 반복 재생 수정",
+    "무기 가열 및 빙결 보너스 계산 오류 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "'뉴 호라이즌' 시즌 레벨이 '트랙 투 더 퓨처' 시즌 배너 로고에 표시되던 버그 수정",
+    "'에이잭스' 운전석의 실드 활성화 사운드가 반복되던 버그 수정",
+    "'그울' 운전석과 '버기 바퀴' 조합이 조립 도우미에서 제작되지 않던 버그 수정",
+    "일부 프로필 배경의 이미지가 사라지던 버그 수정",
+    "한 번에 여러 발을 발사하는 무기의 가열 및 빙결 속도 보너스가 잘못 계산되던 버그 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Small Update, December 2, 2026",
+     "summary": "A small update has been released for Crossout, addressing several bugs. Fixes include issues with the season banner logo, cabin sound loops, and calculation errors for certain weapons.",
+     "highlights": [
+      "Fixed season banner logo display bug",
+      "Fixed cabin audio loop and assembly issues",
+      "Fixed weapon heating and freezing calculation errors"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed a bug that caused the 'New Horizon' season level to be displayed on the 'Track to the Future' season banner logo.",
+      "Fixed a bug that caused the shield activation sound of the 'Ajax' cabin to loop.",
+      "Fixed a bug that prevented the combination of the 'Growl' cabin and 'Buggy wheel' from being built in the Assembly assistant.",
+      "Fixed a bug that caused some profile backgrounds’ images to disappear.",
+      "Fixed a bug that caused the bonus to weapon heating and freezing rates to be calculated incorrectly for weapons that fire more than one projectile per shot."
+     ]
+    },
+    "ja": {
+     "title": "小型アップデート（2026年12月2日）",
+     "summary": "クロスアウトにいくつかの不具合を修正する小型アップデートが適用されました。シーズンバナーのロゴ表示やキャビンのサウンドループ、武器の計算ミスなどが修正されました。",
+     "highlights": [
+      "シーズンバナーロゴの表示不具合を修正",
+      "「Ajax」キャビンのサウンドループを修正",
+      "複数発射する武器の加熱・冷却ボーナス計算の不具合を修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "「ニュー・ホライゾン」のシーズンレベルが「トラック・トゥ・ザ・フューチャー」のシーズンバナーロゴに表示される不具合を修正しました。",
+      "「Ajax」キャビンのシールド起動音がループする不具合を修正しました。",
+      "「Growl」キャビンと「バギーホイール」の組み合わせをアセンブリ助手で構築できなかった不具合を修正しました。",
+      "一部のプロフィール背景の画像が消える不具合を修正しました。",
+      "1回の射撃で複数の発射体を撃つ武器において、武器の加熱および冷凍率のボーナスが誤って計算されていた不具合を修正しました。"
+     ]
+    },
+    "zh": {
+     "title": "小型更新，2026年12月2日",
+     "summary": "《创世战车》发布了小型更新，修复了多项游戏中的错误。其中包括赛季横幅图标错误、驾驶室音效循环以及武器冷却计算错误等。",
+     "highlights": [
+      "修复赛季横幅图标显示错误",
+      "修复“埃阿斯”驾驶室音效循环问题",
+      "修复多发武器加热和冰冻速率计算错误"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了“新地平线”赛季等级显示在“驶向未来”赛季横幅徽标上的错误。",
+      "修复了“埃阿斯”驾驶室护盾激活声音循环播放的错误。",
+      "修复了无法在组装助手处建造“嚎叫”驾驶室和“越野车轮”组合的错误。",
+      "修复了某些个人资料背景图像消失的错误。",
+      "修复了每次射击发射多个投射物的武器在计算加热和冰冻速率加成时出错的错误。"
+     ]
+    },
+    "pt": {
+     "title": "Pequena atualização, 2 de dezembro de 2026",
+     "summary": "Uma pequena atualização foi lançada para o Crossout, corrigindo diversos bugs. As correções incluem problemas no logotipo da bandeira da temporada, loop de som de cabine e erros de cálculo em armas.",
+     "highlights": [
+      "Correção no logotipo da bandeira da temporada",
+      "Correção no loop de som da cabine 'Ajax'",
+      "Correção no cálculo de aquecimento e congelamento de armas"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um bug que fazia com que o nível da temporada 'New Horizon' fosse exibido no logotipo da bandeira da temporada 'Track to the Future'.",
+      "Corrigido um bug que fazia o som de ativação do escudo da cabine 'Ajax' ficar em loop.",
+      "Corrigido um bug que impedia a construção da combinação da cabine 'Growl' e 'Buggy wheel' no assistente de montagem.",
+      "Corrigido um bug que fazia com que as imagens de alguns planos de fundo de perfil desaparecessem.",
+      "Corrigido um bug que fazia com que o bônus nas taxas de aquecimento e congelamento de armas que disparam mais de um projétil por tiro fosse calculado incorretamente."
+     ]
+    }
+   }
+  },
+  {
    "gid": "tft:/ko-kr/news/game-updates/teamfight-tactics-patch-19-1",
    "appid": "tft",
    "game": "전략적 팀 전투",
@@ -5562,13 +6224,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1st; Battlegrounds rating reset",
+      "Battlegrounds Season 15 'Twisted Empire' launches December 1st, Battlegrounds Rating reset",
       "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Misha (Hero Power 'Sharp Strategy')",
-      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword removed from bonus pool",
+      "New Heroes: Eternus, Boss Varian (Hero Power: 'Sharp Strategy')",
+      "Return of Timewarp Tavern: Buy special cards using Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword excluded from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -13565,7 +14227,7 @@
    "i18n": {
     "en": {
      "title": "Uma Musume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
+     "summary": "In a server-maintenance-free update, new playable ★3 Uma Musume Aines Fujin and new support card pickups were released, along with the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
       "★3 Aines Fujin",
       "SSR Mejiro Ryan",
@@ -13575,8 +14237,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing in home screen voices and training events",
-      "Fixed line breaks in Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing errors in home screen voices and training events",
+      "Fixed line break issues in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -20818,17 +21480,17 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Regulation M-C Pokémon and items have been added, and battle balance has been adjusted. New features include viewing battle logs and displaying battle data on the selection screen.",
+     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the team preview screen.",
      "highlights": [
-      "Added Regulation M-C Pokémon and held items",
-      "New Feature: Battle Log (records all actions from the current battle)",
-      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "Added Pokémon and held items for Regulation M-C",
+      "New Feature: Battle Log (records all actions in the current battle)",
+      "New Feature: Team Preview Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Can now use Slash"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Pound",
+      "Politoed: Can no longer use Scratch",
       "Archaludon: Can no longer use Mirror Coat and Metal Burst",
       "Wish PP changed from 12 to 8",
       "Strength Sap PP changed from 12 to 8"
@@ -29997,7 +30659,7 @@
    }
   }
  ],
- "updated": 1796187734665,
+ "updated": 1796210017835,
  "merged": [
   "1849827110445079",
   "1849827110428767",
