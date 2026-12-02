@@ -1,6 +1,271 @@
 {
  "items": [
   {
+   "gid": "1851095567569924",
+   "appid": 1938090,
+   "game": "콜 오브 듀티",
+   "date": 1796238762,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567569924",
+   "origTitle": "Call of Duty: Warzone Season 1 Reloaded Patch Notes",
+   "title": "워존 시즌 1 리로디드 패치 노트",
+   "summary": "시즌 1 리로디드 업데이트와 함께 '크리스마스 전쟁' 연말 이벤트와 신규 무기 2종, 신규 에이펙스 부착물이 추가됩니다. 익스트림 리서전스 등 신규 모드 등장과 함께 구매 보급소 개편 및 계약 보상 개선이 이루어졌습니다. 또한 무기 흔들림 및 피격 반동 완화 등 전반적인 무기 밸런스 조정과 버그 수정이 적용되었습니다.",
+   "highlights": [
+    "'크리스마스 전쟁' 이벤트 및 이벤트 패스, 신규 살상 장비 눈싸움 등장",
+    "신규 무기 JAK 12 산탄총, ZLR 탤런호크 근접 무기 및 신규 에이펙스 부착물 추가",
+    "익스트림 리서전스(스쿼드 규모 25팀으로 증가) 및 장비 리서전스 모드 추가",
+    "구매 보급소 목록 개편: 정예 특전 및 무기 증강 가격 $6,000로 표준화",
+    "정찰 및 현상수배 계약 완료 보상에 비UAV 킬스트릭 확정 지급 추가",
+    "MW4 무기 반동 흔들림 30% 및 피격 반동 20% 감소, 저격소총 조준 속도 상향"
+   ],
+   "buffs": [
+    "윙맨: 사망 후에도 리서전스 재배치 시간 단축 및 재구매 비용 할인 효과 유지",
+    "화염병: 탑승 장비에 투척 시 내부 탑승자에게 직접 피해를 주도록 개선",
+    "C4: 폭파 장치 격발 애니메이션 속도 증가로 기폭 지연 시간 단축",
+    "MW4 무기: 전자동 사격 시 총기 흔들림 약 30% 감소, 받는 피격 반동 약 20% 감소",
+    "저격소총: 조준 속도가 느린 저격소총의 ADS 조준 속도 상향"
+   ],
+   "nerfs": [
+    "사냥꾼: 주변 적 감지 반경 30m에서 22m로 감소",
+    "금고 털기: 지급되는 현금 및 전체 보상 아이템 수 감소",
+    "충격 탄두: 적 경고 반경이 25m에서 45m로 증가하여 적에게 더 쉽게 감지됨"
+   ],
+   "fixes": [
+    "낙하산 강하 중 기어오르기 시 낙하 피해를 받던 문제 수정",
+    "최대 상호작용 거리에서 구매 보급소 접근 시 인터페이스가 즉시 닫히던 문제 수정",
+    "스페셜리스트 보유 시 윙맨 특전의 재구매 할인 효과가 적용되지 않던 현상 수정",
+    "드릴 차지 부착 시 탑승 장비 내부 인원에게 경고 및 피해가 제대로 적용되지 않던 문제 수정",
+    "방탄판 삽입 애니메이션 직후 무기를 즉시 주울 수 없던 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Warzone Season 1 Reloaded Patch Notes",
+     "summary": "Season 1 Reloaded introduces the War on Christmas holiday event alongside two new weapons and Apex Attachments. The update also features Extreme Resurgence with expanded lobbies, revamped Buy Station inventories, and Contract reward adjustments. Various weapon balance tunings—including reduced sway and flinch—along with bug fixes have also been implemented.",
+     "highlights": [
+      "War on Christmas event with Event Pass, Snowball lethals, and Slay Drop public event",
+      "New JAK 12 Shotgun, ZLR Talonhawk Melee weapon, and new Apex Attachments",
+      "Extreme Resurgence (lobby size increased to 25 squads) and Loaded Resurgence modes",
+      "Buy Station overhaul: Elite Perks and Weapon Augments standardized at $6,000",
+      "Guaranteed non-UAV Killstreaks added to Recon and Most Wanted contract loot",
+      "MW4 weapons received ~30% reduced firing sway, ~20% reduced flinch, and faster sniper ADS"
+     ],
+     "buffs": [
+      "Wingman: Personal benefits (reduced Buy Back cost, faster redeployment) now persist after death",
+      "Molotov: Burning vehicles now directly damages occupants inside",
+      "C4: Increased detonator animation speed to allow faster detonations",
+      "MW4 Weapons: Reduced weapon sway during full-auto fire by ~30% and flinch by ~20%",
+      "Sniper Rifles: Increased ADS speeds for slower Sniper Rifles",
+      "Bomb Glider: No longer shares a call-in limit category with Counter UAV and Turret Drone"
+     ],
+     "nerfs": [
+      "Hunter: Enemy detection radius decreased from 30m to 22m",
+      "Safe Crack: Decreased average Cash and total number of items rewarded",
+      "Impact Warhead: Enemy warning radius increased from 25m to 45m"
+     ],
+     "fixes": [
+      "Fixed an issue causing players to take fall damage when mantling out of parachute",
+      "Fixed an issue that caused the Buy Station UI to immediately close at maximum interaction distance",
+      "Fixed an issue where the Wingman Buy Back discount didn't apply when holding Specialist",
+      "Fixed an issue preventing the Drill Charge from properly warning and eliminating vehicle occupants",
+      "Fixed an issue that prevented picking up weapons immediately after completing armor plate insertion"
+     ]
+    },
+    "ja": {
+     "title": "ウォーゾーン シーズン1 リローデッド パッチノート",
+     "summary": "シーズン1 リローデッドが配信され、ホリデーイベント「War on Christmas」や新武器2種、新Apexアタッチメントが登場しました。ロビー規模が拡大された「Extreme Resurgence」などの新モード追加に加え、購入ステーションや契約報酬の見直し、武器のブレ・怯み軽減を含むバランス調整が行われました。",
+     "highlights": [
+      "「War on Christmas」イベント開催、雪合戦リーサルやSlay Drop公開イベントが登場",
+      "新武器「JAK 12 ショットガン」「ZLR Talonhawk 近接武器」および新Apexアタッチメント追加",
+      "Extreme Resurgence（最大25部隊に拡大）およびLoaded Resurgenceモードの実装",
+      "購入ステーション刷新：エリートパークと武器オーグメントが6,000ドルに統一",
+      "偵察および最重要指名手配契約の完了報酬に非UAVキルストリークを確定追加",
+      "MW4武器の射撃時ブレを約30%、怯みを約20%軽減し、スナイパーライフルADS速度を向上"
+     ],
+     "buffs": [
+      "ウィングマン：再展開短縮や再購入割引効果が死亡後も維持されるよう改善",
+      "モロトフ：車両命中時に車内の搭乗者にも直接炎上ダメージを与えるよう強化",
+      "C4：起爆アニメーション速度が向上し、起爆までの遅延を短縮",
+      "MW4武器：フルオート射撃時のブレを約30%、被弾時の怯みを約20%軽減",
+      "スナイパーライフル：ADS速度が遅いスナイパーライフルのADS移行速度を向上",
+      "ボムグライダー：カウンターUAVやタレットドローンと要請上限枠を共有しないよう変更"
+     ],
+     "nerfs": [
+      "ハンター：敵検知半径を30mから22mに縮小",
+      "金庫破り：獲得できる平均キャッシュ額および合計アイテム数を削減",
+      "インパクト弾頭：敵への警告半径が25mから45mに拡大（敵に察知されやすくなった）"
+     ],
+     "fixes": [
+      "パラシュートからのよじ登り時に落下ダメージを受ける問題を修正",
+      "最大距離から購入ステーションを開いた際にUIが即座に閉じる問題を修正",
+      "スペシャリスト所持時にウィングマンの再購入割引が適用されない問題を修正",
+      "ドリルチャージが車両内の搭乗者に正常に警告・ダメージを与えない不具合を修正",
+      "アーマープレート挿入直後に武器を拾えなくなる問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "使命召唤：战区 第1赛季重装上阵更新公告",
+     "summary": "第1赛季重装上阵现已上线，带来“圣诞之战”节日活动、两款新武器及全新Apex配件。此外还推出了扩大队伍上限的极限复活等限时模式，调整了购买站与合约奖励，并针对武器晃动、受击后座力等进行了平衡优化与错误修复。",
+     "highlights": [
+      "“圣诞之战”节日活动上线，包含活动通行证、雪球杀伤装备与Slay Drop公共事件",
+      "新增JAK 12霰弹枪、ZLR Talonhawk近战武器以及全新Apex配件",
+      "推出极限复活（队伍容量增至25队）与装备复活模式",
+      "购买站全面调整：特权专家移至升级版购买站，精英特长与武器强化道具统一售价$6,000",
+      "侦察与赏金目标合约奖励新增必定掉落非UAV连杀奖励",
+      "MW4武器全自动射击晃动减少约30%、受击后坐减少约20%，提升慢速狙击枪开镜速度"
+     ],
+     "buffs": [
+      "僚机：降低买活费用与缩短复活时间的个人增益在死亡后依然保留",
+      "莫洛托夫燃烧瓶：击中载具时可直接点燃并伤害内部乘员",
+      "C4炸药：加快引爆器动作速度，大幅缩短起爆延迟",
+      "MW4武器：全自动射击晃动降低约30%，受击颤抖降低约20%",
+      "狙击步枪：提高较慢狙击步枪的开镜瞄准速度",
+      "炸弹滑翔机：不再与反制无人机、炮塔无人机共享呼叫上限分类"
+     ],
+     "nerfs": [
+      "猎人：侦测附近敌人的半径从30米削减至22米",
+      "破解保险箱：降低平均奖励金钱与掉落物品总数",
+      "冲击弹头：对敌警报范围由25米扩大至45米，敌方更易察觉"
+     ],
+     "fixes": [
+      "修复了收伞攀爬翻越时可能承受跌落伤害的问题",
+      "修复了在最远交互距离打开购买站会导致界面瞬间关闭的问题",
+      "修复了拥有特权专家加成时僚机的买活折扣未生效的问题",
+      "修复了钻孔弹附着载具时无法正确对乘员报警并消灭的问题",
+      "修复了装填护甲板动作结束后无法立即拾取武器的问题"
+     ]
+    },
+    "pt": {
+     "title": "Notas da Atualização de Warzone: Temporada 1 Recarregada",
+     "summary": "A Temporada 1 Recarregada traz o evento festivo 'War on Christmas', duas novas armas e novos Acessórios Apex. A atualização inclui novos modos como o Ressurgência Extremo com lobbies ampliados, rebalanceamento das Estações de Compra e recompensas de Contratos, além de melhorias de manuseio de armas e correções de bugs.",
+     "highlights": [
+      "Evento festivo 'War on Christmas' com Passe de Evento, Bolas de Neve e evento público Slay Drop",
+      "Novas armas: Escopeta JAK 12 e arma branca ZLR Talonhawk, além de novos Acessórios Apex",
+      "Modos Ressurgência Extremo (aumento para 25 esquadrões) e Ressurgência Armado",
+      "Revisão nas Estações de Compra: Vantagens de Elite e Aumentos padronizados em $6.000",
+      "Contratos de Reconhecimento e Mais Procurado agora garantem Série de Baixas que não seja VANT",
+      "Armas do MW4 com oscilação reduzida em ~30%, recuo visual/flinch em ~20% e mira de precisão mais rápida"
+     ],
+     "buffs": [
+      "Ala (Wingman): Vantagens pessoais (desconto de Recompra e reimplantação rápida) agora persistem após a morte",
+      "Molotov: Atingir veículos agora queima e causa dano direto aos ocupantes",
+      "C4: Aumento na velocidade da animação do detonador, permitindo detonações mais rápidas",
+      "Armas do MW4: Redução de ~30% na oscilação ao disparar em modo automático e de ~20% no abalo (flinch)",
+      "Fuzis de Precisão: Aumento na velocidade de mira (ADS) para fuzis de precisão mais lentos",
+      "Planador Bomba: Não compartilha mais o limite de chamadas com VANT de Resposta e Drone Torreta"
+     ],
+     "nerfs": [
+      "Caçador: Raio de detecção de inimigos reduzido de 30 metros para 22 metros",
+      "Arrombamento de Cofre: Redução na quantidade média de dinheiro e no total de itens concedidos",
+      "Impact Warhead: Raio de alerta para inimigos aumentado de 25m para 45m"
+     ],
+     "fixes": [
+      "Correção de dano de queda ao escalar/fazer mantle logo após cortar o paraquedas",
+      "Correção na interface da Estação de Compra que fechava imediatamente na distância máxima de interação",
+      "Correção do desconto de Recompra da vantagem Ala não aplicando ao ter o bônus Especialista",
+      "Correção da Carga de Perfuração não alertando nem eliminando ocupantes de veículos corretamente",
+      "Correção que impedia os jogadores de pegar armas imediatamente após inserir placas de blindagem"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1851095567569372",
+   "appid": 1696810,
+   "game": "레일로드 온라인",
+   "date": 1796231019,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567569372",
+   "origTitle": "Railroads Online - Kinetic Update - Patch 2",
+   "title": "레일로드 온라인 - 키네틱 업데이트 패치 2",
+   "summary": "레일로드 온라인의 새로운 패치가 적용되었습니다. 탈선 시 화물 파괴 및 원유 탱크카 화재 등 새로운 기능이 추가되었으며 치명적인 오류와 멀티플레이어 관련 버그가 수정되었습니다.",
+   "highlights": [
+    "탈선 심각도에 따라 화물이 파괴될 수 있습니다.",
+    "원유를 실은 탱크카가 탈선 시 화재에 휩싸일 수 있습니다."
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "클라이언트가 오브젝트 상호작용 후 퇴장할 때 발생하던 치명적 오류 수정",
+    "매우 긴 열차의 주행 UI 하역 불가 문제 수정",
+    "클라이언트가 기적 사용 시 호스트의 기적이 음소거되던 문제 수정",
+    "클라이언트에게 화물 아이템이 누락되던 문제 수정",
+    "메이슨 보기의 포니 트럭 텍스처 미갱신 문제 수정",
+    "튜토리얼 중 급수탑 주둥이를 내릴 수 없던 소프트 락 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Railroads Online - Kinetic Update - Patch 2",
+     "summary": "A new patch has been released for Railroads Online, introducing new derailment mechanics and crucial bug fixes. Players will now face cargo destruction and potential fires during severe derailments.",
+     "highlights": [
+      "Cargo can now get destroyed upon derailment depending on severity.",
+      "Tank cars holding crude oil can catch fire when derailing."
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed a Fatal Error when Clients interacted with an object and then left the game.",
+      "Fixed an issue where loading / unloading very long trains via the Driving UI was not possible.",
+      "Fixed an issue where the whistle was muted on the Host when the Client used the Driving UI whistle.",
+      "Fixed an issue where the Client was missing freight items.",
+      "Fixed an issue where the Mason Bogie pony truck texture was not updated.",
+      "Fixed a soft lock in the tutorial where the water tower spout could not be lowered."
+     ]
+    },
+    "ja": {
+     "title": "レイルロード・オンライン - キネティック・アップデート パチ 2",
+     "summary": "レイルロード・オンラインに新しいパッチが配信されました。脱線時の新たな仕様として貨物の破壊や原油タンク車の火災が追加され、様々なバグが修正されました。",
+     "highlights": [
+      "脱線の程度に応じて貨物が破壊されるようになりました。",
+      "原油を積んだタンク車が脱線時に火災を起こす可能性があります。"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "クライアントがオブジェクトとインタラクトした後にゲームを退出した際の致命的なエラーを修正",
+      "運転UI経由での非常に長い列車の積み下ろしができなかった問題を修正",
+      "クライアントが運転UIの汽笛を使用している間、ホストの汽笛が消音されていた問題を修正",
+      "クライアントの貨物アイテムが欠落していた問題を修正",
+      "メイソン・ボギーのポニートラックのテクスチャが更新されていなかった問題を修正",
+      "チュートリアルで給水塔の注水管を下ろせなくなるソフトロックを修正"
+     ]
+    },
+    "zh": {
+     "title": "铁路在线 - 动力更新补丁 2",
+     "summary": "《铁路在线》现已发布全新补丁，带来了脱线时货物损毁及原油罐车起火等新机制，并修复了多项游戏错误。",
+     "highlights": [
+      "脱线时货物可能会根据严重程度被损毁。",
+      "装载原油的罐车在脱线时可能会起火。"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了客户端与物体交互后离开游戏导致的致命错误",
+      "修复了无法通过驾驶界面装卸超长列车的问题",
+      "修复了客户端使用驾驶界面汽笛时主机汽笛被静音的问题",
+      "修复了客户端缺少货运物品的问题",
+      "修复了梅森博吉前转向架纹理未更新的问题",
+      "修复了教程中水塔出水管无法放下的软锁死问题"
+     ]
+    },
+    "pt": {
+     "title": "Railroads Online - Atualização Kinetica - Patch 2",
+     "summary": "Um novo patch foi lançado para Railroads Online, introduzindo novas mecânicas de desarrilhamento e correções importantes de bugs. Os jogadores agora enfrentarão a destruição de cargas e potenciais incêndios em desarrilhamentos graves.",
+     "highlights": [
+      "A carga agora pode ser destruída ao desarrilhar, dependendo da gravidade.",
+      "Vagões-tanque com óleo cru podem pegar fogo ao desarrilhar."
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um erro fatal quando clientes interagiam com um objeto e saíam do jogo",
+      "Corrigido um problema onde não era possível carregar/descarregar trens muito longos pela UI de Condução",
+      "Corrigido um problema onde o apito ficava mudo no Host quando o Cliente usava o apito da UI de Condução",
+      "Corrigido um problema em que o Cliente estava sem itens de frete",
+      "Corrigido um problema em que a textura do truque pony do Mason Bogie não era atualizada",
+      "Corrigido um travamento suave no tutorial onde o bico da torre de água não podia ser abaixado"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1851095567568970",
    "appid": 1203220,
    "game": "나라카: 블레이드포인트",
@@ -6625,14 +6890,14 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Hearthstone 37.2 Patch Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are removed for this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on official preview, final content may vary)",
+     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15 'Twisted Empire'",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds Rating reset",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1st; Battlegrounds Ratings reset",
       "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Vaneasa (Hero Power 'Sharp Strategy')",
-      "Return of the Timewarp Tavern: purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword excluded from bonus pool",
+      "New heroes: Eternus, Boss Murozond (Hero Power 'Sharp Strategy')",
+      "Return of the Timewarp Tavern: purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword excluded from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -14629,7 +14894,7 @@
    "i18n": {
     "en": {
      "title": "Umamusume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Ines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
+     "summary": "A maintenance-free update introduced new playable ★3 Umamusume Ines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
       "★3 Ines Fujin",
       "SSR Mejiro Ryan",
@@ -14639,8 +14904,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home voices and training events",
-      "Fixed line break issue in Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing issues in Home voice lines and training events",
+      "Fixed line breaks in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -21882,18 +22147,18 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added and battle balance has been adjusted. New features include viewing battle logs and battle data on the selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
      "highlights": [
-      "Added Regulation M-C Pokémon and held items",
-      "New feature: Battle Log (records all actions of the current battle)",
+      "Added Pokémon and held items for Regulation M-C",
+      "New feature: Battle Log (records all actions in the current battle)",
       "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Slash can now be used"
+      "Can now use Slash"
      ],
      "nerfs": [
-      "Politoed: Cannot use Scratch",
-      "Archaludon: Cannot use Mirror Coat and Metal Burst",
+      "Poliotoad: Can no longer use Scratch",
+      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
       "Wish PP 12 → 8",
       "Strength Sap PP 12 → 8"
      ],
@@ -31061,7 +31326,7 @@
    }
   }
  ],
- "updated": 1796230786866,
+ "updated": 1796251576371,
  "merged": [
   "1849827110445079",
   "1849827110428767",
