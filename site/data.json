@@ -1,6 +1,75 @@
 {
  "items": [
   {
+   "gid": "kartrush:3595266",
+   "appid": "kartrush",
+   "game": "카트라이더 러쉬플러스",
+   "date": 1796295420,
+   "url": "https://forum.nexon.com/kartrush/board_view?board=839&thread=3595266",
+   "origTitle": "12/3(목) 무중단 패치 안내 (오후 7시 54분 이후 재접속 시 적용)",
+   "img": "https://dszw1qtcnsa5e.cloudfront.net/community/20261015/8a3a9b4f-7945-4ded-b4b8-b8eb6d703ed4/%EC%83%81%EB%8B%A8%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD.jpg",
+   "title": "12월 3일(목) 무중단 패치 안내",
+   "summary": "카트라이더 러쉬플러스가 12월 3일 오후 7시 54분 이후 무중단 패치를 진행했습니다. 게임에 재접속하면 오류 수정 사항이 적용됩니다.",
+   "highlights": [
+    "아르테미스 솔라 커스텀 스킨 오류 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "아르테미스 솔라의 일부 커스텀 스킨에 스티커가 적용되지 않는 현상 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Dec 3 (Thu) Seamless Patch Notice",
+     "summary": "KartRider Rush+ released a seamless patch following Dec 3 at 7:54 PM. Reconnecting to the game will apply the bug fix.",
+     "highlights": [
+      "Artemis Solar custom skin fix"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed an issue where stickers could not be applied to certain custom skins of Artemis Solar"
+     ]
+    },
+    "ja": {
+     "title": "12月3日(木) メンテナンスなしパッチのご案内",
+     "summary": "『カートライダー ラッシュプラス』は12月3日午後7時54分以降にメンテナンスなしパッチを実施しました。ゲームに再接続すると、修正内容が適用されます。",
+     "highlights": [
+      "アル테미스 ソラーのカスタムスキン不具合修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "アル테미스 ソラーの一部カスタムスキンにステッカーが適用されない不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "12/3(周四) 不停服更新公告",
+     "summary": "跑跑卡丁车官方竞速版已于12月3日晚上7点54分后进行不停服更新。重新登录游戏即可应用修复内容。",
+     "highlights": [
+      "阿尔忒密斯 太阳自定义皮肤修复"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了阿尔忒密斯 太阳部分自定义皮肤无法使用贴纸的问题"
+     ]
+    },
+    "pt": {
+     "title": "Aviso de Atualização (03/12)",
+     "summary": "O KartRider Rush+ realizou uma atualização sem interrupção em 3 de dezembro, após as 19h54. Reconecte-se ao jogo para aplicar a correção.",
+     "highlights": [
+      "Correção de skin personalizada da Artemis Solar"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido o problema em que adesivos não eram aplicados em certas skins personalizadas da Artemis Solar"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1851095567572364",
    "appid": 1790600,
    "game": "드래곤볼 스파킹! 제로",
@@ -7760,13 +7829,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotating out this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final details are subject to change.)",
+     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1st; Battlegrounds rating reset",
-      "New keywords: Robust (takes 50% reduced damage when attacked), Quest (rewards upon completing objectives once), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Vancleef (Hero Power: 'Sharp Strategy')",
-      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out of the season; Stealth keyword excluded from the bonus pool",
+      "Battlegrounds Season 15 'Twisted Empire' launches December 1st, Battlegrounds Rating reset",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
+      "Timewarp Tavern returns: Purchase special cards with Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -15763,9 +15832,9 @@
    "i18n": {
     "en": {
      "title": "Uma Musume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Ines Fujin alongside new support card pickups, and the \"Agnes Tachyon's Factor Research\" event began.",
+     "summary": "In this maintenance-free update, new playable ★3 Uma Musume Aines Fushigin and new support card banners were released, alongside the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Ines Fujin",
+      "★3 Aines Fushigin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
       "Event: \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
@@ -15774,7 +15843,7 @@
      "nerfs": [],
      "fixes": [
       "Fixed mistranslations and spacing errors in home screen voices and training events",
-      "Fixed line breaks in Tamamo Cross SSR episodes"
+      "Fixed line breaks in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -23016,20 +23085,20 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the lead selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
      "highlights": [
-      "Added Regulation M-C Pokémon and held items",
-      "New feature: Log View (records all actions in the current battle)",
-      "New feature: Lead Support (displays battle data on the Pokémon selection screen)"
+      "Added Pokémon and held items for Regulation M-C",
+      "New feature: Battle Log (records all actions from the current battle)",
+      "New feature: Selection support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Slash can now be used"
+      "Can now use Slash"
      ],
      "nerfs": [
-      "Politoed: False Swipe can no longer be used",
-      "Archaludon: Mirror Coat and Metal Burst can no longer be used",
-      "Wish PP changed from 12 to 8",
-      "Strength Sap PP changed from 12 to 8"
+      "Politoed: Can no longer use Scratch",
+      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
+      "Wish PP reduced from 12 to 8",
+      "Strength Sap PP reduced from 12 to 8"
      ],
      "fixes": [
       "Fixed some bugs"
@@ -27827,6 +27896,84 @@
    }
   },
   {
+   "gid": "pkc:1.1.0",
+   "appid": "pkc",
+   "game": "포켓몬 챔피언스",
+   "date": 1781578800,
+   "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/71525",
+   "origTitle": "Pokémon Champions Ver. 1.1.0",
+   "title": "포켓몬 챔피언스 Ver. 1.1.0 업데이트",
+   "summary": "포켓몬 챔피언스 Ver. 1.1.0 업데이트가 배포되었습니다. 대전 규정 세트 M-B를 위한 포켓몬과 지닌물건이 추가되었습니다. 또한 배틀 중 연출 및 네트워크 관련 문제들이 수정되었습니다.",
+   "highlights": [
+    "규정 세트 M-B용 포켓몬 및 지닌물건 추가",
+    "배틀 중 시각적 연출 수정",
+    "네트워크 관련 이슈 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "배틀 중 시각적 연출 및 네트워크 관련 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Pokémon Champions Ver. 1.1.0 Update",
+     "summary": "The Pokémon Champions Ver. 1.1.0 update has been released. Pokémon and held items for Regulation Set M-B have been added. Additionally, visual issues during battles and certain network-related problems were fixed.",
+     "highlights": [
+      "Added Pokémon and held items for Regulation Set M-B",
+      "Updated visuals during battles",
+      "Fixed network-related issues"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed visual issues during battles and certain network-related issues"
+     ]
+    },
+    "ja": {
+     "title": "ポケットモンスター チャンピオンズ Ver. 1.1.0アップデート",
+     "summary": "『ポケットモンスター チャンピオンズ』Ver. 1.1.0アップデートが配信されました。レギュレーションセットM-B用のポケモンと持ち物が追加されました。また、バトル中の演出やネットワーク関連の問題が修正されました。",
+     "highlights": [
+      "レギュレーションセットM-B用のポケモンと持ち物の追加",
+      "バトル中のビジュアルの修正",
+      "ネットワーク関連の問題の修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "バトル中のビジュアルおよびネットワーク関連の不具合修正"
+     ]
+    },
+    "zh": {
+     "title": "宝可梦 冠军 Ver. 1.1.0 更新",
+     "summary": "《宝可梦 冠军》Ver. 1.1.0 更新现已发布。新增了规则集 M-B 对应的宝可梦和携带道具。此外，还修复了对战中的视觉效果以及部分网络相关问题。",
+     "highlights": [
+      "新增规则集 M-B 宝可梦及携带道具",
+      "调整对战中的视觉表现",
+      "修复网络相关问题"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复对战中的视觉效果与网络相关问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização Ver. 1.1.0 de Pokémon Champions",
+     "summary": "A atualização Ver. 1.1.0 de Pokémon Champions foi lançada. Foram adicionados Pokémon e itens segurados para o Regulamento Conjunto M-B. Além disso, foram corrigidos problemas visuais durante as batalhas e questões relacionadas à rede.",
+     "highlights": [
+      "Adicionados Pokémon e itens segurados para o Regulamento Conjunto M-B",
+      "Atualizados os visuais durante as batalhas",
+      "Corrigidos problemas relacionados à rede"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigidos problemas visuais durante as batalhas e questões relacionadas à rede"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1835236783559860",
    "appid": 261550,
    "game": "마운트 앤 블레이드 II: 배너로드",
@@ -28987,6 +29134,114 @@
       "Correção de marcadores de missões",
       "Correção de bugs ao carregar salvamentos",
       "Correção de travamentos"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "pkc:1.0.3",
+   "appid": "pkc",
+   "game": "포켓몬 챔피언스",
+   "date": 1776826800,
+   "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/71525",
+   "origTitle": "Pokémon Champions Ver. 1.0.3",
+   "title": "포켓몬 챔피언스 Ver. 1.0.3 업데이트 안내",
+   "summary": "포켓몬 챔피언스 Ver. 1.0.3 업데이트가 배포되었습니다. 씨앗기생 상태 설명 오류 및 배틀 중 기술 선택 불가능 현상 등 여러 버그가 수정되었습니다.",
+   "highlights": [
+    "씨앗기생 상태 설명 텍스트 수정",
+    "튜토리얼 내 특정 포켓몬 성별 표시 오류 수정",
+    "배틀 중 메가진화 커서 조작 시 기술 선택 불가능 현상 수정",
+    "긴장감 특성이 특정 특성을 가진 포켓몬에게 발동하지 않던 문제 수정",
+    "지닌 물건에 의한 스피드 변화가 특성 발동 순서에 반영되지 않던 문제 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "씨앗기생 상태 설명 오류 수정",
+    "튜토리얼 포켓몬 성별 오류 수정",
+    "메가진화 커서 조작 후 기술 선택 불가 현상 수정",
+    "긴장감 특성 발동 오류 수정",
+    "스피드 변화 미반영 특성 발동 순서 오류 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Pokémon Champions Ver. 1.0.3 Update",
+     "summary": "The Pokémon Champions Ver. 1.0.3 update has been released. This update addresses several bugs, including incorrect status descriptions and move selection issues during battles.",
+     "highlights": [
+      "Fixed incorrect explanatory text for Leech Seed",
+      "Fixed incorrect gender display for certain Pokémon in tutorial",
+      "Fixed issue preventing move selection after interacting with MEGA EVOLVE cursor during battle",
+      "Fixed issue where Unnerve failed to trigger against certain Abilities",
+      "Fixed issue where Ability trigger order did not reflect Speed changes from held items"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed Leech Seed status description",
+      "Fixed tutorial Pokémon gender display",
+      "Fixed move selection lock after MEGA EVOLVE cursor interaction",
+      "Fixed Unnerve Ability trigger issue",
+      "Fixed Ability trigger order regarding Speed stats"
+     ]
+    },
+    "ja": {
+     "title": "ポケットモンスター チャンピオンズ Ver. 1.0.3アップデート",
+     "summary": "『ポケットモンスター チャンピオンズ』Ver. 1.0.3アップデートが配信されました。やどりぎのタネの状態説明文の修正や、バトル中の技選択不能不具合などが修正されました。",
+     "highlights": [
+      "「やどりぎのタネ」の状態説明文を修正",
+      "チュートリアル中の特定ポケモンの性別表示を修正",
+      "バトル中のメガシンカカーソル操作による技選択不能不具合を修正",
+      "「きんちょうかん」が特定のとくせいを持つポケモンに対して発動しない不具合を修正",
+      "もちものによる素早さの変化がとくせいの発動順に反映されない不具合を修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "「やどりぎのタネ」説明文の修正",
+      "チュートリアルの性別表示修正",
+      "バトル中の技選択不能不具合の修正",
+      "「きんちょうかん」の発動不具合修正",
+      "とくせいの発動順の不具合修正"
+     ]
+    },
+    "zh": {
+     "title": "宝可梦 冠军 Ver. 1.0.3 更新公告",
+     "summary": "《宝可梦 冠军》Ver. 1.0.3 更新现已发布。本次更新修复了寄生种子状态说明错误以及对战中招式无法选择等多个问题。",
+     "highlights": [
+      "修正了寄生种子状态说明文本错误",
+      "修正了教程中特定宝可梦性别显示错误",
+      "修正了对战中操作Mega进化光标导致无法选择招式的问题",
+      "修正了“紧张感”特性对具有特定特性的宝可梦无法触发的问题",
+      "修正了携带道具引起的的速度变化未反映在特性触发顺序中的问题"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修正寄生种子状态说明错误",
+      "修正教程宝可梦性别显示错误",
+      "修正Mega进化光标导致的招式选择锁定问题",
+      "修正“紧张感”特性触发问题",
+      "修正特性触发顺序的速度统计问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização Ver. 1.0.3 de Pokémon Champions",
+     "summary": "A atualização Ver. 1.0.3 de Pokémon Champions foi lançada. Ela corrige diversos erros, incluindo textos descritivos incorretos e problemas de seleção de golpes durante as batalhas.",
+     "highlights": [
+      "Corrigido texto explicativo incorreto do status Semente Sanguessuga",
+      "Corrigida exibição incorreta de gênero para certos Pokémon no tutorial",
+      "Corrigido problema que impedia a seleção de golpes ao usar o cursor de MEGA EVOLUÇÃO na batalha",
+      "Corrigido problema em que a Habilidade Nervosismo não ativava contra certos Pokémon",
+      "Corrigido problema em que a ordem de ativação de Habilidades não refletia alterações de Velocidade por itens"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Correção do texto de Semente Sanguessuga",
+      "Correção de gênero de Pokémon no tutorial",
+      "Correção de travamento de seleção de golpes da Mega Evolução",
+      "Correção da Habilidade Nervosismo",
+      "Correção da ordem de ativação de Habilidades baseada em Velocidade"
      ]
     }
    }
@@ -32341,7 +32596,7 @@
    }
   }
  ],
- "updated": 1796293673062,
+ "updated": 1796296772732,
  "merged": [
   "1849827110445079",
   "1849827110428767",
