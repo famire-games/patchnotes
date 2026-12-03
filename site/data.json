@@ -1,6 +1,114 @@
 {
  "items": [
   {
+   "gid": "1851095567574876",
+   "appid": 4000,
+   "game": "개리 모드",
+   "date": 1796328743,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567574876",
+   "origTitle": "December 2026 Patch",
+   "title": "게리 모드 2026년 12월 패치",
+   "summary": "게리 모드가 64비트 Windows 클라이언트를 기본값으로 설정하고 이전 업데이트로 인한 회귀 버그 및 다양한 충돌을 수정했습니다. 모달 패널, 메모리 누수, 다운로드 시스템 및 Lua 관련 문제들도 함께 개선되었습니다.",
+   "highlights": [
+    "Windows 64비트 게임 클라이언트가 이제 기본값으로 설정됨",
+    "모달 패널 처리 방식 개선 및 Lua 패널 입력 문제 수정",
+    "손상된 맵, 모델, 텍스처 로딩 시 오류 처리 개선",
+    "FastDL 및 ServerDL 다운로드 관련 보안 및 안정성 강화",
+    "다수의 충돌 및 메모리 누수 현상 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "Kinect 미리보기가 항상 완전히 투명하던 문제 수정",
+    "Sandbox 차량 제한 도달 시 알림이 두 번 울리던 문제 수정",
+    "특정 맵에서 음성 대사가 끊기던 문제 수정",
+    "다중 코어 렌더링 관련 메모리 누수 수정",
+    "새로운 프록시(newproxy()) 사용 시 발생하던 Lua 오류 방지"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Garry's Mod December 2026 Patch",
+     "summary": "Garry's Mod has released a new patch making the 64-bit Windows client the default and fixing various regressions, crashes, and memory leaks. The update also improves modal panel handling, download systems, and Lua integrations.",
+     "highlights": [
+      "Windows 64-bit game client is now the default",
+      "Improved modal panel handling and Lua panel input fixes",
+      "Enhanced error handling for corrupted assets like maps and models",
+      "Improved FastDL and ServerDL download logic to prevent stuck clients",
+      "Fixed numerous crashes and memory leaks across the engine"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed Kinect preview being always fully transparent",
+      "Fixed double notifications when hitting Sandbox vehicle limit",
+      "Fixed voice lines cutting off in certain maps",
+      "Fixed memory leaks with multicore rendering",
+      "Prevented Lua errors when using newproxy() inside coroutines"
+     ]
+    },
+    "ja": {
+     "title": "Garry's Mod 2026年12月パッチ",
+     "summary": "Garry's Modの新しいパッチが配信され、Windows 64bitクライアントがデフォルトに設定されたほか、前回のアップデートによる不具合や各種クラッシュ、メモリリークが修正されました。",
+     "highlights": [
+      "Windows 64bitゲームクライアントがデフォルトに変更",
+      "モーダルパネルの処理改善とLuaパネルの入力不具合修正",
+      "破損したマップやモデルの読み込み時のエラー処理向上",
+      "FastDLおよびServerDLのダウンロード処理の改善",
+      "多数のクラッシュおよびメモリリークの修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Kinectプレビューが常に完全に透明になっていた問題を修正",
+      "Sandboxの車両制限に達した際の二重通知を修正",
+      "特定のマップで音声が途切れる問題を修正",
+      "マルチコアレンダリングにおけるメモリリークを修正",
+      "コルーチン内でのnewproxy()使用時のLuaエラーを防止"
+     ]
+    },
+    "zh": {
+     "title": "盖瑞模组 2026年12月补丁",
+     "summary": "盖瑞模组发布了新补丁，将 64 位 Windows 客户端设为默认选项，并修复了前一次更新引入的回归问题、各种崩溃和内存泄漏。同时优化了模态面板处理、下载系统以及 Lua 相关功能。",
+     "highlights": [
+      "Windows 64位游戏客户端现在为默认选项",
+      "改善模态面板处理并修复Lua面板输入问题",
+      "增强对损坏地图、模型和纹理的错误处理",
+      "优化FastDL和ServerDL下载逻辑",
+      "修复了引擎中的多处崩溃和内存泄漏"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了Kinect预览始终完全透明的问题",
+      "修复了达到沙盒载具限制时出现双重通知的问题",
+      "修复了特定地图中语音截断的问题",
+      "修复了多核渲染相关的内存泄漏",
+      "防止在协程中使用newproxy()时出现Lua错误"
+     ]
+    },
+    "pt": {
+     "title": "Patch de Dezembro de 2026 do Garry's Mod",
+     "summary": "O Garry's Mod recebeu um novo patch que define o cliente Windows de 64 bits como padrão e corrige vários bugs de regressão, falhas e vazamentos de memória. A atualização também aprimora o painel modal, sistemas de download e integrações com Lua.",
+     "highlights": [
+      "O cliente de 64 bits do Windows agora é o padrão",
+      "Melhoria no manuseio de painéis modais e correção de entrada",
+      "Aprimoramento no tratamento de erros para assets corrompidos",
+      "Melhorias na lógica de download do FastDL e ServerDL",
+      "Correção de inúmeros travamentos e vazamentos de memória"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Correção do preview do Kinect que ficava sempre transparente",
+      "Correção de notificações duplas ao atingir o limite de veículos no Sandbox",
+      "Correção de falas cortadas em certos mapas",
+      "Correção de vazamentos de memória na renderização multicore",
+      "Prevenção de erros de Lua ao usar newproxy() dentro de corrotinas"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1851095567573687",
    "appid": 2807960,
    "game": "배틀필드 6",
@@ -8071,13 +8179,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are removed this season. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview, final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts December 1st; Battlegrounds Ratings reset",
+      "Battlegrounds Season 15 'Twisted Empire' launches December 1st, Battlegrounds Rating reset",
       "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Varian (Hero Power 'Sharp Strategy')",
-      "Timewarp Tavern returns: Purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotated out of the season; Stealth keyword excluded from bonus pools",
+      "New Heroes: Eternus, Boss Misha (Hero Power 'Sharp Strategy')",
+      "Return of the Timewarp Tavern: Purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -16073,18 +16181,18 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Uma Musume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fujin and new support card banners, along with the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Umamusume October 30 Update",
+     "summary": "In a maintenance-free update, new playable ★3 Umamusume Ines Fujin and new support card banners were released, along with the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fujin",
+      "★3 Ines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event: \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
+      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed misinterpretations and spacing errors in home screen voices and training events",
+      "Fixed mistranslations and spacing errors in Home screen voice lines and training events",
       "Fixed line break issues in Tamamo Cross SSR episodes"
      ]
     }
@@ -20363,7 +20471,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed various bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -23327,23 +23435,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
      "highlights": [
-      "Added Regulation M-C Pokémon and held items",
-      "New Feature: Battle Log (records all actions in the current battle)",
+      "Added Regulation M-C Pokémon and Held Items",
+      "New Feature: Battle Log (records all actions from the current battle)",
       "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Can now use Slash"
+      "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Scratch",
-      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP reduced from 12 to 8",
-      "Strength Sap PP reduced from 12 to 8"
+      "Politoed: Cannot use Scratch",
+      "Archaludon: Cannot use Mirror Coat and Metal Burst",
+      "Wish PP 12 -> 8",
+      "Strength Sap PP 12 -> 8"
      ],
      "fixes": [
-      "Fixed various bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -32838,7 +32946,7 @@
    }
   }
  ],
- "updated": 1796317206550,
+ "updated": 1796337519557,
  "merged": [
   "1849827110445079",
   "1849827110428767",
