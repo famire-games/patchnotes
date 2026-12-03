@@ -1,6 +1,248 @@
 {
  "items": [
   {
+   "gid": "1851095567571191",
+   "appid": 881020,
+   "game": "그랑블루 판타지 리링크",
+   "date": 1796266827,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567571191",
+   "origTitle": "Ver. 2.1.1 Update Information",
+   "title": "그랑블루 판타지 리링크 Ver. 2.1.1 업데이트",
+   "summary": "그랑블루 판타지 리링크 Ver. 2.1.1 업데이트가 배포되었습니다. 이번 업데이트에서는 오픈 매치메이킹 시 다른 플레이어의 서브 캐릭터가 난입할 수 있는 기능이 추가되었으며, 나루메아와 시에테의 신규 캐릭터 복장 DLC가 출시되었습니다.",
+   "highlights": [
+    "오픈 매치메이킹 시 다른 플레이어의 서브 캐릭터 난입 기능 추가",
+    "나루메아 신규 의상(나비 테마) 출시",
+    "시에테 신규 의상(정장) 출시",
+    "의상 장착 시 3D 모델, 2D 일러스트, 체인 버스트 컷인 및 일부 전투 대사 변경"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Granblue Fantasy: Relink Ver. 2.1.1 Update",
+     "summary": "Ver. 2.1.1 of Granblue Fantasy: Relink is now live. This update adds a feature allowing other players' backup characters to join during open matchmaking, alongside new paid character outfits for Narmaya and Seofon.",
+     "highlights": [
+      "Added feature allowing backup characters of other players to join during open matchmaking",
+      "Released new butterfly-themed outfit for Narmaya",
+      "Released new regal suit outfit for Seofon",
+      "Equipping outfits changes 3D models, 2D portraits, chain burst cut-ins, and select battle voice lines"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "グランブルーファンタジー リリンク Ver. 2.1.1アップデート",
+     "summary": "『グランブルーファンタジー リリンク』Ver. 2.1.1アップデートが配信開始されました。本アップデートでは、オープンマッチメイキング時に他プレイヤーの控えメンバーが参加できるようになる機能が追加され、ナルメアとシエテの新キャラクター衣装DLCが登場しました。",
+     "highlights": [
+      "オープンマッチメイキング時に他プレイヤーの控えメンバーが参加する機能を追加",
+      "ナルメアの新衣装（蝶をテーマにしたコスチューム）を追加",
+      "シエテの新衣装（格式高いスーツ）を追加",
+      "衣装着用で3Dモデル、2Dポートレート、チェインバーストカットイン、一部の戦闘ボイスが変化"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "碧蓝幻想：Relink Ver. 2.1.1 更新资讯",
+     "summary": "《碧蓝幻想：Relink》Ver. 2.1.1 版本更新现已上线。本次更新新增了在公开匹配时允许其他玩家的替补角色加入的功能，并推出了娜露梅亚和希欧芬的全新角色外观DLC。",
+     "highlights": [
+      "新增公开匹配时其他玩家替补角色加入的功能",
+      "推出娜露梅亚全新蝴蝶主题外观",
+      "推出希欧芬全新正装外观",
+      "穿戴外观会改变3D模型、2D立绘、连锁爆发特写以及部分战斗语音"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização Ver. 2.1.1 de Granblue Fantasy: Relink",
+     "summary": "A versão 2.1.1 de Granblue Fantasy: Relink já está disponível. Esta atualização adiciona um recurso permitindo que personagens reservas de outros jogadores entrem durante o matchmaking aberto, além de lançar novas roupas para Narmaya e Seofon.",
+     "highlights": [
+      "Adicionado recurso para personagens reservas de outros jogadores entrarem durante o matchmaking aberto",
+      "Lançado novo traje com tema de borboleta para Narmaya",
+      "Lançado novo traje de terno formal para Seofon",
+      "Equipar trajes altera modelos 3D, retratos 2D, cenas de chain burst e falas de batalha selecionadas"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1851095567571118",
+   "appid": 389430,
+   "game": "나이트 온라인",
+   "date": 1796265110,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567571118",
+   "origTitle": "[Patch Notes] December 2nd 2026",
+   "maint": {
+    "s": 1796169600,
+    "e": null
+   },
+   "title": "12월 2일 패치 노트",
+   "summary": "나이트 온라인의 서버 점검 및 업데이트가 진행되었습니다. 로나크 랜드 라이카온 이벤트가 시작되고 루푸스 이벤트가 종료되었으며, 시스템과 인터페이스가 일부 개선되었습니다.",
+   "highlights": [
+    "로나크 랜드 라이카온 이벤트 시작 (4주간, 3시간마다 보스 리스폰)",
+    "12월 랭킹 이벤트 진행",
+    "카이라 NPC 골든 피콕 교환 시스템 변경",
+    "이벤트 획득 아이템 창고 보관 기능 추가 (매직 스토리지 티켓)",
+    "일부 몬스터 리스폰 시간 조정 및 지니 타겟팅 개선"
+   ],
+   "buffs": [],
+   "nerfs": [
+    "골든 피콕 교환 시스템 변경 (카이라 NPC)"
+   ],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "December 2nd Patch Notes",
+     "summary": "Server maintenance and updates for Knight Online have been completed. The Ronark Land Lycaon event has begun, the Lupus event has ended, and various system improvements have been applied.",
+     "highlights": [
+      "Ronark Land Lycaon Event started (4 weeks, boss spawns every 3 hours)",
+      "December Ranking Event started",
+      "Golden Pickaxe exchange adjustment at Kaira NPC",
+      "Event items can now be stored in the bank using Magic Storage Ticket",
+      "Monster respawn times updated and Genie targeting improved"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "Golden Pickaxe exchange adjustment at Kaira NPC"
+     ],
+     "fixes": []
+    },
+    "ja": {
+     "title": "12月2日パッチノート",
+     "summary": "ナイトオンラインのサーバーメンテナンスとアップデートが実施されました。ロナル크ランドライカオンイベントの開始やループスイベントの終了、システム改善が行われました。",
+     "highlights": [
+      "ロナルクランド ライカオンイベント開始（4週間、3時間ごとにボス出現）",
+      "12月ランキングイベント開催",
+      "Kaira NPCでのゴールデンピッケル交換システムの変更",
+      "イベントアイテムの銀行保管が可能に（マジックストレージチケット）",
+      "モンスターのリスポーン時間調整とGenieターゲット機能の改善"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "Kaira NPCでのゴールデンピッケル交換システムの変更"
+     ],
+     "fixes": []
+    },
+    "zh": {
+     "title": "12月2日补丁说明",
+     "summary": "《骑士精神Online》（Knight Online）服务器维护与更新已完成。开启了罗纳克土地莱卡翁活动，结束了鲁普斯活动，并对系统和界面进行了优化调整。",
+     "highlights": [
+      "开启罗纳克土地莱卡翁活动（4周，Boss每3小时刷新）",
+      "开启12月排名活动",
+      "调整Kaira NPC的黄金镐兑换系统",
+      "活动获得的道具现在可通过魔法储物券存入仓库",
+      "更新怪物刷新时间并改进Genie锁定目标功能"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "调整Kaira NPC的黄金镐兑换系统"
+     ],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Notas do Patch de 2 de Dezembro",
+     "summary": "A manutenção e as atualizações do servidor de Knight Online foram concluídas. O evento Lycaon em Ronark Land foi iniciado, o evento Lupus foi encerrado e melhorias no sistema foram aplicadas.",
+     "highlights": [
+      "Início do evento Lycaon em Ronark Land (4 semanas, respawn do chefe a cada 3 horas)",
+      "Início do evento de Ranking de dezembro",
+      "Alteração no sistema de troca da Golden Pickaxe no NPC Kaira",
+      "Itens de evento agora podem ser armazenados no banco com o Magic Storage Ticket",
+      "Atualização no tempo de respawn de monstros e melhoria na mira do Genie"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "Alteração no sistema de troca da Golden Pickaxe no NPC Kaira"
+     ],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1851095567570742",
+   "appid": 2246340,
+   "game": "몬스터 헌터 와일즈",
+   "date": 1796256292,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567570742",
+   "origTitle": "Update Ver. 1.043 — Maintenance Notice",
+   "maint": {
+    "s": 1764719400,
+    "e": 1764736200
+   },
+   "title": "몬스터 헌터 와일즈 Ver. 1.043 점검 및 업데이트 안내",
+   "summary": "몬스터 헌터 와일즈 Ver. 1.043 업데이트를 위한 서버 점검이 진행됩니다. 점검 시간 동안 온라인 플레이가 불가능하며, 완료 후 온라인 플레이를 위해 최신 버전으로 업데이트해야 합니다.",
+   "highlights": [
+    "Ver. 1.043 업데이트 준비를 위한 점검 진행",
+    "점검 중 온라인 플레이 불가",
+    "점검 후 최신 버전 업데이트 필요",
+    "각 플랫폼 스토어의 캐릭터 외모 변경 권 판매 종료"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Monster Hunter Wilds Update Ver. 1.043 Maintenance Notice",
+     "summary": "Maintenance is scheduled for Monster Hunter Wilds in preparation for Update Ver. 1.043. Online play will be unavailable during this period, and updating to the latest version will be required afterward to play online.",
+     "highlights": [
+      "Maintenance in preparation for Update Ver. 1.043",
+      "Online play unavailable during maintenance",
+      "Latest version update required after maintenance ends",
+      "Character Edit Vouchers no longer available on digital stores"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "モンスターハンターワイルズ Ver. 1.043 アップデートおよびメンテナンスのお知らせ",
+     "summary": "『モンスターハンターワイルズ』のVer. 1.043アップデートに向けたメンテナンスを実施いたします。メンテナンス中はオンラインプレイが利用できず、終了後はオンラインプレイのために最新バージョンへのアップデートが必要となります。",
+     "highlights": [
+      "Ver. 1.043アップデートに向けたメンテナンスの実施",
+      "メンテナンス中のオンラインプレイ不可",
+      "終了後の最新バージョンへのアップデート必須",
+      "各プラットフォームのストアにおける身なり変更券の販売終了"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "怪物猎人 荒野 Ver. 1.043 更新维护公告",
+     "summary": "《怪物猎人 荒野》将为Ver. 1.043更新进行服务器维护。维护期间将无法进行在线游玩，维护结束后需要更新至最新版本方可联机。",
+     "highlights": [
+      "为Ver. 1.043更新做准备的维护",
+      "维护期间无法进行在线游玩",
+      "结束后需更新至最新版本",
+      "各平台数字商店的角色编辑券将停止销售"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Monster Hunter Wilds Aviso de Manutenção da Atualização Ver. 1.043",
+     "summary": "O jogo Monster Hunter Wilds passará por manutenção para a Atualização Ver. 1.043. O jogo online ficará indisponível durante a manutenção, e será necessário atualizar para a versão mais recente após o término para jogar online.",
+     "highlights": [
+      "Manutenção em preparação para a Atualização Ver. 1.043",
+      "Jogo online indisponível durante a manutenção",
+      "Atualização para a versão mais recente necessária após o fim da manutenção",
+      "Vales de Edição de Personagem não estarão mais disponíveis nas lojas digitais"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1851095567569924",
    "appid": 1938090,
    "game": "콜 오브 듀티",
@@ -6890,14 +7132,14 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15 'Twisted Empire'",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
+     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final details are subject to change)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1st; Battlegrounds Ratings reset",
+      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds Rating reset",
       "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Murozond (Hero Power 'Sharp Strategy')",
-      "Return of the Timewarp Tavern: purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword excluded from the bonus pool",
+      "New heroes: Eternus, Boss Misha (Hero Power 'Sharp Strategy')",
+      "Return of the Timewarp Tavern: Buy special cards with Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -14893,19 +15135,19 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Umamusume October 30 Update",
-     "summary": "A maintenance-free update introduced new playable ★3 Umamusume Ines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Umamusume October 30th Update",
+     "summary": "A maintenance-free update introduced the new playable ★3 Ines Fujin and new support card pickups, along with the 'Agnes Tachyon's Factor Research' event.",
      "highlights": [
       "★3 Ines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
+      "Event 'Agnes Tachyon's Factor Research' (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing issues in Home voice lines and training events",
-      "Fixed line breaks in Tamamo Cross SSR episodes"
+      "Fixed mistranslations and spacing errors in home voices and training events",
+      "Fixed line break issue in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -22147,17 +22389,17 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features such as Battle Log viewing and lead screen battle data have been introduced.",
      "highlights": [
       "Added Pokémon and held items for Regulation M-C",
       "New feature: Battle Log (records all actions in the current battle)",
-      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "New feature: Lead Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Can now use Slash"
+      "Now able to use Slash"
      ],
      "nerfs": [
-      "Poliotoad: Can no longer use Scratch",
+      "Politoed: Can no longer use Pound",
       "Archaludon: Can no longer use Mirror Coat and Metal Burst",
       "Wish PP 12 → 8",
       "Strength Sap PP 12 → 8"
@@ -31326,7 +31568,7 @@
    }
   }
  ],
- "updated": 1796251576371,
+ "updated": 1796274311355,
  "merged": [
   "1849827110445079",
   "1849827110428767",
