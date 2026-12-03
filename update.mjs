@@ -247,6 +247,31 @@ for (const [appid, name, u] of [['lol', '리그 오브 레전드', 'https://lol.
 } catch (e) { console.error(name + ' 서버 상태 실패', e.message); }
 
 candidates.sort((a, b) => b.n.date - a.n.date);
+// 포켓몬 챔피언스 (2026-12-03): 패치 = 닌텐도 고객지원 "How to Update" 페이지(버전별 구역), 점검 = 포켓몬 고객지원(젠데스크 공개 API) 공지 중 챔피언스가 들어간 글
+{
+  const PKC = { appid: 'pkc', name: '포켓몬 챔피언스' }, MON = { January: 1, February: 2, March: 3, April: 4, May: 5, June: 6, July: 7, August: 8, September: 9, October: 10, November: 11, December: 12 };
+  try {
+    const url = 'https://en-americas-support.nintendo.com/app/answers/detail/a_id/71525';
+    const h = await (await fetch(url, { headers: UA })).text();
+    const body = h.slice(h.indexOf('Latest update:'), h.indexOf('Was this helpful') > 0 ? h.indexOf('Was this helpful') : undefined);
+    const parts = body.split(/(?=Ver\.\s*\d+\.\d+(?:\.\d+)?\s*\(Released)/).slice(1);
+    for (const p of parts) {
+      const m = p.match(/^Ver\.\s*(\d+\.\d+(?:\.\d+)?)\s*\(Released\s+(\w+)\s+(\d+),\s*(\d{4})\)/); if (!m || !MON[m[2]]) continue;
+      const gid = 'pkc:' + m[1]; if (seen.has(gid)) continue;
+      const date = Date.parse(`${m[4]}-${String(MON[m[2]]).padStart(2, '0')}-${m[3].padStart(2, '0')}T12:00:00+09:00`) / 1000;
+      candidates.push({ g: PKC, n: { gid, url, title: 'Pokémon Champions Ver. ' + m[1], date, img: '', contents: 'Official Nintendo support page section listing every change made to the game in the Pokémon Champions Ver. ' + m[1] + ' update. ' + htmlText(p) } });
+    }
+  } catch (e) { console.error('포켓몬 챔피언스 패치 수집 실패', e.message); }
+  try {
+    const j = await (await fetch('https://pokemon-support-top.pokemon-support.com/api/v2/help_center/ja/articles.json?sort_by=created_at&sort_order=desc&per_page=40', { headers: UA })).json();
+    for (const a of j.articles || []) {
+      const gid = 'pkc-maint:' + a.id;
+      if (seen.has(gid) || !/チャンピオンズ|Pokémon Champions/i.test(a.title + a.body) || !/メンテナンス|不具合|障害/.test(a.title)) continue;
+      candidates.push({ g: PKC, n: { gid, url: a.html_url, title: a.title, date: Date.parse(a.created_at) / 1000, img: '', contents: htmlText(a.body) } });
+    }
+  } catch (e) { console.error('포켓몬 챔피언스 점검 수집 실패', e.message); }
+}
+
 console.log('새 패치 후보', candidates.length, '→ 요약', Math.min(MAX_NEW, candidates.length));
 
 let added = 0;
