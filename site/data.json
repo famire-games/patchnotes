@@ -1,6 +1,345 @@
 {
  "items": [
   {
+   "gid": "1851095567573687",
+   "appid": 2807960,
+   "game": "배틀필드 6",
+   "date": 1796313636,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567573687",
+   "origTitle": "Battlefield 6 - Community Update - Snow Hits the Strip",
+   "title": "배틀필드 6 - 겨울 에이스 업데이트 안내",
+   "summary": "12월 8일에 출시되는 '겨울 에이스' 업데이트는 신규 작전 '하하이 롤러', 블랙웰 필즈 및 뉴 소벡 시티의 대규모 맵 개편, 그리고 '프리즈아웃' 이벤트 등을 제공합니다. 또한 신규 무기로 카람빗 근접 무기와 Mk 1 Mod 0 지정사수소총이 추가됩니다.",
+   "highlights": [
+    "신규 연계 작전 '오퍼레이션: 하이 롤러' 추가",
+    "블랙웰 필즈 및 뉴 소벡 시티 맵 개편",
+    "눈 내리는 라스베이거스 스트립을 배경으로 한 '프리즈아웃' 이벤트 진행",
+    "신규 근접 무기 '카람빗' 및 신규 DMR 'Mk 1 Mod 0' 추가",
+    "포털 모드에 유러피언 카지노 맵 및 커스텀 물 지원 확대"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "NSW4 및 VSSM 등의 무기에서 양각대 반동 감소 효과 정상화"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Battlefield 6 - Frozen Aces Update",
+     "summary": "The 'Frozen Aces' update arrives on December 8, featuring the new Operation: High Roller, community-driven map overhauls for Blackwell Fields and New Sobek City, and the Freezeout event. Players can also unlock the new Karambit melee weapon and deploy with the Mk 1 Mod 0 DMR.",
+     "highlights": [
+      "New connected multi-map Operation: High Roller",
+      "Major community-driven map updates for Blackwell Fields and New Sobek City",
+      "Freezeout event featuring a snowstorm on the Vegas Strip",
+      "Added Karambit melee weapon and Mk 1 Mod 0 DMR",
+      "Portal mode additions including European Casino and Custom Water support"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Restored proper Bipod sway reduction on weapons like the NSW4 and VSSM"
+     ]
+    },
+    "ja": {
+     "title": "バトルフィールド 6 - フローズン・エース アップデート",
+     "summary": "12月8日配信の「フローズン・エース」アップデートでは、新オペレーション「ハイ・ローラー」、ブラック웰・フィールズとニュー・ソベック・シティのマップ改修、さらに「フローズンアウト」イベントが実装されます。また、新武器としてカ람빗とMk 1 Mod 0 DMRが追加されます。",
+     "highlights": [
+      "新マルチマップオペレーション「オペレーション: ハイ・ローラー」の追加",
+      "ブラック웰・フィールズおよびニュー・ソベック・シティのマップ大規模改修",
+      "ベガスストリップに雪嵐をもたらす「フローズンアウト」イベントの開催",
+      "新近接武器「カ람빗」と新DMR「Mk 1 Mod 0」の追加",
+      "ポータルモードに「ヨーロピアン・カジノ」マップとカスタム水サポートを追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "NSW4やVSSMなどの武器におけるバイポッドの揺れ軽減効果を修正・復元"
+     ]
+    },
+    "zh": {
+     "title": "战地风云 6 - 冰冻王牌更新",
+     "summary": "“冰冻王牌”更新将于 12 月 8 日上线，带来全新行动“豪客”、布莱克韦尔原野与新索贝克市的地图重做，以及“冰冻”活动。玩家还可以解锁全新的卡拉姆比克近战武器并使用 Mk 1 Mod 0 精确射手步枪。",
+     "highlights": [
+      "推出全新的多地图联动作战行动：“豪客行动”",
+      "根据玩家反馈对布莱克韦尔原野和新索贝克市进行大幅地图更新",
+      "举办带来雪景拉斯维加斯地带的“冰冻”活动",
+      "新增卡拉姆比克近战武器与 Mk 1 Mod 0 DMR",
+      "门户模式加入欧洲赌场地图并扩展自定义水体支持"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "恢复了 NSW4 和 VSSM 等武器上正常的两脚架晃动减弱效果"
+     ]
+    },
+    "pt": {
+     "title": "Battlefield 6 - Atualização Ases Congelados",
+     "summary": "A atualização 'Ases Congelados' chega em 8 de dezembro, trazendo a nova Operação: High Roller, reformulações de mapas solicitadas pela comunidade para Blackwell Fields e New Sobek City, e o evento Freezeout. Os jogadores também podem desbloquear a nova arma branca Karambit e usar a DMR Mk 1 Mod 0.",
+     "highlights": [
+      "Nova Operação multitelas conectada: High Roller",
+      "Grandes atualizações de mapas em Blackwell Fields e New Sobek City",
+      "Evento Freezeout com tempestade de neve na Vegas Strip",
+      "Adição da arma branca Karambit e da DMR Mk 1 Mod 0",
+      "Atualizações no Portal incluindo o mapa European Casino e suporte a Água Personalizada"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Restauração da redução correta de oscilação do bipé em armas como NSW4 e VSSM"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1851095567573506",
+   "appid": 1938090,
+   "game": "콜 오브 듀티",
+   "date": 1796310893,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567573506",
+   "origTitle": "Call of Duty: Modern Warfare 4 Season 1 Reloaded Patch Notes",
+   "title": "콜 오브 듀티: 모던 워페어 4 시즌 1 리로디드 패치 노트",
+   "summary": "시즌 1 리로디드를 통해 DMZ 전용 PvE 옵션과 2종의 신규 6v6 멀티플레이어 맵, 신규 무기 2종이 추가됩니다. 스페셜리스트 시스템 복귀와 함께 전투 피드백 시인성 개선 및 돌격소총, SMG, 지정사수소총 대상 무기 밸런스 조정이 적용되었습니다.",
+   "highlights": [
+    "DMZ 전용 PvE 옵션 추가",
+    "신규 6v6 멀티플레이어 맵 2종(오버플로우, 미니스트리) 추가",
+    "신규 무기: JAK 12 산탄총 및 ZLR 탤런호크 근접 무기",
+    "스페셜리스트 시스템 복귀",
+    "전투 시인성 개선(히트마커 애니메이션, 피격 표시 개선)",
+    "전진기지(FOB) 애완동물 구역 추가"
+   ],
+   "buffs": [
+    "돌격소총(AR) 및 기관단총(SMG) 성능 개선",
+    "FiNN 어드버스 에이펙스 부착물 상향"
+   ],
+   "nerfs": [
+    "볼트액션 지정사수소총 근중거리 원샷 킬 잠재력 감소",
+    "조감도 특전 미니맵 축소 배율 감소(3배에서 1.4배)"
+   ],
+   "fixes": [
+    "권총 등 반자동 무기 발사 시 간헐적으로 지연이 발생하던 문제 수정",
+    "스폰 킬스트릭 피격 후 체력 0으로 생존해 피격 판정 및 피해를 받지 않던 문제 수정",
+    "고스트 특전 사용 시 전등 부착물에 감지되던 문제 수정",
+    "클래식 명성이 아님에도 명성 달성 시 무장이 초기화되던 문제 수정",
+    "전술 배치 및 휠슨을 이용해 맵 밖으로 나갈 수 있던 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Call of Duty: Modern Warfare 4 Season 1 Reloaded Patch Notes",
+     "summary": "Season 1 Reloaded introduces a dedicated PvE option for DMZ, two new 6v6 Multiplayer maps, and two new weapons. The update also brings back the Specialist system, improves combat clarity, and adjusts weapon balance across ARs, SMGs, and Marksman Rifles.",
+     "highlights": [
+      "Dedicated PvE option added to DMZ",
+      "Two new 6v6 Multiplayer maps: Overflow and Ministry",
+      "New weapons: JAK 12 Shotgun and ZLR Talonhawk Melee axe",
+      "Specialist system returns in Multiplayer",
+      "Combat clarity updates (cleaner hitmarkers and full incoming damage indicators)",
+      "New FOB Pet Area added"
+     ],
+     "buffs": [
+      "General balance improvements for Assault Rifles and SMGs",
+      "FiNN Adverse Apex Attachment buffed"
+     ],
+     "nerfs": [
+      "Reduced close-to-mid range one-hit kill potential for bolt-action Marksman Rifles",
+      "Birdseye Perk minimap zoom out decreased from 3x to 1.4x"
+     ],
+     "fixes": [
+      "Fixed intermittent delays when firing semi-auto weapons including Pistols",
+      "Fixed an issue where players killed by spawn Killstreaks could survive at zero health and take no damage",
+      "Fixed Ghost perk failing to conceal players from flashlight attachments",
+      "Fixed loadouts incorrectly resetting when Prestiging outside of Classic Prestige",
+      "Fixed an exploit allowing Tactical Insertion and Wheelson to get out of bounds"
+     ]
+    },
+    "ja": {
+     "title": "『コール オブ デューティ: モダン・ウォーフェア 4』シーズン1 リローデッド パッチノート",
+     "summary": "シーズン1 リローデッドではDMZ専用のPvEオプション、2つの新6v6マルチプレイヤーマップ、2つの新武器が登場します。さらにスペシャリスト機能の復活、戦闘フィードバックの視認性改善、アサルトライフルやマークスマンライフルなどの武器調整が実施されました。",
+     "highlights": [
+      "DMZにPvE専用オプションを追加",
+      "新6v6マルチプレイヤーマップ「Overflow」「Ministry」を追加",
+      "新武器「JAK 12」（ショットガン）と「ZLR Talonhawk」（近接武器）を追加",
+      "マルチプレイヤーにスペシャリストが復帰",
+      "戦闘視認性の改善（ヒットマーカーや被ダメージ表示の改良）",
+      "FOBペットエリアの新設"
+     ],
+     "buffs": [
+      "アサルトライフル（AR）およびサブマシンガン（SMG）の性能改善",
+      "FiNN Adverse Apexアタッチメントの強化"
+     ],
+     "nerfs": [
+      "ボルトアクション・マークスマンライフルの近・中距離における一撃キル性能を低下",
+      "バーズアイPerkのミニマップズームアウト倍率を3倍から1.4倍に縮小"
+     ],
+     "fixes": [
+      "ハンドガンを含むセミオート武器の発射時に断続的な遅延が発生する問題を修正",
+      "スポーン時のキルストリーク被弾後にHP0で生存しダメージを受けなくなる問題を修正",
+      "フラッシュライトアタッチメントに対してゴーストPerkが機能しない問題を修正",
+      "クラシックプレステージ以外でプレステージ時にロードアウトがリセットされる問題を修正",
+      "タクティカルマーカーとウィールソンを使ってマップ外に出られる問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "《使命召唤：现代战争 4》第 1 赛季重载版补丁说明",
+     "summary": "第 1 赛季重载版带来了专用的 DMZ PvE 选项、两张全新 6v6 多人地图以及两把新武器。此外，专家系统正式回归，战斗命中反馈迎来优化，突击步枪、冲锋枪与射手步枪也进行了平衡性调整。",
+     "highlights": [
+      "DMZ 模式新增专用 PvE 选项",
+      "新增两张 6v6 多人地图：Overflow 和 Ministry",
+      "新增武器：JAK 12 霰弹枪与 ZLR Talonhawk 近战斧",
+      "专家（Specialist）系统在多人模式中回归",
+      "战斗清晰度改进（优化命中标记与受击伤害指示器）",
+      "新增 FOB 宠物区域"
+     ],
+     "buffs": [
+      "突击步枪（AR）与冲锋枪（SMG）性能改善增强",
+      "FiNN Adverse Apex 配件获得增强"
+     ],
+     "nerfs": [
+      "降低栓动射手步枪在中近距离的一击击杀几率",
+      "鸟瞰（Birdseye）特长的微缩地图缩放倍率从 3 倍下调至 1.4 倍"
+     ],
+     "fixes": [
+      "修复包括手枪在内的半自动武器偶发开火延迟的问题",
+      "修复玩家在重生点被连杀击杀后保持 0 生命值存活且无法被命中受伤的罕见问题",
+      "修复幽灵（Ghost）特长无法防止被手电筒配件探测的问题",
+      "修复非经典转生时进入转生会导致配装被意外重置的问题",
+      "修复利用战术复活和威尔森战车穿出地图边界的问题"
+     ]
+    },
+    "pt": {
+     "title": "Notas de Atualização de Call of Duty: Modern Warfare 4 – Temporada 1 Recarregada",
+     "summary": "A Temporada 1 Recarregada traz uma opção dedicada de PvE para o DMZ, dois novos mapas Multijogador 6v6 e duas novas armas. A atualização também marca o retorno do sistema Especialista, aprimora a clareza dos combates e ajusta o balanceamento de fuzis de assalto, SMTs e fuzis de atirador.",
+     "highlights": [
+      "Nova opção dedicada de PvE adicionada ao DMZ",
+      "Dois novos mapas Multijogador 6v6: Overflow e Ministry",
+      "Novas armas: Escopeta JAK 12 e machado corpo a corpo ZLR Talonhawk",
+      "Retorno do sistema Especialista ao Multijogador",
+      "Melhorias na clareza de combate (indicadores de acerto e de dano recebido mais claros)",
+      "Nova área de mascotes adicionada à FOB"
+     ],
+     "buffs": [
+      "Melhorias de desempenho para Fuzis de Assalto e SMTs",
+      "Acessório Apex FiNN Adverse fortalecido"
+     ],
+     "nerfs": [
+      "Redução no potencial de eliminação com um tiro a curta e média distância para Fuzis de Atirador de ferrolho",
+      "Redução no afastamento do minimapa com a Vantagem Birdseye de 3x para 1,4x"
+     ],
+     "fixes": [
+      "Correção de atrasos intermitentes ao disparar armas semiautomáticas, incluindo pistolas",
+      "Correção de um problema em que jogadores eliminados por Séries de Baixas no spawn ficavam vivos com 0 de vida sem receber dano",
+      "Correção da vantagem Fantasma não ocultando jogadores de lanternas",
+      "Correção da redefinição indevida de armamentos ao entrar no Prestígio comum",
+      "Correção de brecha que permitia sair dos limites do mapa com a Inserção Tática e o Wheelson"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1851095567572590",
+   "appid": 2139460,
+   "game": "원스 휴먼",
+   "date": 1796297447,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567572590",
+   "origTitle": "3.2.2 Bug Fixes (December 3)",
+   "title": "12월 3일 3.2.2 버그 수정 안내",
+   "summary": "12월 3일 업데이트를 통해 여러 시스템 및 콘텐츠 오류가 수정되었습니다. 스노우라인 엘리트 조끼 제작 및 해수 수집 버그가 해결되었으며, 커스텀 서버의 가구 배치와 적 생성 좌표 기능이 개선되었습니다. 콘솔 환경의 건축 모드 회수 버튼 오류도 함께 조치되었습니다.",
+   "highlights": [
+    "스노우라인 엘리트 조끼 제작 불가 현상 수정",
+    "라이트포지 상자 수집 임무 카운트 정상화",
+    "커스텀 서버 가구 배치 및 적 생성 좌표 지정 개선",
+    "콘솔 빌드 모드 회수 버튼 오류 수정",
+    "특정 시나리오 해수 채집 오류 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "스노우라인 엘리트 조끼를 제작할 수 없던 문제 수정",
+    "라이트포지 전리품 상자 복각 수집 임무에서 네온 블레이드 카운트 오류 수정",
+    "[콘솔] 빌드 모드에서 회수 버튼이 간헐적으로 작동하지 않던 문제 수정",
+    "커스텀 서버에서 일부 플레이어가 가구를 배치할 수 없던 문제 수정",
+    "일부 시나리오에서 해수를 정상적으로 채집할 수 없던 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "3.2.2 Bug Fixes (December 3)",
+     "summary": "The December 3 update addresses several gameplay and server issues in Once Human. Fixes include resolving crafting issues for the Snowline Elite Vest, fixing seawater gathering, and improving custom server functions. Console build mode and Lightforge Loot Crate collection tracking issues have also been resolved.",
+     "highlights": [
+      "Fixed Snowline Elite Vest crafting issue",
+      "Lightforge Loot Crate collection task fix for Neon Blade - Blade",
+      "Improved enemy spawn coordinate selection on Custom Servers",
+      "Fixed furniture placement on Custom Servers",
+      "Fixed Sea Water collection in certain scenarios"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed an issue where the Snowline Elite Vest could not be crafted",
+      "Fixed an issue where Neon Blade - Blade did not count correctly toward Lightforge Loot Crate collection tasks",
+      "[Console Only] Fixed an issue where the Retrieve button in Build Mode sometimes failed to work",
+      "Fixed an issue where some players on Custom Servers could not place furniture",
+      "Fixed an issue where Sea Water could not be collected properly in some scenarios"
+     ]
+    },
+    "ja": {
+     "title": "12月3日 3.2.2 不具合修正のお知らせ",
+     "summary": "12月3日のアップデートにより、ゲーム内の複数の不具合が修正されました。「スノーラインエリートベスト」のクラフト不可問題や海水採取の不具合が解消されたほか、カスタムサーバーの機能改善が行われました。また、コンソール版の建築モードにおける回収ボタンの動作問題も修正されています。",
+     "highlights": [
+      "「スノーラインエリートベスト」の製作不可問題を修正",
+      "光の篝火クレート収集タスクのカウント不具合を修正",
+      "カスタムサーバーの敵出現座標選択および家具設置を改善・修正",
+      "コンソール版建築モードの回収ボタン不具合を修正",
+      "一部シナリオにおける海水の採取不具合を修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "「スノーラインエリートベスト」が製作できなかった不具合を修正",
+      "「ネオンブレード - ブレード」が光の篝火復刻クレート収集タスクに正しくカウントされなかった問題を修正",
+      "【コンソール限定】建築モードで回収ボタンが正常に機能しないことがあった不具合を修正",
+      "カスタムサーバーで一部プレイヤーが家具を配置できなかった不具合を修正",
+      "一部のシナリオで海水が正常に採取できなかった不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "12月3日 3.2.2 问题修复公告",
+     "summary": "12月3日的更新修复了游戏中的多项问题。雪线精英背心无法制作以及海水无法正常采集的异常已解决，同时优化了自定义服务器的家具摆放与刷怪坐标设置。此外，主机端建造模式的回收按键故障也已修复。",
+     "highlights": [
+      "修复雪线精英背心无法制作的问题",
+      "修复光铸宝箱收集任务计数异常",
+      "优化自定义服务器敌人刷新坐标选择并修复家具摆放",
+      "修复主机版建造模式回收按键失效问题",
+      "修复部分剧本中海水采集异常"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了【雪线精英背心】无法制作的问题",
+      "修复了【霓虹刃 - 刀】在光铸宝箱返场收集任务中计数不正确的问题",
+      "【仅主机】修复了建造模式下回收按键有时失效的问题",
+      "修复了自定义服务器中部分玩家无法摆放家具的问题",
+      "修复了部分剧本中无法正常采集海水的问题"
+     ]
+    },
+    "pt": {
+     "title": "Correções de Erros da Versão 3.2.2 (3 de Dezembro)",
+     "summary": "A atualização de 3 de dezembro corrige diversos problemas em Once Human. Foram solucionadas falhas na criação do Colete de Elite Linha da Neve e na coleta de Água do Mar, além de melhorias no Servidor Personalizado. O botão de recolher no Modo de Construção nos consoles também foi corrigido.",
+     "highlights": [
+      "Correção na criação do Colete de Elite Linha da Neve",
+      "Correção na contagem de tarefas da Caixa de Espólios Forja da Luz",
+      "Melhoria na seleção de coordenadas de inimigos em Servidores Personalizados",
+      "Correção na colocação de móveis em Servidores Personalizados",
+      "Correção na coleta de Água do Mar em certos cenários"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Correção de um erro em que o Colete de Elite Linha da Neve não podia ser criado",
+      "Correção de contagem incorreta da Lâmina Neon nas tarefas de coleção da Caixa Forja da Luz",
+      "[Apenas Console] Correção de falha no funcionamento do botão Recolher no Modo de Construção",
+      "Correção de erro que impedia jogadores de posicionar móveis em Servidores Personalizados",
+      "Correção de erro em que Água do Mar não podia ser coletada devidamente em certos cenários"
+     ]
+    }
+   }
+  },
+  {
    "gid": "kartrush:3595266",
    "appid": "kartrush",
    "game": "카트라이더 러쉬플러스",
@@ -1473,103 +1812,6 @@
      "buffs": [],
      "nerfs": [],
      "fixes": []
-    }
-   }
-  },
-  {
-   "gid": "1851095567567772",
-   "appid": 2139460,
-   "game": "원스 휴먼",
-   "date": 1796205026,
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567772",
-   "origTitle": "Version 3.2.2 Update Announcement (December 3)",
-   "maint": {
-    "s": 1770073200,
-    "e": 1770080400
-   },
-   "title": "원스 휴먼 버전 3.2.2 업데이트 안내",
-   "summary": "원스 휴먼이 1인칭 전투 및 생존 시스템 개선, 사진 모드 기능 확장, 의상 커스텀 염색 추가 등 다양한 신규 콘텐츠와 개선 사항을 적용하는 3.2.2 업데이트를 진행했습니다. 서버 점검 후 접속 시 별의 무늬와 미츠코의 증표 등의 보상이 지급됩니다.",
-   "highlights": [
-    "1인칭 시점(FPP) 전투 및 생존 상태 연출 확장",
-    "사진 모드 시간대 세밀 조절 및 클라우드 앨범 관리 추가",
-    "다양한 의상 부위 커스텀 염색 기능 지원",
-    "대기 동작 최대 3개 장착 및 조합 기능 추가",
-    "휴대용 제작 아이템 자동 회수 및 상태 알림 기능 개선",
-    "커스텀 서버 대규모 업데이트 및 신규 모드 추가"
-   ],
-   "buffs": [],
-   "nerfs": [],
-   "fixes": [
-    "최근 발견된 버그 수정"
-   ],
-   "i18n": {
-    "en": {
-     "title": "Once Human Version 3.2.2 Update Announcement",
-     "summary": "Once Human has released the Version 3.2.2 update, featuring first-person combat and survival improvements, photo system upgrades, custom outfit dyeing, and a major quarterly Custom Server update. Maintenance rewards including Starchrom and Mitsuko's Mark will be distributed after the update.",
-     "highlights": [
-      "Expanded first-person perspective (FPP) support for combat and survival animations",
-      "Photo system upgrades with time-of-day fine-tuning and cloud album management",
-      "Custom dye options added for numerous fashion items",
-      "Ability to equip and combine up to 3 standing actions",
-      "Portable Crafting improvements with automatic backpack collection and notifications",
-      "Major Custom Server quarterly update with custom game modes and building tools"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": [
-      "Fixes for recent bugs"
-     ]
-    },
-    "ja": {
-     "title": "원스 휴먼 バージョン3.2.2アップデートのお知らせ",
-     "summary": "원스 휴먼は、一人称視点の戦闘およびサバイバルシステムの拡張、フォト機能のアップグレード、衣装のカスタム染色機能、カスタムサーバーの大規模アップデートなどを実装するバージョン3.2.2アップデートを実施しました。メンテナンス後にはスタークロムなどの報酬が配布されます。",
-     "highlights": [
-      "戦闘やサバイバル状態における一人称視点(FPP)のサポート拡張",
-      "時間帯の微調整やクラウドアルバム管理が可能なフォト機能のアップグレード",
-      "多数のファッションアイテムに対応したカスタム染色機能",
-      "最大3つの待機アクションを装備・組み合わせ可能な機能",
-      "ポータブルクラフトの自動回収とステータ스通知の改善",
-      "カスタムサーバーの大型アップデートと新ゲームモードの追加"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": [
-      "最近の不具合の修正"
-     ]
-    },
-    "zh": {
-     "title": "원스 휴먼 3.2.2版本更新公告",
-     "summary": "원스 휴먼推出了3.2.2版本更新，带来了第一人称战斗与生存体验优化、拍照系统升级、时装自定义染色功能以及自定义服务器的大型季度更新。维护后将向玩家发放星之彩和米津코的印记等奖励。",
-     "highlights": [
-      "大幅扩展第一人称视角(FPP)下的战斗与生存动作支持",
-      "拍照系统升级，支持精确调整时间和云端相册管理",
-      "众多时装部位新增自定义染色选项",
-      "支持装备最多3个待机动作并自由组合",
-      "便携制造新增背包满载自动收集与状态提示功能",
-      "自定义服务器迎来大型季度更新，支持自定义游戏模式与建筑"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": [
-      "修复近期Bug"
-     ]
-    },
-    "pt": {
-     "title": "Atualização da Versão 3.2.2 de 원스 휴먼",
-     "summary": "O 원스 휴먼 lançou a atualização da versão 3.2.2, trazendo melhorias de combate e sobrevivência em primeira pessoa, melhorias no sistema de fotos, opções de tingimento personalizado para roupas e uma grande atualização trimestral para servidores personalizados. Recompensas de manutenção serão distribuídas após a atualização.",
-     "highlights": [
-      "Suporte expandido à perspectiva em primeira pessoa (FPP) para combate e sobrevivência",
-      "Melhorias no sistema de fotos com ajuste fino da hora do dia",
-      "Opções de tingimento personalizado adicionadas a vários itens de moda",
-      "Capacidade de equipar e combinar até 3 ações estáticas",
-      "Melhorias na Fabricação Portátil com coleta automática e notificações",
-      "Grande atualização trimestral de servidores personalizados com novos modos de jogo"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": [
-      "Correções de bugs recentes"
-     ]
     }
    }
   },
@@ -7829,13 +8071,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change)",
+     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are removed this season. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview, final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' launches December 1st, Battlegrounds Rating reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
-      "Timewarp Tavern returns: Purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword removed from bonus pool",
+      "Battlegrounds Season 15 'Twisted Empire' starts December 1st; Battlegrounds Ratings reset",
+      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New Heroes: Eternus, Boss Varian (Hero Power 'Sharp Strategy')",
+      "Timewarp Tavern returns: Purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotated out of the season; Stealth keyword excluded from bonus pools",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -15832,9 +16074,9 @@
    "i18n": {
     "en": {
      "title": "Uma Musume October 30 Update",
-     "summary": "In this maintenance-free update, new playable ★3 Uma Musume Aines Fushigin and new support card banners were released, alongside the \"Agnes Tachyon's Factor Research\" event.",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fujin and new support card banners, along with the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fushigin",
+      "★3 Aines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
       "Event: \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
@@ -15842,8 +16084,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home screen voices and training events",
-      "Fixed line breaks in Tamamo Cross SSR episode"
+      "Fixed misinterpretations and spacing errors in home screen voices and training events",
+      "Fixed line break issues in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -20121,7 +20363,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed various bugs"
      ]
     }
    }
@@ -23085,11 +23327,11 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
+     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
      "highlights": [
-      "Added Pokémon and held items for Regulation M-C",
-      "New feature: Battle Log (records all actions from the current battle)",
-      "New feature: Selection support (displays battle data on the Pokémon selection screen)"
+      "Added Regulation M-C Pokémon and held items",
+      "New Feature: Battle Log (records all actions in the current battle)",
+      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Can now use Slash"
@@ -23101,7 +23343,7 @@
       "Strength Sap PP reduced from 12 to 8"
      ],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed various bugs"
      ]
     }
    }
@@ -32596,7 +32838,7 @@
    }
   }
  ],
- "updated": 1796296772732,
+ "updated": 1796317206550,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -32623,7 +32865,8 @@
   "1849192144183200",
   "1844115010490707",
   "1850460853000055",
-  "1849827110441941"
+  "1849827110441941",
+  "1851095567567772"
  ],
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
