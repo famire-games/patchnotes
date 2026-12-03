@@ -1,6 +1,426 @@
 {
  "items": [
   {
+   "gid": "1851095567572364",
+   "appid": 1790600,
+   "game": "드래곤볼 스파킹! 제로",
+   "date": 1796292919,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567572364",
+   "origTitle": "Tower of Power | Free Update Trailer",
+   "title": "타워 오브 파워 무료 업데이트",
+   "summary": "드래곤볼 스파킹! 제로에 '타워 오브 파워(솔로)' 무료 업데이트가 적용되었습니다. 각 층마다 점점 더 강력해지는 적과 싸우는 도전 모드를 플레이하고 정상에 올라 에픽 아우라를 해제하세요.",
+   "highlights": [
+    "새로운 '타워 오브 파워(솔로)' 도전 모드 추가",
+    "각 층마다 강력해지는 적 등장",
+    "정상 등반 시 에픽 아우라 해제 가능"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Tower of Power Free Update",
+     "summary": "The free update 'Tower of Power (Solo)' is now available for DRAGON BALL: Sparking! ZERO. Climb a challenging mode featuring increasingly powerful enemies on each floor and unlock an epic aura at the top.",
+     "highlights": [
+      "Added 'Tower of Power (Solo)' challenge mode",
+      "Face increasingly powerful enemies on each floor",
+      "Unlock an epic aura by reaching the top"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "タワー・オブ・パワー無料アップデート",
+     "summary": "『ドラゴンボール Sparking! ZERO』にて無料アップデート「タワー・オブ・パワー（ソロ）」の配信が開始されました。階層ごとに強力になる敵と戦うチャレンジモードを登りつめ、エピックスポットのアラを解放しましょう。",
+     "highlights": [
+      "新チャレンジモード「タワー・オブ・パワー（ソロ）」追加",
+      "階層ごとに強くなる敵が登場",
+      "頂上まで登るとエピックアウラが解放可能"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "“力量之塔”免费更新",
+     "summary": "《七龙珠 电光炸裂！ZERO》现已推出“力量之塔（单人）”免费更新。这是一个挑战模式，每一层的敌人都会变得更加强大，登顶即可解锁史极光芒。",
+     "highlights": [
+      "新增“力量之塔（单人）”挑战模式",
+      "每层面对实力不断增强的敌人",
+      "登顶即可解锁史诗光环"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização Gratuita Tower of Power",
+     "summary": "A atualização gratuita 'Tower of Power (Solo)' já está disponível para DRAGON BALL: Sparking! ZERO. Enfrente um modo de desafio com inimigos cada vez mais poderosos a cada andar e desbloqueie uma aura épica ao chegar ao topo.",
+     "highlights": [
+      "Adicionado o modo de desafio 'Tower of Power (Solo)'",
+      "Enfrente inimigos cada vez mais fortes a cada andar",
+      "Desbloqueie uma aura épica ao alcançar o topo"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1851095567572276",
+   "appid": 2246340,
+   "game": "몬스터 헌터 와일즈",
+   "date": 1796292008,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567572276",
+   "origTitle": "Update Summary (Ver.1.043.00.00)",
+   "title": "몬스터 헌터 와일즈 Ver.1.043.00.00 업데이트",
+   "summary": "몬스터 헌터 와일즈 Ver.1.043.00.00 업데이트가 배포되었습니다. 닌텐도 스위치 2와의 크로스플레이 지원 및 캐릭터 외모 수정 기능 변경 등이 적용되었습니다.",
+   "highlights": [
+    "닌텐도 스위치 2 버전 크로스플레이 지원 추가",
+    "캐릭터 외모 수정권 판매 중지 및 무료 배포 (10개)",
+    "동반자 외모 수정권 무료 배포 (10개)",
+    "기존 구매자 대상 스페셜 감사 펜던트 세트 지급",
+    "인게임 폰트 변경"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "각종 텍스트 오류 수정",
+    "기타 사소한 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Monster Hunter Wilds Ver.1.043.00.00 Update",
+     "summary": "Monster Hunter Wilds Ver.1.043.00.00 has been released. This update adds crossplay support for the Nintendo Switch 2 version and updates the character editing system.",
+     "highlights": [
+      "Added crossplay support for Nintendo Switch 2 version",
+      "Discontinued Character Edit Vouchers and distributed 10 free ones",
+      "Distributed 10 free Palico Edit Vouchers",
+      "Granted Special Thank-You Pendant Set to previous voucher purchasers",
+      "Changed in-game fonts"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed various text issues",
+      "Fixed other miscellaneous issues"
+     ]
+    },
+    "ja": {
+     "title": "モンスターハンターワイルズ Ver.1.043.00.00アップデート",
+     "summary": "『モンスターハンターワイルズ』Ver.1.043.00.00が配信開始されました。Nintendo Switch 2版とのクロスプレイ対応やキャラクターエディット機能の変更などが含まれます。",
+     "highlights": [
+      "Nintendo Switch 2版とのクロスプレイ対応を追加",
+      "「身なり変更券」の販売終了および無料配布（10枚）",
+      "「オトモ身なり変更券」の無料配布（10枚）",
+      "購入者向けの「スペシャル感謝ペンダントセット」を配布",
+      "ゲーム内フォントの変更"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "各種テキストの不具合を修正",
+      "その他の不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "怪物猎人 荒野 Ver.1.043.00.00 更新",
+     "summary": "《怪物猎人 荒野》Ver.1.043.00.00 更新现已发布。本次更新加入了对 Nintendo Switch 2 版本的跨平台联机支持，并调整了角色编辑功能。",
+     "highlights": [
+      "新增对 Nintendo Switch 2 版本的跨平台联机支持",
+      "停止销售捏脸券并免费发放 10 张捏脸券",
+      "免费发放 10 张随从艾露猫编辑券",
+      "向先前购买过捏脸券的玩家发放特别感谢吊饰套装",
+      "更改了游戏内字体"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了各种文本问题",
+      "修复了其他杂项问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização de Monster Hunter Wilds Ver.1.043.00.00",
+     "summary": "A atualização Ver.1.043.00.00 de Monster Hunter Wilds foi lançada. Ela traz suporte a crossplay com o Nintendo Switch 2 e alterações no sistema de edição de personagens.",
+     "highlights": [
+      "Adicionado suporte a crossplay para a versão do Nintendo Switch 2",
+      "Vales de Edição de Personagem descontinuados e 10 distribuídos gratuitamente",
+      "10 Vales de Edição de Palico distribuídos gratuitamente",
+      "Conjunto de Pingentes de Agradecimento Especial para compradores anteriores",
+      "Alteração nas fontes do jogo"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Correção de vários problemas de texto",
+      "Correção de outros problemas diversos"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1851095567572273",
+   "appid": 2073850,
+   "game": "더 파이널스",
+   "date": 1796291959,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567572273",
+   "origTitle": "Update 12.6.0",
+   "title": "업데이트 12.6.0",
+   "summary": "더 파이널스 업데이트 12.6.0에서는 새로운 상점 상품인 '글라디우스 오페란디스 세트'와 인기 세트 할인 행사가 추가되었습니다. 또한 3주년을 기념하는 연례 기념 번들이 출시되어 전설 스킨과 멀티벅스를 제공합니다.",
+   "highlights": [
+    "글라디우스 오페란디스 세트 상점 출시",
+    "12월 17일까지 인기 세트 할인 진행",
+    "3주년 기념 번들 출시 (전설 스킨 및 멀티벅스 포함)"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Update 12.6.0",
+     "summary": "Update 12.6.0 for THE FINALS introduces the new Gladius Operandis Set and a special sale on fan-favorite sets until December 17, 2026. Additionally, the 3rd Anniversary Bundle is now available, featuring legendary weapon skins and Multibucks.",
+     "highlights": [
+      "Added Gladius Operandis Set to the store",
+      "Fan-favorite sets sale running until December 17, 2026",
+      "3rd Anniversary Bundle released with legendary skins and Multibucks"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "アップデート 12.6.0",
+     "summary": "THE FINALSのアップデート12.6.0では、新しい「グラディウス・オペランディス・セット」の登場や、人気セットの期間限定セールが追加されました。さらに、3周年を記念したアニバーサリー・バンドルが登場し、レジェンダリースキンやマルチバックスが手に入ります。",
+     "highlights": [
+      "ストアに「グラディウス・オペランディス・セット」を追加",
+      "2026年12月17日まで人気セットのセールを開催",
+      "レジェンダリースキンとマルチバックスを含む3周年記念バンドルを追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "12.6.0 更新",
+     "summary": "《THE FINALS》12.6.0 更新推出了全新的“角斗士行动套装”，并对粉丝喜爱的套装进行了特惠促销。此外，三周年纪念礼包现已上线，内含传奇武器皮肤和多功能币。",
+     "highlights": [
+      "商店上架“角斗士行动套装”",
+      "人气套装特惠活动持续至 2026 年 12 月 17 日",
+      "推出包含传奇皮肤和多功能币的三周年纪念礼包"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização 12.6.0",
+     "summary": "A atualização 12.6.0 de THE FINALS traz o novo Conjunto Gladius Operandis para a loja e descontos em conjuntos populares até 17 de dezembro de 2026. Além disso, o Pacote de Aniversário de 3 Anos já está disponível, incluindo visuais lendários e Multibucks.",
+     "highlights": [
+      "Adicionado o Conjunto Gladius Operandis à loja",
+      "Promoção de conjuntos populares até 17 de dezembro de 2026",
+      "Lançamento do Pacote de Aniversário de 3 Anos com visuais lendários e Multibucks"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1851095567572095",
+   "appid": 1973530,
+   "game": "림버스 컴퍼니",
+   "date": 1796288174,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567572095",
+   "origTitle": "Notice: Dec. 3rd Known Issues and Hotfix ETA",
+   "title": "12월 3일 알려진 이슈 및 핫픽스 안내",
+   "summary": "12월 3일 업데이트 이후 확인된 스키마크래프트 업적 달성 오류에 대한 핫픽스 일정이 안내되었습니다. 해당 핫픽스는 별도의 클라이언트 업데이트 없이 게임 재시작을 통해 적용될 예정입니다. 또한 차기 정기 업데이트에서 AOS 환경의 잔상 현상이 수정될 예정입니다.",
+   "highlights": [
+    "스키마크래프트 업적 오류 수정 예정",
+    "핫픽스 일정: 12월 3일(목) 18:00 (KST) 예정",
+    "게임 재시작으로 핫픽스 적용",
+    "AOS 환경 잔상 현상 차기 정기 업데이트 수정 예정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "스키마 6 보스 조우 클리어 시 스키마 5 보스 조우 업적 미달성 현상 수정 (관련 업적 41개)"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Dec. 3rd Known Issues and Hotfix ETA",
+     "summary": "A hotfix has been announced to address a known issue where Schemacraft achievement conditions were not met properly after the Dec. 3rd update. The hotfix will be applied upon restarting the game without a separate client update. Additionally, an AOS afterimage issue will be fixed in the next scheduled update.",
+     "highlights": [
+      "Schemacraft achievement fix scheduled",
+      "Hotfix ETA: Dec. 3rd (Thu) 18:00 KST",
+      "Applied via game restart",
+      "AOS afterimage issue to be fixed in next update"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed an issue where Schema 5 Boss Encounter achievement was not fulfilled upon clearing Schema 6 Boss Encounter"
+     ]
+    },
+    "ja": {
+     "title": "12月3日確認された不具合およびホットフィックスのお知らせ",
+     "summary": "12月3日のアップデート後に確認された、スキマクラフトの業績達成に関する不具合のホットフィックス日程が案内されました。本ホットフィックスは、個別のクライアントアップデートなしにゲームの再起動で適用されます。また、次回の定期メンテナンスにてAOS環境の残像現象が修正される予定です。",
+     "highlights": [
+      "スキマクラフトの業績不具合修正予定",
+      "ホットフィックス日時: 12月3日(木) 18:00 (KST)予定",
+      "ゲームの再起動により適用",
+      "AOS環境の残像現象は次回の定期アプデで修正予定"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "スキマ6ボス遭遇クリア時にスキマ5ボス遭遇業績が達成されない不具合の修正"
+     ]
+    },
+    "zh": {
+     "title": "12月3日已知问题及热修复公告",
+     "summary": "官方发布了针对12月3日更新后出现的构筑工艺成就达成异常问题的热修复日程。该热修复无需单独更新客户端，通过重启游戏即可应用。此外，AOS环境下的残影问题将在下次定期更新中修复。",
+     "highlights": [
+      "构筑工艺成就异常即将修复",
+      "热修复时间：12月3日（周四）18:00（KST）",
+      "重启游戏即可应用热修复",
+      "AOS残影问题将在下次更新中修复"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了通关构筑6首领遭遇时未满足构筑5首领遭遇成就条件的问题（共41个相关成就）"
+     ]
+    },
+    "pt": {
+     "title": "Problemas Conhecidos de 3 de Dez. e Previsão de Hotfix",
+     "summary": "Foi anunciada a programação de um hotfix para corrigir um problema de conquista no Schemacraft identificado após a atualização de 3 de dezembro. O hotfix será aplicado ao reiniciar o jogo, sem necessidade de atualização de cliente separada. Além disso, um problema de pós-imagem no AOS será corrigido na próxima atualização agendada.",
+     "highlights": [
+      "Correção de conquista do Schemacraft agendada",
+      "Previsão do hotfix: 3 de dez. (qui) às 18:00 (KST)",
+      "Aplicado reiniciando o jogo",
+      "Problema de pós-imagem no AOS será corrigido na próxima atualização"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido o problema em que a conquista do Encontro com o Chefe do Esquema 5 não era concluída ao limpar o Esquema 6"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1851095567572007",
+   "appid": 2767030,
+   "game": "마블 라이벌즈",
+   "date": 1796286178,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567572007",
+   "origTitle": "Marvel Rivals Version 20261203 Patch Notes",
+   "title": "마블 라이벌즈 2026년 12월 3일 패치 노트",
+   "summary": "마블 라이벌즈에 새로운 상점 번들, 팝앤윈 복각 및 콤보 할인 시스템, 그리고 기념일 축제 복각 이벤트가 추가되었습니다. 서버 점검 없이 진행되며, 블랙 위도우, 나이트크롤러, 헐크, 문나이트 등 영웅들의 오류가 수정되었습니다.",
+   "highlights": [
+    "인간 횃불, 스톰, 매직의 신규 상점 번들 및 크로마 추가",
+    "팝앤윈 및 상점 번들 연동 콤보 할인 시스템 도입",
+    "기념일 축제 복각: 과거 인기 번들 및 이벤트 대거 귀환",
+    "기간 한정 유닛 수령 및 사용 기한 연장",
+    "영웅 및 시스템 관련 다수의 버그 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "블랙 위도우 연계 능력 설명 텍스트 오류 수정",
+    "나이트크롤러 탠덤 텔레포트 아군 미동행 문제 수정",
+    "헐크 궁극기 피격 중 연결 해제 시 이동 불가 현상 해결",
+    "문나이트 앙크 소환물 차단 문제 수정",
+    "레이디 로키 및 대거 등 코스튬/애니메이션 관련 오류 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Marvel Rivals Version 20261203 Patch Notes",
+     "summary": "A new patch has dropped for Marvel Rivals featuring new store bundles, a Pop & Win prize board rotation with a new Combo Deal system, and the Anniversary Festive Throwback Return. This update requires no downtime and includes bug fixes for heroes like Black Widow, Nightcrawler, Hulk, and Moon Knight.",
+     "highlights": [
+      "New store bundles and chromas for Human Torch, Storm, and Magik",
+      "New Pop & Win rotation and Combo Deal system offering 50% bundle discounts",
+      "Anniversary Festive Throwback bringing back fan-favorite past bundles and events",
+      "Extended expiration and claim time for Limited-Time Units",
+      "Bug fixes and optimizations for multiple heroes and systems"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed Black Widow's Allied Agents description typo regarding Focus stacks",
+      "Fixed Nightcrawler's Tandem Teleport occasionally leaving teammates behind at spawn",
+      "Resolved Hulk's Ultimate interaction issue with disconnecting teammates",
+      "Fixed Moon Knight's Ankhs being blocked by character summons",
+      "Fixed various cosmetic, audio, and UI issues including Lady Loki's voice and Dagger's tooth texture"
+     ]
+    },
+    "ja": {
+     "title": "マーベル・ライバルズ 2026年12月3日パッチノート",
+     "summary": "『マーベル・ライバルズ』に新ショップバンドル、ポップ＆ウィン復刻および新コンボ割引システム、アニバーサリー復刻イベントが追加されました。サーバーメンテナンスなしで適用され、ブラック・ウィドウ、ナイトクローラー、ハルク、ムーンナイトなどの不具合が修正されました。",
+     "highlights": [
+      "ヒューマン・トーチ、ストーム、マジックの新ショップバンドルとクロマを追加",
+      "ポップ＆ウィンおよびショップ連動の新コンボ割引システムを導入",
+      "アニバーサリー記念：人気を博した過去のバンドルやイベントが多数復刻",
+      "期間限定ユニットの受取・有効期限を延長",
+      "複数のヒーローおよびシステムにおける不具合の修正と最適化"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "ブラック・ウィドウのチームアップ説明文のテキスト誤りを修正",
+      "ナイトクローラーのタンデム・テレポートで味方が取り残される不具合を修正",
+      "ハルクのウルト発動中の切断に関する移動不可の不具合を修正",
+      "ムーンナイトのアンクがキャラクター召喚物にブロックされる不具合を修正",
+      "レディ・ロキの音声やダガーの歯テクスチャなど、各種コスチューム・演出の不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "漫威争锋 2026年12月3日更新说明",
+     "summary": "《漫威争锋》推出了全新商店礼包、惊喜夺宝轮换及全新的组合特惠机制，并迎来了周年庆限时返场活动。本次更新无需停机维护，并对黑寡妇、夜魔侠、浩克、月光骑士等英雄进行了多项问题修复。",
+     "highlights": [
+      "上架霹雳火、暴风女和秘客的全新商店礼包与炫彩",
+      "推出全新的惊喜夺宝与商店礼包组合特惠联动机制",
+      "周年庆限定返场：大量往期人气礼包与限时活动盛大回归",
+      "延长了限时星际币的领取与过期时间",
+      "针对多位英雄及游戏系统进行了错误修复与优化"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修正黑寡妇同盟特工技能描述中的文本错别字",
+      "修复夜魔侠串联传送偶尔未能将队友一同拉走的异常",
+      "解决浩克终极技能命中时队友断线导致的无法移动问题",
+      "修复月光骑士远古圣甲虫被角色召唤物阻挡的问题",
+      "修复洛基（女）语音、匕首牙齿贴纹以及多项外观与UI显示错误"
+     ]
+    },
+    "pt": {
+     "title": "Notas do Patch de 3 de dezembro de 2026 de Marvel Rivals",
+     "summary": "Uma nova atualização chegou em Marvel Rivals com novos pacotes na loja, uma rotação do Pop & Win com um novo sistema de Combo Deal e o retorno comemorativo de aniversário. O patch não exige tempo de inatividade dos servidores e inclui correções de bugs para heróis como Viúva Negra, Noturno, Hulk e Cavaleiro da Lua.",
+     "highlights": [
+      "Novos pacotes e cromas na loja para Tocha Humana, Tempestade e Magia",
+      "Novo sistema de Combo Deal vinculando o Pop & Win a descontos na loja",
+      "Retorno comemorativo de aniversário trazendo pacotes e eventos populares do passado",
+      "Prazo estendido para resgate e validade de Unidades por Tempo Limitado",
+      "Correções de bugs e otimizações para vários heróis e sistemas"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido erro de texto na descrição da habilidade de equipe da Viúva Negra",
+      "Corrigido problema onde o Teleporte Tandem do Noturno ocasionalmente deixava o aliado para trás",
+      "Resolvido problema de travamento ao desconectar durante a Suprema do Hulk",
+      "Corrigido problema onde as Âncoras do Cavaleiro da Lua eram bloqueadas por invocações",
+      "Corrigidos diversos problemas de visuais, áudio e interface, incluindo a voz da Lady Loki"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1851095567571191",
    "appid": 881020,
    "game": "그랑블루 판타지 리링크",
@@ -3030,6 +3450,129 @@
    }
   },
   {
+   "gid": "pkc:1.3.0",
+   "appid": "pkc",
+   "game": "포켓몬 챔피언스",
+   "date": 1796094000,
+   "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/71525",
+   "origTitle": "Pokémon Champions Ver. 1.3.0",
+   "title": "포켓몬 챔피언스 Ver. 1.3.0 업데이트",
+   "summary": "포켓몬 챔피언스 Ver. 1.3.0 업데이트가 배포되었습니다. 레귤레이션 셋 M-D용 포켓몬 및 지닌 물건 추가와 배틀 시스템 밸런스 조정, 그리고 다양한 버그 수정이 포함되어 있습니다.",
+   "highlights": [
+    "레귤레이션 셋 M-D용 포켓몬 및 지닌 물건 추가",
+    "일부 포켓몬의 기술 습득 가능 목록 확대",
+    "일부 기술의 명중률 및 부가효과 조정",
+    "특성 '타오르는불꽃' 및 '스텔스록' 등 효과 조정"
+   ],
+   "buffs": [
+    "울음소리 명중률 85% → 100%로 상향",
+    "스톤샤워 명중률 90% → 95%로 상향",
+    "강철날개 명중률 90% → 100%로 상향",
+    "금속음 명중률 85% → 100%로 상향",
+    "용의숨결 명중률 90% → 100%로 상향"
+   ],
+   "nerfs": [
+    "스톤샤워 풀죽을 확률 30% → 20%로 하향"
+   ],
+   "fixes": [
+    "일부 버그 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Pokémon Champions Ver. 1.3.0 Update",
+     "summary": "The Pokémon Champions Ver. 1.3.0 update has been released. It adds Pokémon and held items for Regulation Set M-D, adjusts battle system balance, and fixes several bugs.",
+     "highlights": [
+      "Added Pokémon and held items for Regulation Set M-D",
+      "Expanded move pools for various Pokémon",
+      "Adjusted accuracy and effects for several moves",
+      "Updated abilities like Flash Fire and Stalwart"
+     ],
+     "buffs": [
+      "Screech accuracy increased from 85% to 100%",
+      "Rock Slide accuracy increased from 90% to 95%",
+      "Steel Wing accuracy increased from 90% to 100%",
+      "Metal Sound accuracy increased from 85% to 100%",
+      "Frost Breath accuracy increased from 90% to 100%"
+     ],
+     "nerfs": [
+      "Rock Slide flinch chance decreased from 30% to 20%"
+     ],
+     "fixes": [
+      "Some bugs have been fixed."
+     ]
+    },
+    "ja": {
+     "title": "ポケモンチャンピオンズ Ver. 1.3.0アップデート",
+     "summary": "『ポケモンチャンピオンズ』Ver. 1.3.0アップデートが配信されました。レギュレーションセットM-D用のポケモンや持ち物の追加、バトルシステムのバランス調整、および不具合の修正が行われています。",
+     "highlights": [
+      "レギュレーションセットM-D用のポケモンと持ち物を追加",
+      "一部のポケモンが覚える技を追加",
+      "一部の技の命中率や効果を調整",
+      "「もらいび」や「すじがねいり」などの特性を調整"
+     ],
+     "buffs": [
+      "「いやなおと」の命中率が85%から100%に上昇",
+      "「いわなだれ」の命中率が90%から95%に上昇",
+      "「はガネのつばさ」の命中率が90%から100%に上昇",
+      "「きんぞくおん」の命中率が85%から100%に上昇",
+      "「こおりのいぶき」の命中率が90%から100%に上昇"
+     ],
+     "nerfs": [
+      "「いわなだれ」のひるみ確率が30%から20%に低下"
+     ],
+     "fixes": [
+      "いくつかの不具合を修正しました。"
+     ]
+    },
+    "zh": {
+     "title": "宝可梦 冠军 Ver. 1.3.0 更新",
+     "summary": "《宝可梦 冠军》Ver. 1.3.0 更新现已发布。本次更新添加了规则集 M-D 的宝可梦及携带道具，调整了对战系统平衡性，并修复了一些错误。",
+     "highlights": [
+      "添加了规则集 M-D 的宝可梦及携带道具",
+      "扩展了部分宝可梦可学习的招式",
+      "调整了部分招式的命中率及效果",
+      "调整了“引火”与“坚毅”等特性效果"
+     ],
+     "buffs": [
+      "刺耳声命中率由 85% 提升至 100%",
+      "岩崩命中率由 90% 提升至 95%",
+      "钢翼命中率由 90% 提升至 100%",
+      "金属音命中率由 85% 提升至 100%",
+      "冰息命中率由 90% 提升至 100%"
+     ],
+     "nerfs": [
+      "岩崩使目标畏缩的几率由 30% 降低至 20%"
+     ],
+     "fixes": [
+      "修复了一些错误。"
+     ]
+    },
+    "pt": {
+     "title": "Atualização Ver. 1.3.0 de Pokémon Champions",
+     "summary": "A atualização Ver. 1.3.0 de Pokémon Champions foi lançada. Ela adiciona Pokémon e itens segurados para o Regulamento M-D, ajusta o balanceamento do sistema de batalha e corrige alguns bugs.",
+     "highlights": [
+      "Adicionados Pokémon e itens segurados para o Regulamento M-D",
+      "Expandida a lista de golpes que alguns Pokémon podem aprender",
+      "Ajustados a precisão e os efeitos de vários golpes",
+      "Atualizadas habilidades como Flash Fire e Stalwart"
+     ],
+     "buffs": [
+      "Precisão de Screech aumentada de 85% para 100%",
+      "Precisão de Rock Slide aumentada de 90% para 95%",
+      "Precisão de Steel Wing aumentada de 90% para 100%",
+      "Precisão de Metal Sound aumentada de 85% para 100%",
+      "Precisão de Frost Breath aumentada de 90% para 100%"
+     ],
+     "nerfs": [
+      "Chance de recuo de Rock Slide reduzida de 30% para 20%"
+     ],
+     "fixes": [
+      "Alguns bugs foram corrigidos."
+     ]
+    }
+   }
+  },
+  {
    "gid": "1850460853001514",
    "appid": 2139460,
    "game": "원스 휴먼",
@@ -3332,6 +3875,90 @@
       "Corrigido o problema em que os Prados Pacífico viravam Prados Sombrios",
       "(Apenas Xbox) Corrigido um travamento ocorrido na Retomada Rápida (Quick Resume)"
      ]
+    }
+   }
+  },
+  {
+   "gid": "nikke:e9c54fc8a4533a4f0ea8979a7253ce281d8e",
+   "appid": "nikke",
+   "game": "승리의 여신: 니케",
+   "date": 1796027603,
+   "url": "https://www.nikke-kr.com/newsdetail.html?content_id=e9c54fc8a4533a4f0ea8979a7253ce281d8e",
+   "origTitle": "12월 3일 업데이트 공지",
+   "img": "https://na-nikke-aws.playerinfinite.com/cms/nrft/feeds/pic/_3375115e8f34d7bf779d33dffac2c5cff1545dff-3840x2160-ori_s_80_50_ori_q_80.jpg",
+   "title": "12월 3일 업데이트 공지",
+   "summary": "승리의 여신: 니케의 신규 스토리 이벤트 'A.C.P.U.! HO HO HOLD IT!'와 신규 니케 브래디 : 산타 슈톨렌, 키리 : 블라인드 루돌프가 추가되었습니다. 또한 디젤 : 윈터 스위츠, 브리드 : 사일런트 트랙의 재모집 및 다양한 레이드와 편의 기능이 업데이트되었습니다.",
+   "highlights": [
+    "신규 한정 니케 브래디 : 산타 슈톨렌, 키리 : 블라인드 루돌프 추가",
+    "복각 한정 니케 디젤 : 윈터 스위츠, 브리드 : 사일런트 트랙 추가",
+    "신규 스토리 이벤트 'A.C.P.U.! HO HO HOLD IT!' 및 미니 게임 오픈",
+    "로산나, 폴리, 앵커 등의 신규 코스튬 및 이전 한정 코스튬 재판매",
+    "챔피언 아레나 정규 시즌 3 & 4 및 솔로 레이드 시즌 44 오픈",
+    "생일 설정 기능 추가 및 iOS 최소 지원 버전 변경 (15.0 이상)"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "December 3 Update Notice",
+     "summary": "Goddess of Victory: Nikke has updated with the new story event 'A.C.P.U.! HO HO HOLD IT!' and new Nikkes Brady: Santa Stollen and Kili: Blind Rudolf. Additionally, rerun Nikkes Diesel: Winter Sweets and Brid: Silent Track are available along with various raids and new features.",
+     "highlights": [
+      "Added new limited Nikkes Brady: Santa Stollen and Kili: Blind Rudolf",
+      "Rerun of limited Nikkes Diesel: Winter Sweets and Brid: Silent Track",
+      "New story event 'A.C.P.U.! HO HO HOLD IT!' and mini-game added",
+      "New costumes for Rosanna, Poli, Anchor, and rerun of past limited costumes",
+      "Champion Arena Regular Seasons 3 & 4 and Solo Raid Season 44 open",
+      "Birthday setting feature added and iOS minimum support version raised to 15.0"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "12月3日アップデートのお知らせ",
+     "summary": "『勝利の女神：NIKKE』にて、新ストーリーイベント「A.C.P.U.! HO HO HOLD IT!」や新NIKKE「ブレイディ：サンタシュトレン」「キリ：ブラインドルドルフ」が実装されました。さらに、「ディーゼル：ウィンタースウィーツ」「ブリッド：サイレントトラック」の復刻や各種レイド、新機能が追加されました。",
+     "highlights": [
+      "新限定NIKKE「ブレイディ：サンタシュトレン」「キリ：ブラインドルドルフ」を追加",
+      "限定NIKKE「ディーゼル：ウィンタースウィーツ」「ブリッド：サイレントトラック」が復刻",
+      "新ストーリーイベント「A.C.P.U.! HO HO HOLD IT!」およびミニゲームを開催",
+      "ロザンナ、ポリ、アンカーの新コスチューム追加と過去の限定コスチューム再販",
+      "チャンピオンアリーナレギュラーシーズン3＆4、ソロレイドシーズン44を開催",
+      "誕生日設定機能の追加およびiOSの最小サポートバージョンが15.0以上に変更"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "12月3日更新公告",
+     "summary": "《胜利女神：妮姬》推出了全新剧情活动“A.C.P.U.! HO HO HOLD IT!”以及新妮姬“布雷迪：圣诞史多伦”与“基里：盲眼鲁道夫”。此外，还复刻了“迪塞尔：冬日甜心”与“布丽德：无声轨迹”，并更新了各种副本及便捷功能。",
+     "highlights": [
+      "新增限定妮姬“布雷迪：圣诞史多伦”与“基里：盲眼鲁道夫”",
+      "限时复刻限定妮姬“迪塞尔：冬日甜心”与“布丽德：无声轨迹”",
+      "开启全新剧情活动“A.C.P.U.! HO HO HOLD IT!”及小游戏",
+      "新增罗珊娜、波莉、锚等人的新时装及往期限定时装返场",
+      "开启冠军竞技场常规赛第3与第4赛季、单人突袭第44赛季",
+      "新增生日设置功能，并将iOS最低支持版本提升至15.0"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Aviso de Atualização de 3 de Dezembro",
+     "summary": "Goddess of Victory: Nikke foi atualizado com o novo evento de história 'A.C.P.U.! HO HO HOLD IT!' e as novas Nikkes Brady: Stollen de Natal e Kili: Rudolf Cego. Além disso, as Nikkes de retorno Diesel: Doces de Inverno e Brid: Trilha Silenciosa estão disponíveis junto com vários raides e novos recursos.",
+     "highlights": [
+      "Adicionadas as novas Nikkes limitadas Brady: Stollen de Natal e Kili: Rudolf Cego",
+      "Retorno das Nikkes limitadas Diesel: Doces de Inverno e Brid: Trilha Silenciosa",
+      "Novo evento de história 'A.C.P.U.! HO HO HOLD IT!' e mini-jogo adicionados",
+      "Novos trajes para Rosanna, Poli, Anchor e retorno de trajes limitados anteriores",
+      "Abertura das Temporadas Regulares 3 e 4 da Arena de Campeões e do Raid Solo Temporada 44",
+      "Adicionado recurso de definição de aniversário e versão mínima de suporte do iOS aumentada para 15.0"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
     }
    }
   },
@@ -7133,13 +7760,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final details are subject to change)",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotating out this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final details are subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds Rating reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Misha (Hero Power 'Sharp Strategy')",
-      "Return of the Timewarp Tavern: Buy special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword removed from bonus pool",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1st; Battlegrounds rating reset",
+      "New keywords: Robust (takes 50% reduced damage when attacked), Quest (rewards upon completing objectives once), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New heroes: Eternus, Boss Vancleef (Hero Power: 'Sharp Strategy')",
+      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
+      "Trinkets rotated out of the season; Stealth keyword excluded from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -15135,19 +15762,19 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Umamusume October 30th Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Ines Fujin and new support card pickups, along with the 'Agnes Tachyon's Factor Research' event.",
+     "title": "Uma Musume October 30 Update",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Ines Fujin alongside new support card pickups, and the \"Agnes Tachyon's Factor Research\" event began.",
      "highlights": [
       "★3 Ines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event 'Agnes Tachyon's Factor Research' (10/30 - 11/10)"
+      "Event: \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home voices and training events",
-      "Fixed line break issue in Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing errors in home screen voices and training events",
+      "Fixed line breaks in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -19425,7 +20052,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -22389,23 +23016,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features such as Battle Log viewing and lead screen battle data have been introduced.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the lead selection screen.",
      "highlights": [
-      "Added Pokémon and held items for Regulation M-C",
-      "New feature: Battle Log (records all actions in the current battle)",
+      "Added Regulation M-C Pokémon and held items",
+      "New feature: Log View (records all actions in the current battle)",
       "New feature: Lead Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Now able to use Slash"
+      "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Pound",
-      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP 12 → 8",
-      "Strength Sap PP 12 → 8"
+      "Politoed: False Swipe can no longer be used",
+      "Archaludon: Mirror Coat and Metal Burst can no longer be used",
+      "Wish PP changed from 12 to 8",
+      "Strength Sap PP changed from 12 to 8"
      ],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -24928,6 +25555,79 @@
    }
   },
   {
+   "gid": "pkc:1.1.5",
+   "appid": "pkc",
+   "game": "포켓몬 챔피언스",
+   "date": 1785812400,
+   "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/71525",
+   "origTitle": "Pokémon Champions Ver. 1.1.5",
+   "title": "포켓몬 챔피언스 버전 1.1.5 업데이트",
+   "summary": "포켓몬 챔피언스 Ver. 1.1.5 업데이트가 2026년 8월 4일에 배포되었습니다. 게임 플레이 중 발생했던 여러 가지 문제들이 수정되었습니다.",
+   "highlights": [
+    "버전 1.1.5 업데이트 배포",
+    "여러 가지 문제 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "여러 가지 이슈 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Pokémon Champions Ver. 1.1.5 Update",
+     "summary": "The Pokémon Champions Ver. 1.1.5 update was released on August 4, 2026. Several issues have been fixed to improve the game experience.",
+     "highlights": [
+      "Released Ver. 1.1.5 update",
+      "Fixed several issues"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Several issues have been fixed"
+     ]
+    },
+    "ja": {
+     "title": "ポケットモンスター チャンピオンズ Ver. 1.1.5",
+     "summary": "『ポケットモンスター チャンピオンズ』Ver. 1.1.5アップデートが2026年8月4日に配信されました。いくつかの問題が修正されました。",
+     "highlights": [
+      "Ver. 1.1.5アップデート配信",
+      "いくつかの問題を修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "いくつかの問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "宝可梦 冠军 Ver. 1.1.5 更新",
+     "summary": "《宝可梦 冠军》Ver. 1.1.5 更新已于2026年8月4日发布。本次更新修复了多个问题。",
+     "highlights": [
+      "发布 Ver. 1.1.5 更新",
+      "修复多个问题"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了多个问题"
+     ]
+    },
+    "pt": {
+     "title": "Pokémon Champions Ver. 1.1.5",
+     "summary": "A atualização Ver. 1.1.5 de Pokémon Champions foi lançada em 4 de agosto de 2026. Vários problemas foram corrigidos.",
+     "highlights": [
+      "Lançamento da atualização Ver. 1.1.5",
+      "Vários problemas corrigidos"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Vários problemas foram corrigidos"
+     ]
+    }
+   }
+  },
+  {
    "split": true,
    "gid": "hs:24290432",
    "appid": "hs",
@@ -26373,6 +27073,79 @@
       "Fixed an issue where Striker's 'Sea Wave' skill damage applied twice",
       "Fixed an issue where Dark Knight's 'Darkness Aura' final hit bonus defense rate and attack reflection ignore did not apply",
       "Fixed skill description errors for Cannonmaster's 'Buckshot'"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "pkc:1.1.4",
+   "appid": "pkc",
+   "game": "포켓몬 챔피언스",
+   "date": 1783393200,
+   "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/71525",
+   "origTitle": "Pokémon Champions Ver. 1.1.4",
+   "title": "포켓몬 챔피언스 버전 1.1.4 업데이트",
+   "summary": "포켓몬 챔피언스 Ver. 1.1.4 업데이트가 2026년 7월 7일에 배포되었습니다. 본 업데이트를 통해 여러 가지 게임 내 문제가 수정되었습니다.",
+   "highlights": [
+    "Ver. 1.1.4 업데이트 배포",
+    "여러 가지 문제 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "여러 가지 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Pokémon Champions Ver. 1.1.4 Update",
+     "summary": "The Pokémon Champions Ver. 1.1.4 update was released on July 7, 2026. This update includes several bug fixes.",
+     "highlights": [
+      "Ver. 1.1.4 update released",
+      "Several issues fixed"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Several issues fixed"
+     ]
+    },
+    "ja": {
+     "title": "ポケットモンスター チャンピオンズ Ver. 1.1.4アップデート",
+     "summary": "『ポケットモンスター チャンピオンズ』Ver. 1.1.4アップデートが2026年7月7日に配信されました。本アップデートにより、いくつかの問題が修正されました。",
+     "highlights": [
+      "Ver. 1.1.4アップデートの配信",
+      "いくつかの問題の修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "いくつかの問題の修正"
+     ]
+    },
+    "zh": {
+     "title": "宝可梦冠军 Ver. 1.1.4 更新",
+     "summary": "《宝可梦冠军》Ver. 1.1.4 更新已于 2026 年 7 月 7 日发布。本次更新修复了若干问题。",
+     "highlights": [
+      "发布 Ver. 1.1.4 更新",
+      "修复了若干问题"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了若干问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização Ver. 1.1.4 de Pokémon Champions",
+     "summary": "A atualização Ver. 1.1.4 de Pokémon Champions foi lançada em 7 de julho de 2026. Esta atualização corrige vários problemas.",
+     "highlights": [
+      "Lançamento da atualização Ver. 1.1.4",
+      "Vários problemas corrigidos"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Vários problemas corrigidos"
      ]
     }
    }
@@ -31568,7 +32341,7 @@
    }
   }
  ],
- "updated": 1796274311355,
+ "updated": 1796293673062,
  "merged": [
   "1849827110445079",
   "1849827110428767",
