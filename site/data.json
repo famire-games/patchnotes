@@ -8274,24 +8274,7 @@
    "buffs": [],
    "nerfs": [],
    "fixes": [],
-   "manual": true,
-   "i18n": {
-    "en": {
-     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out this season. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
-     "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1st; Battlegrounds ratings reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Origin of Elements (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Vanyessa (Hero Power 'Sharpened Strategy')",
-      "Return of the Timewarp Tavern: Purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotated out of the season; Stealth keyword removed from bonus pool",
-      "Limited-time 2v2 Tavern Brawl"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": []
-    }
-   }
+   "manual": true
   },
   {
    "gid": "1849827110438887",
@@ -16277,25 +16260,7 @@
     "홈 보이스·육성 이벤트 오역·띄어쓰기 수정",
     "타마모 크로스 SSR 에피소드 줄바꿈 수정"
    ],
-   "manual": true,
-   "i18n": {
-    "en": {
-     "title": "Uma Musume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
-     "highlights": [
-      "★3 Aines Fujin",
-      "SSR Mejiro Ryan",
-      "SR Kawakami Princess",
-      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": [
-      "Fixed mistranslations and spacing errors in home screen voices and training events",
-      "Fixed line breaks in Tamamo Cross SSR episodes"
-     ]
-    }
-   }
+   "manual": true
   },
   {
    "gid": "1847920302236295",
@@ -20561,19 +20526,7 @@
    "origTitle": "Pokémon Champions Ver. 1.2.2",
    "title": "포켓몬 챔피언스 Ver. 1.2.2 — 버그 수정",
    "summary": "몇 가지 버그가 수정되었습니다. 밸런스 변경은 없습니다.",
-   "highlights": [],
-   "i18n": {
-    "en": {
-     "title": "Pokémon Champions Ver. 1.2.2 — Bug Fixes",
-     "summary": "Several bugs have been fixed. There are no balance changes.",
-     "highlights": [],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": [
-      "Fixed some bugs"
-     ]
-    }
-   }
+   "highlights": []
   },
   {
    "gid": "1845383656383544",
@@ -23530,30 +23483,7 @@
     "레귤레이션 M-C 포켓몬·지닌 도구 추가",
     "새 기능: 로그 보기(이번 배틀의 모든 행동 기록)",
     "새 기능: 선출 지원(포켓몬 선택 화면에 배틀 데이터 표시)"
-   ],
-   "i18n": {
-    "en": {
-     "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include viewing battle logs and battle data on the selection screen.",
-     "highlights": [
-      "Added Pokémon and held items for Regulation M-C",
-      "New feature: Log view (records all actions from the current battle)",
-      "New feature: Selection support (displays battle data on the Pokémon selection screen)"
-     ],
-     "buffs": [
-      "Can now use Slash"
-     ],
-     "nerfs": [
-      "Politoed: Can no longer use Pound",
-      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP changed from 12 to 8",
-      "Strength Sap PP changed from 12 to 8"
-     ],
-     "fixes": [
-      "Fixed some bugs"
-     ]
-    }
-   }
+   ]
   },
   {
    "gid": "1842846814454272",
@@ -33045,7 +32975,7 @@
    }
   }
  ],
- "updated": 1796357628884,
+ "updated": 1796382131719,
  "merged": [
   "1849827110445079",
   "1849827110428767",
