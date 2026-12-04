@@ -10,6 +10,7 @@ const seen = new Set([...db.items.map(i => i.gid), ...(db.merged || [])]); // me
 const KEY = process.env.GEMINI_API_KEY;
 const MODELS = (process.env.GEMINI_MODEL || 'gemini-flash-lite-latest,gemini-3.8-flash').split(',');
 const PATCH_RE = /patch|update|hotfix|fix|changelog|release notes|version|v\d|season|업데이트|패치/i;
+const EVENT_RE = /event|giveaway|redeem|coupon|promo code|gift code|free weekend|sale|reward|campaign|이벤트|쿠폰|교환 코드|리딤|선물|보상|기념|출석|무료/i;
 const MAINT_RE = /maintenance|downtime|server (?:down|outage)|점검|メンテナンス|维护/i;
 const MAX_NEW = +(process.env.MAX_NEW || 40);
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -46,7 +47,7 @@ for (const g of games) {
     const r = await fetch(`https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=${g.appid}&count=8&maxlength=0&feeds=steam_community_announcements`);
     const j = await r.json();
     for (const n of j.appnews?.newsitems || []) {
-      if (seen.has(n.gid) || !PATCH_RE.test(n.title) && !MAINT_RE.test(n.title)) continue;
+      if (seen.has(n.gid) || !PATCH_RE.test(n.title) && !MAINT_RE.test(n.title) && !EVENT_RE.test(n.title)) continue;
       candidates.push({ g, n });
     }
   } catch (e) { console.error('fetch fail', g.name, e.message); }
@@ -81,10 +82,12 @@ for (const R of RIOT) try {
 
 // 호요버스 공식 홈페이지 공지 (원신·붕괴: 스타레일) — 홈페이지가 쓰는 공지 데이터 주소
 const HOYO = [
+  { appid: 'genshin', name: '원신', key: 'a1b1f9d3315447cc', app: 32, chan: 398, link: id => `https://genshin.hoyoverse.com/ko/news/detail/${id}` },
   { appid: 'genshin', name: '원신', key: 'a1b1f9d3315447cc', app: 32, chan: 397, link: id => `https://genshin.hoyoverse.com/ko/news/detail/${id}` },
+  { appid: 'hsr', name: '붕괴: 스타레일', key: '113fe6d3b4514cdd', app: 34, chan: 251, link: id => `https://hsr.hoyoverse.com/ko-kr/news/${id}` },
   { appid: 'hsr', name: '붕괴: 스타레일', key: '113fe6d3b4514cdd', app: 34, chan: 250, link: id => `https://hsr.hoyoverse.com/ko-kr/news/${id}` },
 ];
-const HOYO_RE = /업데이트|버전|패치|문제 수정|밸런스|조정/;
+const HOYO_RE = /업데이트|버전|패치|문제 수정|밸런스|조정|이벤트|코드|교환|특별 방송|보상/;
 for (const H of HOYO) try {
   const j = await (await fetch(`https://sg-public-api-static.hoyoverse.com/content_v2_user/app/${H.key}/getContentList?iAppId=${H.app}&iChanId=${H.chan}&iPageSize=10&iPage=1&sLangKey=ko-kr`)).json();
   for (const x of j.data?.list || []) {
@@ -109,7 +112,7 @@ for (const N of NEXON) try {
   const j = await (await fetch(`${api}/board/${N.board}/threads?alias=${N.alias}&pageNo=1&paginationType=PAGING&pageSize=10&blockSize=5&hideType=WEB`, { headers: { 'user-agent': 'Mozilla/5.0' } })).json();
   for (const t of j.threads || []) {
     const gid = N.appid + ':' + t.threadId;
-    if (seen.has(gid) || !/업데이트 (상세|노트|패치)|패치 ?노트|패치 (안내|내역)|밸런스/.test(t.title) || /예정|점검/.test(t.title)) continue;
+    if (seen.has(gid) || !/업데이트 (상세|노트|패치)|패치 ?노트|패치 (안내|내역)|밸런스|이벤트|쿠폰/.test(t.title) || /예정|점검/.test(t.title) && !/이벤트|쿠폰/.test(t.title)) continue;
     const d = await (await fetch(`${api}/thread/${t.threadId}?alias=${N.alias}`, { headers: { 'user-agent': 'Mozilla/5.0' } })).json();
     candidates.push({ g: { appid: N.appid, name: N.name }, n: { gid, date: t.createDate, title: t.title,
       url: `https://forum.nexon.com/${N.alias}/board_view?board=${N.board}&thread=${t.threadId}`,
@@ -129,7 +132,7 @@ for (const L of LI) try {
   const r = await post('GetContentByLabel', { language: ['ko'], gameid: L.gameid, offset: 0, get_num: 10, ext_info_type_list: [0, 1, 2], primary_label_id: L.p, secondary_label_id: L.s, content_class: 0 });
   for (const x of r.data?.info_content || []) {
     const gid = L.appid + ':' + x.content_id;
-    if (seen.has(gid) || !/업데이트 공지|패치|밸런스/.test(x.title) || /런처/.test(x.title)) continue;
+    if (seen.has(gid) || !/업데이트 공지|패치|밸런스|이벤트|쿠폰|리딤/.test(x.title) || /런처/.test(x.title)) continue;
     const d = (await post('GetContentInfoById', { content_id: x.content_id, language: ['ko'], gameid: L.gameid })).data || {};
     candidates.push({ g: { appid: L.appid, name: L.name }, n: { gid, date: +x.pub_timestamp, title: x.title.trim(), url: L.link(x.content_id),
       contents: htmlText(d.content || ''), img: (x.pic_urls || [])[0] || '' } });
@@ -146,7 +149,7 @@ for (const N of LOUNGE) try {
   const j = await (await fetch(`${A}/feed?boardId=${N.board}&buffFilteringYN=N&limit=10&offset=0&order=NEW`)).json();
   for (const { feed: f } of j.content?.feeds || []) {
     const gid = N.appid + ':' + f.feedId;
-    if (seen.has(gid) || !/업데이트|패치|밸런스/.test(f.title) || /판매|상품/.test(f.title)) continue;
+    if (seen.has(gid) || !/업데이트|패치|밸런스|이벤트|쿠폰/.test(f.title) || /판매|상품/.test(f.title)) continue;
     const d = (await (await fetch(`${A}/feed/${f.feedId}`)).json()).content?.feed || {};
     const t = String(f.createdDate).replace(/(\d{4})(\d\d)(\d\d)(\d\d)(\d\d)(\d\d)/, '$1-$2-$3T$4:$5:$6+09:00');
     candidates.push({ g: { appid: N.appid, name: N.name }, n: { gid, date: Date.parse(t) / 1000, title: f.title,
@@ -161,7 +164,7 @@ const SITES = [
   { appid: 'maplestory', name: '메이플스토리', list: 'https://maplestory.nexon.com/News/Update', re: /href="\/news\/update\/(\d+)"/gi, url: id => `https://maplestory.nexon.com/news/update/${id}`,
     t: /class="qs_title"[^>]*>([\s\S]*?)<\/p>/, d: /alt="작성 시간"\s*\/?>\s*(20\d\d)\.(\d\d)\.(\d\d)/ },
   { appid: 'fconline', name: 'FC 온라인', list: 'https://fconline.nexon.com/news/notice/list', re: /href="\/news\/notice\/view\?n4articlesn=(\d+)"/gi, url: id => `https://fconline.nexon.com/news/notice/view?n4articlesn=${id}`,
-    t: /class="th subject">([^<]*)/, d: /class="th date">(20\d\d)\.(\d\d)\.(\d\d)/, only: /업데이트|패치|밸런스/ },
+    t: /class="th subject">([^<]*)/, d: /class="th date">(20\d\d)\.(\d\d)\.(\d\d)/, only: /업데이트|패치|밸런스|이벤트|쿠폰/ },
 ];
 for (const S of SITES) try {
   const list = await (await fetch(S.list, { headers: UA })).text();
@@ -180,6 +183,20 @@ for (const S of SITES) try {
     await sleep(500);
   }
 } catch (e) { console.error(S.name + ' 수집 실패', e.message); }
+
+// 메이플스토리 이벤트 (공식 이벤트 목록: 제목·기간·배너). 글 본문은 거의 그림이라 목록 정보로 요약
+try {
+  const list = await (await fetch('https://maplestory.nexon.com/News/Event', { headers: UA })).text();
+  const re = /<a href="\/News\/Event\/(\d+)"><img src="([^"]+)"[\s\S]*?<dt><a[^>]*>([^<]*)<\/a><\/dt>\s*<dd><a[^>]*>([^<]*)<\/a>/g;
+  for (const [, id, img, title, period] of [...list.matchAll(re)].slice(0, 8)) {
+    const gid = 'maplestory-ev:' + id;
+    if (seen.has(gid)) continue;
+    const s = period.match(/(20\d\d)\.(\d\d)\.(\d\d)/);
+    candidates.push({ g: { appid: 'maplestory', name: '메이플스토리' }, n: { gid, url: 'https://maplestory.nexon.com/News/Event/' + id, title: htmlText(title), img,
+      date: s ? Date.parse(`${s[1]}-${s[2]}-${s[3]}T10:00:00+09:00`) / 1000 : Date.now() / 1000,
+      contents: `Official MapleStory (Korea) in-game event announcement.\nEvent name: ${htmlText(title)}\nEvent period (KST, UTC+9): ${htmlText(period)}\nThis is an in-game event; summarize what it is from its name and give its period. The details are in the event banner on the official page.` } });
+  }
+} catch (e) { console.error('메이플스토리 이벤트 수집 실패', e.message); }
 
 // 블리자드 공식 소식 (news.blizzard.com 한국어, 패치 노트·핫픽스 글만)
 const BLZ = [
@@ -246,6 +263,8 @@ for (const [appid, name, u] of [['lol', '리그 오브 레전드', 'https://lol.
   }
 } catch (e) { console.error(name + ' 서버 상태 실패', e.message); }
 
+// 같은 글이 두 게시판(예: 호요버스 공지·이벤트)에서 잡히면 하나만
+{ const u = new Set(); for (let i = candidates.length - 1; i >= 0; i--) { const k = candidates[i].n.gid; if (u.has(k)) candidates.splice(i, 1); else u.add(k); } }
 candidates.sort((a, b) => b.n.date - a.n.date);
 // 포켓몬 챔피언스 (2026-12-03): 패치 = 닌텐도 고객지원 "How to Update" 페이지(버전별 구역), 점검 = 포켓몬 고객지원(젠데스크 공개 API) 공지 중 챔피언스가 들어간 글
 {
