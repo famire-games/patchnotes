@@ -275,6 +275,7 @@ candidates.sort((a, b) => b.n.date - a.n.date);
 console.log('새 패치 후보', candidates.length, '→ 요약', Math.min(MAX_NEW, candidates.length));
 
 let added = 0;
+const fresh = []; // 이번에 새로 들어온 글 (디스코드 알림용)
 // 이벤트 기간 → ev:{s,e} (초), 쿠폰 → coupons:[{code,exp,reward:{ko,en,...}}]
 const T0 = x => (x && Date.parse(x) / 1000) || null;
 const evOf = s => s.event && (T0(s.event.start) || T0(s.event.end)) ? { ev: { s: T0(s.event.start), e: T0(s.event.end) } } : {};
@@ -305,7 +306,7 @@ ${body}`;
     for (const L of ['en', 'ja', 'zh', 'pt']) if (s[L]?.title) i18n[L] = pick(s[L]);
     db.items.push({ ...(['hs', 'hsbg'].includes(g.appid) && { split: true }), gid: n.gid, appid: g.appid, game: g.name, date: n.date, url: n.url,
       origTitle: n.title, ...(s.maint?.start && Date.parse(s.maint.start) && { maint: { s: Date.parse(s.maint.start) / 1000, e: Date.parse(s.maint.end) / 1000 || null } }), ...evOf(s), ...cpOf(s), img: (n.img || '').replace(/&amp;/g, '&') || undefined, ...ko, i18n });
-    added++; console.log('✓', g.name, '-', ko.title);
+    added++; fresh.push(n.gid); console.log('✓', g.name, '-', ko.title);
   } catch (e) { console.error('요약 실패', g.name, e.message); }
   await sleep(1500);
 }
@@ -389,3 +390,31 @@ db.updated = Date.now();
 fs.mkdirSync(new URL('site/', DIR), { recursive: true });
 fs.writeFileSync(OUT, JSON.stringify(db, null, 1));
 console.log('추가', added, '총', db.items.length);
+
+// ===== 디스코드 알림: 새 글 → 공식 서버 채널 웹훅 (주소는 GitHub Secrets 에만 둠) =====
+// DISCORD_WEBHOOK_PATCH = 모든 새 글(패치·점검), DISCORD_WEBHOOK_EVENT = 쿠폰·이벤트 글만
+{
+  const WP = process.env.DISCORD_WEBHOOK_PATCH, WE = process.env.DISCORD_WEBHOOK_EVENT;
+  const news = fresh.map(g => db.items.find(i => i.gid === g)).filter(Boolean).slice(0, 25);
+  const PIDd = i => String(i.gid || i.url).replace(/[\/.#$\[\]]/g, '_').slice(0, 500);
+  const day = t => t ? new Date(t * 1000).toISOString().slice(0, 10) : '?';
+  const embed = i => ({
+    title: (`[${i.game}] ${i.title}`).slice(0, 250),
+    url: 'https://patchworkgg.pages.dev/?lang=ko&p=' + encodeURIComponent(PIDd(i)),
+    description: [i.maint && `🛠 점검 ${new Date(i.maint.s * 1000).toISOString().slice(0, 16).replace('T', ' ')} UTC`,
+      i.ev && `📅 이벤트 ${day(i.ev.s)} ~ ${day(i.ev.e)}`, i.summary].filter(Boolean).join('\n').slice(0, 1500),
+    color: i.coupons ? 0x2fbf71 : i.ev ? 0x9b6cff : i.maint ? 0xe0a030 : 0x5aa9ff,
+    ...(i.coupons && { fields: i.coupons.slice(0, 10).map(c => ({ name: '🎁 ' + c.code, value: ((c.reward.ko || c.reward.en || '-') + (c.exp ? ` (~${day(c.exp)})` : '')).slice(0, 200), inline: false })) }),
+    ...(i.img && { thumbnail: { url: i.img } }),
+    footer: { text: 'Patchwork' }, timestamp: new Date(i.date * 1000).toISOString() });
+  const post = async (hook, i) => {
+    try { const r = await fetch(hook, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ embeds: [embed(i)] }) });
+      if (!r.ok) console.error('디스코드 실패', r.status, (await r.text()).slice(0, 200)); } catch (e) { console.error('디스코드 실패', e.message); }
+    await sleep(1200);
+  };
+  for (const i of news) {
+    if (WP) await post(WP, i);
+    if (WE && (i.ev || i.coupons)) await post(WE, i);
+  }
+  if (news.length && (WP || WE)) console.log('디스코드 알림', news.length);
+}

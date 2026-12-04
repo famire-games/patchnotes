@@ -33,6 +33,8 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           BLIZZARD_CLIENT_ID: ${{ secrets.BLIZZARD_CLIENT_ID }}
           BLIZZARD_CLIENT_SECRET: ${{ secrets.BLIZZARD_CLIENT_SECRET }}
+          DISCORD_WEBHOOK_PATCH: ${{ secrets.DISCORD_WEBHOOK_PATCH }}
+          DISCORD_WEBHOOK_EVENT: ${{ secrets.DISCORD_WEBHOOK_EVENT }}
         run: |
           node update.mjs || echo "update.mjs failed"
           node lol_build.mjs || echo "lol failed"
