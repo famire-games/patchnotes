@@ -38,6 +38,11 @@ main{padding:18px 16px 60px}
 .tile .ic{aspect-ratio:460/215;background:#0b0d11 center/cover no-repeat;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px;color:#fff;text-align:center;padding:10px;letter-spacing:-.5px}
 .tile .ic.txt{background:#000;border-bottom:1px solid #222;word-break:keep-all;line-height:1.25;flex-direction:column;gap:4px}
 .ic .pub,.txtban .pub{font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;opacity:.65}.txtban .pub{font-size:14px}
+.mb.ev{background:#9b6cff;color:#fff}.mb.cp{background:#2fbf71;color:#04150b}.evl{color:#b79bff;font-weight:600;margin:4px 0}
+.cps{margin:12px 0;padding:10px 12px;border:1px solid #2fbf7155;border-radius:10px;background:#2fbf7110}.cps h3{margin:0 0 6px;font-size:14px;color:#6fe0a0}
+.cpr{display:flex;align-items:center;gap:10px;padding:6px 0;border-top:1px solid var(--line);flex-wrap:wrap}.cpr:first-of-type{border-top:0}.cpr code{font-size:15px;font-weight:700;letter-spacing:.5px;color:var(--tx);background:#0b0d11;padding:3px 8px;border-radius:6px}
+.cpr .rw{flex:1;min-width:120px;font-size:13px;color:#cfd3da}.cpr .ex{font-size:12px;color:var(--mute)}.cpr.old code{text-decoration:line-through;color:var(--mute)}
+.cpr button{background:#2fbf71;color:#04150b;border:0;border-radius:6px;padding:4px 10px;font:inherit;font-size:12px;font-weight:700;cursor:pointer}
 .mb{display:inline-block;background:#e0a030;color:#1a1406;font-size:11px;font-weight:700;padding:1px 6px;border-radius:4px;margin-right:6px;vertical-align:2px}.mt{color:#e0a030;font-weight:600;margin:4px 0 8px}
 .tile .nm{padding:8px 10px 0;font-weight:600;font-size:14px}
 .tile .tt{padding:0 10px 10px;color:var(--mute);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -117,7 +122,7 @@ footer{color:var(--mute);font-size:12px;text-align:center;padding:20px}
 <body>
 <header><div class="wrap">
  <div class="top"><button class="iconbtn" id="menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button><h1><a href="index.html" style="color:inherit;text-decoration:none"><span id="brand"></span></a></h1><small id="upd"></small><button class="login" style="margin-left:auto" id="login"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span id="loginTxt"></span></button></div>
- <div class="bar"><input id="q"><input type="date" id="day"><button id="favTog" type="button" class="tog"></button><div class="info"><button id="infoBtn" type="button" hidden></button></div><select id="g" hidden></select></div>
+ <div class="bar"><input id="q"><input type="date" id="day"><button id="favTog" type="button" class="tog"></button><button id="evTog" type="button" class="tog"></button><input type="checkbox" id="onlyEv" hidden><div class="info"><button id="infoBtn" type="button" hidden></button></div><select id="g" hidden></select></div>
 </div></header>
 <div id="shade"></div>
 <aside id="drawer"><h3 id="menuH"></h3><div class="who" id="who"></div>
@@ -202,24 +207,31 @@ function closeDrawer(){$('drawer').classList.remove('open');$('shade').classList
 // 점검 글: "11/28 UTC 02:00~06:00 (약 4시간) 동안 점검 예상"
 function MT(i){const m=i.maint;if(!m)return'';const f=t=>new Date(t*1000).toISOString().slice(11,16),s=new Date(m.s*1000);
  const d=(s.getUTCMonth()+1)+'/'+s.getUTCDate(),h=m.e?Math.round((m.e-m.s)/360)/10:'?';return T('maint_line',d,f(m.s),m.e?f(m.e):'?',h)}
+const fdt=t=>t?new Date(t*1000).toLocaleDateString(LOC,{month:'short',day:'numeric'}):'?';
+const BADGE=i=>(i.maint?'<span class="mb">'+T('maint')+'</span>':'')+(i.coupons?'<span class="mb cp">'+T('cp_b')+'</span>':'')+(i.ev?'<span class="mb ev">'+T('ev_b')+'</span>':'');
+function CPS(i){if(!i.coupons)return'';const now=Date.now()/1000;
+ return '<div class="cps"><h3>🎁 '+T('cp_h')+'</h3>'+i.coupons.map(c=>{const old=c.exp&&c.exp<now,rw=c.reward[LANG]||c.reward.en||c.reward.ko||'';
+  return `<div class="cpr${old?' old':''}"><code>${esc(c.code)}</code><span class="rw">${esc(rw)}</span><span class="ex">${old?T('expired'):c.exp?T('exp_on',fdt(c.exp)):''}</span>${old?'':`<button data-copy="${esc(c.code)}">${T('copy')}</button>`}</div>`}).join('')+'</div>'}
 function detail(o){
  const i={...o,...TX(o)};
  const url=typeof i.appid==='string'?i.url:`https://store.steampowered.com/news/app/${i.appid}/view/${i.gid}`;
  const bal=(i.buffs.length||i.nerfs.length)?`<div class="tags"><div class="box up"><h3>${T('buffs')}</h3>${li(i.buffs)||'<small>'+T('none')+'</small>'}</div><div class="box down"><h3>${T('nerfs')}</h3>${li(i.nerfs)||'<small>'+T('none')+'</small>'}</div></div>`:'';
  return `<button class="x" onclick="closeDlg()">×</button>${ICON(i)?`<img class="hero" src="${ICON(i)}" alt="">`:`<div class="hero txtban" style="${BANBG(i)}">${BANTX(i)}</div>`}<button class="star${favs.has(i.game)&&user?' on':''}" data-fav="${esc(i.game)}" title="${T('fav_game_t')}">${favs.has(i.game)&&user?T('fav_on'):T('fav_off')}</button>
   <div class="meta"><span class="game">${esc(GN(i.game))}</span>·<span>${new Date(i.date*1000).toLocaleDateString(LOC)}</span></div>
-  <h2>${i.maint?'<span class="mb">'+T('maint')+'</span>':''}${esc(i.title)}</h2>${i.maint?'<p class="mt">'+esc(MT(i))+'</p>':''}<p class="sum">${esc(i.summary)}</p>${li(i.highlights)}${bal}
+  <h2>${BADGE(i)}${esc(i.title)}</h2>${i.maint?'<p class="mt">'+esc(MT(i))+'</p>':''}${i.ev?'<p class="evl">'+esc(T('ev_line',fdt(i.ev.s),fdt(i.ev.e)))+'</p>':''}${CPS(i)}<p class="sum">${esc(i.summary)}</p>${li(i.highlights)}${bal}
   ${i.fixes.length?`<details><summary>${T('fixes',i.fixes.length)}</summary>${li(i.fixes)}</details>`:''}
   <div class="foot"><div class="src">${T('source')}<a href="${url}" target="_blank" rel="noopener">${esc(i.origTitle)}</a></div><button class="allp" data-all="${esc(i.game)}">${esc(T('all_patches',GN(i.game)))}</button></div>
   <div class="cm" id="cm"><small style="color:var(--mute)">${T('cm_loading')}</small></div>`;
 }
 // 게임 정보 페이지가 있는 게임: 그 게임 패치만 볼 때 [게임 정보 보기] 버튼이 나타남
 const INFO={"리그 오브 레전드":"lol.html","전략적 팀 전투":"","포켓몬 챔피언스":"pkc.html","하스스톤":"","하스스톤 (전장)":"hs.html"};
-function syncTog(){const on=$("onlyFav").checked;$("favTog").classList.toggle("on",on);$("favTog").textContent=(on?"★":"☆")+" "+T('fav')}
+function syncEv(){const on=$('onlyEv').checked;$('evTog').classList.toggle('on',on);$('evTog').textContent='🎁 '+T('ev_tog')}
+function syncTog(){syncEv();const on=$("onlyFav").checked;$("favTog").classList.toggle("on",on);$("favTog").textContent=(on?"★":"☆")+" "+T('fav')}
 function chips(){
  const c=[],g=$('g').value,dv=$('day').value,q=$('q').value.trim();
  if(g)c.push(['g',esc(T('patches_of',GN(g)))]);
  if($('onlyFav').checked&&user)c.push(['fav',T('fav_chip')]);
+ if($('onlyEv').checked)c.push(['ev',T('ev_chip')]);
  if(dv)c.push(['day',dv.replace(/-/g,'. ')+'.']);
  if(q)c.push(['q',esc(T('search',q))]);
  $('chips').innerHTML=c.map(([k,t])=>`<span class="chip">${t}<button data-clr="${k}" title="${T('clear')}">✕</button></span>`).join('')+(c.length>1?'<button class="chip reset" data-clr="all">'+T('clear_all')+'</button>':'');
@@ -227,6 +239,7 @@ function chips(){
 function clearF(k){
  if(k==='g'||k==='all')$('g').value='';
  if(k==='fav'||k==='all')$('onlyFav').checked=false;
+ if(k==='ev'||k==='all')$('onlyEv').checked=false;
  if(k==='day'||k==='all')$('day').value='';
  if(k==='q'||k==='all')$('q').value='';
  render();
@@ -240,13 +253,13 @@ function render(more){
  const of=$('onlyFav').checked&&user;
  const dv=$('day').value;
  // 검색용 글자는 한 번만 만들어 둠 (매번 JSON 전체를 문자열로 만들면 느림)
- shown=items.filter(i=>(!dv||i._d===dv)&&(!g||i.game===g)&&(!of||favs.has(i.game))&&(!q||i._s.includes(q)));
+ shown=items.filter(i=>(!dv||i._d===dv)&&(!g||i.game===g)&&(!of||favs.has(i.game))&&(!$('onlyEv').checked||i.ev||i.coupons)&&(!q||i._s.includes(q)));
  const part=shown.slice(0,limit),days=new Map();
  part.forEach((i,n)=>{const k=dayKey(i.date);if(!days.has(k))days.set(k,[]);days.get(k).push([i,n])});
  $('list').innerHTML=[...days].map(([d,a])=>{const cnt=shown.filter(i=>i._k===d).length;
   return `<section class="day"><h2>${d} · ${T('count',cnt)}</h2><div class="tiles">`+a.map(([i,n])=>`<div class="tile" data-i="${n}">${favs.has(i.game)&&user?'<span class="fs">★</span>':''}
    <div class="ic${ICON(i)?'':' txt'}" style="${ICON(i)?`background-image:url('${ICON(i)}')`:BANBG(i)}">${ICON(i)?'':BANTX(i)}</div>
-   <div class="nm">${i.maint?'<span class="mb">'+T('maint')+'</span>':''}${esc(GN(i.game))}</div><div class="tt">${esc(i.maint?MT(i):TX(i).title)}</div></div>`).join('')+'</div></section>'}).join('')+(shown.length>limit?'<div id="more" style="height:40px"></div>':'')||'<p>'+T('no_results')+'</p>';
+   <div class="nm">${BADGE(i)}${esc(GN(i.game))}</div><div class="tt">${esc(i.maint?MT(i):TX(i).title)}</div></div>`).join('')+'</div></section>'}).join('')+(shown.length>limit?'<div id="more" style="height:40px"></div>':'')||'<p>'+T('no_results')+'</p>';
  // 아래로 내리면 60개씩 더 그림
  if(io)io.disconnect();
  const m=$('more');if(m){io=new IntersectionObserver(e=>{if(e[0].isIntersecting){limit+=60;render(true)}},{rootMargin:'600px'});io.observe(m)}
@@ -325,6 +338,8 @@ $('day').onchange=render;
 $('chips').onclick=e=>{const b=e.target.closest('[data-clr]');if(b)clearF(b.dataset.clr)};
 {let t;$('q').oninput=()=>{clearTimeout(t);t=setTimeout(render,200)}};$('g').onchange=render;$('onlyFav').onchange=render;
 $('menu').onclick=openDrawer;
+$('evTog').onclick=()=>{$('onlyEv').checked=!$('onlyEv').checked;render();scrollTo(0,0)};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-copy]');if(!b)return;navigator.clipboard.writeText(b.dataset.copy).then(()=>{b.textContent=T('copied');setTimeout(()=>b.textContent=T('copy'),1500)})});
 $('favTog').onclick=()=>{if(!user){alertLogin();return}$('onlyFav').checked=!$('onlyFav').checked;render()};
 $('favHead').onclick=()=>{if(!user){alertLogin();return}$('onlyFav').checked=true;$('g').value='';$('day').value='';$('q').value='';render();closeDrawer();scrollTo(0,0)};$('shade').onclick=closeDrawer;
 $('login').onclick=()=>{ if(user){openDrawer();return} if(!window.FB){alert(T('login_loading'));return} FB.login().catch(e=>{console.error(e);alert(T('login_fail')+(e.code||e.message))}) };

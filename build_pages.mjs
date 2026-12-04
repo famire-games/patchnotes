@@ -68,6 +68,7 @@ for (const L of LANGS) for (const d of ['p', 'g']) fs.rmSync(new URL(`.${pre(L)}
 const items = db.items.filter(i => i.title).sort((a, b) => b.date - a.date);
 const urls = []; // [path, alts, lastmod]
 let n = 0;
+const evd = (t, L) => t ? new Date(t * 1000).toLocaleDateString(L === 'ko' ? 'ko-KR' : L === 'ja' ? 'ja-JP' : L === 'zh' ? 'zh-CN' : L === 'pt' ? 'pt-BR' : 'en-US', { year: 'numeric', month: 'short', day: 'numeric' }) : '?';
 for (const i of items) {
   const alts = langsOf(i), path = `/p/${FILE(i)}`;
   for (const L of alts) {
@@ -76,6 +77,7 @@ for (const i of items) {
     const title = `${t.title} – ${g} ${U.pn}`;
     const body = `<div class="meta"><a href="${pre(L)}/g/${gslug(i)}">${esc(g)}</a> · <time datetime="${iso(i.date)}">${day(i.date, L)}</time></div>
 <h1>${esc(t.title)}</h1>${i.maint ? `<p class="meta"><b>UTC ${new Date(i.maint.s * 1000).toISOString().slice(0, 16).replace("T", " ")} ~ ${i.maint.e ? new Date(i.maint.e * 1000).toISOString().slice(11, 16) : "?"}</b></p>` : ""}${i.img ? `<img class="hero" src="${esc(i.img)}" alt="${esc(g)}" loading="lazy">` : ''}
+${i.ev ? `<p class="meta"><b>${evd(i.ev.s, L)} ~ ${evd(i.ev.e, L)}</b></p>` : ''}${i.coupons ? `<h2>🎁 Coupon codes</h2><ul>${i.coupons.map(c => `<li><b><code>${esc(c.code)}</code></b> ${esc(c.reward[L] || c.reward.en || '')}${c.exp ? ' (~' + evd(c.exp, L) + ')' : ''}</li>`).join('')}</ul>` : ''}
 <p>${esc(t.summary)}</p>${sec(U.hl, t.highlights)}${sec(U.buff, t.buffs, 'up')}${sec(U.nerf, t.nerfs, 'down')}${sec(U.fix, t.fixes)}
 <a class="btn" href="/?lang=${L}&p=${encodeURIComponent(PID(i))}">${U.open}</a>
 <p class="meta">${U.src}: <a href="${esc(i.url)}" rel="nofollow noopener" target="_blank">${esc(i.origTitle)}</a></p>`;

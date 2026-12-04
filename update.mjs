@@ -275,17 +275,24 @@ candidates.sort((a, b) => b.n.date - a.n.date);
 console.log('새 패치 후보', candidates.length, '→ 요약', Math.min(MAX_NEW, candidates.length));
 
 let added = 0;
+// 이벤트 기간 → ev:{s,e} (초), 쿠폰 → coupons:[{code,exp,reward:{ko,en,...}}]
+const T0 = x => (x && Date.parse(x) / 1000) || null;
+const evOf = s => s.event && (T0(s.event.start) || T0(s.event.end)) ? { ev: { s: T0(s.event.start), e: T0(s.event.end) } } : {};
+const cpOf = s => { const a = (s.coupons || []).filter(x => x && typeof x.code === 'string' && /^[A-Za-z0-9_-]{3,40}$/.test(x.code.trim()))
+  .map(x => ({ code: x.code.trim(), exp: T0(x.expires), reward: x.reward || {} })); return a.length ? { coupons: a } : {}; };
 for (const { g, n } of candidates.slice(0, MAX_NEW)) {
   const body = clean(n.contents).slice(0, ['lol', 'val', 'tft'].includes(g.appid) ? 30000 : 12000);
   if (body.length < 80) continue;
   const F = '{"title":"short title","summary":"2-3 sentence summary","highlights":["key changes, max 6"],"buffs":["buffs, [] if none"],"nerfs":["nerfs, [] if none"],"fixes":["bug fixes, max 5"]}';
   const prompt = `Below is the official patch announcement for the game "${g.name}". Summarize it for gamers.
-Never invent anything not in the source. If it is neither patch/update content nor a server maintenance/downtime notice, isPatch=false.
+Never invent anything not in the source. If it is neither patch/update content, a server maintenance/downtime notice, an in-game event/sale/giveaway, nor a coupon/redeem-code announcement, isPatch=false.
+If it announces an in-game event, sale, giveaway or limited-time campaign, set "event" to its period in UTC ISO 8601 ({"start":"...","end":"..."}, either null if unknown); otherwise "event":null.
+If it contains coupon / redeem / gift codes, list every code exactly as written in "coupons": [{"code":"EXACTCODE","expires":"UTC ISO 8601 or null","reward":{"ko":"","en":"","ja":"","zh":"","pt":""}}] (reward = short description of what it gives, per language); otherwise "coupons":[]. Never make up codes.
 If it announces server maintenance or downtime, set "maint" to the scheduled window converted to UTC ISO 8601 ({"start":"2026-01-31T02:00:00Z","end":"2026-01-31T06:00:00Z"}, end null if unknown); otherwise "maint":null. For a maintenance notice, the title should say it is maintenance and the summary should say when and what is affected.
 Write the same summary in 5 languages: ko (Korean), en (English), ja (Japanese), zh (Simplified Chinese), pt (Brazilian Portuguese).
 Use each language's official/common names for the game, characters and items.
 Answer with JSON only:
-{"isPatch":bool,"maint":null,"ko":${F},"en":${F},"ja":${F},"zh":${F},"pt":${F}}
+{"isPatch":bool,"maint":null,"event":null,"coupons":[],"ko":${F},"en":${F},"ja":${F},"zh":${F},"pt":${F}}
 
 Title: ${n.title}
 Source:
@@ -297,7 +304,7 @@ ${body}`;
     const ko = pick(s.ko || s.en), i18n = {};
     for (const L of ['en', 'ja', 'zh', 'pt']) if (s[L]?.title) i18n[L] = pick(s[L]);
     db.items.push({ ...(['hs', 'hsbg'].includes(g.appid) && { split: true }), gid: n.gid, appid: g.appid, game: g.name, date: n.date, url: n.url,
-      origTitle: n.title, ...(s.maint?.start && Date.parse(s.maint.start) && { maint: { s: Date.parse(s.maint.start) / 1000, e: Date.parse(s.maint.end) / 1000 || null } }), img: (n.img || '').replace(/&amp;/g, '&') || undefined, ...ko, i18n });
+      origTitle: n.title, ...(s.maint?.start && Date.parse(s.maint.start) && { maint: { s: Date.parse(s.maint.start) / 1000, e: Date.parse(s.maint.end) / 1000 || null } }), ...evOf(s), ...cpOf(s), img: (n.img || '').replace(/&amp;/g, '&') || undefined, ...ko, i18n });
     added++; console.log('✓', g.name, '-', ko.title);
   } catch (e) { console.error('요약 실패', g.name, e.message); }
   await sleep(1500);
