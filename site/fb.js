@@ -33,6 +33,14 @@ window.FB = {
   isAdmin: () => admin,
   // 닉네임 다음 변경 가능 시각(ms). 0 = 지금 바꿀 수 있음 (처음 정하기·관리자 포함). 30일에 한 번
   nickNext: () => { if (!prof.nick || !prof.nickAt || admin) return 0; const t = prof.nickAt + 30 * 864e5; return t > Date.now() ? t : 0; },
+  // 프로필 사진: 가운데를 잘라 128px JPEG 로 줄여 users/{uid}.photo 에 저장 (본인만 봄)
+  savePhoto: async (file) => {
+    const img = await createImageBitmap(file), n = Math.min(img.width, img.height), c = document.createElement('canvas');
+    c.width = c.height = 128; c.getContext('2d').drawImage(img, (img.width - n) / 2, (img.height - n) / 2, n, n, 0, 0, 128, 128);
+    const photo = c.toDataURL('image/jpeg', 0.82);
+    await setDoc(doc(db, 'users', uid), { photo }, { merge: true });
+    prof = { ...prof, photo };
+  },
   // 닉네임 중복 막기: nicks/{소문자 닉네임} = {uid} 를 같이 씀. 이미 남이 쓰면 규칙이 거절 → 'taken'
   saveProfile: async (nick) => {
     if (nick === prof.nick) return;
@@ -105,7 +113,7 @@ window.FB = {
 onAuthStateChanged(auth, async (u) => {
   uid = u ? u.uid : null; prof = { nick: '', country: '', reviews: [] };
   let list = [];
-  if (u) { try { const s = await getDoc(doc(db, 'users', u.uid)); const d = s.exists() ? s.data() : {}; list = d.favs || []; prof = { nick: d.nick || '', nickAt: d.nickAt && d.nickAt.toMillis ? d.nickAt.toMillis() : 0, country: '', reviews: d.reviews || [] }; } catch (e) { console.error('즐겨찾기 불러오기 실패', e); } }
+  if (u) { try { const s = await getDoc(doc(db, 'users', u.uid)); const d = s.exists() ? s.data() : {}; list = d.favs || []; prof = { nick: d.nick || '', nickAt: d.nickAt && d.nickAt.toMillis ? d.nickAt.toMillis() : 0, photo: d.photo || '', country: '', reviews: d.reviews || [] }; } catch (e) { console.error('즐겨찾기 불러오기 실패', e); } }
   admin = false;
   if (u) { try { prof.banned = (await getDoc(doc(db, 'banned', u.uid))).exists(); } catch (e) {} }
   if (u) { try { await getDoc(doc(db, 'admin', 'check')); admin = true; } catch (e) {} }

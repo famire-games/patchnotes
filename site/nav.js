@@ -8,12 +8,14 @@
 #nvDrawer h3{margin:4px 0 10px;font-size:15px}#nvDrawer h3 a{color:inherit;text-decoration:none}#nvDrawer h3 a:hover{color:var(--acc,#5aa9ff)}
 #nvDrawer .who{color:var(--mute,#8a909c);font-size:13px;margin-bottom:14px}#nvDrawer .who a{color:var(--acc,#5aa9ff)}
 .nv-fav{display:block;padding:6px 8px 6px 30px;border-radius:8px;color:var(--tx,#e6e8ec);text-decoration:none;font-size:14px}.nv-fav:hover{background:#ffffff0d}
-#nvDrawer .pcard{border:1px solid var(--line,#262a33);border-radius:12px;padding:12px;background:#171a21;font-size:13px;color:var(--mute,#8a909c)}#nvDrawer .pr{display:flex;align-items:center;gap:10px}
-#nvDrawer .av{width:40px;height:40px;border-radius:50%;background:var(--acc,#5aa9ff);color:#071425;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:17px;flex:0 0 auto}
-#nvDrawer .nm{color:var(--tx,#e6e8ec);font-weight:700;font-size:15px;line-height:1.3;word-break:break-all}#nvDrawer .lk{font-size:12px;margin-top:2px}#nvDrawer .lk a{color:var(--mute,#8a909c);text-decoration:none}#nvDrawer .lk a:hover{color:var(--tx,#e6e8ec)}
-#nvDrawer .lbtn,#nvDrawer .pf button{display:block;width:100%;margin-top:8px;background:var(--acc,#5aa9ff);color:#071425;border:0;border-radius:8px;padding:8px;font:inherit;font-weight:600;cursor:pointer}
-#nvDrawer .pf{margin-top:10px;display:flex;flex-direction:column;gap:4px}#nvDrawer .pf input{background:#0f1115;border:1px solid var(--line,#262a33);color:var(--tx,#e6e8ec);border-radius:8px;padding:6px 8px;font:inherit;font-size:14px}
-#nvDrawer .wbtn{display:block;text-align:center;margin:12px 0 14px;background:var(--acc,#5aa9ff);color:#071425;border-radius:8px;padding:10px;font-weight:700;text-decoration:none;font-size:14px}
+#nvDrawer .pcard{border:1px solid var(--line,#262a33);border-radius:12px;padding:14px 12px 10px;background:#171a21;font-size:13px;color:var(--mute,#8a909c)}#nvDrawer .pcard .pr{display:flex;align-items:center;gap:12px}
+#nvDrawer .pcard .av{position:relative;width:52px;height:52px;border-radius:50%;background:var(--acc,#5aa9ff);color:#071425;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:21px;flex:0 0 auto;cursor:pointer;overflow:visible}
+#nvDrawer .pcard .av img{width:100%;height:100%;border-radius:50%;object-fit:cover}#nvDrawer .pcard .av .cam{position:absolute;right:-3px;bottom:-3px;width:20px;height:20px;border-radius:50%;background:#2a2f3a;border:2px solid #171a21;display:flex;align-items:center;justify-content:center;font-size:10px}
+#nvDrawer .pcard .nm{color:var(--tx,#e6e8ec);font-weight:700;font-size:16px;line-height:1.3;word-break:break-all;display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+#nvDrawer .pcard .ed{background:none;border:0;color:var(--mute,#8a909c);cursor:pointer;font-size:13px;padding:2px 4px;border-radius:6px}#nvDrawer .pcard .ed:hover{color:var(--tx,#e6e8ec);background:#ffffff12}
+#nvDrawer .pcard .ft{display:flex;justify-content:flex-end;gap:12px;margin-top:12px;padding-top:8px;border-top:1px solid var(--line,#262a33);font-size:12px}#nvDrawer .pcard .ft a{color:var(--mute,#8a909c);text-decoration:none}#nvDrawer .pcard .ft a:hover{color:var(--tx,#e6e8ec)}
+#nvDrawer .pcard .lbtn,#nvDrawer .pcard .pf button{display:block;width:100%;margin-top:8px;background:var(--acc,#5aa9ff);color:#071425;border:0;border-radius:8px;padding:8px;font:inherit;font-weight:600;cursor:pointer}
+#nvDrawer .pcard .pf{margin-top:12px;display:flex;flex-direction:column;gap:4px}#nvDrawer .pcard .pf input{background:#0f1115;border:1px solid var(--line,#262a33);color:var(--tx,#e6e8ec);border-radius:8px;padding:7px 9px;font:inherit;font-size:14px}
 #nvDrawer .msec{font-size:12px;color:var(--mute,#8a909c);margin:16px 4px 4px;padding-top:12px;border-top:1px solid var(--line,#262a33)}
 #nvDrawer .mi{display:flex;align-items:center;gap:8px;padding:7px 8px;border-radius:8px;color:var(--tx,#e6e8ec);text-decoration:none;font-size:14px}#nvDrawer .mi:hover{background:#ffffff0d;color:var(--acc,#5aa9ff)}#nvDrawer .mi .ic{width:18px;text-align:center}`;
   const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
@@ -46,7 +48,6 @@
   const shade = document.createElement('div'); shade.id = 'nvShade';
   const drawer = document.createElement('aside'); drawer.id = 'nvDrawer';
   drawer.innerHTML = '<h3>☰ ' + T('menu') + '</h3><div id="nvWho"></div>'
-    + '<a class="wbtn" href="board.html?t=req&amp;write=1">✎ ' + T('write_post') + '</a>'
     + '<a class="mi" href="index.html"><span class="ic">📋</span>' + T('nav_all') + '</a>'
     + '<a class="mi" href="index.html?fav=1">' + T('favlist') + '</a><div id="nvFavs"></div>'
     + '<div class="msec">' + T('boards') + '</div>'
@@ -68,28 +69,33 @@
     user = u;
     login.querySelector('span').textContent = u ? ((window.FB && FB.profile().nick) || T('set_nick')) : T('login');
     const who = document.getElementById('nvWho');
-    const P = u && window.FB ? FB.profile() : {}, nk = P.nick || T('set_nick'), w = u && window.FB ? FB.nickNext() : 0;
+    const P = u && window.FB ? FB.profile() : {}, nk = P.nick || T('set_nick');
     who.innerHTML = u
-      ? '<div class="pcard"><div class="pr"><div class="av">' + esc((P.nick || '?').slice(0, 1).toUpperCase()) + '</div><div><div class="nm">' + (P.country && window.FLAG ? FLAG(P.country) : '') + esc(nk) + '</div>'
-        + '<div class="lk"><a href="#" id="nvEdit">' + T('edit_nick') + '</a> · <a href="#" id="nvOut">' + T('logout') + '</a>' + (FB.isAdmin() ? ' · <a href="admin.html">' + T('admin_page') + '</a>' : '') + '</div></div></div>'
-        + '<div class="pf" id="nvPf"' + (P.nick ? ' hidden' : '') + '><input id="nvNick" maxlength="20" placeholder="' + T('nick_ph') + '" value="' + esc(P.nick || '') + '"' + (w ? ' disabled' : '') + '>'
-        + '<small>' + (w ? T('nick_wait', new Date(w).toLocaleDateString(window.LOC)) : T('nick_once')) + '</small>' + (w ? '' : '<button id="nvSave">' + T('save') + '</button>') + '<small id="nvMsg"></small></div></div>'
+      ? '<div class="pcard"><div class="pr"><label class="av" title="' + T('photo_t') + '">' + (P.photo ? '<img src="' + P.photo + '" alt="">' : esc((P.nick || '?').slice(0, 1).toUpperCase())) + '<span class="cam">📷</span><input type="file" id="nvPic" accept="image/*" hidden></label>'
+        + '<div class="nm">' + (P.country && window.FLAG ? FLAG(P.country) : '') + esc(nk) + '<button class="ed" id="nvEdit" title="' + T('edit_nick') + '">✎</button></div></div>'
+        + '<div class="pf" id="nvPf"' + (P.nick ? ' hidden' : '') + '><input id="nvNick" maxlength="20" placeholder="' + T('nick_ph') + '" value="' + esc(P.nick || '') + '"><button id="nvSave">' + T('save') + '</button><small id="nvMsg"></small></div>'
+        + '<div class="ft"><a href="#" id="nvOut">' + T('logout') + '</a>' + (FB.isAdmin() ? '<a href="admin.html">' + T('admin_page') + '</a>' : '') + '</div></div>'
       : '<div class="pcard">' + T('login_for_fav') + '<button class="lbtn" id="nvIn">' + T('login') + '</button></div>';
     const out = document.getElementById('nvOut'); if (out) out.onclick = e => { e.preventDefault(); FB.logout(); };
     const ed = document.getElementById('nvEdit'); if (ed) ed.onclick = e => { e.preventDefault(); const f = document.getElementById('nvPf'); f.hidden = !f.hidden; };
     const li = document.getElementById('nvIn'); if (li) li.onclick = () => login.click();
+    const pic = document.getElementById('nvPic');
+    if (pic) pic.onchange = async () => { const fl = pic.files[0]; if (!fl) return; try { await FB.savePhoto(fl); draw(user, list); } catch (e) { console.error(e); alert(T('photo_fail')); } };
     const sv = document.getElementById('nvSave');
     if (sv) sv.onclick = async () => {
-      const n = document.getElementById('nvNick').value.trim(), m = document.getElementById('nvMsg');
+      const n = document.getElementById('nvNick').value.trim(), m = document.getElementById('nvMsg'), cur = FB.profile().nick;
+      if (n === cur) { document.getElementById('nvPf').hidden = true; return; }
       if (n.length < 2 || n.length > 20) { m.textContent = T('nick_len'); return; }
       if (/admin/i.test(n)) { m.textContent = T('nick_bad'); return; }
+      if (cur && FB.nickNext()) { m.textContent = T('nick_wait', new Date(FB.nickNext()).toLocaleDateString(window.LOC)); return; }
+      if (cur && !FB.isAdmin() && !confirm(T('nick_confirm'))) return;
       try { await FB.saveProfile(n); draw(user, list); if (window.onNickChange) window.onNickChange(); }
       catch (e) { console.error(e); m.textContent = e.message === 'taken' ? T('nick_taken') : e.message === 'wait' ? T('nick_wait', new Date(FB.nickNext()).toLocaleDateString(window.LOC)) : T('save_fail'); }
     };
     const favs = (list || []).slice().sort();
     document.getElementById('nvFavs').innerHTML = !u ? '' : favs.length
       ? favs.map(n => `<a class="nv-fav" href="index.html?game=${encodeURIComponent(n)}">${esc(GN(n))}</a>`).join('')
-      : '<small style="color:var(--mute,#8a909c)">' + T('fav_hint') + '</small>';
+      : '';
   }
   window.onUserChange = draw;
   if (window.__fbUser) draw(...window.__fbUser);

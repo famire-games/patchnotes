@@ -66,11 +66,14 @@ a{color:var(--acc)}
 #drawer.open{transform:none}#shade{position:fixed;inset:0;background:#0007;display:none;z-index:5}#shade.open{display:block}
 #drawer h3.link{cursor:pointer}#drawer h3.link:hover{color:var(--acc)}
 #drawer h3{margin:4px 0 10px;font-size:15px;display:flex;align-items:center;gap:6px}#drawer .who{color:var(--mute);font-size:13px;margin-bottom:12px}
-.pcard{border:1px solid var(--line);border-radius:12px;padding:12px;background:#171a21}.pcard .pr{display:flex;align-items:center;gap:10px}
-.pcard .av{width:40px;height:40px;border-radius:50%;background:var(--acc);color:#071425;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:17px;flex:0 0 auto}
-.pcard .nm{color:var(--tx);font-weight:700;font-size:15px;line-height:1.3;word-break:break-all}.pcard .lk{font-size:12px;margin-top:2px}.pcard .lk a{color:var(--mute);text-decoration:none}.pcard .lk a:hover{color:var(--tx)}
-.pcard .lbtn{display:block;width:100%;margin-top:8px;background:var(--acc);color:#071425;border:0;border-radius:8px;padding:8px;font:inherit;font-weight:600;cursor:pointer}
-.wbtn{display:block;text-align:center;margin:0 0 14px;background:var(--acc);color:#071425;border-radius:8px;padding:10px;font-weight:700;text-decoration:none;font-size:14px}
+.pcard{border:1px solid var(--line,#262a33);border-radius:12px;padding:14px 12px 10px;background:#171a21;font-size:13px;color:var(--mute,#8a909c)}.pcard .pr{display:flex;align-items:center;gap:12px}
+.pcard .av{position:relative;width:52px;height:52px;border-radius:50%;background:var(--acc,#5aa9ff);color:#071425;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:21px;flex:0 0 auto;cursor:pointer;overflow:visible}
+.pcard .av img{width:100%;height:100%;border-radius:50%;object-fit:cover}.pcard .av .cam{position:absolute;right:-3px;bottom:-3px;width:20px;height:20px;border-radius:50%;background:#2a2f3a;border:2px solid #171a21;display:flex;align-items:center;justify-content:center;font-size:10px}
+.pcard .nm{color:var(--tx,#e6e8ec);font-weight:700;font-size:16px;line-height:1.3;word-break:break-all;display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.pcard .ed{background:none;border:0;color:var(--mute,#8a909c);cursor:pointer;font-size:13px;padding:2px 4px;border-radius:6px}.pcard .ed:hover{color:var(--tx,#e6e8ec);background:#ffffff12}
+.pcard .ft{display:flex;justify-content:flex-end;gap:12px;margin-top:12px;padding-top:8px;border-top:1px solid var(--line,#262a33);font-size:12px}.pcard .ft a{color:var(--mute,#8a909c);text-decoration:none}.pcard .ft a:hover{color:var(--tx,#e6e8ec)}
+.pcard .lbtn,.pcard .pf button{display:block;width:100%;margin-top:8px;background:var(--acc,#5aa9ff);color:#071425;border:0;border-radius:8px;padding:8px;font:inherit;font-weight:600;cursor:pointer}
+.pcard .pf{margin-top:12px;display:flex;flex-direction:column;gap:4px}.pcard .pf input{background:#0f1115;border:1px solid var(--line,#262a33);color:var(--tx,#e6e8ec);border-radius:8px;padding:7px 9px;font:inherit;font-size:14px}
 .msec{font-size:12px;color:var(--mute);margin:16px 4px 4px;padding-top:12px;border-top:1px solid var(--line)}
 .mi{display:flex;align-items:center;gap:8px;padding:7px 8px;border-radius:8px;color:var(--tx);text-decoration:none;font-size:14px;cursor:pointer}.mi:hover{background:#ffffff0d;color:var(--acc)}
 .mi .ic{width:18px;text-align:center;flex:0 0 auto}#favs,#revs{padding-left:4px}
@@ -119,7 +122,6 @@ footer{color:var(--mute);font-size:12px;text-align:center;padding:20px}
 <div id="shade"></div>
 <aside id="drawer"><h3 id="menuH"></h3><div class="who" id="who"></div>
  <input type="checkbox" id="onlyFav" hidden>
- <a class="wbtn" id="wLink" href="board.html?t=req&amp;write=1"></a>
  <a class="mi" href="index.html"><span class="ic">📋</span><span id="allLink"></span></a>
  <div class="mi" id="favHead"></div><div id="favs"></div>
  <div class="msec" id="myH"></div><div class="mi" id="revHead" style="cursor:default"></div><div id="revs"></div>
@@ -136,7 +138,7 @@ const $=id=>document.getElementById(id);
 // 화면 글자 = 언어별 (i18n.js)
 document.title=T('title');document.querySelector('meta[name=description]').content=T('desc');
 $('brand').innerHTML=T('brand');$('menu').title=T('menu');$('q').placeholder=T('search_ph');$('day').title=T('date_t');$('favTog').title=T('fav_t');
-$('nbLink').textContent=T('nav_notice');$('rqLink').textContent=T('nav_req');$('wLink').textContent='✎ '+T('write_post');$('allLink').textContent=T('nav_all');$('myH').textContent=T('my_menu');$('bdH').textContent=T('boards');
+$('nbLink').textContent=T('nav_notice');$('rqLink').textContent=T('nav_req');$('allLink').textContent=T('nav_all');$('myH').textContent=T('my_menu');$('bdH').textContent=T('boards');
 $('infoBtn').textContent=T('info_btn');$('menuH').textContent='☰ '+T('menu');$('favHead').textContent=T('favlist');$('favHead').title=T('favlist_t');$('revHead').textContent=T('my_reviews');
 document.querySelectorAll('.ad').forEach(a=>a.textContent=T('ad'));$('note').textContent=T('footer_note');$('login').before(langPicker());
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -170,25 +172,29 @@ function fillGames(){
 function drawUser(){fillGames();
  $('loginTxt').textContent=user?user.name:T('login');
  const P=user&&window.FB?FB.profile():{};
- $('who').innerHTML=user?`<div class="pcard"><div class="pr"><div class="av">${esc((P.nick||'?').slice(0,1).toUpperCase())}</div><div><div class="nm">${P.country?FLAG(P.country):''}${esc(user.name)}</div>
-  <div class="lk"><a href="#" id="pfEdit">${T('edit_nick')}</a> · <a href="#" id="logout">${T('logout')}</a>${FB.isAdmin()?' · <a href="admin.html">'+T('admin_page')+'</a>':''}</div></div></div><div id="pfBox"${P.nick?' hidden':''}>${profForm()}</div></div>`
+ $('who').innerHTML=user?`<div class="pcard"><div class="pr"><label class="av" title="${T('photo_t')}">${P.photo?`<img src="${P.photo}" alt="">`:esc((P.nick||'?').slice(0,1).toUpperCase())}<span class="cam">📷</span><input type="file" id="pfPic" accept="image/*" hidden></label>
+  <div class="nm">${P.country?FLAG(P.country):''}${esc(user.name)}<button class="ed" id="pfEdit" title="${T('edit_nick')}">✎</button></div></div>
+  <div id="pfBox"${P.nick?' hidden':''}>${profForm()}</div>
+  <div class="ft"><a href="#" id="logout">${T('logout')}</a>${FB.isAdmin()?'<a href="admin.html">'+T('admin_page')+'</a>':''}</div></div>`
   :`<div class="pcard">${T('login_for_fav')}<button class="lbtn" id="dLogin">${T('login')}</button></div>`;
  const ps=$('pfSave');if(ps)ps.onclick=saveProf;
- const pe=$('pfEdit');if(pe)pe.onclick=e=>{e.preventDefault();$('pfBox').hidden=!$('pfBox').hidden};
+ const pe=$('pfEdit');if(pe)pe.onclick=e=>{e.preventDefault();$('pfBox').hidden=!$('pfBox').hidden;$('pfBox').hidden||$('pfNick').focus()};
+ const pp=$('pfPic');if(pp)pp.onchange=async()=>{const fl=pp.files[0];if(!fl)return;try{await FB.savePhoto(fl);drawUser()}catch(er){console.error(er);alert(T('photo_fail'))}};
  const dl=$('dLogin');if(dl)dl.onclick=()=>$('login').click();
  const lo=$('logout'); if(lo) lo.onclick=e=>{e.preventDefault();window.FB&&FB.logout()};
  const g=[...favs].sort();
  const rv=user&&window.FB?FB.profile().reviews||[]:[],ri=rv.map(p=>items.find(i=>PID(i)===p)).filter(Boolean);
  $('revHead').hidden=!user;$('myH').hidden=!user;$('revs').innerHTML=!user?'':ri.length?ri.map(i=>`<div class="fav rev" data-rev="${esc(PID(i))}">${ICON(i)?`<img src="${ICON(i)}" alt="">`:''}<span><b>${esc(GN(i.game))}</b><br><small>${esc(TX(i).title)}</small></span></div>`).join(''):'<small style="color:var(--mute)">'+T('no_reviews')+'</small>';
- $('favs').innerHTML=!user?'':g.length?g.map(n=>{const it=items.find(i=>i.game===n)||{};return `<div class="fav" data-g="${esc(n)}">${ICON(it)?`<img src="${ICON(it)}" alt="">`:''}<span>${esc(GN(n))}</span><button class="rm" data-rm="${esc(n)}" title="${T('clear')}">✕</button></div>`}).join(''):'<small style="color:var(--mute)">'+T('fav_hint')+'</small>';
+ $('favs').innerHTML=!user?'':g.length?g.map(n=>{const it=items.find(i=>i.game===n)||{};return `<div class="fav" data-g="${esc(n)}">${ICON(it)?`<img src="${ICON(it)}" alt="">`:''}<span>${esc(GN(n))}</span><button class="rm" data-rm="${esc(n)}" title="${T('clear')}">✕</button></div>`}).join(''):'';
 }
-function profForm(){const p=FB.profile(),w=FB.nickNext();
- return `<div class="prof"><b style="color:var(--tx);font-size:13px">${T('profile')}</b><label>${T('nick')}<input id="pfNick" maxlength="20" placeholder="${T('nick_ph')}" value="${esc(p.nick)}"${w?' disabled':''}></label>
- <small style="color:var(--mute)">${w?T('nick_wait',new Date(w).toLocaleDateString(LOC)):T('nick_once')}</small>
- <label>${T('country')}<span style="color:var(--tx);font-size:14px">${p.country?FLAG(p.country)+esc(CNAME(p.country)):'-'}</span><small>${T('country_auto')}</small></label><button id="pfSave">${T('save')}</button><small id="pfMsg"></small></div>`}
-async function saveProf(){const n=$('pfNick').value.trim(),m=$('pfMsg');
+function profForm(){const p=FB.profile();
+ return `<div class="pf"><input id="pfNick" maxlength="20" placeholder="${T('nick_ph')}" value="${esc(p.nick)}"><button id="pfSave">${T('save')}</button><small id="pfMsg"></small></div>`}
+async function saveProf(){const n=$('pfNick').value.trim(),m=$('pfMsg'),P=FB.profile();
+ if(n===P.nick){$('pfBox').hidden=true;return}
+ if(P.nick&&FB.nickNext()){m.style.color='var(--down)';m.textContent=T('nick_wait',new Date(FB.nickNext()).toLocaleDateString(LOC));return}
  if(n.length<2||n.length>20){m.style.color='var(--down)';m.textContent=T('nick_len');return}
  if(/admin/i.test(n)){m.style.color='var(--down)';m.textContent=T('nick_bad');return}
+ if(P.nick&&!FB.isAdmin()&&!confirm(T('nick_confirm')))return;
  try{await FB.saveProfile(n);user.name=n;$('loginTxt').textContent=n;drawUser();if(cur)drawCm()}
  catch(e){console.error(e);m.style.color='var(--down)';m.textContent=e.message==='taken'?T('nick_taken'):e.message==='wait'?T('nick_wait',new Date(FB.nickNext()).toLocaleDateString(LOC)):T('save_fail')}}
 function openDrawer(){$('drawer').classList.add('open');$('shade').classList.add('open')}
