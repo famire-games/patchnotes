@@ -33,8 +33,13 @@ service cloud.firestore {
       allow read: if request.auth != null && request.auth.uid == uid;
       allow write: if request.auth != null && request.auth.uid == uid
         && (!('nick' in request.resource.data)
-            || (resource != null && resource.data.get('nick', null) == request.resource.data.nick)
+            || (resource != null && resource.data.get('nick', null) == request.resource.data.nick
+                && request.resource.data.get('nickAt', null) == resource.data.get('nickAt', null))
             || (request.resource.data.nick is string
+                // 닉네임 변경은 30일에 한 번 (처음 정할 때·관리자는 예외). nickAt = 바꾼 시각(서버 시간)
+                && request.resource.data.nickAt == request.time
+                && (resource == null || resource.data.get('nick', '') == '' || resource.data.get('nickAt', null) == null
+                    || isAdmin() || request.time > resource.data.nickAt + duration.value(30, 'd'))
                 && request.resource.data.nick.matches('[^/]{2,20}') && !request.resource.data.nick.matches('[.]+') && !request.resource.data.nick.lower().matches('.*admin.*')
                 && getAfter(/databases/$(database)/documents/nicks/$(request.resource.data.nick.lower())).data.uid == uid));
     }

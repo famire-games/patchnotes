@@ -31,17 +31,21 @@ window.FB = {
   // 닉네임: users/{uid}.nick (활동은 닉네임으로만), 국가: profiles/{uid}.country (서버가 기록)
   profile: () => prof,
   isAdmin: () => admin,
+  // 닉네임 다음 변경 가능 시각(ms). 0 = 지금 바꿀 수 있음 (처음 정하기·관리자 포함). 30일에 한 번
+  nickNext: () => { if (!prof.nick || !prof.nickAt || admin) return 0; const t = prof.nickAt + 30 * 864e5; return t > Date.now() ? t : 0; },
   // 닉네임 중복 막기: nicks/{소문자 닉네임} = {uid} 를 같이 씀. 이미 남이 쓰면 규칙이 거절 → 'taken'
   saveProfile: async (nick) => {
+    if (nick === prof.nick) return;
+    if (FB.nickNext()) throw new Error('wait');
     const key = nick.toLowerCase(), old = (prof.nick || '').toLowerCase();
     const cur = await getDoc(doc(db, 'nicks', key));
     if (cur.exists() && cur.data().uid !== uid) throw new Error('taken');
     const b = writeBatch(db);
     if (!cur.exists()) b.set(doc(db, 'nicks', key), { uid });
     if (old && old !== key) b.delete(doc(db, 'nicks', old));
-    b.set(doc(db, 'users', uid), { nick }, { merge: true });
-    try { await b.commit(); } catch (e) { if ((await getDoc(doc(db, 'nicks', key))).data()?.uid !== uid) throw new Error('taken'); throw e; }
-    prof = { ...prof, nick };
+    b.set(doc(db, 'users', uid), { nick, nickAt: serverTimestamp() }, { merge: true });
+    try { await b.commit(); } catch (e) { if ((await getDoc(doc(db, 'nicks', key))).data()?.uid !== uid) throw new Error('taken'); if (FB.nickNext()) throw new Error('wait'); throw e; }
+    prof = { ...prof, nick, nickAt: Date.now() };
   },
   getStars: async (pid) => { const s = await getDoc(doc(db, 'patches', pid)); const d = s.exists() ? s.data() : {}; return { stars: d.stars || {}, ctry: d.ctry || {} }; },
   // n = 0 이면 내 별점 취소
@@ -101,7 +105,7 @@ window.FB = {
 onAuthStateChanged(auth, async (u) => {
   uid = u ? u.uid : null; prof = { nick: '', country: '', reviews: [] };
   let list = [];
-  if (u) { try { const s = await getDoc(doc(db, 'users', u.uid)); const d = s.exists() ? s.data() : {}; list = d.favs || []; prof = { nick: d.nick || '', country: '', reviews: d.reviews || [] }; } catch (e) { console.error('즐겨찾기 불러오기 실패', e); } }
+  if (u) { try { const s = await getDoc(doc(db, 'users', u.uid)); const d = s.exists() ? s.data() : {}; list = d.favs || []; prof = { nick: d.nick || '', nickAt: d.nickAt && d.nickAt.toMillis ? d.nickAt.toMillis() : 0, country: '', reviews: d.reviews || [] }; } catch (e) { console.error('즐겨찾기 불러오기 실패', e); } }
   admin = false;
   if (u) { try { prof.banned = (await getDoc(doc(db, 'banned', u.uid))).exists(); } catch (e) {} }
   if (u) { try { await getDoc(doc(db, 'admin', 'check')); admin = true; } catch (e) {} }
