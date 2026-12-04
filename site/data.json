@@ -1102,6 +1102,105 @@
    }
   },
   {
+   "gid": "wow:24315749",
+   "appid": "wow",
+   "game": "월드 오브 워크래프트",
+   "date": 1796258880,
+   "url": "https://news.blizzard.com/ko-kr/article/24315749/2026-12-3",
+   "origTitle": "긴급 수정 사항: 2026년 12월 3일",
+   "img": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/r0/R017BYS6F3Y51796265179241.png",
+   "title": "월드 오브 워크래프트 긴급 수정 사항",
+   "summary": "월드 오브 워크래프트에 직업, 전승, 야외 콘텐츠와 관련된 긴급 수정 사항이 적용되었습니다. 능력치로 무기 막기나 회피를 획득하지 못하던 문제가 해결되었으며, 죽음의 기사 룬벼리기 오류가 수정되었습니다. 또한 특정 지역에서 발생하던 접속 해제 현상 등이 개선되었습니다.",
+   "highlights": [
+    "능력치로부터 무기 막기 및 회피를 획득하지 않던 문제 수정",
+    "죽음의 기사 룬벼리기 불가 현상 수정",
+    "실버문 및 맹독 심연 공격대 접속 해제 현상 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "플레이어가 능력치로부터 무기 막기나 회피를 획득하지 않던 문제 수정",
+    "죽음의 기사가 룬벼리기를 할 수 없던 문제를 수정",
+    "하이잘 산에서 테라모어로 순간이동할 수 없었던 문제 수정",
+    "옴니움 장서 도입 퀘스트 관련 오류 수정",
+    "실버문과 맹독 심연 공격대 접속 해제 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "World of Warcraft Hotfixes",
+     "summary": "Hotfixes have been released for World of Warcraft addressing various class, lore, and outdoor content issues. A bug where players did not gain Parry or Dodge from stats has been fixed, along with an issue preventing Death Knights from using Runeforging. Additionally, disconnections in Silvermoon and the Maw of Torment raid have been resolved.",
+     "highlights": [
+      "Fixed an issue where players did not gain Parry or Dodge from stats",
+      "Fixed Death Knight Runeforging issue",
+      "Resolved disconnections in Silvermoon and Maw of Torment"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed an issue where players did not gain Parry or Dodge from stats",
+      "Fixed an issue where Death Knights could not use Runeforging",
+      "Fixed an issue preventing players from teleporting to Theramore from Mount Hyjal",
+      "Fixed Tome of Omnium introduction quest issues",
+      "Fixed disconnections in Silvermoon and Maw of Torment"
+     ]
+    },
+    "ja": {
+     "title": "World of Warcraft ホットフィックス",
+     "summary": "World of Warcraftにクラス、伝承、フィールドコンテンツに関するホットフィックスが適用されました。ステータスからパリィや回避を獲得できなかった問題や、デスナイトがルーン鍛冶を行えなかった問題が修正されました。また、特定の地域での切断現象も改善されました。",
+     "highlights": [
+      "ステータスからパリィや回避を獲得できなかった問題を修正",
+      "デスナイトのルーン鍛冶の不具合を修正",
+      "シルバームーンと苦悶の口での切断現象を修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "プレイヤーがステータスからパリィや回避を獲得していなかった問題を修正",
+      "デスナイトがルーン鍛冶を行えなかった問題を修正",
+      "ハイジャル山からテレモアへテレポートできなかった問題を修正",
+      "オムニウムの書庫クエスト関連の不具合を修正",
+      "シルバームーンと苦悶の口での切断問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "《魔兽世界》在线修正",
+     "summary": "《魔兽世界》发布了针对职业、剧情和户外内容的在线修正。修复了玩家无法从属性中获得招架或闪避的问题，以及死亡骑士无法使用符文锻造的错误。此外，还解决了银月城和苦难喉雷霆团队副本中的断线问题。",
+     "highlights": [
+      "修复玩家无法从属性获得招架或闪避的问题",
+      "修复死亡骑士无法符文锻造的问题",
+      "修复银月城和苦难喉团本断线问题"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了玩家从属性中无法获得招架或闪避的问题",
+      "修复了死亡骑士无法进行符文锻造的问题",
+      "修复了玩家无法从海加尔山传送到塞拉摩的问题",
+      "修复了全知文集引导任务相关错误",
+      "修复了银月城和苦难喉团队副本中的断线问题"
+     ]
+    },
+    "pt": {
+     "title": "Correções ao Vivo de World of Warcraft",
+     "summary": "Foram lançadas correções ao vivo para World of Warcraft abordando problemas de classes, tradição e conteúdo externo. Um bug em que os jogadores não ganhavam Aparar ou Esquiva através de atributos foi corrigido, junto com um problema que impedia Cavaleiros da Morte de usar Forja de Runas. Além disso, desconexões na Luaprata e na raide Fosso do Tormento foram resolvidas.",
+     "highlights": [
+      "Corrigido problema em que jogadores não ganhavam Aparar ou Esquiva de atributos",
+      "Corrigido problema de Forja de Runas dos Cavaleiros da Morte",
+      "Resolvidas desconexões na Luaprata e no Fosso do Tormento"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um problema em que os jogadores não ganhavam Aparar ou Esquiva dos atributos",
+      "Corrigido um problema em que Cavaleiros da Morte não conseguiam usar Forja de Runas",
+      "Corrigido um problema em que jogadores não conseguiam se teleportar para Theramore do Monte Hyjal",
+      "Corrigido problemas com a missão introdutória do Tomo do Ônium",
+      "Corrigido problemas de desconexão em Luaprata e no Fosso do Tormento"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1851095567570742",
    "appid": 2246340,
    "game": "몬스터 헌터 와일즈",
@@ -8179,13 +8278,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out this season. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' launches December 1st, Battlegrounds Rating reset",
-      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Misha (Hero Power 'Sharp Strategy')",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1st; Battlegrounds ratings reset",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Origin of Elements (Tavern Spells that synergize well with Elementals)",
+      "New heroes: Eternus, Boss Vanyessa (Hero Power 'Sharpened Strategy')",
       "Return of the Timewarp Tavern: Purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword removed from bonus pool",
+      "Trinkets rotated out of the season; Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -16181,10 +16280,10 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Umamusume October 30 Update",
-     "summary": "In a maintenance-free update, new playable ★3 Umamusume Ines Fujin and new support card banners were released, along with the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Uma Musume October 30 Update",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Ines Fujin",
+      "★3 Aines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
       "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
@@ -16192,8 +16291,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in Home screen voice lines and training events",
-      "Fixed line break issues in Tamamo Cross SSR episodes"
+      "Fixed mistranslations and spacing errors in home screen voices and training events",
+      "Fixed line breaks in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -20471,7 +20570,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -23435,23 +23534,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include viewing battle logs and battle data on the selection screen.",
      "highlights": [
-      "Added Regulation M-C Pokémon and Held Items",
-      "New Feature: Battle Log (records all actions from the current battle)",
-      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "Added Pokémon and held items for Regulation M-C",
+      "New feature: Log view (records all actions from the current battle)",
+      "New feature: Selection support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Slash can now be used"
+      "Can now use Slash"
      ],
      "nerfs": [
-      "Politoed: Cannot use Scratch",
-      "Archaludon: Cannot use Mirror Coat and Metal Burst",
-      "Wish PP 12 -> 8",
-      "Strength Sap PP 12 -> 8"
+      "Politoed: Can no longer use Pound",
+      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
+      "Wish PP changed from 12 to 8",
+      "Strength Sap PP changed from 12 to 8"
      ],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -32946,7 +33045,7 @@
    }
   }
  ],
- "updated": 1796337519557,
+ "updated": 1796357628884,
  "merged": [
   "1849827110445079",
   "1849827110428767",
