@@ -1,6 +1,392 @@
 {
  "items": [
   {
+   "gid": "maplestory-ev:1424",
+   "appid": "maplestory",
+   "game": "메이플스토리",
+   "date": 1796518800,
+   "url": "https://maplestory.nexon.com/News/Event/1424",
+   "origTitle": "썬데이 메이플",
+   "ev": {
+    "s": 1796482800,
+    "e": 1796569199
+   },
+   "img": "https://file.nexon.com/NxFile/download/FileDownloader.aspx?oidFile=4764901031022691118",
+   "title": "썬데이 메이플 이벤트",
+   "summary": "메이플스토리에서 썬데이 메이플 이벤트가 진행됩니다. 이벤트 기간 동안 다양한 혜택을 확인해 보세요.",
+   "highlights": [
+    "썬데이 메이플 이벤트 진행"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Sunday Maple Event",
+     "summary": "The Sunday Maple event is underway in MapleStory. Check out the various benefits available during the event period.",
+     "highlights": [
+      "Sunday Maple event in progress"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "サンデーメイプルイベント",
+     "summary": "メイプルストーリーでサンデーメイプルイベントが開催されます。イベント期間中の様々な特典をご確認ください。",
+     "highlights": [
+      "サンデーメイプルイベント開催"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "周日枫叶活动",
+     "summary": "冒险岛正在进行周日枫叶活动。请查看活动期间的各种福利。",
+     "highlights": [
+      "进行周日枫叶活动"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Evento Sunday Maple",
+     "summary": "O evento Sunday Maple está rolando no MapleStory. Confira os vários benefícios disponíveis durante o período do evento.",
+     "highlights": [
+      "Evento Sunday Maple em andamento"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1851095567577314",
+   "appid": 2139460,
+   "game": "원스 휴먼",
+   "date": 1796379371,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567577314",
+   "origTitle": "3.2.2 Bug Fixes (December 4)",
+   "title": "원스 휴먼 3.2.2 버그 수정 패치 (12월 4일)",
+   "summary": "원스 휴먼(Once Human) 3.2.2 패치를 통해 미쓰코의 흔적 관련 오류가 수정되고 보상이 재지급 및 복구됩니다. 또한 일부 수중 익사 현상, 의상 클리핑 및 탑승물 물리 오류가 해결되었습니다.",
+   "highlights": [
+    "미쓰코의 흔적 관련 보상 미지급 오류 수정 및 우편 지급",
+    "12월 월간 챌린지 미쓰코의 흔적 포인트 자동 복구",
+    "시나리오 챌린지 모드 상자 해제 요구 점수 400/800점으로 하향",
+    "수면 도달 후 지속 익사 현상 수정",
+    "[주먹 가득한 마음] 여성용 하의 의상 클리핑 수정",
+    "[2인승 항공기] 탑승 시 튀어 오르던 현상 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "위시 머신 보상 처리 시 미쓰코의 흔적 미지급 현상 수정",
+    "일부 수역에서 수면 도달 후 계속 익사하는 현상 수정",
+    "[주먹 가득한 마음] 세트 여성 하의 간헐적 클리핑 수정",
+    "[2인승 항공기] 탑승 중 예상치 않게 튀어 오르는 현상 수정",
+    "12월 [월간 챌린지] 미쓰코의 흔적 포인트 0점 초기화 오류 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Once Human 3.2.2 Bug Fixes (Dec 4)",
+     "summary": "The Once Human 3.2.2 patch fixes issues with Mitsuko's Marks, restoring points and mailing missing rewards. It also resolves drowning glitches, clothing clipping, and vehicle bouncing issues.",
+     "highlights": [
+      "Fixed Mitsuko's Marks not awarding correctly; affected rewards sent via mail",
+      "Automatically restored Mitsuko's Mark points from December Monthly Challenges",
+      "Lowered Mod Crate unlock requirements in Scenario Challenges to 400/800 points",
+      "Fixed issue where players kept drowning after reaching the surface",
+      "Fixed clipping with the [Fistful of Heart] female bottoms",
+      "Fixed unexpected bouncing while riding the [Two-Seater Aircraft]"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed issue where Mitsuko's Marks were not awarded correctly when Wish Machine rewards were processed",
+      "Fixed issue where players could continue drowning after reaching the surface in certain bodies of water",
+      "Fixed issue where female bottoms in the [Fistful of Heart] Set could occasionally clip",
+      "Fixed issue where the [Two-Seater Aircraft] could bounce unexpectedly while players were riding in it",
+      "Fixed issue where Mitsuko's Mark points from the December [Monthly Challenge] were incorrectly reset to zero"
+     ]
+    },
+    "ja": {
+     "title": "원스 휴먼 バグ修正パッチ 3.2.2 (12月4日)",
+     "summary": "원스 휴먼（Once Human）の3.2.2パッチにて、ミツコの刻印に関する不具合が修正され、報酬の再配布やポイントの自動復旧が行われます。また、水面での溺死バグや衣装のクリッピング、乗り物の挙動が改善されました。",
+     "highlights": [
+      "ミツコの刻印が正常に獲得できなかった問題の修正と報酬のメール配布",
+      "12月の「マンスリーチャレンジ」で失われたミツコの刻印ポイントの自動復旧",
+      "「シナリオチャレンジ」のMod木箱の解放に必要なポイントが400/800点に下方修正",
+      "水面に到達した後も溺れ続ける不具合の修正",
+      "[拳いっぱいのハート]女性用ボトムスのクリッピング修正",
+      "[2人乗り航空機]搭乗中の予期せぬバウンド現象の修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "ウィッシュマシン報酬処理時にミツコの刻印が正しく付与されなかった問題を修正",
+      "特定の水域で水面に到達した後もプレイヤーが溺れ続ける問題を修正",
+      "[拳いっぱいのハート]セットの女性用ボトムスが時々クリップする問題を修正",
+      "プレイヤーが搭乗中に[2人乗り航空機]が予期せぬバウンドをする問題を修正",
+      "12月の[マンスリーチャレンジ]のミツコの刻印ポイントが誤って0にリセットされた問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "《七日世界》3.2.2 Bug修复补丁（12月4日）",
+     "summary": "《七日世界》（Once Human）3.2.2版本更新修复了三知子的印记相关问题，自动恢复了相关积分并通过邮件补发奖励。同时修复了溺水残留、外观穿模及载具弹跳等Bug。",
+     "highlights": [
+      "修复三知子印记未正确发放的问题，受影响奖励将通过邮件补发",
+      "自动恢复12月【月度挑战】中获得的三知子印记积分",
+      "【剧本挑战】中解锁模组箱的积分需求下调至400/800分",
+      "修复浮出水面后持续溺水的问题",
+      "修复【满腔热血】套装女性下装偶尔穿模的问题",
+      "修复乘坐【双人飞行器】时发生意外弹跳的问题"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了处理许愿机奖励时未正确发放三知子印记的问题",
+      "修复了玩家在某些水域游到水面后仍会继续溺水的问题",
+      "修复了【满腔热血】套装女性下装偶尔穿模的问题",
+      "修复了玩家乘坐【双人飞行器】时载具意外弹跳的问题",
+      "修复了12月【月度挑战】的三知子印记积分被错误重置为零的问题"
+     ]
+    },
+    "pt": {
+     "title": "Correções de Bugs 3.2.2 de Once Human (4 de dez.)",
+     "summary": "A atualização 3.2.2 de Once Human corrige problemas com as Marcas da Mitsuko, restaurando pontos e enviando recompensas por correio. Também resolve falhas de afogamento, sobreposição de roupas e o comportamento de veículos.",
+     "highlights": [
+      "Corrigido o problema em que as Marcas da Mitsuko não eram concedidas corretamente; recompensas enviadas por correio",
+      "Restauração automática dos pontos de Marcas da Mitsuko dos Desafios Mensais de dezembro",
+      "Requisitos de pontos para desbloquear Caixas de Mod nos Desafios de Cenário reduzidos para 400/800",
+      "Corrigido bug em que jogadores continuavam afogando após alcançar a superfície",
+      "Corrigida sobreposição nas calças femininas do conjunto [Coração Cheio de Garra]",
+      "Corrigido salto inesperado ao pilotar a [Aeronave de Dois Lugares]"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido o problema em que as Marcas da Mitsuko não eram concedidas corretamente ao processar recompensas da Máquina dos Desejos",
+      "Corrigido o problema em que os jogadores continuavam afogando após alcançar a superfície em certas águas",
+      "Corrigido o problema de sobreposição ocasional nas calças femininas do conjunto [Coração Cheio de Garra]",
+      "Corrigido o problema em que a [Aeronave de Dois Lugares] dava saltos inesperados com jogadores a bordo",
+      "Corrigido o problema em que os pontos de Marcas da Mitsuko do [Desafio Mensal] de dezembro foram zerados incorretamente"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1851095567577048",
+   "appid": 236390,
+   "game": "워 썬더",
+   "date": 1796375060,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567577048",
+   "origTitle": "Update 2.61.0.63",
+   "title": "워 썬더 업데이트 2.61.0.63",
+   "summary": "해전 함선 및 잠수함 테스트 관련 밸런스 조정과 기능 개선이 진행되었습니다. 폭뢰 침강 속도 및 소나 추가와 더불어 조작 지연 및 각종 사운드, 그래픽 오류가 수정되었습니다.",
+   "highlights": [
+    "실제 소나를 장착했던 모든 함선에 소나 장비 추가",
+    "폭뢰 크기 파라미터 수정 및 침강 속도 증가",
+    "잠수함의 포탄 저항력 및 밸러스트 탱크 작동 속도 조정",
+    "하이드로폰에 아군 함선 표시 및 조작 힌트 추가",
+    "입력 지연 및 입력 무시 관련 조작 문제 해결"
+   ],
+   "buffs": [
+    "폭뢰가 더 빠르게 가라앉도록 변경",
+    "잠수함 재잠항 시 대기 딜레이 삭제"
+   ],
+   "nerfs": [
+    "포탄에 대한 잠수함의 과도한 저항력 감소",
+    "잠수함 밸러스트 탱크 주수 및 배수 속도 소폭 감소"
+   ],
+   "fixes": [
+    "AI 사수가 잠항 중인 잠수함을 공격하던 버그 수정",
+    "어뢰가 최적 경로 대신 원을 그리며 선회하던 현상 수정",
+    "잠망경 시점 화면 일부가 깜빡거리던 문제 수정",
+    "근동(Near East) 미션에서 물체가 공중에 떠 있던 현상 수정",
+    "조작 시 입력 지연 및 입력이 누락되던 버그 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "War Thunder Update 2.61.0.63",
+     "summary": "This update introduces adjustments to naval vessels and ongoing submarine testing, including historical sonar additions and balance tweaks. It also resolves critical control input delays alongside several audio and visual fixes.",
+     "highlights": [
+      "Sonars added to all ships with historical sonar equipment",
+      "Depth charges now sink faster",
+      "Submarine shell resistance and ballast tank speed adjusted",
+      "Allied ship indicators and hints added to hydrophones",
+      "Control input delay and missing input issues resolved"
+     ],
+     "buffs": [
+      "Depth charges now sink faster",
+      "Disabled the delay before re-submerging for submarines"
+     ],
+     "nerfs": [
+      "Reduced submarines' overestimated resistance against artillery shells",
+      "Slightly reduced submarine ballast tank filling and emptying speed"
+     ],
+     "fixes": [
+      "Fixed a bug causing AI gunners to shoot at submerged submarines",
+      "Fixed torpedoes sometimes turning in circles instead of taking the shortest route",
+      "Fixed screen flickering between surface and underwater views in periscope mode",
+      "Fixed floating objects in the Near East mission",
+      "Fixed critical issues causing control input delays or missing inputs"
+     ]
+    },
+    "ja": {
+     "title": "『War Thunder』アップデート 2.61.0.63",
+     "summary": "海戦艦艇および潜水艦テストに関するバランス調整と機能改善が実施されました。爆雷の沈降速度向上やソナーの追加に加え、操作入力の遅延や各種不具合が修正されています。",
+     "highlights": [
+      "史実で装備していた全艦艇にソナーを追加",
+      "爆雷の沈降速度が向上",
+      "潜水艦の砲弾耐性およびバラストタンク動作速度を調整",
+      "ハイドロフォンに味方艦艇の表示と操作ヒントを追加",
+      "入力遅延および入力不具合を修正"
+     ],
+     "buffs": [
+      "爆雷の沈降速度を向上",
+      "潜水艦の再潜航前の待機遅延を撤廃"
+     ],
+     "nerfs": [
+      "砲弾に対する潜水艦の過剰な耐性を低減",
+      "潜水艦のバラストタンク注排水速度をわずかに低下"
+     ],
+     "fixes": [
+      "AI銃砲手が潜航中の潜水艦を射撃していたバグを修正",
+      "魚雷が最短ルートをとらず円を描くように旋回していた不具合を修正",
+      "潜望鏡視点で水上と水中表示が明滅・点滅する問題を修正",
+      "「中東」ミッションで一部オブジェクトが浮遊していた不具合を修正",
+      "操作入力の遅延や入力が認識されない問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "《战争雷霆》更新 2.61.0.63",
+     "summary": "本次更新对海战舰艇及潜艇测试进行了平衡与功能调整，为具备历史配置的舰艇补充了声呐。同时修复了严重的按键输入延迟以及多项视音频错误。",
+     "highlights": [
+      "为历史上搭载声呐的所有舰艇实装声呐",
+      "深水炸弹下沉速度加快",
+      "调整潜艇对火炮炮弹的抗性及压载水舱注排水速度",
+      "声呐听音器新增友军舰艇标记与操作提示",
+      "修复控制输入延迟及无法识别输入的问题"
+     ],
+     "buffs": [
+      "深水炸弹下沉速度加快",
+      "移除了潜艇重新下潜前的延迟时间"
+     ],
+     "nerfs": [
+      "降低了潜艇对火炮炮弹过高的抗性",
+      "略微降低潜艇压载水舱的注水和排水速度"
+     ],
+     "fixes": [
+      "修复了AI炮手向处于潜航状态的潜艇射击的问题",
+      "修复了鱼雷有时不走最优路线而是绕圈航行的问题",
+      "修复了潜望镜视角下画面在水面与水下之间闪烁的问题",
+      "修复了“近东”任务中部分物体悬空浮空的问题",
+      "修复了导致按键输入延迟或完全无响应的操作控制问题"
+     ]
+    },
+    "pt": {
+     "title": "War Thunder - Atualização 2.61.0.63",
+     "summary": "A atualização traz ajustes para embarcações e para os testes de submarinos, incluindo a adição de sonares históricos. Também foram corrigidos atrasos graves de resposta nos controles e diversos erros visuais e de áudio.",
+     "highlights": [
+      "Adição de sonares a todos os navios que os possuíam historicamente",
+      "Cargas de profundidade agora afundam mais rápido",
+      "Ajustes na resistência a projéteis e velocidade do tanque de lastro dos submarinos",
+      "Indicação de navios aliados e dicas de controle adicionadas ao hidrofone",
+      "Correção de atrasos nos comandos e falta de registro de entradas"
+     ],
+     "buffs": [
+      "Cargas de profundidade agora afundam mais rapidamente",
+      "Removido o atraso antes de submergir novamente em submarinos"
+     ],
+     "nerfs": [
+      "Reduzida a resistência superestimada dos submarinos contra projéteis de artilharia",
+      "Reduzida levemente a velocidade de enchimento e esvaziamento dos tanques de lastro"
+     ],
+     "fixes": [
+      "Correção de atiradores da IA disparando contra submarinos submersos",
+      "Correção de torpedos que faziam círculos em vez de seguir o trajeto ideal",
+      "Correção de oscilação visual entre superfície e fundo do mar na visão do periscópio",
+      "Correção de objetos flutuando no ar na missão Oriente Próximo",
+      "Correção de problemas de atraso ou ausência de resposta nos comandos"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "genshin:167624",
+   "appid": "genshin",
+   "game": "원신",
+   "date": 1796356800,
+   "url": "https://genshin.hoyoverse.com/ko/news/detail/167624",
+   "origTitle": "「기나긴 밤」 웹이벤트 기간 한정 오픈!",
+   "ev": {
+    "s": 1796313600,
+    "e": 1797350340
+   },
+   "title": "「기나긴 밤」 웹이벤트 기간 한정 오픈",
+   "summary": "원신 「기나긴 밤」 웹이벤트가 시작되었습니다. 웹이벤트 임무를 완료하고 실루엣을 해금하여 원석 보상을 획득해 보세요.",
+   "highlights": [
+    "이벤트 기간 동안 웹이벤트 임무 완료 시 「기나긴 밤의 실루엣」 획득 가능",
+    "실루엣 해금 시 원석 보상 획득 가능",
+    "전부 해금 시 추가 원석 보상 획득 가능"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "\"The Long Night\" Web Event Limited-Time Open",
+     "summary": "The Genshin Impact web event \"The Long Night\" has officially started. Complete web event missions and unlock silhouettes to obtain Primogem rewards.",
+     "highlights": [
+      "Complete web event missions during the event to obtain \"Silhouettes of the Long Night\"",
+      "Unlock silhouettes to obtain Primogem rewards",
+      "Unlock all silhouettes to obtain extra Primogem rewards"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "「長い夜」WEBイベント期間限定開催",
+     "summary": "原神のWEBイベント「長い夜」が開催されました。WEBイベントの任務をクリアしてシルエットを解放し、原石報酬を獲得しましょう。",
+     "highlights": [
+      "イベント期間中、WEBイベント任務をクリアして「長い夜のシルエット」を獲得",
+      "シルエットを解放して原石報酬を獲得",
+      "すべて解放すると追加の原石報酬を獲得"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "「漫长之夜」网页活动限时开启",
+     "summary": "原神「漫长之夜」网页活动现已开启。完成网页活动任务并解锁剪影，即可获取原石奖励。",
+     "highlights": [
+      "活动期间完成网页活动任务可获得「漫长之夜剪影」",
+      "消耗剪影解锁可获得原石奖励",
+      "全部解锁可获得更多原石奖励"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Evento Web \"A Longa Noite\" Aberto por Tempo Limitado",
+     "summary": "O evento web de Genshin Impact \"A Longa Noite\" começou. Complete as missões do evento web e desbloqueie silhuetas para obter Gemas Esenciais.",
+     "highlights": [
+      "Complete missões do evento web durante o período para obter \"Silhuetas da Longa Noite\"",
+      "Desbloqueie silhuetas para obter recompensas de Gemas Esenciais",
+      "Desbloqueie todas as silhuetas para obter mais recompensas de Gemas Esenciais"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1851095567574876",
    "appid": 4000,
    "game": "개리 모드",
@@ -335,114 +721,6 @@
       "Correção da vantagem Fantasma não ocultando jogadores de lanternas",
       "Correção da redefinição indevida de armamentos ao entrar no Prestígio comum",
       "Correção de brecha que permitia sair dos limites do mapa com a Inserção Tática e o Wheelson"
-     ]
-    }
-   }
-  },
-  {
-   "gid": "1851095567572590",
-   "appid": 2139460,
-   "game": "원스 휴먼",
-   "date": 1796297447,
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567572590",
-   "origTitle": "3.2.2 Bug Fixes (December 3)",
-   "title": "12월 3일 3.2.2 버그 수정 안내",
-   "summary": "12월 3일 업데이트를 통해 여러 시스템 및 콘텐츠 오류가 수정되었습니다. 스노우라인 엘리트 조끼 제작 및 해수 수집 버그가 해결되었으며, 커스텀 서버의 가구 배치와 적 생성 좌표 기능이 개선되었습니다. 콘솔 환경의 건축 모드 회수 버튼 오류도 함께 조치되었습니다.",
-   "highlights": [
-    "스노우라인 엘리트 조끼 제작 불가 현상 수정",
-    "라이트포지 상자 수집 임무 카운트 정상화",
-    "커스텀 서버 가구 배치 및 적 생성 좌표 지정 개선",
-    "콘솔 빌드 모드 회수 버튼 오류 수정",
-    "특정 시나리오 해수 채집 오류 수정"
-   ],
-   "buffs": [],
-   "nerfs": [],
-   "fixes": [
-    "스노우라인 엘리트 조끼를 제작할 수 없던 문제 수정",
-    "라이트포지 전리품 상자 복각 수집 임무에서 네온 블레이드 카운트 오류 수정",
-    "[콘솔] 빌드 모드에서 회수 버튼이 간헐적으로 작동하지 않던 문제 수정",
-    "커스텀 서버에서 일부 플레이어가 가구를 배치할 수 없던 문제 수정",
-    "일부 시나리오에서 해수를 정상적으로 채집할 수 없던 문제 수정"
-   ],
-   "i18n": {
-    "en": {
-     "title": "3.2.2 Bug Fixes (December 3)",
-     "summary": "The December 3 update addresses several gameplay and server issues in Once Human. Fixes include resolving crafting issues for the Snowline Elite Vest, fixing seawater gathering, and improving custom server functions. Console build mode and Lightforge Loot Crate collection tracking issues have also been resolved.",
-     "highlights": [
-      "Fixed Snowline Elite Vest crafting issue",
-      "Lightforge Loot Crate collection task fix for Neon Blade - Blade",
-      "Improved enemy spawn coordinate selection on Custom Servers",
-      "Fixed furniture placement on Custom Servers",
-      "Fixed Sea Water collection in certain scenarios"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": [
-      "Fixed an issue where the Snowline Elite Vest could not be crafted",
-      "Fixed an issue where Neon Blade - Blade did not count correctly toward Lightforge Loot Crate collection tasks",
-      "[Console Only] Fixed an issue where the Retrieve button in Build Mode sometimes failed to work",
-      "Fixed an issue where some players on Custom Servers could not place furniture",
-      "Fixed an issue where Sea Water could not be collected properly in some scenarios"
-     ]
-    },
-    "ja": {
-     "title": "12月3日 3.2.2 不具合修正のお知らせ",
-     "summary": "12月3日のアップデートにより、ゲーム内の複数の不具合が修正されました。「スノーラインエリートベスト」のクラフト不可問題や海水採取の不具合が解消されたほか、カスタムサーバーの機能改善が行われました。また、コンソール版の建築モードにおける回収ボタンの動作問題も修正されています。",
-     "highlights": [
-      "「スノーラインエリートベスト」の製作不可問題を修正",
-      "光の篝火クレート収集タスクのカウント不具合を修正",
-      "カスタムサーバーの敵出現座標選択および家具設置を改善・修正",
-      "コンソール版建築モードの回収ボタン不具合を修正",
-      "一部シナリオにおける海水の採取不具合を修正"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": [
-      "「スノーラインエリートベスト」が製作できなかった不具合を修正",
-      "「ネオンブレード - ブレード」が光の篝火復刻クレート収集タスクに正しくカウントされなかった問題を修正",
-      "【コンソール限定】建築モードで回収ボタンが正常に機能しないことがあった不具合を修正",
-      "カスタムサーバーで一部プレイヤーが家具を配置できなかった不具合を修正",
-      "一部のシナリオで海水が正常に採取できなかった不具合を修正"
-     ]
-    },
-    "zh": {
-     "title": "12月3日 3.2.2 问题修复公告",
-     "summary": "12月3日的更新修复了游戏中的多项问题。雪线精英背心无法制作以及海水无法正常采集的异常已解决，同时优化了自定义服务器的家具摆放与刷怪坐标设置。此外，主机端建造模式的回收按键故障也已修复。",
-     "highlights": [
-      "修复雪线精英背心无法制作的问题",
-      "修复光铸宝箱收集任务计数异常",
-      "优化自定义服务器敌人刷新坐标选择并修复家具摆放",
-      "修复主机版建造模式回收按键失效问题",
-      "修复部分剧本中海水采集异常"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": [
-      "修复了【雪线精英背心】无法制作的问题",
-      "修复了【霓虹刃 - 刀】在光铸宝箱返场收集任务中计数不正确的问题",
-      "【仅主机】修复了建造模式下回收按键有时失效的问题",
-      "修复了自定义服务器中部分玩家无法摆放家具的问题",
-      "修复了部分剧本中无法正常采集海水的问题"
-     ]
-    },
-    "pt": {
-     "title": "Correções de Erros da Versão 3.2.2 (3 de Dezembro)",
-     "summary": "A atualização de 3 de dezembro corrige diversos problemas em Once Human. Foram solucionadas falhas na criação do Colete de Elite Linha da Neve e na coleta de Água do Mar, além de melhorias no Servidor Personalizado. O botão de recolher no Modo de Construção nos consoles também foi corrigido.",
-     "highlights": [
-      "Correção na criação do Colete de Elite Linha da Neve",
-      "Correção na contagem de tarefas da Caixa de Espólios Forja da Luz",
-      "Melhoria na seleção de coordenadas de inimigos em Servidores Personalizados",
-      "Correção na colocação de móveis em Servidores Personalizados",
-      "Correção na coleta de Água do Mar em certos cenários"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": [
-      "Correção de um erro em que o Colete de Elite Linha da Neve não podia ser criado",
-      "Correção de contagem incorreta da Lâmina Neon nas tarefas de coleção da Caixa Forja da Luz",
-      "[Apenas Console] Correção de falha no funcionamento do botão Recolher no Modo de Construção",
-      "Correção de erro que impedia jogadores de posicionar móveis em Servidores Personalizados",
-      "Correção de erro em que Água do Mar não podia ser coletada devidamente em certos cenários"
      ]
     }
    }
@@ -1010,6 +1288,83 @@
    }
   },
   {
+   "gid": "1851095567571124",
+   "appid": 389430,
+   "game": "나이트 온라인",
+   "date": 1796265175,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567571124",
+   "origTitle": "Ranking Event!",
+   "ev": {
+    "s": 1701388800,
+    "e": 1704067199
+   },
+   "title": "랭킹 이벤트 안내",
+   "summary": "12월 한 달 동안 래더 포인트를 모아 랭킹 상위권에 도달하면 다양한 보상을 획득할 수 있습니다. 보상은 1월 첫 번째 서버 점검 시 인게임 우편함을 통해 지급되며, 우편함에 보관된 보상은 30일 이내에 수령하지 않으면 삭제됩니다.",
+   "highlights": [
+    "12월 1일부터 12월 31일까지 래더 포인트 랭킹 이벤트 진행",
+    "랭킹 순위에 따라 프리미엄, 변신 스크롤, 날개, 마법의 가방 등 보상 지급",
+    "보상은 1월 첫 점검 시 인게임 우편으로 지급되며 30일 내 수령 필수",
+    "이벤트 종료 직전 캐릭터 이름이나 종족 변경 시 보상 지급에 문제가 발생할 수 있음"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Ranking Event Notice",
+     "summary": "Reach the top of the rankings with Ladder points earned throughout December to win great rewards. Rewards will be delivered via in-game mail during the first server maintenance in January and must be claimed within 30 days.",
+     "highlights": [
+      "Ladder point ranking event held from December 1 to December 31",
+      "Rewards include Switching Premium, transformation scrolls, wings, and Magic Bags based on rank",
+      "Rewards sent via in-game mail during the first January maintenance and expire after 30 days",
+      "Changing character name or race right before the event ends may cause reward delivery issues"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "ランキングイベントのお知らせ",
+     "summary": "12月を通して獲得したラダーポイントでランキング上位に入り、素晴らしい報酬を獲得しましょう。報酬は1月の最初のサーバーメンテナンス時にゲーム内メールで配布され、30日以内に受け取らないと削除されます。",
+     "highlights": [
+      "12月1日から12月31日までラダーポイントランキングイベントを開催",
+      "ランキング順位に応じてプレミアム、変身スクロール、翼、マジックバッグなどの報酬を支給",
+      "報酬は1月の初回メンテ時にゲーム内メールで配布され、30日以内に要受取",
+      "イベント終了直前のキャラクター名や種族の変更は報酬配布に影響する恐れあり"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "排名活动公告",
+     "summary": "在12月期间通过积累天梯积分登上排名榜顶端，即可赢取丰厚奖励。奖励将在1月首次服务器维护期间通过游戏内邮件发放，未在30天内领取的奖励将被删除。",
+     "highlights": [
+      "12月1日至12月31日举办天梯积分排名活动",
+      "根据排名发放高级会员、变身卷轴、翅膀、魔法背包等奖励",
+      "奖励于1月首次维护时通过游戏内邮件发放，须在30天内领取",
+      "活动结束前切勿轻易更改角色名称或种族，以免影响奖励发放"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Aviso de Evento de Ranking",
+     "summary": "Alcance o topo do ranking com os pontos de Ladder acumulados durante o mês de dezembro para ter a chance de ganhar grandes recompensas. As recompensas serão enviadas pelo correio do jogo durante a primeira manutenção de janeiro e devem ser resgatadas em até 30 dias.",
+     "highlights": [
+      "Evento de ranking de pontos de Ladder realizado de 1 a 31 de dezembro",
+      "Recompensas incluem Premium, pergaminhos de transformação, asas e Magic Bags com base na posição",
+      "Recompensas enviadas pelo correio do jogo na primeira manutenção de janeiro com validade de 30 dias",
+      "Evite mudar o nome ou raça do personagem próximo ao fim do evento para evitar problemas na entrega"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1851095567571118",
    "appid": 389430,
    "game": "나이트 온라인",
@@ -1097,6 +1452,69 @@
      "nerfs": [
       "Alteração no sistema de troca da Golden Pickaxe no NPC Kaira"
      ],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "maplestory-ev:1423",
+   "appid": "maplestory",
+   "game": "메이플스토리",
+   "date": 1796259600,
+   "url": "https://maplestory.nexon.com/News/Event/1423",
+   "origTitle": "손자국메달",
+   "ev": {
+    "s": 1796223600,
+    "e": 1797433140
+   },
+   "img": "https://file.nexon.com/NxFile/download/FileDownloader.aspx?oidFile=5269304176403284595",
+   "title": "손자국메달 이벤트",
+   "summary": "메이플스토리에서 손자국메달 이벤트가 진행됩니다. 이벤트 기간 동안 게임 내에서 다양한 혜택과 즐거움을 만나보세요.",
+   "highlights": [
+    "손자국메달 이벤트 진행"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Handprint Medal Event",
+     "summary": "The Handprint Medal event is now live in MapleStory. Enjoy various in-game benefits and fun during the event period.",
+     "highlights": [
+      "Handprint Medal event active"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "手の跡メダルイベント",
+     "summary": "メイプルストーリーで手の跡メダルイベントが開催されます。イベント期間中、ゲーム内で様々な特典や楽しみをお楽しみください。",
+     "highlights": [
+      "手の跡メダルイベント開催"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "手印奖牌活动",
+     "summary": "《冒险岛》现已开启手印奖牌活动。在活动期间，请在游戏中体验各种福利与乐趣。",
+     "highlights": [
+      "进行手印奖牌活动"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Evento de Medalha de Marca de Mão",
+     "summary": "O evento de Medalha de Marca de Mão está disponível no MapleStory. Aproveite vários benefícios e diversão no jogo durante o período do evento.",
+     "highlights": [
+      "Evento de Medalha de Marca de Mão ativo"
+     ],
+     "buffs": [],
+     "nerfs": [],
      "fixes": []
     }
    }
@@ -2235,6 +2653,73 @@
    }
   },
   {
+   "gid": "1851095567567542",
+   "appid": 389430,
+   "game": "나이트 온라인",
+   "date": 1796201210,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567542",
+   "origTitle": "[Server Maintenance] December 2nd 2026, 21:00 EST",
+   "maint": {
+    "s": 1796259600,
+    "e": null
+   },
+   "title": "서버 점검 안내 (2026년 12월 2일)",
+   "summary": "나이트 온라인 서버의 안정적인 연결을 위한 정기 점검이 진행됩니다. 점검 시간 동안 게임 접속이 일시적으로 중단됩니다.",
+   "highlights": [
+    "서버 연결 개선을 위한 일반 점검 진행",
+    "점검 완료 시간 미정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Server Maintenance (December 2, 2026)",
+     "summary": "Routine maintenance will be performed on the Knight Online servers to improve connectivity. The service will be temporarily unavailable during this period.",
+     "highlights": [
+      "General maintenance for improving server connectivity",
+      "Completion time is uncertain"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "サーバーメンテナンス案内 (2026年12月2日)",
+     "summary": "ナイトオンラインの接続環境改善のため、サーバーの定期メンテナンスを実施いたします。作業期間中、ゲームへのアクセスが一時的に中断されます。",
+     "highlights": [
+      "サーバー接続改善のための一般メンテナンスの実施",
+      "メンテナンスの終了時間は未定"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "服务器维护公告（2026年12月2日）",
+     "summary": "为了改善服务器连接质量，将对《骑士在线》服务器进行常规维护。维护期间游戏服务将暂时不可用。",
+     "highlights": [
+      "进行常规维护以改善服务器连接",
+      "维护完成时间尚未确定"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Manutenção de Servidor (2 de dezembro de 2026)",
+     "summary": "Manutenção de rotina será realizada nos servidores do Knight Online para melhorar a conectividade. O serviço ficará temporariamente indisponível durante este período.",
+     "highlights": [
+      "Manutenção geral para melhorar a conectividade do servidor",
+      "O horário de término da manutenção é incerto"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "trickcal:8535207",
    "appid": "trickcal",
    "game": "트릭컬 리바이브",
@@ -2768,6 +3253,78 @@
       "Mercúrio e Mercúrio Radiante não se aplicam mais a campeões no banco",
       "O Ovo de Ouro agora concede progresso corretamente após vitórias em PvE"
      ]
+    }
+   }
+  },
+  {
+   "gid": "1850460853004738",
+   "appid": 322330,
+   "game": "돈스타브 투게더",
+   "date": 1796150748,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004738",
+   "origTitle": "Finder’s Feast - Holiday Skin Event!",
+   "ev": {
+    "s": null,
+    "e": 1735689599
+   },
+   "title": "파인더즈 피스트 - 홀리데이 스킨 이벤트!",
+   "summary": "돈스타브 투게더에서 연말을 맞아 특별한 홀리데이 스킨 이벤트가 시작되었습니다. 매일 페이지를 방문해 선을 받고 놓친 날짜는 2월 말까지 소급하여 수령할 수 있습니다.",
+   "highlights": [
+    "파인더즈 피스트 홀리데이 스킨 이벤트 시작",
+    "매일 이벤트 페이지를 방문하여 홀리데이 테마 선물 획득 가능",
+    "놓친 일일 선물은 이벤트 종료 시점인 2월 말까지 수집 가능"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Finder's Feast - Holiday Skin Event!",
+     "summary": "A special holiday skin event has begun in Don't Starve Together for the holiday season. Visit the Finder's Feast page daily to claim gifts, and catch up on missed days until the event ends in late February.",
+     "highlights": [
+      "Finder's Feast holiday skin event launched",
+      "Visit the event page daily to find holiday-themed gifts",
+      "Missed days can be collected until the event ends at the end of February"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "ファインダーズ・フィースト - ホリデー・スキンイベント！",
+     "summary": "『Don't Starve Together』でホリデーシーズンの特別なスキンイベントが開催されます。期間中毎日ページを訪れてホリデーテーマのギフトを受け取りましょう。見逃した日数分も2月末のイベント終了まで回収可能です。",
+     "highlights": [
+      "ファインダーズ・フィースト・ホリデー・スキンイベントの開催",
+      "毎日イベントページを訪問してホリデーテーマのギフトを獲得",
+      "見逃した日分の報酬は2月末のイベント終了まで回収可能"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "寻宝盛宴 - 节日皮肤活动！",
+     "summary": "《饥荒联机版》迎来了特殊的节日皮肤活动。从现在起访问寻宝盛宴页面领取每日节日主题礼物，错过天数的玩家可以在2月底活动结束前补领。",
+     "highlights": [
+      "开启寻宝盛宴节日皮肤活动",
+      "每日访问活动页面寻找节日主题礼物",
+      "错过的天数可在2月底活动结束前补行收集"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Banquete do Desbravador - Evento de Visuais Festivos!",
+     "summary": "Um evento especial de visuais festivos começou em Don't Starve Together para a temporada de festas. Visite a página do Banquete do Desbravador diariamente para resgatar presentes e recuperar dias perdidos até o final de fevereiro.",
+     "highlights": [
+      "Início do evento de visuais festivos Banquete do Desbravador",
+      "Visite a página do evento diariamente para encontrar presentes temáticos de festas",
+      "Dias perdidos podem ser coletados até o final de fevereiro, quando o evento termina"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
     }
    }
   },
@@ -8274,7 +8831,24 @@
    "buffs": [],
    "nerfs": [],
    "fixes": [],
-   "manual": true
+   "manual": true,
+   "i18n": {
+    "en": {
+     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
+     "summary": "Battlegrounds Season 15 begins on December 1 with Patch 37.2. Three new keywords and two new heroes are added, the Timewarped Tavern returns, and Trinkets are rotating out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final details may vary)",
+     "highlights": [
+      "Battlegrounds Season 15 'Twisted Empire' starts December 1, Battlegrounds Rating reset",
+      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New Heroes: Eternus, Boss Vanyssa (Hero Power 'Sharpened Strategy')",
+      "Timewarped Tavern returns: Purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword excluded from the bonus pool",
+      "Limited-time 2v2 Tavern Brawl"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
   },
   {
    "gid": "1849827110438887",
@@ -16260,7 +16834,25 @@
     "홈 보이스·육성 이벤트 오역·띄어쓰기 수정",
     "타마모 크로스 SSR 에피소드 줄바꿈 수정"
    ],
-   "manual": true
+   "manual": true,
+   "i18n": {
+    "en": {
+     "title": "Uma Musume October 30 Update",
+     "summary": "In an unmaintained update, new playable ★3 Uma Musume Aines Fujin and new support card pick-ups were released, along with the 'Agnes Tachyon's Factor Research' event.",
+     "highlights": [
+      "★3 Aines Fujin",
+      "SSR Mejiro Ryan",
+      "SR Kawakami Princess",
+      "Event: 'Agnes Tachyon's Factor Research' (10/30 ~ 11/10)"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed mistranslations and spacing errors in home voices and training events",
+      "Fixed line breaks in Tamamo Cross SSR episode"
+     ]
+    }
+   }
   },
   {
    "gid": "1847920302236295",
@@ -20526,7 +21118,19 @@
    "origTitle": "Pokémon Champions Ver. 1.2.2",
    "title": "포켓몬 챔피언스 Ver. 1.2.2 — 버그 수정",
    "summary": "몇 가지 버그가 수정되었습니다. 밸런스 변경은 없습니다.",
-   "highlights": []
+   "highlights": [],
+   "i18n": {
+    "en": {
+     "title": "Pokémon Champions Ver. 1.2.2 — Bug Fixes",
+     "summary": "Several bugs were fixed. There are no balance changes.",
+     "highlights": [],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed several bugs"
+     ]
+    }
+   }
   },
   {
    "gid": "1845383656383544",
@@ -23483,7 +24087,30 @@
     "레귤레이션 M-C 포켓몬·지닌 도구 추가",
     "새 기능: 로그 보기(이번 배틀의 모든 행동 기록)",
     "새 기능: 선출 지원(포켓몬 선택 화면에 배틀 데이터 표시)"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data on the Pokémon selection screen.",
+     "highlights": [
+      "Added Regulation M-C Pokémon and Held Items",
+      "New Feature: Battle Log (records all actions from the current battle)",
+      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
+     ],
+     "buffs": [
+      "Can now use Slash"
+     ],
+     "nerfs": [
+      "Politoed: Can no longer use Scratch",
+      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
+      "Wish PP: 12 → 8",
+      "Strength Sap PP: 12 → 8"
+     ],
+     "fixes": [
+      "Fixed several bugs"
+     ]
+    }
+   }
   },
   {
    "gid": "1842846814454272",
@@ -32975,7 +33602,7 @@
    }
   }
  ],
- "updated": 1796482309065,
+ "updated": 1796485626727,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -33003,7 +33630,8 @@
   "1844115010490707",
   "1850460853000055",
   "1849827110441941",
-  "1851095567567772"
+  "1851095567567772",
+  "1851095567572590"
  ],
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
