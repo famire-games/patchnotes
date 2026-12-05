@@ -495,6 +495,78 @@
    }
   },
   {
+   "gid": "1851095567573739",
+   "appid": 1172470,
+   "game": "에이펙스 레전드",
+   "date": 1796314323,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567573739",
+   "origTitle": "Apex Legends™ Winter Express Event Trailer",
+   "ev": {
+    "s": 1607385600,
+    "e": null
+   },
+   "title": "에이펙스 레전드 겨울 익스프레스 이벤트",
+   "summary": "팬들의 사랑을 받는 축제 분위기의 LTM인 겨울 익스프레스가 돌아옵니다. 열차를 방어하는 분대와 맞서 싸우거나 목숨을 걸고 열차를 방어하세요.",
+   "highlights": [
+    "겨울 익스프레스 LTM 복귀",
+    "근접전 열차 강도 전투",
+    "12월 8일 시작"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Apex Legends Winter Express Event",
+     "summary": "Everyone's favorite festive LTM returns with close-quarters train heist combat. Fight to take the train from the defending squad, or hold it like your life depends on it.",
+     "highlights": [
+      "Return of Winter Express LTM",
+      "Close-quarters train heist combat",
+      "Begins December 8"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "エーペックスレジェンズ ウィンター・エクスプレス イベント",
+     "summary": "ホリデーシーズンの大人気期間限定モード（LTM）であるウィンター・エクスプレスが復活します。防衛部隊から列車を奪うため、あるいは命がけで列車を守るために戦いましょう。",
+     "highlights": [
+      "ウィンター・エクスプレスLTMの復活",
+      "近接戦闘の列車強奪戦",
+      "12月8日開始"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "Apex 英雄冬季快车活动",
+     "summary": "备受喜爱的节日限时模式“冬季快车”再度回归，带来紧张刺激的近距离列车劫案战斗。奋力从防守小队手中夺取列车，或是拼死守住它。",
+     "highlights": [
+      "冬季快车限时模式回归",
+      "近距离列车劫案战斗",
+      "12月8日开启"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Evento Expresso de Inverno de Apex Legends",
+     "summary": "O modo festivo e favorito dos fãs, Expresso de Inverno, retorna com combates de assalto a trem em espaços apertados. Lute para tomar o trem do esquadrão defensor ou defenda-o como se sua vida dependesse disso.",
+     "highlights": [
+      "Retorno do LTM Expresso de Inverno",
+      "Combate de assalto a trem em espaços apertados",
+      "Começa em 8 de dezembro"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1851095567573687",
    "appid": 2807960,
    "game": "배틀필드 6",
@@ -8421,6 +8493,68 @@
    }
   },
   {
+   "gid": "1849827110447300",
+   "appid": 3889960,
+   "game": "워페이스",
+   "date": 1795543259,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110447300",
+   "origTitle": "Maintenance [November 25]",
+   "maint": {
+    "s": 1732507200,
+    "e": 1732521600
+   },
+   "title": "11월 25일 서버 점검 안내",
+   "summary": "워페이스 서버 점검이 진행될 예정입니다. 점검 시간 동안에는 게임에 접속할 수 없습니다.",
+   "highlights": [
+    "서버 정기 점검 진행"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Maintenance [November 25]",
+     "summary": "Server maintenance will be performed for Warface. Please note that game access will be unavailable during this time.",
+     "highlights": [
+      "Scheduled server maintenance"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "メンテナンス実施のお知らせ（11月25日）",
+     "summary": "Warfaceのサーバーメンテナンスが実施されます。メンテナンス時間はゲームにアクセスできなくなりますのでご注意ください。",
+     "highlights": [
+      "サーバーの定期メンテナンス実施"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "11月25日服务器维护公告",
+     "summary": "战地之王（Warface）将进行服务器维护。请注意，在维护期间将无法登录游戏。",
+     "highlights": [
+      "进行服务器例行维护"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Manutenção [25 de novembro]",
+     "summary": "A manutenção do servidor será realizada no Warface. Lembre-se de que você não poderá acessar o jogo durante esse período.",
+     "highlights": [
+      "Manutenção programada do servidor"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1849827110447019",
    "appid": 381210,
    "game": "데드 바이 데이라이트",
@@ -9241,13 +9375,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1 with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final details are subject to change)",
+     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out of this season. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview, final details are subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts December 1, Battlegrounds Rating reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize with Elementals)",
-      "New heroes: Eternus, Boss Vanesa (Hero Power 'Sharp Strategy')",
-      "Return of the Timewarp Tavern: purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword removed from bonus pool",
+      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds Rating reset",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
+      "Return of Timewarp Tavern: Use Chronum to purchase special cards on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -9353,6 +9487,83 @@
       "New version [Meeting You in the World o'Shrooms] released",
       "Official release date: November 25, 2026",
       "Major optimizations and adjustments to be applied"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1849827110435395",
+   "appid": 4732690,
+   "game": "명일방주: 엔드필드",
+   "date": 1795264206,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110435395",
+   "origTitle": "New Version Guide Now Live",
+   "ev": {
+    "s": 1795262400,
+    "e": 1795557600
+   },
+   "title": "'버섯의 세계에서 만나요' 신규 버전 가이드 페이지 오픈",
+   "summary": "명일방주: 엔드필드 신규 버전 가이드 페이지가 오픈되었습니다. 이벤트 기간 내 페이지를 방문하여 계정 로그인 및 캐릭터 생성 조건을 만족하면 다양한 보상을 수령할 수 있습니다.",
+   "highlights": [
+    "신규 버전 가이드 페이지 오픈",
+    "보상: 합성옥 1000, T-크레딧 10000, 초급 인지 캐리어 8개, 장비 INSP 세트 4개 지급",
+    "보상 수령 기간: 2026년 11월 21일 20:00 ~ 11월 25일 06:00 (UTC+8)",
+    "참여 조건: 가이드 페이지에서 게임 계정 로그인 및 캐릭터 생성 완료"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "'Meeting You in the World o'Shrooms' New Version Guide Page Now Live",
+     "summary": "The new version guide page for Arknights: Endfield is now live. Players can visit the page, log in, and complete character creation during the claiming period to obtain various in-game rewards.",
+     "highlights": [
+      "New Version Guide Page is now live",
+      "Rewards include x1000, [T-Creds] x10000, [Elementary Cognitive Carrier] x8, and [Arms INSP Set] x4",
+      "Claiming Period: Nov. 21, 2026 at 20:00 – Nov. 25, 2026 06:00 (UTC+8)",
+      "Requirements: Log in via the guide page and complete character creation"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "「キノコの世界で君と出会う」新バージョンガイドページ公開",
+     "summary": "『アークナイツ：エンドフィールド』の新バージョンガイドページが公開されました。期間中にページからログインおよびキャラクター作成を行うことで、様々な報酬を受け取ることができます。",
+     "highlights": [
+      "新バージョンガイドページが公開",
+      "報酬：合成玉×1000、[T-Creds]×10000、[初級認知キャリア]×8、[装備INSPセット]×4",
+      "報酬受取期間：2026年11月21日 20:00 ～ 11月25日 06:00 (UTC+8)",
+      "参加条件：ガイドページからのゲームアカウントログインおよびキャラクター作成"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "“在蘑菇的世界与你相遇”新版本指南页面上线",
+     "summary": "《明日方舟：终末地》新版本指南页面现已上线。玩家在活动期间通过指南页面登录并完成角色创建，即可领取丰厚游戏道具奖励。",
+     "highlights": [
+      "新版本指南页面现已上线",
+      "奖励内容：合成玉×1000、[T-Creds]×10000、[初级认知载体]×8、[装备INSP套装]×4",
+      "领取时间：2026年11月21日 20:00 - 2026年11月25日 06:00 (UTC+8)",
+      "参与条件：在指南页面登录游戏账号并完成角色创建"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Página do Guia da Nova Versão 'Meeting You in the World o'Shrooms' Disponível",
+     "summary": "A página do guia da nova versão de Arknights: Endfield já está no ar. Os jogadores podem visitar a página, fazer login e concluir a criação de personagem durante o período de resgate para obter recompensas.",
+     "highlights": [
+      "Página do Guia da Nova Versão disponível",
+      "Recompensas: x1000, [T-Creds] x10000, [Elementary Cognitive Carrier] x8 e [Arms INSP Set] x4",
+      "Período de Resgate: 21 de nov. de 2026 às 20:00 – 25 de nov. de 2026 às 06:00 (UTC+8)",
+      "Requisitos: Fazer login pela página do guia e concluir a criação do personagem"
      ],
      "buffs": [],
      "nerfs": [],
@@ -9900,6 +10111,93 @@
       "Fixed incorrect account suspension (ban) issue",
       "Fixed hardware ban system error"
      ]
+    }
+   }
+  },
+  {
+   "gid": "1849827110428056",
+   "appid": 2507950,
+   "game": "델타 포스",
+   "date": 1795089611,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110428056",
+   "origTitle": "The Rally event is live, with the tournament collab bundle now available!",
+   "ev": {
+    "s": 1731801600,
+    "e": 1734652799
+   },
+   "title": "델타 포스 11월 19일 업데이트 안내",
+   "summary": "서버 점검 없이 진행되는 11월 19일 업데이트입니다. '랠리' 및 다양한 주간 이벤트와 나이트 비콘, 터보 펑크 외형 뽑기가 추가되었습니다.",
+   "highlights": [
+    "랠리 - 가입 및 승리 이벤트 진행",
+    "오퍼레이션 및 워페어 주간 아스날 이벤트",
+    "워페어 주말 공헌도 부스트 이벤트",
+    "나이트 비콘 외형 럭키 드로우 추가",
+    "터보 펑크 외형 럭키 드로우 추가",
+    "테크닉 합금 상점 및 다양한 모드 이벤트"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Delta Force Nov 19 Update Notice",
+     "summary": "A no-downtime update on November 19 brings the Rally event, various weekly events, and new Night Beacon and Turbo Punk appearance lucky draws.",
+     "highlights": [
+      "Rally - Join & Win event",
+      "Operations and Warfare Weekly Arsenal events",
+      "Warfare Weekend Merit Boost event",
+      "Night Beacon appearance lucky draw",
+      "Turbo Punk appearance lucky draw",
+      "Tekniq Alloy Store and mode-specific events"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "デルタフォース 11月19日アップデートのお知らせ",
+     "summary": "11月19日に実施されるメンテナンスなしのアップデートです。「ラリー」イベントや各種週間イベント、ナイトビーコンおよびターボパンクの外観ガチャが追加されました。",
+     "highlights": [
+      "ラリー - 参加＆勝利イベント開催",
+      "オペレーション＆ウォーフェア週間アーセナルイベント",
+      "ウォーフェア週末功績ブースト",
+      "ナイトビーコン外観ラッキードロー",
+      "ターボパンク外観ラッキードロー",
+      "テクニークアロイストアおよび各種モードイベント"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "三角洲行动 11月19日更新公告",
+     "summary": "11月19日进行无停机更新，带来了“集结”活动、各类周常活动，以及夜标与朋克涡轮外观抽奖。",
+     "highlights": [
+      "集结 - 加入并赢取活动",
+      "战术撤离与全面战场周常军械库活动",
+      "全面战场周末功勋加成",
+      "夜标系列外观幸运夺宝",
+      "朋克涡轮系列外观幸运夺宝",
+      "技术合金商店及模式相关活动"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Aviso de Atualização de Delta Force em 19 de nov",
+     "summary": "Uma atualização sem downtime em 19 de novembro traz o evento Rally, vários eventos semanais e novos sorteios de visuais Night Beacon e Turbo Punk.",
+     "highlights": [
+      "Evento Rally - Entre e Vença",
+      "Eventos Arsenal Semanal de Operações e Warfare",
+      "Impulso de Mérito de Fim de Semana em Warfare",
+      "Sorteio de visuais Night Beacon",
+      "Sorteio de visuais Turbo Punk",
+      "Loja de Liga Tekniq e eventos de modo"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
     }
    }
   },
@@ -17243,10 +17541,10 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Uma Musume October 30 Update",
-     "summary": "In a server-maintenance-free update, new playable 3★ Uma Musume Agnes Digital (Wait, Aines Fushin) and new support card banners were released, alongside the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Umamusume October 30 Update",
+     "summary": "A maintenance-free update introduced new playable ★3 Umamusume Ines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "3★ Aines Fushin",
+      "★3 Ines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
       "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
@@ -17254,8 +17552,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home screen voices and training events",
-      "Fixed line breaks in Tamamo Cross SSR episodes"
+      "Fixed mistranslations and spacing errors in Home screen voice lines and training events",
+      "Fixed line breaks in Tamamo Cross's SSR episode"
      ]
     }
    }
@@ -21533,7 +21831,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -24497,23 +24795,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Regulation M-C Pokémon and items have been added, and battle balance has been adjusted. New features include Battle Log viewing and team preview battle data.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data on the Pokémon selection screen.",
      "highlights": [
-      "Added Regulation M-C Pokémon and held items",
-      "New feature: Battle Log (records all actions in the current battle)",
-      "New feature: Team Preview Support (displays battle data on the Pokémon selection screen)"
+      "Added Pokémon and held items for Regulation M-C",
+      "New feature: Battle Log (records all actions from the current battle)",
+      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Now able to use Slash"
+      "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: No longer able to use Scratch",
-      "Archaludon: No longer able to use Mirror Coat and Metal Burst",
-      "Wish PP 12 → 8",
-      "Strength Sap PP 12 → 8"
+      "Politoed: Cannot use Scratch",
+      "Archaludon: Cannot use Mirror Coat and Metal Burst",
+      "Wish PP changed from 12 to 8",
+      "Strength Sap PP changed from 12 to 8"
      ],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -34008,7 +34306,7 @@
    }
   }
  ],
- "updated": 1796496610650,
+ "updated": 1796503759983,
  "merged": [
   "1849827110445079",
   "1849827110428767",
