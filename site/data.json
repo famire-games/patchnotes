@@ -9374,13 +9374,13 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out of this season. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview, final details are subject to change.)",
+     "title": "Hearthstone 37.2 Patch Preview — Battlegrounds Season 15 'Twisted Empire'",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds Rating reset",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds Rating reset",
       "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
-      "Return of Timewarp Tavern: Use Chronum to purchase special cards on turns 6 and 9",
+      "New heroes: Eternus, Boss Misha (Hero Power 'Sharpened Strategy')",
+      "Timewarp Tavern returns: purchase special cards with Chronum on turns 6 and 9",
       "Trinkets rotated out, Stealth keyword removed from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
@@ -10330,6 +10330,157 @@
    }
   },
   {
+   "gid": "1849827110426956",
+   "appid": 389430,
+   "game": "나이트 온라인",
+   "date": 1795060676,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110426956",
+   "origTitle": "Puzzle Event Has Started!",
+   "title": "나이트 온라인 퍼즐 이벤트 시작",
+   "summary": "나이트 온라인에 퍼즐 이벤트가 시작되었습니다. 게임 내 하단 좌측의 '별' 버튼을 통해 참여하고, 다양한 미션을 완료하여 퍼즐 조각을 모아 보상을 획득하세요.",
+   "highlights": [
+    "하단 좌측 '별' 버튼을 통해 퍼즐 이벤트 UI 이용 가능",
+    "Chaos, BDW, Juraid Mountain, Forgotten Temple 이벤트 완료 및 적 100 NP 획득을 통해 퍼즐 조각 수집",
+    "노아(Noah)를 사용하여 퍼즐 조각 및 찬스 카드 구매 가능",
+    "완료한 퍼즐 수에 따라 순서대로 보상 지급"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Knight Online Puzzle Event Started",
+     "summary": "The Knight Online Puzzle event has officially begun. Access the event via the Star button in the lower left corner, complete tasks to collect puzzle pieces, and claim your rewards.",
+     "highlights": [
+      "Access the puzzle event using the Star button in the lower left corner",
+      "Collect puzzle pieces by completing Chaos, BDW, Juraid Mountain, Forgotten Temple, and gaining 100 NP",
+      "Purchase puzzle pieces or chance cards using Noah",
+      "Receive rewards in turn for each completed puzzle"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "ナイトオンライン パズルイベント開始",
+     "summary": "ナイトオンラインでパズルイベントが開始されました。ゲーム画面左下の「スター」ボタンからイベントにアクセスし、条件を達成してパズルピースを集め、報酬を受け取りましょう。",
+     "highlights": [
+      "画面左下の「スター」ボタンからパズルイベントを利用可能",
+      "カオス、BDW、ジュレイドマウンテン、フォージドテンプルなどのイベントクリアや敵撃破によるNP獲得でピースを収集",
+      "ノアを使用してパズルピースやチャンスカードを購入可能",
+      "完成したパズルに応じて順番に報酬を獲得"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "Knight Online 拼图活动开始",
+     "summary": "Knight Online 拼图活动现已开启。通过游戏界面左下角的“星星”按钮即可参与，完成各项任务收集拼图碎片并领取丰厚奖励。",
+     "highlights": [
+      "通过左下角“星星”按钮打开拼图活动界面",
+      "完成混沌、BDW、Juraid Mountain、Forgotten Temple活动或击杀敌人获得100 NP来收集拼图碎片",
+      "可以使用 Noah 购买拼图碎片或机会卡",
+      "每完成一个拼图即可依序获得对应奖励"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Início do Evento de Quebra-Cabeça do Knight Online",
+     "summary": "O evento de Quebra-Cabeça do Knight Online já começou. Acesse o evento pelo botão de estrela no canto inferior esquerdo, complete as tarefas para coletar as peças e resgate suas recompensas.",
+     "highlights": [
+      "Acesse o evento de quebra-cabeça usando o botão de estrela no canto inferior esquerdo",
+      "Colete peças completando os eventos Chaos, BDW, Juraid Mountain, Forgotten Temple e obtendo 100 NP",
+      "Compre peças de quebra-cabeça ou cartas de sorte usando Noah",
+      "Receba recompensas em sequência para cada quebra-cabeça concluído"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1849827110426955",
+   "appid": 389430,
+   "game": "나이트 온라인",
+   "date": 1795060666,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110426955",
+   "origTitle": "Full Moon Rift Event Started!",
+   "title": "풀 문 리프트 이벤트 시작!",
+   "summary": "나이트 온라인에 차원 이동의 적들을 막는 풀 문 리프트 이벤트가 시작되었습니다. 레벨 70 이상, 2인 이상의 파티로 NPC [Lunar Order Priest] 블랑을 통해 입장하여 넥서스 타워를 방어하고 보상을 획득하세요.",
+   "highlights": [
+    "NPC [Lunar Order Priest] Blanc을 통해 풀 문 리프트 입장권 획득 및 이벤트 참여 가능",
+    "파티 인원에 따라 로우(2~3인, 5단계), 노멀(4~7인, 15단계), 하이(8인, 20단계) 난이도로 진행",
+    "이벤트 전용 능력치(체력 10,000, 공격력 500) 및 전용 스킬 사용",
+    "몬스터를 처치하여 획득한 몬스터 코인으로 강력한 아이템 스킬 사용 가능",
+    "이벤트 보상으로 획득한 Full Moon Rift Jewel을 다양한 상자, 문양, 칭호 보상으로 교환"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Full Moon Rift Event Started!",
+     "summary": "The Full Moon Rift event has begun in Knight Online to stop invaders from another dimension. Players level 70 and above in parties of two or more can enter via NPC [Lunar Order Priest] Blanc to defend the Nexus tower and earn rewards.",
+     "highlights": [
+      "Obtain Full Moon Rift Vouchers and enter the event via NPC [Lunar Order Priest] Blanc",
+      "Difficulty scales by party size: Low (2-3 players, 5 stages), Normal (4-7 players, 15 stages), High (8 players, 20 stages)",
+      "Players use event-specific stats (10,000 HP, 500 attack power) and specialized skills",
+      "Exchange Monster Coins dropped by monsters for special event item skills",
+      "Trade Full Moon Rift Jewels for supply boxes, Lunar Tattoos, and exclusive titles"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "フルムーンリフトイベント開始！",
+     "summary": "ナイトオンラインにて、別次元からの侵略者を食い止めるフルムーンリフトイベントが開始されました。レベル70以上かつ2人以上のパーティでNPC[Lunar Order Priest] Blancを通じて入場し、ネクサスタワーを防衛して報酬を獲得しましょう。",
+     "highlights": [
+      "NPC [Lunar Order Priest] Blancからフルムーンリフト入場券を入手してイベントに参加",
+      "パーティ人数に応じて難易度が変動（低：2〜3人/5ステージ、中：4〜7人/15ステージ、高：8人/20ステージ）",
+      "イベント専用のステータス（HP10,000、攻撃力500）と専用スキルを使用",
+      "モンスター討伐で獲得したモンスターコインを消費して強力なアイテムスキルを使用可能",
+      "フルムーンリフトジュエルを集めて各種ボックスやルナタトゥー、限定称号と交換"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "满月裂隙活动开启！",
+     "summary": "《Knight Online》（骑士在线）满月裂隙活动已正式开启，玩家需抵御来自另一维度的入侵者。70级及以上的玩家可组建2人或以上队伍，通过NPC [Lunar Order Priest] Blanc进入活动防卫核心塔并赢取奖励。",
+     "highlights": [
+      "通过NPC [Lunar Order Priest] Blanc获取满月裂隙凭证并入场",
+      "根据队伍人数分为低（2-3人，5个阶段）、中（4-7人，15个阶段）、高（8人，20个阶段）三种难度",
+      "参与活动的角色将使用统一的活动专属属性（10,000生命值，500攻击力）及专用技能",
+      "击杀怪物获得的怪物硬币可用于兑换强大的道具技能",
+      "使用满月裂隙宝石可兑换德拉基补给箱、月亮纹身及专属称号"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Evento Full Moon Rift Iniciado!",
+     "summary": "O evento Full Moon Rift começou em Knight Online para deter invasores de outra dimensão. Jogadores de nível 70 ou superior em grupos de dois ou mais podem entrar através do NPC [Lunar Order Priest] Blanc para defender a torre Nexus e ganhar recompensas.",
+     "highlights": [
+      "Obtenha Vales Full Moon Rift e entre no evento pelo NPC [Lunar Order Priest] Blanc",
+      "A dificuldade varia conforme o tamanho do grupo: Baixa (2-3 jogadores, 5 estágios), Normal (4-7 jogadores, 15 estágios), Alta (8 jogadores, 20 estágios)",
+      "Os jogadores utilizam atributos específicos do evento (10.000 de HP e 500 de poder de ataque) e habilidades próprias",
+      "Troque Monster Coins obtidas ao derrotar monstros por habilidades de itens especiais",
+      "Troque Full Moon Rift Jewels por caixas de suprimento, Lunar Tattoos e títulos exclusivos"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1849827110426954",
    "appid": 389430,
    "game": "나이트 온라인",
@@ -10504,6 +10655,132 @@
       "Club career update scheduled for regular maintenance on 11/26 (Thu)",
       "Advance notice of target player list",
       "Notified possibility of list changes depending on licensing status"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "maplestory-ev:1416",
+   "appid": "maplestory",
+   "game": "메이플스토리",
+   "date": 1795050000,
+   "url": "https://maplestory.nexon.com/News/Event/1416",
+   "origTitle": "메이플스토리X 블루 아카이브",
+   "ev": {
+    "s": 1795014000,
+    "e": 1797433199
+   },
+   "img": "https://file.nexon.com/NxFile/download/FileDownloader.aspx?oidFile=4764900859224000270",
+   "title": "메이플스토리 X 블루 아카이브 콜라보레이션",
+   "summary": "메이플스토리와 블루 아카이브의 콜라보레이션 이벤트가 진행됩니다. 이벤트 기간 동안 다양한 특별 혜택과 콘텐츠를 즐겨보세요.",
+   "highlights": [
+    "메이플스토리 X 블루 아카이브 콜라보레이션 이벤트 개최"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "MapleStory X Blue Archive Collaboration",
+     "summary": "A collaboration event between MapleStory and Blue Archive is now underway. Enjoy various special benefits and content during the event period.",
+     "highlights": [
+      "MapleStory X Blue Archive collaboration event held"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "メイプルストーリー×ブルーアーカイブコラボ",
+     "summary": "メイプルストーリーとブルーアーカイブのコラボレーションイベントが開催されます。イベント期間中、様々な特典やコンテンツをお楽しみいただけます。",
+     "highlights": [
+      "メイプルストーリー×ブルーアーカイブコラボイベント開催"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "冒险岛 X 蔚蓝档案联动",
+     "summary": "冒险岛与蔚蓝档案的联动活动正式开启。在活动期间尽情体验各种特殊福利与内容吧。",
+     "highlights": [
+      "举办冒险岛 X 蔚蓝档案联动活动"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Colaboração MapleStory X Blue Archive",
+     "summary": "O evento de colaboração entre MapleStory e Blue Archive já está disponível. Aproveite vários benefícios e conteúdos especiais durante o período do evento.",
+     "highlights": [
+      "Realização do evento de colaboração MapleStory X Blue Archive"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "maplestory-ev:1415",
+   "appid": "maplestory",
+   "game": "메이플스토리",
+   "date": 1795050000,
+   "url": "https://maplestory.nexon.com/News/Event/1415",
+   "origTitle": "합동 임무",
+   "ev": {
+    "s": 1795014000,
+    "e": 1797433199
+   },
+   "img": "https://file.nexon.com/NxFile/download/FileDownloader.aspx?oidFile=4909016219098547055",
+   "title": "합동 임무 이벤트",
+   "summary": "메이플스토리에서 합동 임무 이벤트가 진행됩니다. 2026년 11월 19일부터 2026년 12월 16일 오후 11시 59분까지 참여할 수 있습니다.",
+   "highlights": [
+    "합동 임무 이벤트 진행"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Joint Mission Event",
+     "summary": "The Joint Mission event is now live in MapleStory. You can participate from November 19, 2026, until December 16, 2026, at 11:59 PM.",
+     "highlights": [
+      "Joint Mission event ongoing"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "合同任務イベント",
+     "summary": "メイプルストーリーで合同任務イベントが開催されます。2026年11月19日から2026年12月16日午後11時59分まで参加できます。",
+     "highlights": [
+      "合同任務イベントの開催"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "联合任务活动",
+     "summary": "冒险岛中正在进行联合任务活动。活动时间为2026年11月19日至2026年12月16日晚上11点59分。",
+     "highlights": [
+      "进行联合任务活动"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Evento de Missão Conjunta",
+     "summary": "O evento de Missão Conjunta está disponível no MapleStory. Você pode participar de 19 de novembro de 2026 até 16 de dezembro de 2026, às 23h59.",
+     "highlights": [
+      "Evento de Missão Conjunta em andamento"
      ],
      "buffs": [],
      "nerfs": [],
@@ -17541,8 +17818,8 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Umamusume October 30 Update",
-     "summary": "A maintenance-free update introduced new playable ★3 Umamusume Ines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Umamusume October 30th Update",
+     "summary": "A maintenance-free update introduced new playable ★3 Umamusume Ines Fujin and new support card pickups, alongside the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
       "★3 Ines Fujin",
       "SSR Mejiro Ryan",
@@ -17552,8 +17829,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in Home screen voice lines and training events",
-      "Fixed line breaks in Tamamo Cross's SSR episode"
+      "Fixed mistranslations and spacing errors in home voice lines and training events",
+      "Fixed line breaks in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -21831,7 +22108,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -24795,23 +25072,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data on the Pokémon selection screen.",
+     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include viewing battle logs and battle data on the selection screen.",
      "highlights": [
-      "Added Pokémon and held items for Regulation M-C",
-      "New feature: Battle Log (records all actions from the current battle)",
+      "Added Regulation M-C Pokémon and held items",
+      "New feature: Battle Log (records all actions in the current battle)",
       "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Cannot use Scratch",
-      "Archaludon: Cannot use Mirror Coat and Metal Burst",
-      "Wish PP changed from 12 to 8",
-      "Strength Sap PP changed from 12 to 8"
+      "Politoed: Can no longer use Pound",
+      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
+      "Wish PP 12 → 8",
+      "Strength Sap PP 12 → 8"
      ],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -34306,7 +34583,7 @@
    }
   }
  ],
- "updated": 1796503759983,
+ "updated": 1796510698019,
  "merged": [
   "1849827110445079",
   "1849827110428767",
