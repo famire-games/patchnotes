@@ -7943,6 +7943,117 @@
    }
   },
   {
+   "gid": "1850460852981291",
+   "appid": 2073620,
+   "game": "아레나 브레이크아웃: 인피니트",
+   "date": 1795615087,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852981291",
+   "origTitle": "ABI Winter Festival Event Announcement",
+   "ev": {
+    "s": 1732579200,
+    "e": 1735516799
+   },
+   "coupons": [
+    {
+     "code": "THANKS4LOOT",
+     "exp": null,
+     "reward": {
+      "ko": "추수감사절 선물",
+      "en": "Thanksgiving Day Gift",
+      "ja": "感謝祭ギフト",
+      "zh": "感恩节礼物",
+      "pt": "Presente de Dia de Ação de Graças"
+     }
+    },
+    {
+     "code": "GIMMEVICHBI",
+     "exp": null,
+     "reward": {
+      "ko": "추수감사절 선물",
+      "en": "Thanksgiving Day Gift",
+      "ja": "感謝祭ギフト",
+      "zh": "感恩节礼物",
+      "pt": "Presente de Dia de Ação de Graças"
+     }
+    }
+   ],
+   "title": "아레나 브레이크아웃: 인피니트 겨울 축제 이벤트 안내",
+   "summary": "11월 26일부터 12월 29일까지 다양한 겨울 축제 이벤트가 진행되며, 전용 보상과 아이템을 획득할 수 있습니다. 레이드 중 컨테이너를 수색하여 겨울 보물 상자, 겨울 동전, 겨울 따뜻한 음료 등을 찾아보세요. 또한 쿠폰 코드를 입력해 감사의 선물을 받을 수 있습니다.",
+   "highlights": [
+    "11월 26일부터 12월 29일까지 겨울 축제 이벤트 진행",
+    "THANKS4LOOT 및 GIMMEVICHBI 쿠폰 코드 입력 가능",
+    "레이드 컨테이너에서 겨울 보물 상자 및 선물 상자 획득 가능",
+    "겨울 동전을 모아 F2000, P90, AN-94 한정 스킨 등으로 교환",
+    "신규 한정 레드 아이템 'XM1520 통합 메인보드' 추가",
+    "카모나 조사 이벤트 '나이트 파티' 진행 (11월 26일~12월 10일)"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "ABI Winter Festival Event Announcement",
+     "summary": "From November 26 through December 29, the Winter Festival brings new events, exclusive items, and holiday surprises to the Dark Zone. Operators can search raid containers for Winter Treasure Chests, Winter Coins, and Winter Hot Drinks to earn limited-time rewards and cosmetics. Redeem the official coupon codes for special Thanksgiving gifts.",
+     "highlights": [
+      "Winter Festival events run from November 26 to December 29",
+      "Use coupon codes THANKS4LOOT and GIMMEVICHBI for gifts",
+      "Search containers in raids for Winter Treasure Chests and Gift Boxes",
+      "Collect Winter Coins to redeem for limited F2000, P90, and AN-94 weapon skins",
+      "New limited-time Red item: XM1520 Integrated Motherboard",
+      "Night Party investigation event runs from November 26 to December 10"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "ABI ウィンターフェスティバルイベントのご案内",
+     "summary": "11月26日から12月29日まで、ウィンターフェスティバルが開催され、様々なイベントや限定報酬が登場します。レイド内のコンテナを捜索してウィンター宝箱やウィンターコイン、ホットドリンクを見つけましょう。また、コードを入力して感謝祭のギフトを受け取ることができます。",
+     "highlights": [
+      "11月26日から12月29日までウィンターフェスティバルを開催",
+      "コード「THANKS4LOOT」「GIMMEVICHBI」でギフトを獲得可能",
+      "レイド内のコンテナからウィンター宝箱やギフトボックスを発見可能",
+      "ウィンターコインを集めてF2000、P90、AN-94の限定スキンと交換",
+      "新限定レッドアイテム「XM1520統合マザーボード」を追加",
+      "調査イベント「ナイトパーティ」を11月26日から12月10日まで開催"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "暗区突围：无限 冬季节活动公告",
+     "summary": "11月26日至12月29日，冬季节系列活动正式开启，暗区将迎来全新的节日惊喜与专属奖励。特遣队员可在局内搜索容器获取冬季宝箱、冬季金币及冬季热饮，兑换限定外观及道具。输入礼包码还可领取感恩节好礼。",
+     "highlights": [
+      "冬季节活动时间为11月26日至12月29日",
+      "输入兑换码 THANKS4LOOT 与 GIMMEVICHBI 领取奖励",
+      "在局内容器中搜寻冬季宝箱和冬季礼盒",
+      "收集冬季金币兑换 F2000、P90 及 AN-94 限定涂装",
+      "新增限时红色物品：XM1520集成主板",
+      "卡莫纳调查“派对之夜”活动于11月26日至12月10日开启"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Anúncio do Evento Festival de Inverno do ABI",
+     "summary": "De 26 de novembro a 29 de dezembro, o Festival de Inverno traz novos eventos, itens exclusivos e surpresas de fim de ano para a Zona Sombria. Os operadores podem vasculhar recipientes em raids para encontrar Baús de Tesouro de Inverno, Moedas de Inverno e Bebidas Quentes para obter recompensas exclusivas. Resgate os códigos oficiais para ganhar presentes de Ação de Graças.",
+     "highlights": [
+      "Eventos do Festival de Inverno de 26 de novembro a 29 de dezembro",
+      "Resgate os códigos THANKS4LOOT e GIMMEVICHBI para receber presentes",
+      "Busque por Baús de Tesouro de Inverno e Caixas de Presente em recipientes de raid",
+      "Colete Moedas de Inverno para trocar por visuais limitados de F2000, P90 e AN-94",
+      "Novo item Vermelho por tempo limitado: Placa-Mãe Integrada XM1520",
+      "Evento de investigação Festa Noturna de 26 de novembro a 10 de dezembro"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1850460852980500",
    "appid": 892970,
    "game": "발헤임",
@@ -9130,12 +9241,12 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins on December 1 with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final details are subject to change)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds Rating reset",
-      "New Keywords: Sturdy (takes 50% reduced damage when attacked), Quest (rewards once upon completing objectives), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Mharasa (Hero Power 'Sharpened Strategy')",
-      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
+      "Battlegrounds Season 15 'Twisted Empire' starts December 1, Battlegrounds Rating reset",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize with Elementals)",
+      "New heroes: Eternus, Boss Vanesa (Hero Power 'Sharp Strategy')",
+      "Return of the Timewarp Tavern: purchase special cards using Chronum on turns 6 and 9",
       "Trinkets rotated out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
@@ -17133,9 +17244,9 @@
    "i18n": {
     "en": {
      "title": "Uma Musume October 30 Update",
-     "summary": "In this maintenance-free update, the new playable ★3 Uma Musume Aines Fushin and new support card pickup banners were released, alongside the \"Agnes Tachyon's Factor Research\" event.",
+     "summary": "In a server-maintenance-free update, new playable 3★ Uma Musume Agnes Digital (Wait, Aines Fushin) and new support card banners were released, alongside the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fushin",
+      "3★ Aines Fushin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
       "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
@@ -17143,8 +17254,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing issues in home voices and training events",
-      "Fixed line break issues in Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing errors in home screen voices and training events",
+      "Fixed line breaks in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -21422,7 +21533,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -24386,23 +24497,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and team selection screen battle data.",
+     "summary": "Regulation M-C Pokémon and items have been added, and battle balance has been adjusted. New features include Battle Log viewing and team preview battle data.",
      "highlights": [
-      "Added Pokémon and held items for Regulation M-C",
-      "New Feature: Battle Log (records all actions in the current battle)",
-      "New Feature: Team Selection Support (displays battle data on the Pokémon selection screen)"
+      "Added Regulation M-C Pokémon and held items",
+      "New feature: Battle Log (records all actions in the current battle)",
+      "New feature: Team Preview Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Can now use Slash"
+      "Now able to use Slash"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Pound",
-      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP reduced from 12 to 8",
-      "Strength Sap PP reduced from 12 to 8"
+      "Politoed: No longer able to use Scratch",
+      "Archaludon: No longer able to use Mirror Coat and Metal Burst",
+      "Wish PP 12 → 8",
+      "Strength Sap PP 12 → 8"
      ],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -33897,7 +34008,7 @@
    }
   }
  ],
- "updated": 1796489315595,
+ "updated": 1796496610650,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -33926,7 +34037,9 @@
   "1850460853000055",
   "1849827110441941",
   "1851095567567772",
-  "1851095567572590"
+  "1851095567572590",
+  "1851095567577502",
+  "1851095567567853"
  ],
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
