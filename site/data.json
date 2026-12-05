@@ -5264,6 +5264,161 @@
    }
   },
   {
+   "gid": "maplestory-ev:1422",
+   "appid": "maplestory",
+   "game": "메이플스토리",
+   "date": 1796000400,
+   "url": "https://maplestory.nexon.com/News/Event/1422",
+   "origTitle": "제 2회 금손 어워즈 1차 투표",
+   "ev": {
+    "s": 1795964400,
+    "e": 1796569199
+   },
+   "img": "https://file.nexon.com/NxFile/download/FileDownloader.aspx?oidFile=5053131269735449948",
+   "title": "제 2회 금손 어워즈 1차 투표 이벤트",
+   "summary": "메이플스토리에서 제 2회 금손 어워즈 1차 투표 이벤트가 진행됩니다. 공식 홈페이지의 이벤트 배너를 통해 참여할 수 있습니다.",
+   "highlights": [
+    "제 2회 금손 어워즈 1차 투표 진행",
+    "이벤트 기간: 2026년 11월 30일(월) ~ 2026년 12월 6일(일) 오후 11시 59분",
+    "공식 홈페이지 이벤트 배너에서 상세 내용 확인 가능"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "The 2nd Hand of Gold Awards 1st Voting Event",
+     "summary": "The 1st voting event for the 2nd Hand of Gold Awards is being held in MapleStory. You can participate through the event banner on the official website.",
+     "highlights": [
+      "The 2nd Hand of Gold Awards 1st voting begins",
+      "Event Period: Nov 30, 2026 (Mon) ~ Dec 6, 2026 (Sun) 11:59 PM KST",
+      "Check the official website event banner for details"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "第2回金の手アワード第1次投票イベント",
+     "summary": "メイプルストーリーにて第2回金の手アワード第1次投票イベントが開催されます。公式サイトのイベントバナーよりご参加いただけます。",
+     "highlights": [
+      "第2回金の手アワード第1次投票の実施",
+      "イベント期間：2026年11月30日(月) ～ 2026年12月6日(日) 23:59",
+      "公式サイトのイベントバナーにて詳細を確認可能"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "第二届金手奖第一轮投票活动",
+     "summary": "冒险岛（MapleStory）正在进行第二届金手奖第一轮投票活动。玩家可以通过官方网站的活动横幅参与。",
+     "highlights": [
+      "进行第二届金手奖第一轮投票",
+      "活动时间：2026年11月30日（周一）~ 2026年12月6日（周日）晚上11点59分",
+      "可在官方网站活动横幅查看详细内容"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Evento de 1ª Votação do 2º Prêmio Mão de Ouro",
+     "summary": "O evento de 1ª votação do 2º Prêmio Mão de Ouro está sendo realizado no MapleStory. Você pode participar através do banner do evento no site oficial.",
+     "highlights": [
+      "Realização da 1ª votação do 2º Prêmio Mão de Ouro",
+      "Período do evento: 30/11/2026 (Seg) ~ 06/12/2026 (Dom) às 23:59",
+      "Confira os detalhes no banner do evento no site oficial"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1850460852995278",
+   "appid": 1407200,
+   "game": "월드 오브 탱크",
+   "date": 1795949406,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852995278",
+   "origTitle": "Well-Deserved Reward 2026: Your Free Tech Tree Branch Awaits!",
+   "ev": {
+    "s": 1796184000,
+    "e": 1799971200
+   },
+   "title": "2026년 마땅히 받아야 할 보상 이벤트 안내",
+   "summary": "월드 오브 탱크 플레이어들을 위한 연례 보상이 지급됩니다. 무료 기술 계통도 연구 계통을 선택하고, 근속 연수에 따른 토큰과 신규 구축전차 Jg.Pz. 7 Pfanne을 획득해 보세요.",
+   "highlights": [
+    "티어 VI~X 무료 기술 계통도 브랜치 선택 획득 가능",
+    "4년 이상 근속 플레이어에게 신규 7티어 독일 구축전차 Jg.Pz. 7 Pfanne 지급",
+    "근속 연수에 따라 토큰을 획득하여 상점에서 장비, 3D 스타일 등으로 교환 가능",
+    "전사 등급 이상 플레이어에게 토큰 지급",
+    "신규 계정 생성 시 첫 160만 경험치까지 전투당 10배 경험치 보너스 제공"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Well-Deserved Reward 2026 Event Announcement",
+     "summary": "Claim your annual Well-Deserved Reward in World of Tanks, featuring a free Tech Tree branch, tokens for valuable in-game items, and the new Jg.Pz. 7 Pfanne for veteran players with 4+ years of service.",
+     "highlights": [
+      "Choose and claim a free Tier VI–X Tech Tree branch",
+      "New Tier VII German sniper tank destroyer Jg.Pz. 7 Pfanne for players with 4+ years of service",
+      "Earn Tokens based on your service years to spend on improved equipment, styles, and bonds",
+      "Special rewards for Warrior rank and above",
+      "New accounts receive a x10 XP multiplier up to 1.6 million XP, credits, Premium Account, and WoT Plus"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "2026年度ベテラン報酬イベントのお知らせ",
+     "summary": "World of Tanksのプレイヤーへ感謝を込めた年次報酬が登場します。無料の技術ツリーツリーの選択、トークンによる報酬交換、および4年以上プレイしている方向けの新戦車を楽しめます。",
+     "highlights": [
+      "Tier VI〜Xの技術ツリーから好きなツリーを無料で獲得可能",
+      "勤続4年以上のプレイヤーに新Tier VII独駆逐戦車「Jg.Pz. 7 Pfanne」をプレゼント",
+      "勤続年数に応じたトークンで拡張パーツや3Dスタイルなどのアイテムと交換可能",
+      "戦士ランク以上のプレイヤーにトークンを配布",
+      "新規アカウントには総獲得XP 160万まで戦闘ごとの10倍XPボーナスを提供"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "2026年功勋奖励活动公告",
+     "summary": "《坦克世界》年度功勋奖励现已登场，感谢玩家一路相伴。登录即可选择免费科技树分支，使用代币兑换丰富奖励，老兵玩家还可解锁全新歼击车。",
+     "highlights": [
+      "可自由选择并领取一条 VI–X 级科技树分支",
+      "服役满 4 年及以上的玩家可获得全新 VII 级德国狙击歼击车 Jg.Pz. 7 Pfanne",
+      "根据服役年限获得代币，可在商店兑换改进型配件、3D风格及债券等奖励",
+      "战士阶级及以上的玩家可获得代币奖励",
+      "新玩家账号在前 160 万经验内可享受每场战斗 10 倍经验加成"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Anúncio da Recompensa Merecida 2026",
+     "summary": "O World of Tanks traz recompensas anuais de agradecimento aos jogadores, oferecendo um ramo da árvore tecnológica gratuito, fichas para troca por itens e o novo blindado para veteranos.",
+     "highlights": [
+      "Escolha e resgate um ramo gratuito da árvore tecnológica dos Níveis VI ao X",
+      "Novo caça-tanques de precisão alemão Tier VII Jg.Pz. 7 Pfanne para jogadores com 4+ anos de serviço",
+      "Receba Fichas com base nos seus anos de serviço para trocar por equipamentos aprimorados, estilos e bônus",
+      "Recompensas especiais para jogadores de patente Guerreiro ou superior",
+      "Novas contas recebem multiplicador de 10x de EXP até acumular 1,6 milhão de EXP, além de créditos e dias de conta premium"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1850460852992316",
    "appid": 4115450,
    "game": "팬텀 블레이드 제로",
@@ -5854,6 +6009,78 @@
       "Melhoria na lógica de carregamento de munição com cargas padrão recomendadas e controle deslizante no hangar",
       "Prévia de novos veículos: VBCI Philoctetes, VN20, T-80BV-RM e Mirage 2000-9",
       "Código de decalque gratuito 'SEKRITNIGEL' disponível até 18 de dezembro"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "genshin:167477",
+   "appid": "genshin",
+   "game": "원신",
+   "date": 1795770000,
+   "url": "https://genshin.hoyoverse.com/ko/news/detail/167477",
+   "origTitle": "「별세계 메모리얼」 웹이벤트가 기간 한정으로 오픈됩니다!",
+   "ev": {
+    "s": 1795708800,
+    "e": 1796673599
+   },
+   "title": "「별세계 메모리얼」 웹이벤트 오픈",
+   "summary": "원신에서 기간 한정 웹이벤트 「별세계 메모리얼」이 개최됩니다. 모험 등급 1 이상인 여행자는 임무를 완료하고 다양한 보상을 획득할 수 있습니다.",
+   "highlights": [
+    "기간 한정 웹이벤트 「별세계 메모리얼」 오픈",
+    "참여 조건: 모험 등급≥Lv.1",
+    "구현의 수정 및 「별바다 세계」 아이템 보상 획득"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "\"Otherworldly Memorial\" Web Event Open",
+     "summary": "The limited-time web event \"Otherworldly Memorial\" is now available in Genshin Impact. Travelers with Adventure Rank 1 or higher can complete web event missions to claim various rewards.",
+     "highlights": [
+      "Limited-time web event \"Otherworldly Memorial\" starts",
+      "Participation requirement: Adventure Rank >= Lv. 1",
+      "Claim rewards such as Acquaint Fate and \"Starry Sea World\" items"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "Webイベント「別世界のメモリアル」開催",
+     "summary": "原神にて期間限定Webイベント「別世界のメモリアル」が開催されます。冒険ランク1以上の旅人は、イベント任務をクリアして様々な報酬を獲得できます。",
+     "highlights": [
+      "期間限定Webイベント「別世界のメモリアル」開催",
+      "参加条件：冒険ランク≥Lv.1",
+      "「出会いの縁」や「星海の世界」アイテムなどの報酬を獲得"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "“异世的回忆”网页活动限时开启",
+     "summary": "《原神》限时网页活动“异世的回忆”即将开启。冒险等阶≥1级的旅行者可以通过完成网页活动任务来获取各种奖励。",
+     "highlights": [
+      "限时网页活动“异世的回忆”开启",
+      "参与条件：冒险等阶≥1级",
+      "可获得纠缠之缘/相遇之缘等或“星海世界”道具奖励"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Evento Web \"Memória de Outro Mundo\" Disponível",
+     "summary": "O evento web por tempo limitado \"Memória de Outro Mundo\" de Genshin Impact foi aberto. Viajantes com Rank de Aventura >= Nv. 1 podem concluir missões para resgatar recompensas.",
+     "highlights": [
+      "Abertura do evento web por tempo limitado \"Memória de Outro Mundo\"",
+      "Requisito de participação: Rank de Aventura >= Nv. 1",
+      "Obtenha recompensas como Destino Familiar e itens do \"Mundo do Mar Estelar\""
      ],
      "buffs": [],
      "nerfs": [],
@@ -7271,6 +7498,74 @@
       "Manutenção temporária para a atualização do Patch 13.2",
       "Jogo indisponível durante o período de manutenção",
       "Reinicie o cliente após a atualização"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "maplestory-ev:1420",
+   "appid": "maplestory",
+   "game": "메이플스토리",
+   "date": 1795654800,
+   "url": "https://maplestory.nexon.com/News/Event/1420",
+   "origTitle": "메이플스토리 현대카드 공개",
+   "ev": {
+    "s": 1795618800,
+    "e": 1801061940
+   },
+   "img": "https://file.nexon.com/NxFile/download/FileDownloader.aspx?oidFile=4836958564931077161",
+   "title": "메이플스토리 현대카드 공개",
+   "summary": "메이플스토리 현대카드 공개 이벤트가 진행됩니다. 상세한 내용은 공식 페이지의 이벤트 배너를 통해 확인할 수 있습니다.",
+   "highlights": [
+    "메이플스토리 현대카드 공개",
+    "이벤트 기간 동안 진행"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "MapleStory Hyundai Card Revealed",
+     "summary": "The MapleStory Hyundai Card revealed event is underway. Detailed information can be found through the event banner on the official page.",
+     "highlights": [
+      "MapleStory Hyundai Card revealed",
+      "Held during the event period"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "メイプルストーリー現代カード公開",
+     "summary": "メイプルストーリー現代カード公開イベントが開催されます。詳細は公式サイトのイベントバナーからご確認いただけます。",
+     "highlights": [
+      "メイプルストーリー現代カード公開",
+      "イベント期間中に開催"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "冒险岛现代信用卡公开",
+     "summary": "冒险岛现代信用卡公开活动正在进行中。详细内容可通过官方页面上的活动横幅确认。",
+     "highlights": [
+      "冒险岛现代信用卡公开",
+      "活动期间内进行"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Cartão Hyundai MapleStory Revelado",
+     "summary": "O evento de revelação do cartão Hyundai MapleStory está em andamento. Informações detalhadas podem ser encontradas no banner do evento na página oficial.",
+     "highlights": [
+      "Cartão Hyundai MapleStory revelado",
+      "Realizado durante o período do evento"
      ],
      "buffs": [],
      "nerfs": [],
@@ -8835,13 +9130,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1 with Patch 37.2. Three new keywords and two new heroes are added, the Timewarped Tavern returns, and Trinkets are rotating out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final details may vary)",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts December 1, Battlegrounds Rating reset",
-      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Vanyssa (Hero Power 'Sharpened Strategy')",
-      "Timewarped Tavern returns: Purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword excluded from the bonus pool",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds Rating reset",
+      "New Keywords: Sturdy (takes 50% reduced damage when attacked), Quest (rewards once upon completing objectives), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New Heroes: Eternus, Boss Mharasa (Hero Power 'Sharpened Strategy')",
+      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -16838,18 +17133,18 @@
    "i18n": {
     "en": {
      "title": "Uma Musume October 30 Update",
-     "summary": "In an unmaintained update, new playable ★3 Uma Musume Aines Fujin and new support card pick-ups were released, along with the 'Agnes Tachyon's Factor Research' event.",
+     "summary": "In this maintenance-free update, the new playable ★3 Uma Musume Aines Fushin and new support card pickup banners were released, alongside the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fujin",
+      "★3 Aines Fushin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event: 'Agnes Tachyon's Factor Research' (10/30 ~ 11/10)"
+      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home voices and training events",
-      "Fixed line breaks in Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing issues in home voices and training events",
+      "Fixed line break issues in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -21122,12 +21417,12 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.2 — Bug Fixes",
-     "summary": "Several bugs were fixed. There are no balance changes.",
+     "summary": "Several bugs have been fixed. There are no balance changes.",
      "highlights": [],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -24091,23 +24386,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data on the Pokémon selection screen.",
+     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and team selection screen battle data.",
      "highlights": [
-      "Added Regulation M-C Pokémon and Held Items",
-      "New Feature: Battle Log (records all actions from the current battle)",
-      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "Added Pokémon and held items for Regulation M-C",
+      "New Feature: Battle Log (records all actions in the current battle)",
+      "New Feature: Team Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Can now use Slash"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Scratch",
+      "Politoed: Can no longer use Pound",
       "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP: 12 → 8",
-      "Strength Sap PP: 12 → 8"
+      "Wish PP reduced from 12 to 8",
+      "Strength Sap PP reduced from 12 to 8"
      ],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -33602,7 +33897,7 @@
    }
   }
  ],
- "updated": 1796485626727,
+ "updated": 1796489315595,
  "merged": [
   "1849827110445079",
   "1849827110428767",
