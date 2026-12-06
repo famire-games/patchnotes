@@ -13,6 +13,7 @@ async function get(url) {
   for (let i = 0; ; i++) {
     try {
       const r = await fetch(url, { headers: { 'user-agent': 'patchnotes-site-builder' } });
+      if (r.status === 404) { console.warn('PokeAPI 에 아직 없음', url); return null; } // 새 특성·기술은 PokeAPI 반영 전 404
       if (!r.ok) throw new Error(r.status);
       const j = await r.json(); fs.writeFileSync(key, JSON.stringify(j)); return j;
     } catch (e) { if (i >= 4) throw new Error(url + ' ' + e.message); await sleep(1000 * (i + 1)); }
@@ -65,12 +66,14 @@ console.log('포켓몬(메가 포함)', mons.length, '기술', moveIds.size, '�
 const moves = {};
 await pool([...moveIds], async (m) => {
   const d = await get('https://pokeapi.co/api/v2/move/' + m + '/');
+  if (!d) { moves[m] = { name: m, type: 'normal', cls: 'status', power: null, acc: null, pp: null, pri: 0, text: '' }; return; }
   moves[m] = { name: ko(d.names, d.name), type: d.type.name, cls: d.damage_class.name, power: d.power, acc: d.accuracy, pp: d.pp,
     pri: d.priority, text: koText(d.flavor_text_entries) };
 });
 const abilities = {};
 await pool([...abilIds], async (a) => {
   const d = await get('https://pokeapi.co/api/v2/ability/' + a + '/');
+  if (!d) { abilities[a] = { name: a, text: '' }; return; }
   abilities[a] = { name: ko(d.names, d.name), text: koText(d.flavor_text_entries) };
 });
 

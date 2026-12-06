@@ -6,7 +6,7 @@ const games = JSON.parse(fs.readFileSync(new URL('games.json', DIR)));
 const OUT = new URL('site/data.json', DIR);
 const db = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT)) : { items: [] };
 db.items = db.items.filter(i => !(i.appid === 'hs' && !i.manual && !i.split));
-const seen = new Set([...db.items.map(i => i.gid), ...(db.merged || [])]); // merged = 중복이라 합쳐 버린 글 (다시 요약하지 않음)
+const seen = new Set([...db.items.map(i => i.gid), ...(db.merged || []), ...(db.skipped || [])]); // merged = 중복이라 합쳐 버린 글 (다시 요약하지 않음)
 const KEY = process.env.GEMINI_API_KEY;
 const MODELS = (process.env.GEMINI_MODEL || 'gemini-flash-lite-latest,gemini-3.8-flash').split(',');
 const PATCH_RE = /patch|update|hotfix|fix|changelog|release notes|version|v\d|season|업데이트|패치/i;
@@ -294,6 +294,8 @@ candidates.sort((a, b) => b.n.date - a.n.date);
 console.log('새 패치 후보', candidates.length, '→ 요약', Math.min(MAX_NEW, candidates.length));
 
 let added = 0;
+// 요약할 게 없거나 패치 글이 아닌 것: 기억해 두고 다시 안 봄 (안 그러면 매번 같은 20개가 자리를 막음)
+const skip = gid => { seen.add(gid); db.skipped = [...new Set([...(db.skipped || []), gid])].slice(-3000); };
 const fresh = []; // 이번에 새로 들어온 글 (디스코드 알림용)
 // 이벤트 기간 → ev:{s,e} (초), 쿠폰 → coupons:[{code,exp,reward:{ko,en,...}}]
 const T0 = x => (x && Date.parse(x) / 1000) || null;
@@ -302,7 +304,7 @@ const cpOf = s => { const a = (s.coupons || []).filter(x => x && typeof x.code =
   .map(x => ({ code: x.code.trim(), exp: T0(x.expires), reward: x.reward || {} })); return a.length ? { coupons: a } : {}; };
 for (const { g, n } of candidates.slice(0, MAX_NEW)) {
   const body = clean(n.contents).slice(0, ['lol', 'val', 'tft'].includes(g.appid) ? 30000 : 12000);
-  if (body.length < 80) continue;
+  if (body.length < 80) { skip(n.gid); continue; }
   const F = '{"title":"short title","summary":"2-3 sentence summary","highlights":["key changes, max 6"],"buffs":["buffs, [] if none"],"nerfs":["nerfs, [] if none"],"fixes":["bug fixes, max 5"]}';
   const prompt = `Below is the official patch announcement for the game "${g.name}". Summarize it for gamers.
 Never invent anything not in the source. If it is neither patch/update content, a server maintenance/downtime notice, an in-game event/sale/giveaway, nor a coupon/redeem-code announcement, isPatch=false.
@@ -319,7 +321,7 @@ Source:
 ${body}`;
   try {
     const s = await gemini(prompt);
-    if (!s.isPatch) { seen.add(n.gid); continue; }
+    if (!s.isPatch) { skip(n.gid); continue; }
     const pick = o => ({ title: o?.title || '', summary: o?.summary || '', highlights: o?.highlights || [], buffs: o?.buffs || [], nerfs: o?.nerfs || [], fixes: o?.fixes || [] });
     const ko = pick(s.ko || s.en), i18n = {};
     for (const L of ['en', 'ja', 'zh', 'pt']) if (s[L]?.title) i18n[L] = pick(s[L]);
