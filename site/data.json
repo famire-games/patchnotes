@@ -9375,13 +9375,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets rotate out of this season. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change)",
+     "summary": "Battlegrounds Season 15 begins on December 1 with Patch 37.2. Three new keywords and two new heroes are added, the Timewarped Tavern returns, and Trinkets are rotated out of this season. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds MMR reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Misha (Hero Power 'Razor Strategy')",
-      "Return of the Timewarp Tavern: purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotated out of the season, Stealth keyword excluded from bonus pools",
+      "Battlegrounds Season 15 'Twisted Empire' launches December 1, Battlegrounds Rating reset",
+      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New Heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
+      "Return of the Timewarped Tavern: Purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword excluded from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -18564,19 +18564,19 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Uma Musume Pretty Derby October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fujin and new support card banners, along with the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Umamusume October 30 Update",
+     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Aines Fushin and new support card pickups, along with the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fujin",
+      "★3 Aines Fushin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
+      "Event: \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home screen voices and training events",
-      "Fixed line break issue in Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing errors in Home screen voice lines and training events",
+      "Fixed line breaks in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -22941,7 +22941,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -26081,8 +26081,8 @@
      "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the team preview screen.",
      "highlights": [
       "Added Pokémon and held items for Regulation M-C",
-      "New feature: Battle Log (records all actions from the current battle)",
-      "New feature: Team Preview Support (displays battle data on the Pokémon selection screen)"
+      "New Feature: Battle Log (records all actions from the current battle)",
+      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Can now use Slash"
@@ -26090,11 +26090,11 @@
      "nerfs": [
       "Politoed: Can no longer use Pound",
       "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP 12 -> 8",
-      "Strength Sap PP 12 -> 8"
+      "Wish PP changed from 12 to 8",
+      "Strength Sap PP changed from 12 to 8"
      ],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -35435,6 +35435,84 @@
    }
   },
   {
+   "gid": "hsr:127797",
+   "appid": "hsr",
+   "game": "붕괴: 스타레일",
+   "date": 1735734600,
+   "url": "https://hsr.hoyoverse.com/ko-kr/news/127797",
+   "origTitle": "「영웅 집결! 재창기의 개선가」 사전예약 이벤트, 성옥도 획득하고 PlayStation®5 Pro도 노리세요!",
+   "ev": {
+    "s": 1735734600,
+    "e": 1736892000
+   },
+   "img": "https://fastcdn.hoyoverse.com/content-v2/hkrpg/127797/7674232c76883f94a242bfa2b66449ec_4873632654128047138.png",
+   "title": "「영웅 집결! 재창기의 개선가」 사전예약 이벤트 안내",
+   "summary": "붕괴: 스타레일 3.0 버전 사전예약 웹 이벤트가 오픈되었습니다. 사전예약 및 신비한 기물 탐구 임무에 참여하여 성옥, 열차 보급 허가증뿐만 아니라 PlayStation®5 Pro와 iPhone 16 Pro Max 등의 실물 경품 추첨 기회를 획득해 보세요.",
+   "highlights": [
+    "3.0 버전 사전예약 참여 시 최대 성옥*120 및 인게임 재화 획득 가능",
+    "사전예약 목표 인원 달성 시 추가 보상(신용 포인트, 여행 가이드, 정제한 에테르, 성옥) 개방",
+    "신비한 기물 복구 챌린지를 완료하여 신비한 열쇠와 추가 성옥 획득",
+    "미미의 기프트를 통해 PlayStation®5 Pro, iPhone 16 Pro Max, 열차 보급 허가증 추첨 참여 가능"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "「Heroes Assembled! Anthem of the Re-Creation」 Preregistration Event",
+     "summary": "The Honkai: Star Rail Version 3.0 preregistration web event is now open. Join the preregistration and complete mystery artifact exploration tasks to earn Stellar Jades, Express Supply Passes, and a chance to win physical prizes like the PlayStation®5 Pro and iPhone 16 Pro Max.",
+     "highlights": [
+      "Participate in Version 3.0 preregistration to earn up to 120 Stellar Jades and in-game rewards",
+      "Unlock milestone rewards (Credits, Traveler's Guide, Refined Aether, Stellar Jades) based on total preregistrations",
+      "Complete the mystery artifact restoration challenge to get Mystic Keys and extra Stellar Jades",
+      "Use Mystic Keys in Mimi's Gift for a chance to win physical rewards such as PlayStation®5 Pro and iPhone 16 Pro Max"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "「英雄集結！再創の凱歌」事前登録イベント開催",
+     "summary": "『崩壊：スターレイル』Ver.3.0事前登録WEBイベントが開催されました。事前登録や神秘的な奇物の探索任務に参加して、星玉や列車補給標的だけでなく、PlayStation®5 ProやiPhone 16 Pro Maxなどのリアルグッズ抽選チャンスを手に入れましょう。",
+     "highlights": [
+      "Ver.3.0事前登録に参加して、最大120個の星玉やゲーム内報酬を獲得可能",
+      "事前登録者数の目標達成で追加報酬（信用ポイント、旅の記録、精製エーテル、星玉）が解放",
+      "神秘的な奇物の修復チャレンジを完了し、神秘の鍵や追加の星玉を獲得",
+      "「ミーミのギフト」で神秘の鍵を使い、PlayStation®5 ProやiPhone 16 Pro Maxなどの抽選に参加可能"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "「英雄集结！重创的凯歌」预约活动开启",
+     "summary": "《崩坏：星穹铁道》3.0版本预约网页活动现已开启。参与预约及神秘奇物探索任务，不仅能获得星穹、列车补给凭证等游戏内奖励，还有机会赢取PlayStation®5 Pro、iPhone 16 Pro Max等实物大奖。",
+     "highlights": [
+      "参与3.0版本预约即可获得最多120星穹及游戏内奖励",
+      "预约人数达成目标解锁相应奖励（信用点、旅行指南、精炼醚、星穹）",
+      "完成神秘奇物修复挑战可获得神秘钥匙及额外星穹奖励",
+      "消耗神秘钥匙参与「咪咪的礼物」抽奖，有机会获得PlayStation®5 Pro与iPhone 16 Pro Max"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Evento de Pré-registro \"Heróis Reunidos! Hino da Recriação\"",
+     "summary": "O evento web de pré-registro da Versão 3.0 de Honkai: Star Rail já está aberto. Participe do pré-registro e das missões de exploração de relíquias misteriosas para ganhar Jade Estelar, Passes de Suprimento do Expresso e concorrer a prêmios físicos como PlayStation®5 Pro e iPhone 16 Pro Max.",
+     "highlights": [
+      "Participe do pré-registro da Versão 3.0 para receber até 120 Jades Estelares e recompensas no jogo",
+      "Desbloqueie recompensas de metas de pré-registro (Créditos, Guia do Viajante, Éter Refinado, Jade Estelar)",
+      "Complete o desafio de restauração de relíquias misteriosas para obter Chaves Místicas e Jades Estelares extras",
+      "Use as Chaves Místicas no Presente da Mimi para ter a chance de ganhar recompensas físicas como PlayStation®5 Pro e iPhone 16 Pro Max"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1786573930663336",
    "appid": 413150,
    "game": "스타듀 밸리",
@@ -35743,9 +35821,220 @@
      "fixes": []
     }
    }
+  },
+  {
+   "gid": "hsr:123037",
+   "appid": "hsr",
+   "game": "붕괴: 스타레일",
+   "date": 1711513800,
+   "url": "https://hsr.hoyoverse.com/ko-kr/news/123037",
+   "origTitle": "「뭇별로 되돌아가는 여정」 복귀 웹 이벤트 출시! 참여하면 최대 성옥*480 등 보상을 획득할 수 있습니다!",
+   "ev": {
+    "s": 1711494000,
+    "e": 1715119200
+   },
+   "img": "https://fastcdn.hoyoverse.com/content-v2/hkrpg/123037/3f105b2f609515c1a9369dc113d8506c_3769348582764911421.png",
+   "title": "뭇별로 되돌아가는 여정 복귀 웹 이벤트 출시",
+   "summary": "붕괴: 스타레일에서 복귀 웹 이벤트 '뭇별로 되돌아가는 여정이 시작되었습니다. 참여 조건을 만족하는 개척자는 이벤트에 참여해 최대 성옥*480 등의 보상을 획득할 수 있습니다.",
+   "highlights": [
+    "복귀 웹 이벤트 '뭇별로 되돌아가는 여정' 출시",
+    "최대 성옥*480 등 풍성한 보상 획득 가능",
+    "이벤트 기간 동안 참여 가능"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Journey Back to the Stars Web Event Available",
+     "summary": "The Honkai: Star Rail web event 'Journey Back to the Stars' is now live. Eligible Trailblazers can participate to earn rewards such as up to Stellar Jinx *480.",
+     "highlights": [
+      "'Journey Back to the Stars' web event launched",
+      "Earn up to Stellar Jade *480 and other rewards",
+      "Available during the event period"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "WEBイベント「星々へ帰還する旅」開催",
+     "summary": "『崩壊：スターレイル』にて復帰WEBイベント「星々へ帰還する旅」が開催されました。条件を満たした開拓者はイベントに参加し、最大星玉*480などの報酬を獲得できます。",
+     "highlights": [
+      "WEBイベント「星々へ帰還する旅」が開催",
+      "最大星玉*480などの報酬を獲得可能",
+      "イベント期間中に参加可能"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "「重返群星的旅途」回归网页活动上线",
+     "summary": "《崩坏：星穹铁道》回归网页活动「重返群星的旅途」现已上线。符合条件的开拓者参与活动即可获得最高星琼*480等奖励。",
+     "highlights": [
+      "上线「重返群星的旅途」回归网页活动",
+      "可获得最高星琼*480等奖励",
+      "活动期间内可参与"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Evento da Web 'Jornada de Volta às Estrelas' Disponível",
+     "summary": "O evento da web de retorno de Honkai: Star Rail, 'Jornada de Volta às Estrelas', já está disponível. Desbravadores elegíveis podem participar para obter recompensas como até 480 Jade Estelar.",
+     "highlights": [
+      "Lançamento do evento da web 'Jornada de Volta às Estrelas'",
+      "Obtenha até 480 Jade Estelar e outras recompensas",
+      "Disponível durante o período do evento"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "hsr:122072",
+   "appid": "hsr",
+   "game": "붕괴: 스타레일",
+   "date": 1706270400,
+   "url": "https://hsr.hoyoverse.com/ko-kr/news/122072",
+   "origTitle": "[보상 예약] 레버리 호텔에 오신 것을 환영합니다! 사전예약 이벤트에 참여하면 성옥 및 Apple Vision Pro 획득의 기회가 생겨요!",
+   "img": "https://fastcdn.hoyoverse.com/content-v2/hkrpg/122072/66630c4ad7941f06915bcc4e965e031b_7707688893917924519.png",
+   "title": "레버리 호텔 사전예약 이벤트",
+   "summary": "붕괴: 스타레일 2.0 버전 레버리 호텔 사전예약 이벤트가 진행됩니다. 사전예약에 참여하여 성옥 등 게임 보상과 실물 경품 획득 기회를 확인해 보세요.",
+   "highlights": [
+    "레버리 호텔 사전예약 진행",
+    "최대 성옥*60 게임 보상 획득 가능",
+    "Apple Vision Pro 및 Alienware x16 경품 추첨 기회 제공"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "The Reverie Hotel Pre-Registration Event",
+     "summary": "The pre-registration event for Honkai: Star Rail Version 2.0's The Reverie hotel is now underway. Participate to secure in-game rewards like Stellar Jades and a chance to win physical prizes.",
+     "highlights": [
+      "The Reverie hotel pre-registration open",
+      "Get up to Stellar Jade *60 in-game rewards",
+      "Chance to win Apple Vision Pro and Alienware x16"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "ホテルメイド・レバリー事前登録イベント",
+     "summary": "『崩壊：スターレイル』Ver.2.0のホテルメイド・レバリー事前登録イベントが開催中です。事前登録に参加して、星玉などのゲーム内報酬や豪華実物景品を手に入れましょう。",
+     "highlights": [
+      "ホテルメイド・レバリー事前登録開催",
+      "最大「星玉*60」のゲーム内報酬を獲得可能",
+      "Apple Vision ProやAlienware x16が当たるチャンス"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "匹诺康尼「筑梦边境」预约活动",
+     "summary": "《崩坏：星穹铁道》2.0版本筑梦边境预约活动现已开启。参与预约即可获取星琼等游戏奖励，还有机会赢得实物大奖。",
+     "highlights": [
+      "筑梦边境预约活动开启",
+      "可获得最高星琼*60等游戏奖励",
+      "有机会获得Apple Vision Pro及外星人笔记本电脑"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Evento de Pré-registro do Hotel The Reverie",
+     "summary": "O evento de pré-registro do Hotel The Reverie da Versão 2.0 de Honkai: Star Rail já está disponível. Participe para garantir recompensas no jogo, como Jades Estelares, e concorrer a prêmios físicos.",
+     "highlights": [
+      "Pré-registro do Hotel The Reverie aberto",
+      "Obtenha até 60 Jades Estelares de recompensa",
+      "Chance de ganhar Apple Vision Pro e Alienware x16"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "hsr:114240",
+   "appid": "hsr",
+   "game": "붕괴: 스타레일",
+   "date": 1703908800,
+   "url": "https://hsr.hoyoverse.com/ko-kr/news/114240",
+   "origTitle": "[#새해운세] 「별들의 우화」 웹 이벤트에 참여하고 성옥, iPhone 등 보상 받자!",
+   "img": "https://fastcdn.hoyoverse.com/content-v2/hkrpg/114240/4c6197c361c292fe9e48c79201f8321d_1114969446563545913.jpg",
+   "title": "「별들의 우화」 웹 이벤트 안내",
+   "summary": "붕괴: 스타레일에서 새해 운세를 확인하고 다양한 보상을 받을 수 있는 웹 이벤트가 진행됩니다. 계시를 받고 성옥을 획득하며, 공유를 통해 실물 경품 추첨에도 참여해 보세요.",
+   "highlights": [
+    "웹 이벤트 「별들의 우화」 오픈",
+    "새해 계시 획득 시 최대 성옥 x210 지급",
+    "공유 시 iPhone 15 256GB 및 스와로브스키 액세서리 추첨 기회 제공"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "\"Fable of the Stars\" Web Event",
+     "summary": "Participate in the Honkai: Star Rail web event to check your New Year fortune and win rewards. Receive New Year revelations to earn Stellar Jades, and share for a chance to win physical prizes.",
+     "highlights": [
+      "Web event \"Fable of the Stars\" is now available",
+      "Get up to 210 Stellar Jades by receiving New Year revelations",
+      "Share for a chance to win iPhone 15 256GB and Swarovski accessories"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "「星々の寓話」Webイベント開催",
+     "summary": "『崩壊：スターレイル』の新春Webイベントに参加して、運勢を占ったり報酬を手に入れましょう。新春の啓示を受け取って星玉を獲得し、シェアすると豪華賞品の抽選に参加できます。",
+     "highlights": [
+      "Webイベント「星々の寓話」開催",
+      "新春の啓示を受け取ると最大で星玉×210を獲得可能",
+      "シェアでiPhone 15 256GBやスワロフスキーのアクセサリーの抽選に参加可能"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "「群星的寓言」网页活动开启",
+     "summary": "参与《崩坏：星穹铁道》网页活动，查看新年运势并赢取奖励。获取新年神谕可获得星琼，分享活动还可参与实物奖品抽奖。",
+     "highlights": [
+      "网页活动「群星的寓言」上线",
+      "获取新年神谕可获得最多210星琼",
+      "分享即可参与抽取iPhone 15 256GB及施华洛世奇饰品等丰厚奖品"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Evento Web \"Fábula das Estrelas\"",
+     "summary": "Participe do evento web de Honkai: Star Rail para ver sua sorte de Ano Novo e ganhar recompensas. Receba revelações para ganhar Jades Estelares e compartilhe para concorrer a prêmios físicos.",
+     "highlights": [
+      "Evento web \"Fábula das Estrelas\" disponível",
+      "Receba revelações de Ano Novo para ganhar até 210 Jades Estelares",
+      "Compartilhe para ter a chance de ganhar um iPhone 15 256GB e acessórios da Swarovski"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
   }
  ],
- "updated": 1796575657649,
+ "updated": 1796582902783,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -36727,6 +37016,14 @@
   "1818118366181875",
   "1817483467045820",
   "1806698490814073",
-  "1794102528189530"
+  "1794102528189530",
+  "1786409468883169",
+  "1784506359123116",
+  "1783238125358744",
+  "6339469370185000168",
+  "hsr:123652",
+  "hsr:113656",
+  "hsr:112853",
+  "hsr:112338"
  ]
 }
