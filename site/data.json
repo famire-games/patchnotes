@@ -9375,13 +9375,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final details are subject to change.)",
+     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotating out this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts December 1st; Battlegrounds rating reset",
-      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (tavern spells that synergize with Elementals)",
-      "New Heroes: Eternus, Boss Murozond (Hero Power 'Sharp Strategy')",
-      "Return of the Timewarp Tavern: purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotated out; Stealth keyword excluded from the bonus pool",
+      "Battlegrounds Season 15 'Twisted Empire' launches on December 1st, Battlegrounds ratings reset",
+      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Genesis (Tavern Spells that synergize well with Elementals)",
+      "New Heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
+      "Return of Timewarp Tavern: Use Chronum to purchase special cards on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -12851,6 +12851,73 @@
    }
   },
   {
+   "gid": "1849458702686805",
+   "appid": 291550,
+   "game": "브롤할라",
+   "date": 1794762227,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849458702686805",
+   "origTitle": "Brawlhalla x My Hero Academia Crossover Event Reveal",
+   "ev": {
+    "s": 1733702400,
+    "e": null
+   },
+   "title": "나이 히어로 아카데미아 크로스오버 이벤트",
+   "summary": "브롤할라와 나의 히어로 아카데미아가 콜라보레이션을 진행합니다. 미도리야, 바쿠고, 토도로키를 포함한 다양한 캐릭터가 추가됩니다.",
+   "highlights": [
+    "나의 히어로 아카데미아 크로스오버 이벤트 출시",
+    "미도리야, 바쿠고, 토도로키 참전"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "My Hero Academia Crossover Event",
+     "summary": "Brawlhalla is launching a crossover event with My Hero Academia. Midoriya, Bakugo, Todoroki, and more will be available starting December 9th.",
+     "highlights": [
+      "My Hero Academia Crossover Event launch",
+      "New characters including Midoriya, Bakugo, and Todoroki"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "僕のヒーローアカデミア クロスオーバーイベント",
+     "summary": "ブロウルハラと『僕のヒーローアカデミア』のコラボレーションイベントが開催されます。緑谷、爆豪、轟などが登場します。",
+     "highlights": [
+      "『僕のヒーローアカデミア』クロスオーバーイベント開催",
+      "緑谷、爆豪、轟などのキャラクターが参戦"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "我的英雄学院联动活动",
+     "summary": "Brawlhalla 将推出与《我的英雄学院》的联动活动。绿谷、爆豪、轰等角色将于 12 月 9 日登场。",
+     "highlights": [
+      "推出《我的英雄学院》联动活动",
+      "绿谷、爆豪、轰等角色加入游戏"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Evento Crossover de My Hero Academia",
+     "summary": "O Brawlhalla vai lançar um evento crossover com My Hero Academia. Midoriya, Bakugo, Todoroki e mais estarão disponíveis a partir de 9 de dezembro.",
+     "highlights": [
+      "Lançamento do evento crossover de My Hero Academia",
+      "Midoriya, Bakugo e Todoroki adicionados"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1849192144188140",
    "appid": 1696810,
    "game": "레일로드 온라인",
@@ -14388,6 +14455,85 @@
    }
   },
   {
+   "gid": "kartrush:3579390",
+   "appid": "kartrush",
+   "game": "카트라이더 러쉬플러스",
+   "date": 1794382200,
+   "url": "https://forum.nexon.com/kartrush/board_view?board=839&thread=3579390",
+   "origTitle": "시즌42복귀 유저 전용 이벤트 보상 변경 예정 안내",
+   "img": "https://dszw1qtcnsa5e.cloudfront.net/community/20260323/d4bd47ef-878a-41b9-9283-4672c3bfa8b5/%EC%83%81%EB%8B%A8%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD.jpg",
+   "title": "시즌 42 복귀 유저 이벤트 보상 변경 안내",
+   "summary": "카트라이더 러쉬플러스 시즌 42 업데이트 이후 적용되는 복귀 유저 전용 이벤트 보상 내용이 변경됩니다. 특별 미션, 만남 보상, 7일 출석 선물, 플레이 보상 및 MAX 카트 체험 등 다양한 보상이 제공됩니다.",
+   "highlights": [
+    "특별 미션 보상으로 붓&벼루 선택 상자, 코코 등 지급",
+    "만남 보상으로 붓, 벼루 및 네온 캣 코스튬 지급",
+    "7일 출석 선물로 붕어 다오, 건전지, 데저트 로얄 코스튬 등 지급",
+    "플레이 보상으로 랭킹 보호 카드, 건전지 할인권 등 지급",
+    "멘티스 센티널-MAX, 디멘터-MAX 등 MAX 카트 체험 제공"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Season 42 Returning User Event Reward Changes",
+     "summary": "New returning user event rewards will be applied after the KartRider Rush+ Season 42 update. Various rewards such as special missions, reunion rewards, 7-day attendance gifts, play rewards, and MAX kart trials will be available.",
+     "highlights": [
+      "Brush & Inkstone Selection Box, Coco, etc. for special missions",
+      "Brush, Inkstone, and Neon Cat costumes for reunion rewards",
+      "Bungeoppang Dao, Batteries, and Desert Royal costumes for 7-day attendance",
+      "Ranking Protection Card, Battery discount voucher, etc. for play rewards",
+      "MAX kart trials including Mantis Sentinel-MAX and Dementor-MAX"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "シーズン42復帰ユーザーイベント報酬変更のご案内",
+     "summary": "カートライダーラッシュプラスのシーズン42アップデート以降に適用される復帰ユーザー専用イベント報酬をご案内します。特別ミッション、再会報酬、7日間出席ギフト、プレイ報酬、MAXカート体験などの報酬が提供されます。",
+     "highlights": [
+      "特別ミッションで筆＆硯選択ボックス、ココなどを支給",
+      "再会報酬で筆、硯、ネオンキャットコスチュームを支給",
+      "7日間出席ギフトでふなっし...ふなっしーダオではなく붕어 다오(タイダオ)、バッテリー、デザートロイヤルコスチュームなどを支給",
+      "プレイ報酬でランク保護カード、バッテリー割引券などを支給",
+      "メンティス センティ널-MAX、ディメンター-MAXなどのMAXカート体験を提供"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "S42回归玩家专属活动奖励变更公告",
+     "summary": "为您介绍《跑跑卡丁车官方竞速版》S42赛季更新后适用的回归玩家专属活动奖励。活动包含特别任务、相遇奖励、7天签到礼物、游戏奖励以及MAX赛车体验等丰富内容。",
+     "highlights": [
+      "特别任务奖励包含毛笔&砚台选择箱、可可等",
+      "相遇奖励包含毛笔、砚台及霓虹猫服饰",
+      "7天签到礼物包含鱼饼小乖、电池、沙漠皇家服饰等",
+      "游戏奖励包含排位保护卡、电池10个代金券等",
+      "提供螳螂 哨兵-MAX、摄魂怪-MAX等MAX赛车体验"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Alteração nas Recompensas do Evento de Retorno da Temporada 42",
+     "summary": "Novas recompensas do evento para usuários retornantes serão aplicadas após a atualização da Temporada 42 do KartRider Rush+. Várias recompensas, como missões especiais, bônus de reencontro, brindes de presença de 7 dias, recompensas de partida e testes de karts MAX, estarão disponíveis.",
+     "highlights": [
+      "Caixa de Seleção de Pincel e Tinteiro, Coco, etc. nas missões especiais",
+      "Pincel, Tinteiro e trajes Gato Neon como recompensas de reencontro",
+      "Dao Peixe, Baterias e trajes Deserto Real no presente de 7 dias de presença",
+      "Cartão de Proteção de Ranking, vale-desconto de Bateria, etc. como recompensas de jogo",
+      "Testes de karts MAX, incluindo Mantis Sentinel-MAX e Dementor-MAX"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1849192144177157",
    "appid": 1868140,
    "game": "데이브 더 다이버",
@@ -15067,6 +15213,79 @@
      "fixes": [
       "Inumeras correções de bugs e melhorias adicionais"
      ]
+    }
+   }
+  },
+  {
+   "gid": "1848664643357194",
+   "appid": 3224770,
+   "game": "우마무스메 프리티 더비",
+   "date": 1794261658,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848664643357194",
+   "origTitle": "New Story Event—Sweet Memories Teatime",
+   "title": "새로운 스토리 이벤트 및 스카우트 개최",
+   "summary": "신규 스토리 이벤트 'Sweet Memories Teatime'이 개최되어 이벤트 포인트를 모아 한정 서포트 카드와 무지개 결정 조각 등을 획득할 수 있습니다. 또한, 신규 의상의 3성 육성 우마무스메 '이네스 후진', '메지로 라이언'과 SSR 서포트 카드 '마블러스 선데이', '비코 페가수스'가 등장하는 스포트라이트 스카우트가 진행됩니다.",
+   "highlights": [
+    "신규 스토리 이벤트 'Sweet Memories Teatime' 개최",
+    "이벤트 보상으로 한정 서포트 카드 및 무지개 결정 조각 획득 가능",
+    "3성 육성 우마무스메 이네스 후진, 메지로 라이언 등장",
+    "SSR 서포트 카드 마블러스 선데이, 비코 페가수스 등장"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "New Story Event and Spotlight Scouts Available",
+     "summary": "The new story event 'Sweet Memories Teatime' is now live, allowing players to collect event points for exclusive rewards like a Support Card and Rainbow Crystal Shards. Additionally, Spotlight Scouts featuring 3-star trainees Ines Fujin and Mejiro Ryan in new racewear, along with new SSR Support Cards for Marvelous Sunday and Biko Pegasus, are now available.",
+     "highlights": [
+      "New story event 'Sweet Memories Teatime' launched",
+      "Earn exclusive Support Card and Rainbow Crystal Shards from event",
+      "New 3-star trainees Ines Fujin and Mejiro Ryan available",
+      "New SSR Support Cards for Marvelous Sunday and Biko Pegasus available"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "新しいストーリーイベントとピックアップスカウト開催",
+     "summary": "新ストーリーイベント「Sweet Memories Teatime」を開催し、イベントポイントを集めて限定サポートカードや虹の結晶片などを獲得できます。さらに、新しい勝負服を着た3つ星育成ウマムスメのイネスフウジンとメジロライアン、および新SSRサポートカードのマーベラスサンデーとビコーペガサスが登場するスポットライトスカウトが開催されます。",
+     "highlights": [
+      "新ストーリーイベント「Sweet Memories Teatime」開催",
+      "イベント報酬として限定サポートカードや虹の結晶片を獲得可能",
+      "新衣装の3つ星育成ウマムスメ「イネスフウジン」「メジロライアン」が登場",
+      "新SSRサポートカード「マーベラスサンデー」「ビコーペガサス」が登場"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "全新剧情活动与up 招募开启",
+     "summary": "全新剧情活动“Sweet Memories Teatime”现已开启，玩家可通过收集活动点数来获得限定支援卡及彩虹结晶碎片等丰富奖励。此外，穿戴全新赛服的3星育成赛马娘“爱尼斯风神”与“目白赖恩”，以及全新SSR支援卡“奇异星期日”与“飞鹰子”的聚光灯招募也已同步登场。",
+     "highlights": [
+      "开启全新剧情活动“Sweet Memories Teatime”",
+      "活动可获取限定支援卡与彩虹结晶碎片等奖励",
+      "推出新赛服的3星育成赛马娘爱尼斯风神与目白赖恩",
+      "推出全新SSR支援卡奇异星期日与飞鹰子"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Novo Evento de História e Scouts em Destaque",
+     "summary": "O novo evento de história 'Sweet Memories Teatime' foi lançado, permitindo coletar pontos para obter uma Carta de Suporte exclusiva, Fragmentos de Cristal Arco-Íris e muito mais. Além disso, Scouts em Destaque com as trainees de 3 estrelas Ines Fujin e Mejiro Ryan com novas roupas de corrida, junto com novas Cartas de Suporte SSR de Marvelous Sunday e Biko Pegasus, estão disponíveis.",
+     "highlights": [
+      "Novo evento de história 'Sweet Memories Teatime' iniciado",
+      "Obtenha Carta de Suporte exclusiva e Fragmentos de Cristal Arco-Íris como recompensas",
+      "Novas trainees de 3 estrelas Ines Fujin e Mejiro Ryan disponíveis",
+      "Novas Cartas de Suporte SSR de Marvelous Sunday e Biko Pegasus disponíveis"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
     }
    }
   },
@@ -17100,6 +17319,88 @@
    }
   },
   {
+   "gid": "genshin:167189",
+   "appid": "genshin",
+   "game": "원신",
+   "date": 1793764800,
+   "url": "https://genshin.hoyoverse.com/ko/news/detail/167189",
+   "origTitle": "「미탸 따라잡기」——이벤트에 참여하면 이벤트 전용 보상을 드려요!",
+   "ev": {
+    "s": 1793764800,
+    "e": 1794758340
+   },
+   "title": "미탸 따라잡기 이벤트 결과 및 안내",
+   "summary": "원신 '미탸 따라잡기' 이벤트가 종료되고 결과가 발표되었습니다. 이벤트에 참여한 여행자에게는 '자애'의 인도, 수정 우산 버섯, '에너지 보충식' 등의 보상이 지급되며, 추첨을 통해 원석이 추가로 지급됩니다.",
+   "highlights": [
+    "미탸 따라잡기 이벤트 결과 발표",
+    "이벤트 보상: '자애'의 인도x3, 수정 우산 버섯x3, '에너지 보충식'x3",
+    "추첨 보상: 원석x160 (무작위 100명 추첨)",
+    "원석 보상은 결과 발표 후 30영업일 내 지급",
+    "이벤트 기간: 2026-11-04 12:00 ~ 2026-11-15 23:59 (UTC+8)"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Catching Up With Mityah Event Results",
+     "summary": "The Genshin Impact 'Catching Up With Mityah' event has concluded and results have been announced. Participants will receive rewards such as Guide to Kindling, Crystal Parasol Mushroom, and Energy Supplement, with a chance to win Primogems.",
+     "highlights": [
+      "Catching Up With Mityah event results announced",
+      "Event rewards: Guide to Kindling x3, Crystal Parasol Mushroom x3, Energy Supplement x3",
+      "Additional reward: Primogems x160 (randomly drawn for 100 users)",
+      "Primogems will be distributed within 30 business days",
+      "Event period: 2026-11-04 12:00 to 2026-11-15 23:59 (UTC+8)"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "「ミティアに追いつけ」イベント結果発表",
+     "summary": "原神の「ミティアに追いつけ」イベントが終了し、結果が発表されました。参加した旅人さんには「慈愛」の導き、水晶ウサギダケ、エネルギー補給食などの報酬が贈られ、抽選で原石が追加支給されます。",
+     "highlights": [
+      "「ミティアに追いつけ」イベント結果発表",
+      "イベント報酬：「慈愛」の導きx3、水晶ウサギダケx3、エネルギー補給食x3",
+      "追加報酬：原石x160（抽選で100名様）",
+      "原石報酬は結果発表後30営業日以内に支給",
+      "イベント期間：2026-11-04 12:00 ～ 2026-11-15 23:59 (UTC+8)"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "「追赶米提亚」活动结果公布",
+     "summary": "原神「追赶米提亚」活动已结束并公布结果。参与活动的旅行者可获得「慈爱」的指引、水晶伞菇、能量补充餐等奖励，还有机会通过抽奖获得原石。",
+     "highlights": [
+      "「追赶米提亚」活动结果公布",
+      "活动奖励：「慈爱」的指引x3、水晶伞菇x3、能量补充餐x3",
+      "追加奖励：原石x160（随机抽取100名）",
+      "原石奖励将在结果公布后30个工作日内发放",
+      "活动时间：2026-11-04 12:00 至 2026-11-15 23:59 (UTC+8)"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Resultados do Evento 'Alcançando Mityah'",
+     "summary": "O evento 'Alcançando Mityah' de Genshin Impact foi concluído e os resultados foram anunciados. Os participantes receberão recompensas como Guia da Benevolência, Cogumelo Guarda-chuva de Cristal e Suplemento Energético, além de Gemas Essenciais para vencedores sorteados.",
+     "highlights": [
+      "Resultados do evento 'Alcançando Mityah' anunciados",
+      "Recompensas do evento: Guia da Benevolência x3, Cogumelo Guarda-chuva de Cristal x3, Suplemento Energético x3",
+      "Recompensa adicional: Gemas Essenciais x160 (sorteio aleatório para 100 usuários)",
+      "As Gemas Essenciais serão enviadas em até 30 dias úteis",
+      "Período do evento: 2026-11-04 12:00 a 2026-11-15 23:59 (UTC+8)"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "ow2:2026-11-4",
    "appid": "ow2",
    "game": "오버워치",
@@ -18162,6 +18463,84 @@
    }
   },
   {
+   "gid": "hsr:167132",
+   "appid": "hsr",
+   "game": "붕괴: 스타레일",
+   "date": 1793364300,
+   "url": "https://hsr.hoyoverse.com/ko-kr/news/167132",
+   "origTitle": "「우주적 미학•환상의 쇼타임」 코스튬 뽑기 이벤트 안내",
+   "ev": {
+    "s": 1777161600,
+    "e": 1797969540
+   },
+   "img": "https://fastcdn.hoyoverse.com/content-v2/hkrpg/167132/959159dd7ad2a2e333e9e21e4d68cd03_3772838674518836197.png",
+   "title": "「환상의 쇼타임」 코스튬 뽑기 이벤트",
+   "summary": "붕괴: 스타레일 4.7 버전에서 에이언즈★아하의 신규 코스튬 '별무리 로또'를 획득할 수 있는 뽑기 이벤트가 진행됩니다. 코스튬 초대장을 사용하여 코스튬, 등 장식, 명함, 채팅 말풍선 및 각종 아이템 보상을 획득할 수 있습니다.",
+   "highlights": [
+    "에이언즈★아하의 신규 코스튬 '별무리 로또' 추가",
+    "첫 뽑기는 무료이며 성옥으로 코스튬 초대장 교환 가능",
+    "총 8개의 보상으로 구성되며 중복 획득 없음",
+    "코스튬 착용 시 일부 스킬에 특수 연출 적용"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "\"Phantasmagoric Showtime\" Costume Gacha Event",
+     "summary": "A costume gacha event for Honkai: Star Rail Version 4.7 is available, featuring the new costume 'Stary Lotto' for Aehons★Aha. Use Costume Invitations to draw for the costume, back ornament, phone background, chat bubble, and other rewards.",
+     "highlights": [
+      "New 'Stary Lotto' costume for Aeons★Aha added",
+      "First draw is free, and Costume Invitations can be exchanged with Stellar Jades",
+      "Consists of 8 rewards with no duplicates",
+      "Wearing the costume applies special visual effects to certain skills"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "「幻想のショータイム」コスチュームガチャイベント",
+     "summary": "『崩壊：スターレイル』Ver.4.7にて、エーオンズ★アハの新コスチューム「星屑ロト」が獲得できるガチャイベントが開催されます。コスチューム招待状を使用して、コスチューム、背中飾り、名刺、チャット吹き出しなどの報酬を入手できます。",
+     "highlights": [
+      "エーオンズ★アハの新コスチューム「星屑ロト」が追加",
+      "初回ガチャは無料、星玉でコスチューム招待状と交換可能",
+      "全8種類の報酬があり、重複なし",
+      "コスチューム着用時、一部のスキルに特殊演出が適用される"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "「宇宙美学•幻想秀场」外观抽取活动",
+     "summary": "《崩坏：星穹铁道》4.7版本将开启外观抽取活动，可获取「阿哈★星神」全新时装「星群乐透」。消耗「外观邀请函」即可抽取时装、背饰、名片、聊天气泡及各种养成材料。",
+     "highlights": [
+      "新增「阿哈★星神」时装「星群乐透」",
+      "首次抽取免费，可用星琼兑换外观邀请函",
+      "奖池共8个奖励且不会重复获得",
+      "穿戴该时装后部分技能将拥有特殊演出"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Evento de OBTENÇÃO de Traje \"Show Fantasmagórico\"",
+     "summary": "O evento de obtenção de traje da Versão 4.7 de Honkai: Star Rail traz o novo traje 'Loteria Estelar' para Aeons★Aha. Use Convites de Traje para obter o traje, ornamentos de costas, insígnia, balão de bate-papo e outras recompensas.",
+     "highlights": [
+      "Novo traje 'Loteria Estelar' para Aeons★Aha adicionado",
+      "O primeiro sorteio é gratuito e Convites de Traje podem ser trocados por Jades Estelares",
+      "Composto por 8 recompensas sem repetições",
+      "O uso do traje aplica efeitos visuais especiais a certas habilidades"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "uma:2026-10-30",
    "appid": "uma",
    "game": "우마무스메",
@@ -18185,10 +18564,10 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Umamusume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Ines Fujin and new support card pickups, alongside the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Uma Musume October 30 Update",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fujin and new support card pickups, along with the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Ines Fujin",
+      "★3 Aines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
       "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
@@ -18196,8 +18575,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing issues in home voices and training events",
-      "Fixed line break issues in Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing errors in home screen voice lines and training events",
+      "Fixed line breaks in Tamamo Cross's SSR episode"
      ]
     }
    }
@@ -19191,6 +19570,93 @@
       "Discounted sales for Welrod's exclusive costume [Welwyn Mist] and Peritya's exclusive costume [Sunkissed Shimmer]",
       "Hosted various limited-time events including login rewards and Broker's Rebate",
       "Conducted the [Equipment Analysis - Fission] event featuring a 100% increase in equipment analysis rewards"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1847920302230290",
+   "appid": 2073620,
+   "game": "아레나 브레이크아웃: 인피니트",
+   "date": 1793180090,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302230290",
+   "origTitle": "Arena Breakout: Infinite Halloween Event",
+   "ev": {
+    "s": 1730178000,
+    "e": 1732579200
+   },
+   "title": "아레나 브레이크아웃: 인피니트 할로윈 이벤트",
+   "summary": "카모나 지역에 할로윈을 맞아 다양한 이벤트와 아이템이 찾아옵니다. 호박 진화, 군벌 토너먼트, 출석 체크 등 다양한 콘텐츠를 즐기고 풍성한 보상을 획득해 보세요.",
+   "highlights": [
+    "호박 진화 II: 레이드에서 호박을 진화시켜 최대 88,000코엔 가치의 보상을 획득하세요.",
+    "군벌 토너먼트 복귀: 암호화 파일 포인트 추가 및 사령관 등급 달성 시 벨로시티 프로토콜 레이싱 수트 무료 획득",
+    "군벌 시련: 도전 과제를 완료하고 에픽 등급의 리미트리스 기어 스킨 세트 획득",
+    "미스터리한 밤 출석 체크: 할로윈 테마 무기 스킨 및 보상 획득",
+    "미드나이트 호박 번들: 배틀패스 구매 및 임무 완료를 통해 할로윈 장비 스킨, 모자, 안경 획득",
+    "할로윈 라이브스트림 챌린지 및 본드 경품 행사 참여"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Arena Breakout: Infinite Halloween Event",
+     "summary": "Spooky festivities arrive in Kamona for Halloween! Operators can participate in a variety of themed events, including Pumpkin Evolution, the return of the Warlord Tournament, and special check-in rewards.",
+     "highlights": [
+      "Pumpkin Evolution II: Evolve pumpkins in raids for valuable Koen rewards up to 880,000 Koen.",
+      "Warlord Tournament Returns: Earn extra points with Encrypted Files and get the Velocity Protocol Racing Suit for reaching Commander Rating.",
+      "Warlord Trial: Complete challenges for a limited-time epic Limitless Gear skin set.",
+      "Mysterious Night Check-In: Log in during the event for Halloween-themed weapon skins.",
+      "Midnight Pumpkin Bundle: Unlock the Autumn Pumpkin gear set and extra custom items.",
+      "Halloween Livestream Challenge & 200,000 Bonds Giveaway."
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": " Arena Breakout: Infinite ハロウィンイベント",
+     "summary": "カモナの地にハロウィンの季節が到来！カボチャの進化、ウォーロード・トーナメントの復活、ログインボーナスなど、様々なテーマ別イベントをお楽しみください。",
+     "highlights": [
+      "パンプキン・エボリューション II: レイドでカボチャを育成し、最大880,000コーエン相当の報酬を獲得。",
+      "ウォーロード・トーナメント復活: 暗号化ファイルで追加ポイント獲得、コマンダーランク達成でレーシングスーツを入手。",
+      "ウォーロード・トライアル: 挑戦を完了して限定のエピック装備スキンセットを獲得。",
+      "ミステリアス・ナイト・チェックイン: ログインしてハロウィンテーマの武器スキンを獲得。",
+      "ミッドナイト・パンプキン・バンドル: バトルパス購入とミッション完了でハロウィン装備スキンや帽子を獲得。",
+      "ハロウィンライブストリームチャレンジと20,000ボンドのプレゼント企画。"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "暗区突围：无限 万圣节活动",
+     "summary": "卡莫纳地区迎来万圣节惊悚庆典！特遣队员们可以参与南瓜进化、军阀锦标赛回归、每日签到以及丰富的限时主题活动，赢取丰厚奖励。",
+     "highlights": [
+      "南瓜进化II：在对局中将未成熟的节日南瓜进化至奇迹节日南瓜，最高可兑换88万柯恩币。",
+      "军阀锦标赛回归：加密文件现可提供额外积分，指挥官段位可免费领取速度协议赛车服。",
+      "军阀试炼：完成锦标赛挑战解锁史诗级无限装备皮肤套装。",
+      "神秘之夜签到：活动期间登录即可领取万圣节主题武器皮肤及奖励。",
+      "午夜南瓜礼包：购买BP解锁秋日南瓜装备皮肤套装及全新帽子、眼镜和武器皮肤。",
+      "万圣节直播挑战与20万债券抽奖活动。"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Arena Breakout: Infinite Evento de Halloween",
+     "summary": "As festividades de Halloween chegaram a Kamona! Os Operadores podem participar de vários eventos temáticos, incluindo a Evolução de Abóboras, o retorno do Torneio do Senhor da Guerra e recompensas de login.",
+     "highlights": [
+      "Evolução de Abóbora II: Evolua abóboras em raids para ganhar recompensas valiosas de Koen, chegando a 880.000 Koens.",
+      "Retorno do Torneio do Senhor da Guerra: Arquivos Criptografados dão pontos extras e o traje de corrida Velocity Protocol é gratuito na patente Comandante.",
+      "Teste do Senhor da Guerra: Complete desafios para desbloquear um conjunto de skin de equipamento épico.",
+      "Check-in da Noite Misteriosa: Faça login durante o evento para resgatar skins de armas temáticas de Halloween.",
+      "Pacote Abóbora da Meia-Noite: Desbloqueie o conjunto de equipamentos Abóbora de Outono e itens cosméticos extras.",
+      "Desafio de Transmissão ao Vivo de Halloween e sorteio de 200.000 Bonds."
      ],
      "buffs": [],
      "nerfs": [],
@@ -22475,7 +22941,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -25439,23 +25905,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features such as Battle Log viewing and lead-screen battle data have been introduced.",
+     "summary": "Pokémon and held items for Regulation M-C have been added, and battle balance has been adjusted. New features include viewing battle history and battle data on the team selection screen.",
      "highlights": [
-      "Added Regulation M-C Pokémon and held items",
-      "New feature: Battle Log (records all actions in the current battle)",
-      "New feature: Lead Support (displays battle data on the Pokémon selection screen)"
+      "Added Pokémon and held items for Regulation M-C",
+      "New Feature: Battle Log (records all actions in the current battle)",
+      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Slash can now be used"
+      "Can now use Slash"
      ],
      "nerfs": [
-      "Politoed: Cannot use Scratch",
-      "Archaludon: Cannot use Mirror Coat and Metal Burst",
-      "Wish PP reduced from 12 to 8",
-      "Strength Sap PP reduced from 12 to 8"
+      "Politoed: Can no longer use Pound",
+      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
+      "Wish PP changed from 12 to 8",
+      "Strength Sap PP changed from 12 to 8"
      ],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -34950,7 +35416,7 @@
    }
   }
  ],
- "updated": 1796564405352,
+ "updated": 1796564700941,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -35882,6 +36348,20 @@
   "1849458702689904",
   "1849458702689537",
   "1849458702688311",
-  "genshin:167340"
+  "genshin:167340",
+  "1849192144188493",
+  "1849192144187099",
+  "1849192144186183",
+  "1849192144183182",
+  "1848664643355550",
+  "1848664643354937",
+  "1848664643345005",
+  "1848664643344170",
+  "1847920302245600",
+  "1847920302239205",
+  "1847920302237997",
+  "1847920302237660",
+  "1847286114049337",
+  "1847286114048528"
  ]
 }
