@@ -9374,14 +9374,14 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Hearthstone 37.2 Patch Preview — Battlegrounds Season 15 'Twisted Empire'",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change)",
+     "title": "Hearthstone 37.2 Patch Preview — Battlegrounds Season 15: Twisted Empire",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds Rating reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Misha (Hero Power 'Sharpened Strategy')",
-      "Timewarp Tavern returns: purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword removed from the bonus pool",
+      "Battlegrounds Season 15 'Twisted Empire' starts December 1st; Battlegrounds rating reset",
+      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New Heroes: Eternus, Boss Misha (Hero Power 'Sharp Strategy')",
+      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -10781,6 +10781,137 @@
      "summary": "O evento de Missão Conjunta está disponível no MapleStory. Você pode participar de 19 de novembro de 2026 até 16 de dezembro de 2026, às 23h59.",
      "highlights": [
       "Evento de Missão Conjunta em andamento"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "maplestory-ev:1414",
+   "appid": "maplestory",
+   "game": "메이플스토리",
+   "date": 1795050000,
+   "url": "https://maplestory.nexon.com/News/Event/1414",
+   "origTitle": "총력전",
+   "ev": {
+    "s": 1795014000,
+    "e": 1797433199
+   },
+   "img": "https://file.nexon.com/NxFile/download/FileDownloader.aspx?oidFile=5341361688836834672",
+   "title": "총력전 이벤트 안내",
+   "summary": "메이플스토리에서 총력전 이벤트가 진행됩니다. 2026년 11월 19일부터 2026년 12월 16일 오후 11시 59분까지 참여할 수 있습니다.",
+   "highlights": [
+    "총력전 이벤트 개최",
+    "이벤트 기간: 2026.11.19 ~ 2026.12.16 오후 11시 59분"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "All-Out War Event Notice",
+     "summary": "The All-Out War event is now live in MapleStory. You can participate from November 19, 2026, until December 16, 2026, at 11:59 PM.",
+     "highlights": [
+      "All-Out War event started",
+      "Event period: 2026.11.19 ~ 2026.12.16 11:59 PM"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "総力戦イベントのご案内",
+     "summary": "メイプルストーリーにて総力戦イベントが開催されます。2026年11月19日から2026年12月16日午後11時59分までご参加いただけます。",
+     "highlights": [
+      "総力戦イベントの開催",
+      "イベント期間: 2026.11.19 ～ 2026.12.16 23:59"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "总力战活动公告",
+     "summary": "冒险岛（MapleStory）开启了总力战活动。活动时间为2026年11月19日至2026年12月16日下午11时59分。",
+     "highlights": [
+      "开启总力战活动",
+      "活动时间：2026.11.19 ~ 2026.12.16 下午11:59"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Aviso do Evento Guerra Total",
+     "summary": "O evento Guerra Total está disponível no MapleStory. Você pode participar de 19 de novembro de 2026 até 16 de dezembro de 2026, às 23h59.",
+     "highlights": [
+      "Início do evento Guerra Total",
+      "Período do evento: 19/11/2026 a 16/12/2026 às 23h59"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "maplestory-ev:1413",
+   "appid": "maplestory",
+   "game": "메이플스토리",
+   "date": 1795050000,
+   "url": "https://maplestory.nexon.com/News/Event/1413",
+   "origTitle": "소라의 24시간 편의점",
+   "ev": {
+    "s": 1795014000,
+    "e": 1797433140
+   },
+   "img": "https://file.nexon.com/NxFile/download/FileDownloader.aspx?oidFile=4836958569226044448",
+   "title": "소라의 24시간 편의점 이벤트",
+   "summary": "메이플스토리에서 '소라의 24시간 편의점' 이벤트가 진행됩니다. 2026년 11월 19일부터 2026년 12월 16일 오후 11시 59분까지 참여할 수 있습니다.",
+   "highlights": [
+    "소라의 24시간 편의점 이벤트 진행"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Sora's 24-Hour Convenience Store Event",
+     "summary": "The 'Sora's 24-Hour Convenience Store' event is now live in MapleStory. You can participate from November 19, 2026, until December 16, 2026, at 11:59 PM KST.",
+     "highlights": [
+      "Sora's 24-Hour Convenience Store event held"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "ソラの24時間コンビニイベント",
+     "summary": "メイプルストーリーで「ソラの24時間コンビニ」イベントが開催されます。2026年11月19日から2026年12月16日午後11時59分まで参加できます。",
+     "highlights": [
+      "ソラの24時間コンビニイベントの開催"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "索拉的24小时便利店活动",
+     "summary": "《冒险岛》推出了“索拉的24小时便利店”活动。活动时间为2026年11月19日至2026年12月16日晚上11点59分。",
+     "highlights": [
+      "进行索拉的24小时便利店活动"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Evento Loja de Conveniência 24 Horas da Sora",
+     "summary": "O evento 'Loja de Conveniência 24 Horas da Sora' chegou ao MapleStory. Você pode participar de 19 de novembro de 2026 até 16 de dezembro de 2026, às 23:59.",
+     "highlights": [
+      "Realização do evento Loja de Conveniência 24 Horas da Sora"
      ],
      "buffs": [],
      "nerfs": [],
@@ -12359,6 +12490,83 @@
       "Fixed an issue in Fantasy Garden where harvest yields appeared as default plot amounts after upgrading to Black Soil",
       "Fixed an issue where level-up requirement descriptions for Ranch levels 58 and 60 were incorrectly stated"
      ]
+    }
+   }
+  },
+  {
+   "gid": "1849458702692330",
+   "appid": 2074920,
+   "game": "퍼스트 디센던트",
+   "date": 1794893508,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849458702692330",
+   "origTitle": "(Revised) (In-Game) 11.17 (Tue) Event Info",
+   "ev": {
+    "s": 1794873600,
+    "e": 1797461999
+   },
+   "title": "퍼스트 디센던트 11월 17일 업데이트 이벤트 안내",
+   "summary": "11월 17일 업데이트 이후 시작되는 다양한 인게임 이벤트 정보가 안내되었습니다. 절대영도 의료 지원 출석 체크, 신규 계승자 모네트 성장 미션, 비에사 스토리 퀘스트 연계 미션 등에 참여하여 다양한 보상을 획득할 수 있습니다. 일부 이벤트 미션의 요구 조건 명칭이 일부 수정되었습니다.",
+   "highlights": [
+    "절대영도 의료 지원 출석 이벤트로 비에사 의료 지원 스킨 및 성장 재화 획득",
+    "신규 계승자 모네트 출시 기념 한계 돌파 및 특전 미션 진행",
+    "비에사 스토리 퀘스트 관련 신규 미션 및 보상 추가",
+    "주간 콘텐츠 혜택 미션의 요구 조건 명칭 변경 (기동 작전)"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "The First Descendant 11.17 Update Event Info",
+     "summary": "Details for various in-game events starting after the November 17 update have been announced. Players can participate in events like the Absolute-Zero Medical Support check-in, the new Descendant Monet growth missions, and Viessa story quest missions to earn various rewards. The wording for certain event mission requirements has been revised.",
+     "highlights": [
+      "Log in for Absolute-Zero Medical Support to earn Viessa's Medical Support skin and growth items",
+      "Complete limit breakthrough and special missions for the new Descendant Monet",
+      "Complete new missions linked to the Viessa story quest for rewards",
+      "Revised requirements wording for the Weekly Content Benefit Mission (Maneuvering Operation)"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "The First Descendant（ザ・ファースト・デセンダント）11.17アップデートイベント案内",
+     "summary": "11.17アップデート後に開始される様々なインゲームイベントの情報が案内されました。絶対零度医療支援のログインチェック、新継承者「モネット」の成長ミッション、ビエストーリークエスト連動ミッションなどに参加して様々な報酬を獲得できます。一部イベントミッションの要件文言が修正されました。",
+     "highlights": [
+      "絶対零度医療支援ログインでビエ사의医療支援スキンや成長アイテムを獲得",
+      "新継承者モネットのリミットブレイカーおよび特化ミッションを実施",
+      "ビエストーリークエスト進行に応じた新規ミッションと報酬を追加",
+      "ウィークリーコンテンツ恩恵ミッションの要件文言を修正（機動作戦）"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "第一后裔 11.17 更新活动指南",
+     "summary": "官方发布了 11 月 17 日更新后开启的各项游戏内活动详情。玩家可以通过参与绝对零度医疗支援签到、新后裔莫涅特成长任务、薇丝娜剧情任务联动等活动获取丰富的奖励。部分活动任务的达成条件文本已进行修订。",
+     "highlights": [
+      "通过绝对零度医疗支援签到获取薇丝娜医疗支援皮肤及成长道具",
+      "为新后裔莫涅特进行极限突破与专属特殊任务",
+      "完成薇丝娜剧情任务相关的新任务并领取奖励",
+      "调整了每周内容福利任务的达成条件文本（机动作战）"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "The First Descendant: Informações sobre os Eventos de 17/11",
+     "summary": "Foram divulgados os detalhes dos vários eventos de jogo que começarão após a atualização de 17 de novembro. Os jogadores podem participar de eventos como o Suporte Médico Zero-Absoluto, missões de crescimento da nova Descendente Monet e missões da história da Viessa para obter diversas recompensas. A redação de alguns requisitos de missões de eventos foi revisada.",
+     "highlights": [
+      "Faça login no Suporte Médico Zero-Absoluto para obter a skin de Suporte Médico da Viessa e itens de crescimento",
+      "Conclua missões de quebra de limite e especiais para a nova Descendente Monet",
+      "Complete novas missões vinculadas à missão de história da Viessa para ganhar recompensas",
+      "Wording revisado para a missão de benefício de conteúdo semanal (Operação de Manobra)"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
     }
    }
   },
@@ -17818,10 +18026,10 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Umamusume October 30th Update",
-     "summary": "A maintenance-free update introduced new playable ★3 Umamusume Ines Fujin and new support card pickups, alongside the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Uma Musume Pretty Derby October 30 Update",
+     "summary": "A maintenance-free update introduced new playable ★3 Uma Musume Aines Fugue, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Ines Fujin",
+      "★3 Aines Fugue",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
       "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
@@ -17829,8 +18037,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home voice lines and training events",
-      "Fixed line breaks in Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing errors in home screen voices and training events",
+      "Fixed line break issue in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -22108,7 +22316,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -25072,23 +25280,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include viewing battle logs and battle data on the selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features such as Battle Log viewing and lead screen battle data have been introduced.",
      "highlights": [
       "Added Regulation M-C Pokémon and held items",
-      "New feature: Battle Log (records all actions in the current battle)",
-      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "New Feature: Battle Log (records all actions in the current battle)",
+      "New Feature: Lead Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Pound",
-      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP 12 → 8",
-      "Strength Sap PP 12 → 8"
+      "Politoed: Cannot use Scratch",
+      "Archaludon: Cannot use Mirror Coat and Metal Burst",
+      "Wish PP: 12 → 8",
+      "Strength Sap PP: 12 → 8"
      ],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -34583,7 +34791,7 @@
    }
   }
  ],
- "updated": 1796510698019,
+ "updated": 1796518872458,
  "merged": [
   "1849827110445079",
   "1849827110428767",
