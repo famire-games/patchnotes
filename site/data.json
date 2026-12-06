@@ -9375,12 +9375,12 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotating out this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time Duos Tavern Brawl will also be available. (Based on the official preview; final details are subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' launches on December 1st, Battlegrounds ratings reset",
-      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Genesis (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
-      "Return of Timewarp Tavern: Use Chronum to purchase special cards on turns 6 and 9",
+      "Battlegrounds Season 15 'Twisted Empire' launches December 1st, Battlegrounds Rating reset",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New heroes: Eternus, Boss Vaneasa (Hero Power 'Sharp Strategy')",
+      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
       "Trinkets rotated out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
@@ -18565,7 +18565,7 @@
    "i18n": {
     "en": {
      "title": "Uma Musume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fujin and new support card pickups, along with the \"Agnes Tachyon's Factor Research\" event.",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fujin alongside new support card pickups, and the \"Agnes Tachyon's Factor Research\" event began.",
      "highlights": [
       "★3 Aines Fujin",
       "SSR Mejiro Ryan",
@@ -18575,8 +18575,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home screen voice lines and training events",
-      "Fixed line breaks in Tamamo Cross's SSR episode"
+      "Fixed mistranslations and spacing in home screen voice lines and training events",
+      "Fixed line breaks in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -23725,6 +23725,89 @@
    }
   },
   {
+   "gid": "1844751498232604",
+   "appid": 3224770,
+   "game": "우마무스메 프리티 더비",
+   "date": 1790632800,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1844751498232604",
+   "origTitle": "New story event—Illuminate the Heart",
+   "title": "신규 스토리 이벤트 '마음을 비추어' 개최",
+   "summary": "신규 스토리 이벤트 '마음을 비추어'가 개최되어 이벤트 포인트를 모아 한정 서포트 카드와 무지개 결정 조각 등의 보상을 획득할 수 있습니다. 또한, 신규 레이스웨어를 착용한 3성 육성 우마무스메 보드카와 다이와 스칼렛, 그리고 신규 SSR 서포트 카드 나리타 브라이언과 에어 그루브가 등장하는 픽업 스카우트가 진행됩니다.",
+   "highlights": [
+    "신규 스토리 이벤트 '마음을 비추어' 개최",
+    "이벤트 보상으로 한정 서포트 카드 및 무지개 결정 조각 획득 가능",
+    "3성 육성 우마무스메 보드카(신규 레이스웨어) 등장",
+    "3성 육성 우마무스메 다이와 스칼렛(신규 레이스웨어) 등장",
+    "SSR 서포트 카드 나리타 브라이언 추가",
+    "SSR 서포트 카드 에어 그루브 추가"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "New Story Event: Illuminate the Heart",
+     "summary": "The new story event 'Illuminate the Heart' is now live, allowing players to collect event points to earn an exclusive Support Card, Rainbow Crystal Shards, and other rewards. Additionally, Spotlight Scouts feature new 3-star trainees Vodka and Daiwa Scarlet in sweet new racewear, along with new SSR Support Cards for Narita Brian and Air Groove.",
+     "highlights": [
+      "New story event 'Illuminate the Heart' started",
+      "Earn exclusive Support Cards and Rainbow Crystal Shards as event rewards",
+      "New 3-star trainee Vodka with new racewear",
+      "New 3-star trainee Daiwa Scarlet with new racewear",
+      "New SSR Support Card Narita Brian",
+      "New SSR Support Card Air Groove"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "新ストーリーイベント「Illuminate the Heart」開催",
+     "summary": "新ストーリーイベント「Illuminate the Heart」が開催され、イベントポイントを集めて限定サポートカードや虹の結晶片などの報酬を獲得できます。さらに、新しい勝負服を着た★3ウマ娘のウォッカとダイワスカーレット、そして新たなSSRサポートカードのナリタブリアンとエアグルーヴが登場するピックアップスカウトが開催されます。",
+     "highlights": [
+      "新ストーリーイベント「Illuminate the Heart」開催",
+      "イベント報酬で限定サポートカードや虹の結晶片を獲得可能",
+      "新勝負服の★3ウマ娘ウォッカが登場",
+      "新勝負服の★3ウマ娘ダイワスカーレットが登場",
+      "新SSRサポートカードのナリタブリアンを追加",
+      "新SSRサポートカードのエアグルーヴを追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "全新剧情活动“照亮心灵”开启",
+     "summary": "全新剧情活动“照亮心灵”正式开启，玩家可通过收集活动点数来获取限定支援卡、彩虹晶体碎片等丰富奖励。此外，Pick Up 侦察中还将迎来身着全新赛服的3星育成赛马娘伏特加与大和赤骥，以及全新SSR支援卡成田白仁与气槽。",
+     "highlights": [
+      "开启全新剧情活动“照亮心灵”",
+      "活动奖励包含限定支援卡及彩虹晶体碎片",
+      "推出身着新赛服的3星育成赛马娘伏特加",
+      "推出身着新赛服的3星育成赛马娘大和赤骥",
+      "新增SSR支援卡成田白仁",
+      "新增SSR支援卡气槽"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Novo Evento de História: Ilumine o Coração",
+     "summary": "O novo evento de história 'Ilumine o Coração' já está disponível, permitindo coletar pontos de evento para ganhar um Cartão de Suporte exclusivo, Fragmentos de Cristal do Arco-Íris e muito mais. Além disso, os Scouts em Destaque trazem as novas trainees de 3 estrelas Vodka e Daiwa Scarlet com novas roupas de corrida, junto com os novos Cartões de Suporte SSR de Narita Brian e Air Groove.",
+     "highlights": [
+      "Novo evento de história 'Ilumine o Coração' iniciado",
+      "Ganhe Cartões de Suporte exclusivos e Fragmentos de Cristal do Arco-Íris como recompensas",
+      "Nova trainee de 3 estrelas Vodka com nova roupa de corrida",
+      "Nova trainee de 3 estrelas Daiwa Scarlet com nova roupa de corrida",
+      "Novo Cartão de Suporte SSR Narita Brian",
+      "Novo Cartão de Suporte SSR Air Groove"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1844751498230310",
    "appid": 2170050,
    "game": "울프팀: 리부트",
@@ -24319,6 +24402,96 @@
       "Corrigido um problema em que o novo evento não aparecia na inicialização",
       "Corrigido um problema em que alguns jogadores encontravam uma tela preta ou cinza durante o combate"
      ]
+    }
+   }
+  },
+  {
+   "gid": "genshin:166131",
+   "appid": "genshin",
+   "game": "원신",
+   "date": 1790215200,
+   "url": "https://genshin.hoyoverse.com/ko/news/detail/166131",
+   "origTitle": "[이벤트 오픈] 베스나의 순찰 임무",
+   "ev": {
+    "s": 1790179200,
+    "e": 1791129599
+   },
+   "coupons": [
+    {
+     "code": "VesnaOnPatrol",
+     "exp": 1792684740,
+     "reward": {
+      "ko": "원석 x40, 영웅의 경험 x3, 모라 x20,000",
+      "en": "Primogems x40, Hero's Wit x3, Mora x20,000",
+      "ja": "原石×40、大英雄の経験×3、モラ×20,000",
+      "zh": "原石×40、大英雄的经验×3、摩拉×20,000",
+      "pt": "Gemas Essenciais x40, Experiência do Herói x3, Mora x20.000"
+     }
+    }
+   ],
+   "title": "베스나의 순찰 임무 이벤트 및 결과 발표",
+   "summary": "원신에서 베스나의 순찰 임무 이벤트 결과가 발표되었으며, 리딤 코드가 공개되었습니다. 겨울군 사령관 베스나와 함께하는 이벤트에 참여하여 원석 등의 보상을 획득할 수 있습니다.",
+   "highlights": [
+    "리딤 코드 공개: VesnaOnPatrol",
+    "이벤트 보상으로 원석, 영웅의 경험, 모라 지급",
+    "추첨을 통한 추가 원석 160개 지급 (100명)",
+    "리딤 코드 유효기간: 2026년 10월 22일 23:59 (UTC+8)까지"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Vesna's Patrol Mission Event and Results",
+     "summary": "Genshin Impact has announced the results and redemption code for Vesna's Patrol Mission event. Travelers can redeem the code for rewards and check the winners list.",
+     "highlights": [
+      "Redemption code released: VesnaOnPatrol",
+      "Event rewards include Primogems, Hero's Wit, and Mora",
+      "Additional Primogems x160 for 100 randomly drawn participants",
+      "Redemption code expires on 2026/10/22 23:59 (UTC+8)"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "ベスナの巡察任務イベント結果発表",
+     "summary": "『原神』の「ベスナの巡察任務」イベントの結果が発表され、引き換えコードが公開されました。冬軍司令官ベスナと一緒に参加して、原石などの報酬を獲得しましょう。",
+     "highlights": [
+      "引き換えコード公開: VesnaOnPatrol",
+      "イベント報酬として原石、大英雄の経験、モラが支給",
+      "抽選で100名に追加の原石×160をプレゼント",
+      "引き換えコードの有効期限: 2026/10/22 23:59 (UTC+8)"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "维斯娜的巡查任务活动结果公布",
+     "summary": "《原神》“维斯娜的巡查任务”活动结果已公布，兑换码现已发放。旅行者可使用兑换码领取奖励并查看中奖名单。",
+     "highlights": [
+      "兑换码公开：VesnaOnPatrol",
+      "活动奖励包含原石、大英雄的经验、摩拉",
+      "随机抽取100名参与者发放原石×160",
+      "兑换码有效期至2026/10/22 23:59 (UTC+8)"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Anúncio de Resultados do Evento Missão de Patrulha de Vesna",
+     "summary": "Genshin Impact anunciou os resultados da Missão de Patrulha de Vesna e o código de resgate. Os Viajantes podem resgatar o código para obter recompensas e verificar a lista de vencedores.",
+     "highlights": [
+      "Código de resgate lançado: VesnaOnPatrol",
+      "Recompensas do evento incluem Gemas Essenciais, Experiência do Herói e Mora",
+      "Gemas Essenciais x160 adicionais para 100 participantes sorteados",
+      "O código de resgate expira em 22/10/2026 às 23:59 (UTC+8)"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
     }
    }
   },
@@ -25905,20 +26078,20 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and held items for Regulation M-C have been added, and battle balance has been adjusted. New features include viewing battle history and battle data on the team selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
      "highlights": [
-      "Added Pokémon and held items for Regulation M-C",
-      "New Feature: Battle Log (records all actions in the current battle)",
-      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "Added Regulation M-C Pokémon and held items",
+      "New feature: Log View (records all actions in the current battle)",
+      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Can now use Slash"
+      "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Pound",
-      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP changed from 12 to 8",
-      "Strength Sap PP changed from 12 to 8"
+      "Politoed: Cannot use Scratch",
+      "Archaludon: Cannot use Mirror Coat and Metal Burst",
+      "Wish PP reduced from 12 to 8",
+      "Strength Sap PP reduced from 12 to 8"
      ],
      "fixes": [
       "Fixed some bugs"
@@ -25997,6 +26170,79 @@
       "Novas armas incluindo Lâminas Duplas, Lâmina-Chicote e Arma de Calamidade Armas Duplas",
       "Atualização do Capítulo 2 do Arco Crepúsculo da História Principal e Histórias Secundárias",
       "Vários eventos de versão e novas Cunhas de Demônio adicionados"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1842846814454125",
+   "appid": 3224770,
+   "game": "우마무스메 프리티 더비",
+   "date": 1788818443,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1842846814454125",
+   "origTitle": "New story event—Hark Back, Run Forward",
+   "title": "신규 스토리 이벤트 'Hark Back, Run Forward' 개최",
+   "summary": "새로운 스토리를 감상하고 이벤트 포인트를 모아 전용 서포트 카드 및 무지개 결정 조각 등의 보상을 획득하세요. 또한 타마모 크로스와 이나리 오네의 3성 육성 우마무스메 스포트라이트 스카우트와 오구리 캡, 야에노 무테키의 새로운 SSR 서포트 카드가 추가됩니다.",
+   "highlights": [
+    "신규 스토리 이벤트 'Hark Back, Run Forward' 개최",
+    "이벤트 보상으로 전용 서포트 카드 및 무지개 결정 조각 획득 가능",
+    "3성 육성 우마무스메 타마모 크로스 및 이나리 오네 스포트라이트 스카우트 진행",
+    "신규 SSR 서포트 카드 오구리 캡 및 야에노 무테키 등장"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "New Story Event: Hark Back, Run Forward",
+     "summary": "Experience a brand-new story and collect event points to earn exclusive rewards such as an exclusive Support Card and Rainbow Crystal Shards in the story event Hark Back, Run Forward. Additionally, check out the Spotlight Scouts for 3-star trainees Tamamo Cross and Inari One, alongside new SSR Support Cards featuring Oguri Cap and Yaeno Muteki.",
+     "highlights": [
+      "New story event 'Hark Back, Run Forward' is now live",
+      "Earn an exclusive Support Card and Rainbow Crystal Shards by collecting event points",
+      "Spotlight Scouts available for 3-star trainees Tamamo Cross and Inari One",
+      "New SSR Support Cards featuring Oguri Cap and Yaeno Muteki added"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "新ストーリーイベント「Hark Back, Run Forward」開催",
+     "summary": "新しいストーリーを楽しみながらイベントポイントを集めて、専用サポートカードや虹の結晶片などの報酬を手に入れましょう。さらに、新勝負服の3星育成ウマ娘「タマモクロス」と「イナリワン」が登場するピックアップスカウト、ならびに「オグリキャップ」と「ヤエノムテキ」の新SSRサポートカードが追加されます。",
+     "highlights": [
+      "新ストーリーイベント「Hark Back, Run Forward」開催",
+      "イベントポイントを集めて専用サポートカードや虹の結晶片を獲得",
+      "3星育成ウマ娘「タマモクロス」「イナリワン」のスポットライトスカウト",
+      "新SSRサポートカード「オグリキャップ」「ヤエノムテキ」が登場"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "全新剧情活动“Hark Back, Run Forward”开启",
+     "summary": "体验全新剧情并收集活动点数，在剧情活动“Hark Back, Run Forward”中赢取限定支援卡及彩虹晶石碎片等丰厚奖励。同时，推出身着全新赛服的3星赛马娘小栗帽与八重无敌的聚光灯招募，以及小栗帽与八重无敌的全新SSR支援卡。",
+     "highlights": [
+      "开启全新剧情活动“Hark Back, Run Forward”",
+      "收集活动点数可获得限定支援卡和彩虹晶石碎片",
+      "3星赛马娘玉藻十字与稻荷一开启聚光灯招募",
+      "登场包含小栗帽与八重无敌的全新SSR支援卡"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Novo Evento de História: Hark Back, Run Forward",
+     "summary": "Aproveite uma nova história e colete pontos de evento para ganhar uma Carta de Apoio exclusiva e Estilhaços de Cristal Arco-Íris no evento de história Hark Back, Run Forward. Além disso, não perca os Scouts em Destaque para as 3 estrelas Tamamo Cross e Inari One com novas roupas de corrida, junto com novas Cartas de Apoio SSR de Oguri Cap e Yaeno Muteki.",
+     "highlights": [
+      "Novo evento de história 'Hark Back, Run Forward' disponível",
+      "Colete pontos de evento para obter Carta de Apoio exclusiva e Estilhaços de Cristal Arco-Íris",
+      "Scouts em Destaque para as Uma Musumes 3 estrelas Tamamo Cross e Inari One",
+      "Novas Cartas de Apoio SSR de Oguri Cap e Yaeno Muteki adicionadas"
      ],
      "buffs": [],
      "nerfs": [],
@@ -35416,7 +35662,7 @@
    }
   }
  ],
- "updated": 1796564700941,
+ "updated": 1796568578423,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -36362,6 +36608,23 @@
   "1847920302237997",
   "1847920302237660",
   "1847286114049337",
-  "1847286114048528"
+  "1847286114048528",
+  "1847286114046169",
+  "1847286114036878",
+  "1847286114031019",
+  "1846651706695192",
+  "1846651706692010",
+  "1846651706681642",
+  "1846651706674273",
+  "1846018067945101",
+  "1846018067929199",
+  "1845383656396734",
+  "1845383656382892",
+  "1845383656382610",
+  "1845383656381500",
+  "1844751498223869",
+  "1844751498223028",
+  "1843481262692369",
+  "1843481262689306"
  ]
 }
