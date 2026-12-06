@@ -9375,13 +9375,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final details are subject to change.)",
      "highlights": [
       "Battlegrounds Season 15 'Twisted Empire' starts December 1st; Battlegrounds rating reset",
-      "New keywords: Sturdy (takes 50% reduced damage when attacked), Quest (rewards once when objective is met), Element Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Vanessa (Hero Power 'Sharp Strategy')",
-      "Return of Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out of the season; Stealth keyword excluded from bonus pool",
+      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (tavern spells that synergize with Elementals)",
+      "New Heroes: Eternus, Boss Murozond (Hero Power 'Sharp Strategy')",
+      "Return of the Timewarp Tavern: purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotated out; Stealth keyword excluded from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -18186,18 +18186,18 @@
    "i18n": {
     "en": {
      "title": "Umamusume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Aines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
+     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Ines Fujin and new support card pickups, alongside the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fujin",
+      "★3 Ines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event: \"Agnes Tachyon's Factor Research\" (10/30 ~ 11/10)"
+      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home screen voices and training events",
-      "Fixed line break issues in Tamamo Cross SSR episodes"
+      "Fixed mistranslations and spacing issues in home voices and training events",
+      "Fixed line break issues in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -22475,7 +22475,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -25439,23 +25439,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Regulation M-C Pokémon and items have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
+     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features such as Battle Log viewing and lead-screen battle data have been introduced.",
      "highlights": [
       "Added Regulation M-C Pokémon and held items",
       "New feature: Battle Log (records all actions in the current battle)",
-      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "New feature: Lead Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Can now use Slash"
+      "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Pound",
-      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP changed from 12 to 8",
-      "Strength Sap PP changed from 12 to 8"
+      "Politoed: Cannot use Scratch",
+      "Archaludon: Cannot use Mirror Coat and Metal Burst",
+      "Wish PP reduced from 12 to 8",
+      "Strength Sap PP reduced from 12 to 8"
      ],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -34950,7 +34950,7 @@
    }
   }
  ],
- "updated": 1796561799759,
+ "updated": 1796564405352,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -35861,5 +35861,27 @@
    "zh": "雀魂",
    "en": "Mahjong Soul"
   }
- }
+ },
+ "skipped": [
+  "1851095567576555",
+  "1851095567575149",
+  "1851095567569257",
+  "1851095567567529",
+  "1851095567567074",
+  "1850460853004082",
+  "1850460853001161",
+  "1850460852998168",
+  "1850460852989100",
+  "1850460852988977",
+  "1850460852985429",
+  "1850460852983863",
+  "1850460852981100",
+  "1849827110442876",
+  "1849827110441979",
+  "1849827110426062",
+  "1849458702689904",
+  "1849458702689537",
+  "1849458702688311",
+  "genshin:167340"
+ ]
 }
