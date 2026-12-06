@@ -9375,13 +9375,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time Duos Tavern Brawl will also be available. (Based on the official preview; final details are subject to change.)",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets rotate out of this season. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' launches December 1st, Battlegrounds Rating reset",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds MMR reset",
       "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Vaneasa (Hero Power 'Sharp Strategy')",
-      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword removed from bonus pool",
+      "New heroes: Eternus, Boss Misha (Hero Power 'Razor Strategy')",
+      "Return of the Timewarp Tavern: purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotated out of the season, Stealth keyword excluded from bonus pools",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -18564,8 +18564,8 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Uma Musume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fujin alongside new support card pickups, and the \"Agnes Tachyon's Factor Research\" event began.",
+     "title": "Uma Musume Pretty Derby October 30 Update",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fujin and new support card banners, along with the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
       "★3 Aines Fujin",
       "SSR Mejiro Ryan",
@@ -18575,8 +18575,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing in home screen voice lines and training events",
-      "Fixed line breaks in Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing errors in home screen voices and training events",
+      "Fixed line break issue in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -26078,20 +26078,20 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the team preview screen.",
      "highlights": [
-      "Added Regulation M-C Pokémon and held items",
-      "New feature: Log View (records all actions in the current battle)",
-      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "Added Pokémon and held items for Regulation M-C",
+      "New feature: Battle Log (records all actions from the current battle)",
+      "New feature: Team Preview Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Slash can now be used"
+      "Can now use Slash"
      ],
      "nerfs": [
-      "Politoed: Cannot use Scratch",
-      "Archaludon: Cannot use Mirror Coat and Metal Burst",
-      "Wish PP reduced from 12 to 8",
-      "Strength Sap PP reduced from 12 to 8"
+      "Politoed: Can no longer use Pound",
+      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
+      "Wish PP 12 -> 8",
+      "Strength Sap PP 12 -> 8"
      ],
      "fixes": [
       "Fixed some bugs"
@@ -27726,6 +27726,89 @@
       "New Memory Set: Santiago",
       "New Story: Steering By Light",
       "New and rerun coatings, and main screen added"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1840944183790015",
+   "appid": 3224770,
+   "game": "우마무스메 프리티 더비",
+   "date": 1787090401,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1840944183790015",
+   "origTitle": "New story event—Days Flying By",
+   "title": "스토리 이벤트 'Days Flying By' 개최",
+   "summary": "신규 스토리 이벤트 'Days Flying By'가 개최되어 이벤트 포인트를 모아 한정 서포트 카드와 무지개 결정 조각 등의 보상을 획득할 수 있습니다. 또한, 신규 의상의 육성 우마무스메 아그네스 디지털과 메이쇼 도토 및 서포트 카드 메지로 팔머, 다이타쿠 헬리오스가 등장하는 스포트라이트 스카우트가 진행됩니다.",
+   "highlights": [
+    "신규 스토리 이벤트 'Days Flying By' 개최",
+    "한정 서포트 카드 및 무지개 결정 조각 획득 가능",
+    "신규 3성 우마무스메 아그네스 디지털(신규 의상) 등장",
+    "신규 3성 우마무스메 메이쇼 도토(신규 의상) 등장",
+    "신규 SSR 서포트 카드 메지로 팔머 등장",
+    "신규 SSR 서포트 카드 다이타쿠 헬리오스 등장"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "New Story Event 'Days Flying By'",
+     "summary": "A new story event 'Days Flying By' is now available, where you can collect event points to earn an exclusive Support Card and Rainbow Crystal Shards. Additionally, Spotlight Scouts featuring new 3-star trainees Agnes Digital and Meisho Doto with new racewear, along with new SSR Support Cards for Mejiro Palmer and Daitaku Helios, are now live.",
+     "highlights": [
+      "New story event 'Days Flying By' launched",
+      "Earn exclusive Support Card and Rainbow Crystal Shards",
+      "New 3-star trainee Agnes Digital in new racewear",
+      "New 3-star trainee Meisho Doto in new racewear",
+      "New SSR Support Card Mejiro Palmer",
+      "New SSR Support Card Daitaku Helios"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "新ストーリーイベント「Days Flying By」開催",
+     "summary": "新ストーリーイベント「Days Flying By」が開催され、イベントptを集めて限定サポートカードや虹の結晶塊などの報酬を獲得できます。さらに、新しい勝負服を着た新ウマムスメの「アグネスデジタル」と「メイショウドトウ」、そして新SSRサポートカードの「メジロパーマー」と「ダイタクヘリオス」が登場するピックアップスカウトが開催されます。",
+     "highlights": [
+      "新ストーリーイベント「Days Flying By」開催",
+      "イベント報酬で限定サポートカードや虹の結晶塊を獲得",
+      "新衣装の★3ウマムスメ「アグネスデジタル」が登場",
+      "新衣装の★3ウマムスメ「メイショウドトウ」が登場",
+      "新SSRサポートカード「メジロパーマー」が登場",
+      "新SSRサポートカード「ダイタクヘリオス」が登場"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "全新剧情活动“Days Flying By”开启",
+     "summary": "全新剧情活动“Days Flying By”现已开启，收集活动Pt即可获得限定支援卡和彩虹晶块等丰厚奖励。此外，穿着全新赛服的3星赛马娘阿格尼斯数码与名将怒涛，以及全新SSR支援卡目白帕玛与大拓太阳神同时在精选登场。",
+     "highlights": [
+      "开启全新剧情活动“Days Flying By”",
+      "通过活动获取限定支援卡及彩虹晶块",
+      "新3星赛马娘阿格尼斯数码（新赛服）登场",
+      "新3星赛马娘名将怒涛（新赛服）登场",
+      "新SSR支援卡目白帕玛登场",
+      "新SSR支援卡大拓太阳神登场"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Novo Evento de História 'Days Flying By'",
+     "summary": "Um novo evento de história 'Days Flying By' foi lançado, permitindo que você colete pontos de evento para ganhar um Cartão de Suporte exclusivo e Fragmentos de Cristal Arco-Íris. Além disso, os Scouts em Destaque trazem as novas trainees de 3 estrelas Agnes Digital e Meisho Doto com novas roupas de corrida, junto com novos Cartões de Suporte SSR de Mejiro Palmer e Daitaku Helios.",
+     "highlights": [
+      "Novo evento de história 'Days Flying By' disponível",
+      "Ganhe Cartão de Suporte exclusivo e Fragmentos de Cristal Arco-Íris",
+      "Nova trainee de 3 estrelas Agnes Digital com nova roupa",
+      "Nova trainee de 3 estrelas Meisho Doto com nova roupa",
+      "Novo Cartão de Suporte SSR Mejiro Palmer",
+      "Novo Cartão de Suporte SSR Daitaku Helios"
      ],
      "buffs": [],
      "nerfs": [],
@@ -35662,7 +35745,7 @@
    }
   }
  ],
- "updated": 1796568578423,
+ "updated": 1796575657649,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -36625,6 +36708,25 @@
   "1844751498223869",
   "1844751498223028",
   "1843481262692369",
-  "1843481262689306"
+  "1843481262689306",
+  "1841579228674764",
+  "1841579228661427",
+  "1840944183786534",
+  "1840944183773300",
+  "1839676055888608",
+  "1839041357027171",
+  "1837955055357193",
+  "1836506165554172",
+  "1836506165552371",
+  "1836506165551490",
+  "1834602721197785",
+  "1833968530895629",
+  "1830797770233569",
+  "1827626365754349",
+  "1823191198603877",
+  "1818118366181875",
+  "1817483467045820",
+  "1806698490814073",
+  "1794102528189530"
  ]
 }
