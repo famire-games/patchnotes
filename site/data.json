@@ -9374,14 +9374,14 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Hearthstone 37.2 Patch Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change.)",
+     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
+     "summary": "Battlegrounds Season 15 begins on December 1 with Patch 37.2. Three new keywords and two new heroes are added, the Timewarped Tavern returns, and Trinkets are rotating out this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final details are subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts December 1st; Battlegrounds rating reset",
-      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Misha (Hero Power 'Sharp Strategy')",
-      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword removed from bonus pool",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1, Battlegrounds Rating reset",
+      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Genesis (Tavern Spells that synergize well with Elementals)",
+      "New Heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
+      "Return of the Timewarped Tavern: Purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotated out of the season, Stealth keyword excluded from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -12601,6 +12601,165 @@
       "Three exclusive mechanics introduced for Sanctuary of Henosis (Purification Altar, Malignant Tumor, Energy Reactor)",
       "Operations Mission support system and weekly completion rewards added",
       "'Malicious Dominator' removed from the shop and marked as legacy"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1849458702692272",
+   "appid": 2074920,
+   "game": "퍼스트 디센던트",
+   "date": 1794891615,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849458702692272",
+   "origTitle": "(In-Game) November New and Returning Descendants Event Info",
+   "ev": {
+    "s": 1794873600,
+    "e": 1802905140
+   },
+   "title": "신규 및 복귀 계승자 이벤트 안내",
+   "summary": "신규 및 복귀 계승자를 위한 특별 이벤트가 시작되었습니다. 복귀 계승자 대상 특별 임무와 마스터랭크 20 이하를 위한 얼티밋 버니 빌드 가이드 부스트 패스 이벤트가 진행됩니다.",
+   "highlights": [
+    "복귀 계승자를 위한 특별 미션 및 보상 제공",
+    "마스터랭크 20 이하 대상 '얼티밋 버니' 빌드 가이드 부스트 패스 진행",
+    "액시온 평원 및 다양한 신규 콘텐츠 연계 미션 추가",
+    "결정화 촉진제 및 각종 성장 지원 상자 보상 획득 가능"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "November New and Returning Descendants Event Info",
+     "summary": "Special events for new and returning Descendants have begun. Features include special missions for returning players and the Boost Path event to help build Ultimate Bunny for Descendants with Mastery Rank 20 or lower.",
+     "highlights": [
+      "Special missions and rewards for returning Descendants",
+      "Boost Path event for building Ultimate Bunny (for Mastery Rank 20 or lower)",
+      "Missions tied to Axion Plains and various endgame contents",
+      "Rewards include Crystallization Catalysts and Growth Support Boxes"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "新規および復帰継承者イベントのご案内",
+     "summary": "新規および復帰継承者のための特別イベントが開始されました。復帰継承者向けの特別ミッションや、マスターランク20以下のプレイヤーを対象としたアルティメット・バニービルドガイドのブーストパスが開催されます。",
+     "highlights": [
+      "復帰継承者向けの特別ミッションと報酬を提供",
+      "マスターランク20以下を対象とした「アルティメット・バニー」ビルドガイドブーストパス",
+      "アクシオン平原などのコンテンツに関連するミッション",
+      "結晶化の活性体や成長サポートボックスなどの報酬を獲得可能"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "全新及回归继承者活动指南",
+     "summary": "针对全新及回归继承者的特别活动现已开启。活动包含回归继承者专属特殊任务，以及面向精通等级20或以下的继承者的“究极邦妮”构建指南加速之路活动。",
+     "highlights": [
+      "为回归继承者准备的特殊任务与丰厚奖励",
+      "针对精通等级20或以下玩家的“究极邦妮”构建加速之路活动",
+      "包含阿克西翁平原及各类玩法的联动任务",
+      "可获得晶体催化剂及各种成长支援箱奖励"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Informações do Evento de Descendentes Novos e Retornantes de Novembro",
+     "summary": "Eventos Especiais para Descendentes novos e retornantes foram iniciados. O update traz missões especiais para jogadores retornantes e o evento Caminho de Impulsionamento para construir a Coelha Suprema (Ultimate Bunny) para Mestria 20 ou inferior.",
+     "highlights": [
+      "Missões especiais e recompensas para Descendentes retornantes",
+      "Evento Caminho de Impulsionamento para montagem da Coelha Suprema para Mestria 20 ou inferior",
+      "Missões vinculadas à Planície de Axion e conteúdos diversos",
+      "Recompensas incluem Catalisadores de Cristalização e Caixas de Suporte ao Crescimento"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1849458702692165",
+   "appid": 1665460,
+   "game": "eFootball",
+   "date": 1794887172,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849458702692165",
+   "origTitle": "BLACK FRIDAY Campaign",
+   "ev": {
+    "s": 1794448800,
+    "e": 1796263140
+   },
+   "title": "블랙 프라이데이 캠페인",
+   "summary": "eFootball™에서 블랙 프라이데이 캠페인이 시작됩니다. 캠페인 허브에서 플래티넘 티켓을 획득하여 최대 5,000 eFootball™ 코인을 얻을 기회를 노려보세요.",
+   "highlights": [
+    "플래티넘 티켓으로 최대 5,000 eFootball™ 코인 획득 기회 제공",
+    "티에리 앙리 신규 레전드 선수 카드 및 기념 스태디움 엘리먼트 등장",
+    "아스널 FC 찬스 딜 등 로그인 보너스 제공",
+    "캠페인 허브에서 PvP 및 VS AI 매치를 통한 보상 획득",
+    "런던 클럽, 팀 에포트, 잉글리시 클럽 특별 이벤트 개최"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "BLACK FRIDAY Campaign",
+     "summary": "The BLACK FRIDAY Campaign is now live in eFootball™. Earn a Platinum Ticket in the Campaign Hub for a chance to win up to 5,000 eFootball™ Coins, and enjoy login bonuses, special events, and a new Thierry Henry Stadium Element.",
+     "highlights": [
+      "Platinum Ticket available in the Campaign Hub for a chance at 5,000 eFootball™ Coins",
+      "Thierry Henry Legend Player Card and new Stadium Element introduced",
+      "Free 'Highlight: Arsenal FC' Chance Deal and login bonuses",
+      "Play PvP or VS AI matches in the Campaign Hub to earn tickets and rewards",
+      "Special Events including London Clubs, Team Effort, and English Clubs"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "BLACK FRIDAY キャンペーン",
+     "summary": "eFootball™にてBLACK FRIDAYキャンペーンが開催されます。キャンペーンハブでプラチナチケットを手に入れて最大5,000 eFootball™コインを獲得するチャンスを掴みましょう。",
+     "highlights": [
+      "プラチナチケットで最大5,000 eFootball™コイン獲得のチャンス",
+      "ティエリ アンリの新レジェンド選手カードとスタジアムエレメントが登場",
+      "「Highlight: Arsenal FC」チャンスディールなどのログインボーナス",
+      "キャンペーンハブでPvPやVS AIの試合を進めて報酬を獲得",
+      "ロンドンクラブ、チームエフォート、イングリッシュクラブの特別イベント開催"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "BLACK FRIDAY 活动",
+     "summary": "eFootball™现已推出BLACK FRIDAY活动。在活动中心获取白金门票，即有机会赢取最多5,000枚eFootball™金币，并享受登录奖励和特别活动。",
+     "highlights": [
+      "活动中心提供白金门票，有机会获得高达5,000枚eFootball™金币",
+      "推出蒂埃里·亨利全新传奇球员卡及球场元素",
+      "登录即可获得“Highlight: Arsenal FC”抽球机会及各类奖励",
+      "通过在活动中心进行PvP或VS AI比赛来推进并获取奖励",
+      "举办伦敦俱乐部、团队努力和英格兰俱乐部等特别活动"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Campanha BLACK FRIDAY",
+     "summary": "A Campanha BLACK FRIDAY já está disponível no eFootball™. Consiga um Bilhete Platina no Hub da Campanha para ter a chance de ganhar até 5.000 Moedas eFootball™, além de aproveitar bônus de login e eventos especiais.",
+     "highlights": [
+      "Bilhete Platina disponível no Hub da Campanha com chance de até 5.000 Moedas eFootball™",
+      "Novo Card de Jogador Lenda do Thierry Henry e Elemento de Estádio introduzidos",
+      "Oportunidade de Contratação 'Highlight: Arsenal FC' e bônus de login diários",
+      "Jogue partidas PvP ou VS AI no Hub da Campanha para ganhar recompensas",
+      "Eventos especiais incluindo Clubes de Londres, Esforço de Equipe e Clubes Ingleses"
      ],
      "buffs": [],
      "nerfs": [],
@@ -18026,10 +18185,10 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Uma Musume Pretty Derby October 30 Update",
-     "summary": "A maintenance-free update introduced new playable ★3 Uma Musume Aines Fugue, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Uma Musume October 30 Update",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fushin and new support card banners, along with the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fugue",
+      "★3 Aines Fushin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
       "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
@@ -18037,8 +18196,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home screen voices and training events",
-      "Fixed line break issue in Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing errors in Home screen voice lines and training events",
+      "Fixed line breaks in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -25280,11 +25439,11 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features such as Battle Log viewing and lead screen battle data have been introduced.",
+     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data on the Pokémon selection screen.",
      "highlights": [
-      "Added Regulation M-C Pokémon and held items",
-      "New Feature: Battle Log (records all actions in the current battle)",
-      "New Feature: Lead Support (displays battle data on the Pokémon selection screen)"
+      "Added Pokémon and held items for Regulation M-C",
+      "New Feature: Battle Log (records all actions of the current battle)",
+      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Slash can now be used"
@@ -25292,8 +25451,8 @@
      "nerfs": [
       "Politoed: Cannot use Scratch",
       "Archaludon: Cannot use Mirror Coat and Metal Burst",
-      "Wish PP: 12 → 8",
-      "Strength Sap PP: 12 → 8"
+      "Wish PP reduced from 12 to 8",
+      "Strength Sap PP reduced from 12 to 8"
      ],
      "fixes": [
       "Fixed some bugs"
@@ -34791,7 +34950,7 @@
    }
   }
  ],
- "updated": 1796518872458,
+ "updated": 1796525568772,
  "merged": [
   "1849827110445079",
   "1849827110428767",
