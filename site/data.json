@@ -1,6 +1,164 @@
 {
  "items": [
   {
+   "gid": "1851095567588007",
+   "appid": 2807960,
+   "game": "배틀필드 6",
+   "date": 1796659379,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567588007",
+   "origTitle": "BATTLEFIELD 6 GAME UPDATE 2.1.3.0",
+   "title": "배틀필드 6 게임 업데이트 2.1.3.0",
+   "summary": "시즌 5: 프로즌 에이스가 시작되며 신규 모드 '하이 롤러 작전', Mk 1 Mod 0 DMR 및 카람빗 근접 무기가 추가됩니다. 또한 블랙웰 필즈와 뉴 소벡 시티 맵이 대대적으로 개편되고, GDF-009 대공포 밸런스 조정 및 다양한 무기 버그 수정이 적용됩니다.",
+   "highlights": [
+    "시즌 5: 프로즌 에이스 및 신규 모드 '하이 롤러 작전' 출시",
+    "신규 무기: Mk 1 Mod 0 DMR 및 카람빗(Karambit) 추가",
+    "블랙웰 필즈 및 뉴 소벡 시티 맵 개선 (엄폐물 확충, 경로 개선, 신규 거점 추가)",
+    "GDF-009 거치형 대공포 밸런스 조정 (보병 대응력 하향 및 파괴 난이도 완화)",
+    "무기 밸런스 조정 및 부착물 포인트 비용 변경",
+    "포털, UI 및 오디오 개선"
+   ],
+   "buffs": [
+    "정찰병 외 병과의 조준(ADS) 시점 오프셋 패널티가 DMR에서 제거되고 볼트액션 저격총에만 적용되도록 완화",
+    "Z84M, Mk 24, NSW4, EF88, VSSM 총기의 양각대(Bipod) 흔들림 보정 수치 복구",
+    "보급병 화력 지원 특성 '보급 전문가'가 의도대로 가젯 재보급 속도를 증가시키도록 수정"
+   ],
+   "nerfs": [
+    "GDF-009 거치형 대공포 하향: 탄 분산도 증가(0.4 -> 0.6), 런처/박격포 피격 파괴 탄수 감소(7발 -> 2발), M320A1 HE 피격 파괴 탄수 감소(8발 -> 3발), 레이저 지시 없이 락온 가능",
+    "Mk 24 및 Z84M 일부 앵글 손잡이와 QD 그립 포드의 과도한 반동 감소 효과 하향 조정",
+    "일부 부착물 포인트 비용 증가: GGH-22 인조 팁 탄약(20->25), M1014 8발 튜브 탄창(35->40), NSW4 할로우 포인트 탄약(15->20)",
+    "L115 QD 그립 포드 장착 후 조준 이동 시 명중률 페널티가 의도대로 적용되도록 수정"
+   ],
+   "fixes": [
+    "차량 사격 후 12초 딜레이 뒤 정상적으로 체력 자동 회복이 시작되도록 수정",
+    "NSW4에서 싱글 포트 브레이크와 특정 하부 부착물 사용 시 명중률이 0이 되던 현상 수정",
+    "‘라스트 핸드’ 캐릭터 스킨 장착 시 2.50배율 이상 조준경 시야가 가려지거나 1인칭 어깨 메쉬가 보이던 문제 수정",
+    "F-74A 씨캣 위장 적용 시 진영 마크 및 캐노피 색상이 NATO로 변경되던 현상 수정",
+    "언덕의 왕 모드에서 거점이 비활성화된 후에도 점수판 거점 점유 시간이 증가하던 버그 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Battlefield 6 Game Update 2.1.3.0",
+     "summary": "Game Update 2.1.3.0 kicks off Season 5: Frozen Aces, introducing Operation: High Roller, the Mk 1 Mod 0 DMR, and the Karambit melee weapon. It also brings community-driven layout reworks to Blackwell Fields and New Sobek City, along with weapon balancing and GDF-009 AA adjustments.",
+     "highlights": [
+      "Season 5: Frozen Aces launch and new Operation: High Roller mode",
+      "New weapons: Mk 1 Mod 0 DMR and Karambit melee knife",
+      "Major map updates for Blackwell Fields and New Sobek City",
+      "GDF-009 Stationary Anti-Air balance pass against infantry and explosives",
+      "Weapon, grip modifiers, and attachment point cost adjustments",
+      "UI, REDSEC audio remastering, and Portal feature updates"
+     ],
+     "buffs": [
+      "ADS offset for non-Recon classes no longer applies to DMRs (now restricted to bolt-action Sniper Rifles)",
+      "Restored Bipod gun sway modifiers on Z84M, Mk 24, NSW4, EF88, and VSSM",
+      "Fixed Support class Logistics Expert trait to properly increase gadget resupply speed"
+     ],
+     "nerfs": [
+      "GDF-009 Stationary Anti-Air nerfed: dispersion increased from 0.4 to 0.6, health/resistances reduced against launchers/mortars (from 7 to 2 hits) and M320A1 HE (from 8 to 3 hits), and can be locked onto without laser designation",
+      "Adjusted Adjustable Angled, Full Angled, and QD Grip Pods on Mk 24 and Z84M to stop providing excessive recoil reduction",
+      "Increased attachment point costs: GGH-22 Synthetic Tip ammo (20 to 25), M1014 8-Shell Tube (35 to 40), NSW4 Hollow Point ammo (15 to 20)",
+      "L115 QD Grip Pod now properly applies intended accuracy penalty when moving while ADS"
+     ],
+     "fixes": [
+      "Fixed passive vehicle health regeneration to start after the intended 12-second delay following weapon fire",
+      "Fixed an issue where NSW4 Single-Port Brake with certain underbarrel attachments reduced precision to 0",
+      "Fixed 'Last Hand' character skin obstructing 2.50x+ scopes and showing shoulder mesh in first-person view",
+      "Fixed F-74A Seacat camos inadvertently changing faction markings and canopy color to NATO variants",
+      "Fixed King of the Hill objective time continuously increasing on the scoreboard after a zone deactivates"
+     ]
+    },
+    "ja": {
+     "title": "バトルフィールド 6 ゲームアップデート 2.1.3.0",
+     "summary": "シーズン5「フローズン・エース」が開幕し、新モード「オペレーション：ハイローラー」や新武器「Mk 1 Mod 0 DMR」、近接武器「カランビット」が登場します。さらにブラックウェル・フィールズとニュー・ソベック・シティのマップ改修、GDF-009対空砲のバランス調整、各種不具合の修正が実施されます。",
+     "highlights": [
+      "シーズン5「フローズン・エース」および新モード「オペレーション：ハイローラー」開幕",
+      "新武器「Mk 1 Mod 0 DMR」および近接武器「カランビット」追加",
+      "ブラックウェル・フィールズとニュー・ソベック・シティの大規模マップ改修",
+      "GDF-009据え置き型対空砲のバランス調整（対歩兵性能低下と破壊難易度緩和）",
+      "武器・アタッチメントのポイントコストおよび反動モディファイアの調整",
+      "UI、REDSECオーディオ、ポータル機能の改善"
+     ],
+     "buffs": [
+      "偵察兵以外のADS時オフセットがDMRに適用されなくなり、ボルトアクションSR限定に変更",
+      "Z84M、Mk 24、NSW4、EF88、VSSMにおけるバイポッド射撃時の揺れ軽減効果を復元",
+      "援護兵の「補給の専門家」特性でガジェット再補給速度が意図通り上昇するよう修正"
+     ],
+     "nerfs": [
+      "GDF-009対空砲の下方修正：集弾拡散率が0.4から0.6に増加、ランチャーや迫撃砲の破壊必要弾数が7発から2発、M320A1 HEが8発から3発に減少、レーザー誘導なしでロックオン可能に変更",
+      "Mk 24およびZ84Mのアングルグリップ各種とQDグリップポッドの過剰な反動軽減効果を修正（弱体化）",
+      "一部アタッチメントコスト増加：GGH-22のシンセティック・チップ弾（20→25）、M1014の8発チューブマガジン（35→40）、NSW4のホローポイント弾（15→20）",
+      "L115のQDグリップポッドでADS移動時の精度低下ペナルティが意図通り適用されるよう変更"
+     ],
+     "fixes": [
+      "ビークルの自動回復が射撃後12秒のディレイを経て正常に開始されるよう修正",
+      "NSW4でシングルポート・ブレーキと一部のアンダーバレルを併用すると精度が0になる不具合を修正",
+      "「ラストハンド」スキンで2.50倍以上のスコープ視界が遮られる問題および1人称で肩が表示される問題を修正",
+      "F-74A シーキャットに迷彩を適用した際に所属マークやキャノピーの色がNATO仕様になる不具合を修正",
+      "キング・オブ・ザ・ヒルでゾーン無効化後もスコアボードの目標時間が加算され続ける問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "战地风云 6 游戏更新 2.1.3.0",
+     "summary": "更新 2.1.3.0 带来第5赛季“极地王牌”，推出全新模式“高滚行动”、Mk 1 Mod 0 精确射手步枪及弯刀近战武器。此外，布莱克威尔油田与新索贝克城迎来全面重制，并针对 GDF-009 防空炮进行了平衡性调整以及多项修复。",
+     "highlights": [
+      "第5赛季“极地王牌”上线，推出全新“高滚行动”模式",
+      "新武器：Mk 1 Mod 0 DMR 与爪子刀（Karambit）近战武器",
+      "布莱克威尔油田与新索贝克城地图全面布局重制",
+      "GDF-009 固定防空炮平衡性调整（降低对步兵威胁，更容易被摧毁）",
+      "武器手柄后坐力、配件点数消耗平衡性调整",
+      "UI、REDSEC 音频重置与门户模式更新"
+     ],
+     "buffs": [
+      "非侦察兵职业瞄准（ADS）偏移不再应用于 DMR，仅限于栓动狙击步枪",
+      "恢复了 Z84M、Mk 24、NSW4、EF88 和 VSSM 上的两脚架枪支晃动修正",
+      "修复支援兵后勤专家特性能正常提升配备补给速度"
+     ],
+     "nerfs": [
+      "GDF-009 固定防空炮削弱：散射从 0.4 增加至 0.6，火箭筒/迫击炮摧毁所需命中从 7 发降至 2 发，M320A1 HE 降至 3 发，无需激光指示即可被锁定",
+      "调整 Mk 24 与 Z84M 的部分斜向手柄与 QD 脚架手柄，不再提供超出预期的后坐力减少",
+      "提高部分配件点数消耗：GGH-22 合成弹头（20→25）、M1014 8发弹管（35→40）、NSW4 空尖弹（15→20）",
+      "L115 的 QD 脚架手柄在瞄准移动时会正常产生预期的散布惩罚"
+     ],
+     "fixes": [
+      "修复载具被动生命恢复在停止开火 12 秒后正常启动的问题",
+      "修复 NSW4 装备单孔制退器和特定下挂配件时精度降为 0 的问题",
+      "修复装备“最后一手”皮肤时遮挡 2.50x 以上瞄准镜以及第一人称肩膀模型穿模的问题",
+      "修复 F-74A 海猫应用迷彩时阵营标志和座舱盖颜色错误变为北约样式的问题",
+      "修复山丘之王模式中占领区失效后计分板目标时间依然增加的问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização 2.1.3.0 de Battlefield 6",
+     "summary": "A Atualização 2.1.3.0 dá início à Temporada 5: Ases Congelados, introduzindo a Operação: High Roller, o fuzil de atirador Mk 1 Mod 0 e a faca Karambit. O patch também traz reformulações nos mapas Campos de Blackwell e Nova Sobek, além de balanceamento de armas e da bateria antiaérea GDF-009.",
+     "highlights": [
+      "Lançamento da Temporada 5: Ases Congelados e novo modo Operação: High Roller",
+      "Novas armas: fuzil de atirador Mk 1 Mod 0 (DMR) e faca corpo a corpo Karambit",
+      "Reformulação nos mapas Campos de Blackwell e Nova Sobek (mais cobertura e rotas)",
+      "Ajustes de balanceamento na Antiaérea Estacionária GDF-009",
+      "Balanceamento de acessórios, custo de pontos e recuo de armas",
+      "Aprimoramentos de interface, áudio do REDSEC e Modo Portal"
+     ],
+     "buffs": [
+      "Penalidade de ADS para classes que não sejam de Reconhecimento não se aplica mais a DMRs (restrita a Fuzis de Precisão de ferrolho)",
+      "Restaurados os modificadores de oscilação do bipé na Z84M, Mk 24, NSW4, EF88 e VSSM",
+      "Habilidade Especialista em Logística da classe de Suporte agora aumenta a velocidade de reabastecimento de dispositivos corretamente"
+     ],
+     "nerfs": [
+      "Enfraquecimento da GDF-009: dispersão aumentada de 0,4 para 0,6, acertos necessários para destruição por lançadores/morteiro reduzidos de 7 para 2 e por M320A1 HE de 8 para 3, além de ser travada sem designação a laser",
+      "Empunhaduras angulares e QD Grip Pod na Mk 24 e Z84M não fornecem mais redução excessiva de recuo",
+      "Aumento do custo de pontos de acessórios: munição Ponta Sintética na GGH-22 (20 para 25), tubo de 8 cartuchos na M1014 (35 para 40) e Ponta Oca na NSW4 (15 para 20)",
+      "O QD Grip Pod no L115 agora aplica a penalidade de precisão pretendida ao se mover mirando"
+     ],
+     "fixes": [
+      "A regeneração passiva de vida do veículo agora começa após o atraso pretendido de 12 segundos após disparar",
+      "Corrigido o freio de boca Single-Port na NSW4 reduzindo a precisão a 0 com certos acessórios inferiores",
+      "Corrigido o visual de personagem 'Last Hand' que obstruía miras de 2,50x ou superiores e causava sobreposição no ombro em primeira pessoa",
+      "Corrigido o F-74A Seacat que mudava marcas de facção e cor da cabine para variantes da OTAN ao usar camuflagens",
+      "Corrigido o tempo de objetivo no placar do Rei do Pedaço aumentando após a desativação da zona"
+     ]
+    }
+   }
+  },
+  {
    "gid": "bluearchive:3586314",
    "appid": "bluearchive",
    "game": "블루 아카이브",
@@ -9575,13 +9733,13 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Hearthstone 37.2 Patch Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change.)",
+     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
+     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time Duos Tavern Brawl will also be held. (Based on official preview, final content is subject to change)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts December 1, Battlegrounds Rating reset",
-      "New Keywords: Sturdy (halves damage taken when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Misha (Hero Power 'Sharpened Strategy')",
-      "Return of the Timewarp Tavern: purchase special cards using Chronum on turns 6 and 9",
+      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds ratings reset",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New heroes: Eternus, Boss Vanessa (Hero Power 'Sharp Strategy')",
+      "Return of Timewarp Tavern: Purchase special cards using Chronum on turns 6 and 9",
       "Trinkets rotated out, Stealth keyword removed from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
@@ -18828,18 +18986,18 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Uma Musume Pretty Derby October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fushigin and new support card pickups, along with the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Uma Musume October 30 Update",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fushin and new support card pickups, along with the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fushigin",
+      "★3 Aines Fushin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event \"Agnes Tachyon's Factor Research\" (10/30~11/10)"
+      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing in home voice lines and training events",
+      "Fixed mistranslations and spacing errors in home voice lines and training events",
       "Fixed line breaks in Tamamo Cross SSR episodes"
      ]
     }
@@ -26342,20 +26500,20 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features such as Battle Log viewing and battle data on the team selection screen have been added.",
+     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
      "highlights": [
       "Added Pokémon and held items for Regulation M-C",
-      "New Feature: Battle Log (records all actions in the current battle)",
-      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "New feature: Battle Log (records all actions of the current battle)",
+      "New feature: Team Preview Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Slash can now be used"
+      "Can now use Slash"
      ],
      "nerfs": [
-      "Politoed: Cannot use Pound",
-      "Archaludon: Cannot use Mirror Coat and Metal Burst",
-      "Wish PP 12 → 8",
-      "Strength Sap PP 12 → 8"
+      "Poliito: Can no longer use Pound",
+      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
+      "Wish PP reduced from 12 to 8",
+      "Strength Sap PP reduced from 12 to 8"
      ],
      "fixes": [
       "Fixed several bugs"
@@ -36298,7 +36456,7 @@
    }
   }
  ],
- "updated": 1796655691362,
+ "updated": 1796662928342,
  "merged": [
   "1849827110445079",
   "1849827110428767",
