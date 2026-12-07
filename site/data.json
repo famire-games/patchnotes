@@ -9375,13 +9375,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins on December 1 with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds Rating reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (tavern spells that synergize with Elementals)",
-      "New heroes: Eternus, Boss Murozond (Hero Power 'Sharp Strategy')",
-      "Return of the Timewarp Tavern: purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword excluded from the bonus pool",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1, Battlegrounds Rating reset",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Genesis (Tavern Spells that synergize well with Elementals)",
+      "New heroes: Eternus, Boss Mharasa (Hero Power 'Sharpened Strategy')",
+      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword excluded from bonus pools",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -10912,6 +10912,69 @@
      "summary": "O evento 'Loja de Conveniência 24 Horas da Sora' chegou ao MapleStory. Você pode participar de 19 de novembro de 2026 até 16 de dezembro de 2026, às 23:59.",
      "highlights": [
       "Realização do evento Loja de Conveniência 24 Horas da Sora"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "maplestory-ev:1411",
+   "appid": "maplestory",
+   "game": "메이플스토리",
+   "date": 1795050000,
+   "url": "https://maplestory.nexon.com/News/Event/1411",
+   "origTitle": "[사전예약 이벤트] - 윈터 카운트다운",
+   "ev": {
+    "s": 1795014000,
+    "e": 1798642799
+   },
+   "img": "https://file.nexon.com/NxFile/download/FileDownloader.aspx?oidFile=4764900842044131266",
+   "title": "윈터 카운트다운 사전예약 이벤트",
+   "summary": "메이플스토리에서 윈터 카운트다운 사전예약 이벤트가 진행됩니다. 이벤트 기간 동안 참여하여 다양한 혜택을 확인해 보세요.",
+   "highlights": [
+    "윈터 카운트다운 사전예약 이벤트 개최"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Winter Countdown Preregistration Event",
+     "summary": "The Winter Countdown Preregistration event has begun in MapleStory. Participate during the event period to check out various rewards.",
+     "highlights": [
+      "Winter Countdown Preregistration event held"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "ウィンターカウントダウン事前登録イベント",
+     "summary": "メイプルストーリーでウィンターカウントダウン事前登録イベントが開催されます。イベント期間中に参加して様々な特典をご確認ください。",
+     "highlights": [
+      "ウィンターカウントダウン事前登録イベント開催"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "冬季倒计时预约活动",
+     "summary": "冒险岛（MapleStory）开启了冬季倒计时预约活动。在活动期间参与并查看各种奖励。",
+     "highlights": [
+      "举办冬季倒计时预约活动"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Evento de Pré-registro Contagem Regressiva de Inverno",
+     "summary": "O evento de pré-registro da Contagem Regressiva de Inverno começou no MapleStory. Participe durante o período do evento para conferir várias recompensas.",
+     "highlights": [
+      "Realização do evento de pré-registro Contagem Regressiva de Inverno"
      ],
      "buffs": [],
      "nerfs": [],
@@ -18565,9 +18628,9 @@
    "i18n": {
     "en": {
      "title": "Umamusume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Aines Fushin and new support card banners, along with the \"Agnes Tachyon's Factor Research\" event.",
+     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Aines Fuzin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fushin",
+      "★3 Aines Fuzin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
       "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
@@ -18575,8 +18638,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing issues in home voices and training events",
-      "Fixed line-break issues in Tamamo Cross SSR episodes"
+      "Fixed mistranslations and spacing errors in home screen voices and training events",
+      "Fixed line break errors in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -26078,11 +26141,11 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the team preview screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include battle log viewing and battle data display on the selection screen.",
      "highlights": [
-      "Added Pokémon and Held Items for Regulation M-C",
-      "New feature: Battle Log (records all actions in the current battle)",
-      "New feature: Team Preview Support (displays battle data on the Pokémon selection screen)"
+      "Added Regulation M-C Pokémon and held items",
+      "New feature: Battle Log (records all actions from the current battle)",
+      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Can now use Slash"
@@ -26090,8 +26153,8 @@
      "nerfs": [
       "Politoed: Can no longer use Pound",
       "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP 12 → 8",
-      "Strength Sap PP 12 → 8"
+      "Wish PP changed from 12 to 8",
+      "Strength Sap PP changed from 12 to 8"
      ],
      "fixes": [
       "Fixed several bugs"
@@ -36034,7 +36097,7 @@
    }
   }
  ],
- "updated": 1796620739136,
+ "updated": 1796628783558,
  "merged": [
   "1849827110445079",
   "1849827110428767",
