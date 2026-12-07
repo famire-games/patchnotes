@@ -1,6 +1,207 @@
 {
  "items": [
   {
+   "gid": "bluearchive:3586314",
+   "appid": "bluearchive",
+   "game": "블루 아카이브",
+   "date": 1796634000,
+   "url": "https://forum.nexon.com/bluearchive/board_view?board=1076&thread=3586314",
+   "origTitle": "12/8(화) 업데이트 상세 안내",
+   "maint": {
+    "s": 1607392800,
+    "e": 1607410800
+   },
+   "ev": {
+    "s": 1607392800,
+    "e": 1608602399
+   },
+   "img": "https://dszw1qtcnsa5e.cloudfront.net/community/20261207/d5e324f4-0841-4fa9-af2c-5a00f01b9c9a/image202612070910141.jpeg",
+   "title": "12/8(화) 업데이트 상세 안내",
+   "summary": "블루 아카이브 12월 8일 업데이트를 통해 신규 학생 코코로와 코토네의 픽업 모집, 메인 스토리 2부 오디세이아 편 1장 전반, 그리고 이벤트 스토리 'DIVE into OCEAN!'이 추가되었습니다. 또한 현상수배 개편, 제약해제결전, 총력전, 협력 학생 기능 등 다양한 콘텐츠가 업데이트 및 개편되었습니다.",
+   "highlights": [
+    "신규 학생 코코로(★3), 코토네(★3) 픽업 모집 추가",
+    "메인 스토리 2부 오디세이아 편 1장 “눈동자에 비친 수평선” 전반(1~8화) 업데이트",
+    "이벤트 스토리 'DIVE into OCEAN!' 진행",
+    "제약해제결전 호크마(특수장갑) 및 총력전 페로로지라(실내전) 개최",
+    "현상수배 개편 및 신규 지역 추가",
+    "일부 콘텐츠 난이도에서 활용 가능한 '협력 학생' 기능 추가"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "12/8(Tue) Patch Notes",
+     "summary": "The December 8th update for Blue Archive introduces new students Kokoro and Kotone, Main Story Vol. 2 Odyssey Chapter 1, and the event story 'DIVE into OCEAN!'. Additionally, various content such as Wanted renewals, Joint Firing Drill, Total Assault, and the new 'Support Student' feature have been added.",
+     "highlights": [
+      "New 3★ students Kokoro and Kotone pickup recruitment",
+      "Main Story Vol. 2 Odyssey Chapter 1 'Horizon Reflected in the Eyes' Part 1 (Ep. 1-8)",
+      "Event story 'DIVE into OCEAN!'",
+      "Joint Firing Drill (Hokma) and Total Assault (Perorodzilla)",
+      "Wanted system renewal and new stages added",
+      "New 'Support Student' feature for select content difficulties"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "12/8(火) アップデートの詳細について",
+     "summary": "ブルーアーカイブの12月8日のアップデートにて、新生徒「ココロ」「コトネ」のピックアップ募集、メインストーリー第2部オデッセ이ア編第1章前半、イベントストーリー「DIVE into OCEAN!」が追加されました。さらに、指名手配のリニューアル、制約解除決戦、総力戦、協力生徒機能など、多数のコンテンツが実装・改修されました。",
+     "highlights": [
+      "新生徒「ココロ（★3）」「コトネ（★3）」のピックアップ募集",
+      "メインストーリー第2部オデッセイア編第1章「瞳に映る水平線」前半（1〜8話）追加",
+      "イベントストーリー「DIVE into OCEAN!」開催",
+      "制約解除決戦（ホクマ）および総力戦（ペロロジラ）の開催",
+      "指名手配のリニューアルと新地域の追加",
+      "一部コンテンツで使用可能な「協力生徒」機能の実装"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "12/8(周二) 更新详情公告",
+     "summary": "蔚蓝档案12月8日更新推出了全新学生心、琴音的限时招募，主线剧情第2部奥德赛篇第1章前半，以及活动剧情“DIVE into OCEAN!”。此外，还进行了悬赏通缉改版、联合火力演习、总力战以及新增协力学生功能等丰富内容的更新。",
+     "highlights": [
+      "新增3星学生心、琴音限时招募",
+      "主线剧情第2部奥德赛篇第1章“瞳孔中倒映的地平线”前半（1-8话）更新",
+      "举办活动剧情“DIVE into OCEAN!”",
+      "举办制约解除决战（霍克玛）与总力战（佩洛洛吉拉）",
+      "悬赏通缉系统改版及新增区域",
+      "新增可在部分内容中使用的“协力学生”功能"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Notas de Atualização (08/12)",
+     "summary": "A atualização de 8 de dezembro de Blue Archive traz as novas estudantes Kokoro e Kotone, o Capítulo 1 da Parte 2 da História Principal (Odyssey), e a história de evento 'DIVE into OCEAN!'. Além disso, foram adicionadas reformulações na Proкуратура (Wanted), Batalha Conjunta, Assalto Total e o novo recurso de 'Estudante de Apoio'.",
+     "highlights": [
+      "Recrutamento Pite de Kokoro (3★) e Kotone (3★)",
+      "História Principal Parte 2 Odyssey Cap. 1 'Horizonte Refletido nos Olhos' Parte 1 (Ep. 1-8)",
+      "História de evento 'DIVE into OCEAN!'",
+      "Batalha Conjunta (Hokma) e Assalto Total (Perorodzilla)",
+      "Reformulação das Missões de Procura e novas áreas",
+      "Adicionado o recurso de 'Estudante de Apoio' para certas dificuldades de conteúdo"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "fconline:6412",
+   "appid": "fconline",
+   "game": "FC 온라인",
+   "date": 1796612400,
+   "url": "https://fconline.nexon.com/news/notice/view?n4articlesn=6412",
+   "origTitle": "(26년 12월) 게임 플레이 밸런스 조정 안내",
+   "img": "https://ssl.nexon.com/s2/game/fc/online/obt/banner_facebook.jpg",
+   "title": "26년 12월 게임 플레이 밸런스 조정 안내",
+   "summary": "12월 10일 업데이트를 통해 패스 리시버 선택 기준과 환경 설정이 개선되며, 골키퍼 공중볼 장악 및 체이서, 프레데터 특성 밸런스가 조정됩니다. 향후 게임 플레이 밸런스 조정 내용은 본 공지사항을 통해 통합 안내됩니다.",
+   "highlights": [
+    "일반 및 드리븐 그라운드 패스 시 입력한 방향과 파워 게이지의 반영 비중이 개선됩니다.",
+    "패스 리시버 결정 환경 설정(7~9 옵션)의 적용 시점이 일관되도록 수정됩니다.",
+    "골키퍼(GK)가 크로스 상황에서 더 빠르게 움직이도록 공중볼 장악 특성이 상향됩니다.",
+    "체이서 특성의 가속도 효과가 상향됩니다.",
+    "프레데터 특성의 패스트 자키 역동작 완화 및 슬로우 자키 후 전력 질주 가속도 효과가 상향됩니다."
+   ],
+   "buffs": [
+    "골키퍼 공중볼 장악 타이밍 및 포지셔닝 가속도",
+    "체이서 특성 가속도 효과",
+    "프레데터 특성(슬로우 자키 후 전력 질주 가속도)"
+   ],
+   "nerfs": [],
+   "fixes": [
+    "패스 리시버를 늦게 결정하도록 설정한 경우 패스 동작 시작 전에 리시버가 결정되던 문제를 수정합니다."
+   ],
+   "i18n": {
+    "en": {
+     "title": "December 2026 Game Play Balance Adjustment Notice",
+     "summary": "Starting with the December 10 update, pass receiver selection criteria and settings are improved, and the balance for GK aerial claims, Chaser, and Predator traits is adjusted. Moving forward, game play balance adjustments will be consolidated and announced through this notice.",
+     "highlights": [
+      "Improved direction and power gauge reflection for regular and driven ground passes to reduce unintended passes.",
+      "Fixed the pass receiver decision settings (options 7-9) to apply consistently after the pass action starts.",
+      "Buffed GK aerial claim trait so goalkeepers move earlier during cross situations regardless of stats.",
+      "Buffed the acceleration effect of the Chaser trait.",
+      "Adjusted Predator trait to mitigate stiffness during Fast Jockey and buff acceleration after Slow Jockey."
+     ],
+     "buffs": [
+      "GK aerial claim reaction timing and positioning acceleration",
+      "Chaser trait acceleration effect",
+      "Predator trait (acceleration after Slow Jockey)"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "Fixed an issue where pass receivers were decided before the pass action began even when set to decide late."
+     ]
+    },
+    "ja": {
+     "title": "26年12月ゲームプレイバランス調整のご案内",
+     "summary": "12月10日のアップデートより、パスレシーバーの選択基準や環境設定が改善され、GKの空中戦対応やチェイサー、プレデター特性のバランスが調整されます。今後はゲームプレイのバランス調整内容が本告知に統合して案内されます。",
+     "highlights": [
+      "通常のグラウンドパスとドリブンパスで入力方向とパワーゲージの反映比重が改善されます。",
+      "パスレシーバー決定の環境設定（オプション7〜9）が設定値通りに一貫して適用されるようになります。",
+      "GKの空中ボール掌握特性が上方修正され、クロス時にゴールキーパーがより早く動き出します。",
+      "チェイサー特性の加速度効果が上方修正されます。",
+      "プレデター特性のファストジャッキーにおける逆動作が緩和され、スロウジャッキーからのスプリント時の加速度が向上します。"
+     ],
+     "buffs": [
+      "GKの空中ボール掌握の反応タイミングおよびポジショニング加速度",
+      "チェイサー特性の加速度効果",
+      "プレデター特性（スロウジャッキー後のスプリント加速度）"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "パスレシーバーを遅く決定するよう設定した場合でもパス動作開始前にレシーバーが決まっていた問題を修正します。"
+     ]
+    },
+    "zh": {
+     "title": "26年12月游戏比赛平衡性调整说明",
+     "summary": "通过12月10日的更新，改善了传球接球手选择标准与环境设置，并调整了门将争顶高空球以及“追击者”、“掠夺者”特性的平衡性。今后的比赛平衡性调整内容将统一通过本公告进行汇总发布。",
+     "highlights": [
+      "改善了普通地滚球和力量地滚球中输入方向和力量条的权重，减少传错方向的情况。",
+      "修复了传球接球手决定环境设置（选项7~9）的生效时机，使其保持一致。",
+      "增强了门将（GK）争顶高空球特性，使门将在面对传中时能更早启动。",
+      "增强了“追击者”特性的加速度效果。",
+      "优化了“掠夺者”特性在快速跟防时的反动作，并增强了慢速跟防后冲刺的加速度效果。"
+     ],
+     "buffs": [
+      "门将争顶高空球反应时机与站位加速度",
+      "“追击者”特性加速度效果",
+      "“掠夺者”特性（慢速跟防后冲刺加速度）"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "修复了即使设置为较晚决定接球手时，接球手仍会在传球动作开始前被决定的问题。"
+     ]
+    },
+    "pt": {
+     "title": "Aviso de Ajuste de Balanceamento de Jogabilidade de Dezembro de 2026",
+     "summary": "A partir da atualização de 10 de dezembro, os critérios de seleção de recebedor de passes e configurações serão melhorados, e o balanceamento das características de bolas altas do Goleiro, Caçador e Predador será ajustado. Futuros ajustes de jogabilidade serão consolidados neste aviso.",
+     "highlights": [
+      "Melhoria na ponderação da direção inserida e da barra de força em passes rasteiros normais e impulsionados.",
+      "Correção nas configurações de decisão do recebedor de passes (opções 7 a 9) para aplicarem consistentemente.",
+      "Melhoria na característica de domínio de bolas altas do Goleiro (GK) para reagir mais rápido a cruzamentos.",
+      "Melhoria no efeito de aceleração da característica Caçador.",
+      "Ajuste na característica Predator para aliviar atrasos no Jockey Rápido e melhorar a aceleração após o Jockey Lento."
+     ],
+     "buffs": [
+      "Tempo de reação e aceleração de posicionamento do Goleiro em bolas altas",
+      "Efeito de aceleração da característica Caçador",
+      "Característica Predador (aceleração após o Jockey Lento)"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "Correção de um problema em que o recebedor de passes era decidido antes da ação de passe começar, mesmo quando configurado para ser decidido tardiamente."
+     ]
+    }
+   }
+  },
+  {
    "gid": "maplestory-ev:1424",
    "appid": "maplestory",
    "game": "메이플스토리",
@@ -9375,13 +9576,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1 with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change)",
+     "summary": "Battlegrounds Season 15 begins on December 1 with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also open. (Based on the official preview; final details are subject to change)",
      "highlights": [
       "Battlegrounds Season 15 'Twisted Empire' begins December 1, Battlegrounds Rating reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Genesis (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Mharasa (Hero Power 'Sharpened Strategy')",
-      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword excluded from bonus pools",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New heroes: Eternus, Boss Vanessa (Hero Power 'Sharp Strategy')",
+      "Return of the Timewarp Tavern: use Chronum to purchase special cards on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -18627,10 +18828,10 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Umamusume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Aines Fuzin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Uma Musume October 30 Update",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Ines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fuzin",
+      "★3 Ines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
       "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
@@ -18638,8 +18839,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home screen voices and training events",
-      "Fixed line break errors in Tamamo Cross SSR episodes"
+      "Fixed mistranslations and spacing issues in home voice lines and training events",
+      "Fixed line break issues in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -23004,7 +23205,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -26141,23 +26342,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include battle log viewing and battle data display on the selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
      "highlights": [
-      "Added Regulation M-C Pokémon and held items",
-      "New feature: Battle Log (records all actions from the current battle)",
+      "Added Pokémon and Held Items for Regulation M-C",
+      "New feature: Battle Log (records all actions in the current battle)",
       "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Can now use Slash"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Pound",
-      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP changed from 12 to 8",
-      "Strength Sap PP changed from 12 to 8"
+      "Politoed: Cannot use Pound",
+      "Archaludon: Cannot use Mirror Coat and Metal Burst",
+      "Wish PP reduced from 12 to 8",
+      "Strength Sap PP reduced from 12 to 8"
      ],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -36097,7 +36298,7 @@
    }
   }
  ],
- "updated": 1796628783558,
+ "updated": 1796635731156,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -36128,7 +36329,8 @@
   "1851095567567772",
   "1851095567572590",
   "1851095567577502",
-  "1851095567567853"
+  "1851095567567853",
+  "1851095567586613"
  ],
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
