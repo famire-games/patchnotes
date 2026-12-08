@@ -1,6 +1,118 @@
 {
  "items": [
   {
+   "gid": "1851095567590671",
+   "appid": 767560,
+   "game": "워 로봇",
+   "date": 1796724618,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567590671",
+   "origTitle": "WAR ROBOTS 12.6 UPDATE NOTES",
+   "ev": {
+    "s": 1765152000,
+    "e": null
+   },
+   "title": "워 로봇 12.6 업데이트",
+   "summary": "워 로봇 12.6 업데이트가 적용되며 새로운 로봇, 타이탄, 무기, 드론, 파일럿이 추가되었습니다. '겨울 동지' 이벤트와 함께 다양한 신규 콘텐츠 및 기술적 수정 사항이 반영되었습니다.",
+   "highlights": [
+    "신규 로봇 '아스트라' 및 무기 '아니마' 추가",
+    "신규 타이탄 '오판' 및 무기 '미아스마' 추가",
+    "신규 드론 '벨라' 추가",
+    "신규 얼티메이트 에디션 '얼티메이트 파프니르' 및 '얼티메이트 스카디' 추가",
+    "겨울 동지 이벤트 시작"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "실드브레이커 모듈이 메즈머 무기에 작동하지 않던 문제 수정",
+    "이라기 무기가 일부 로봇 텍스처를 뚫고 들어가던 문제 수정",
+    "모바일 플랫폼에서 플레이어 이름이 밀리던 문제 수정",
+    "안도르 미하르의 능력이 라임 무기 버프를 중단시키던 문제 수정",
+    "레오니드 케네디가 아서의 속도를 잘못 증가시키던 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "War Robots 12.6 Update",
+     "summary": "The War Robots 12.6 update brings new robots, titans, weapons, drones, and pilots to the game. Experience the Winter Solstice event along with various new features and technical bug fixes.",
+     "highlights": [
+      "New robot Astra and weapons Anima added",
+      "New Titan Ophan and weapons Miasma added",
+      "New drone Vela added",
+      "New Ultimate editions Ultimate Fafnir and Ultimate Skadi added",
+      "Winter Solstice event begins"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed an issue where Shieldbreaker did not work on Mesmer weapons",
+      "Fixed an issue where Iaraghi weapons clipped into robot textures",
+      "Fixed an issue where player names shifted on mobile platforms",
+      "Fixed an issue where Andor Miharr's ability stopped buffing the Rime weapon",
+      "Fixed an issue where Leonid Kennedy incorrectly increased Arthur's speed"
+     ]
+    },
+    "ja": {
+     "title": "ウォーロボッツ 12.6アップデート",
+     "summary": "ウォーロボッツの12.6アップデートが配信され、新しいロボット、タイタン、武器、ドローン、パイロットが追加されました。「冬至」イベントの開催とともに、様々な新要素や不具合の修正が行われています。",
+     "highlights": [
+      "新ロボット「アストラ」および武器「アニマ」を追加",
+      "新タイタン「オファン」および武器「ミアズマ」を追加",
+      "新ドローン「ヴェラ」を追加",
+      "新アルティメットエディション「アルティメットファフニール」「アルティメットスカディ」を追加",
+      "「冬至」イベントを開催"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "シールドブレイカーモジュールがメズ머武器に機能していなかった不具合を修正",
+      "イラギ武器が一部のロボットのテクスチャにめり込む不具合を修正",
+      "モバイル版でプレイヤー名がずれる不具合を修正",
+      "アンドور・ミハルのアビリティがライム武器へのバフを停止していた不具合を修正",
+      "レオニ드・ケネディがアーサーの速度を誤って上昇させていた不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "《战神机器人》12.6 更新说明",
+     "summary": "《战神机器人》12.6 版本更新带来了全新的机器人、泰坦、武器、无人机和机师。伴随“冬至”活动的开启，游戏还加入了多项新内容并修复了若干技术问题。",
+     "highlights": [
+      "新增机器人“阿斯特拉”及武器“阿尼玛”",
+      "新增泰坦“欧凡”及武器“瘴气”",
+      "新增无人机“维拉”",
+      "新增终极版“终极法夫纳”与“终极斯卡蒂”",
+      "开启“冬至”活动"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了主动模块“破盾”对梅斯梅尔武器无效的问题",
+      "修复了伊拉吉武器穿入部分机器人模型的问题",
+      "修复了移动端玩家名称偏移的问题",
+      "修复了安多·米哈尔的能力停止为冷冻武器提供增益的问题",
+      "修复了列奥尼德·肯尼迪错误提升亚瑟速度的问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização 12.6 do War Robots",
+     "summary": "A atualização 12.6 do War Robots traz novos robôs, titãs, armas, drones e pilotos para o jogo. Aproveite o evento Solstício de Inverno junto com novos conteúdos e várias correções técnicas de bugs.",
+     "highlights": [
+      "Adicionado o novo robô Astra e armas Anima",
+      "Adicionado o novo Titã Ophan e armas Miasma",
+      "Adicionado o novo drone Vela",
+      "Adicionadas as novas edições Ultimate Fafnir e Ultimate Skadi",
+      "Início do evento Solstício de Inverno"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um problema onde o módulo Quebra-escudo não funcionava nas armas Mesmer",
+      "Corrigido um problema onde as armas Iaraghi atravessavam as texturas de certos robôs",
+      "Corrigido um problema onde o nome do jogador deslocava-se em plataformas móveis",
+      "Corrigido um problema onde a habilidade de Andor Miharr parava de fornecer bônus para a arma Rime",
+      "Corrigido um problema onde Leonid Kennedy aumentava incorretamente a velocidade de Arthur"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1851095567589979",
    "appid": 2074920,
    "game": "퍼스트 디센던트",
@@ -9971,13 +10083,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets rotate out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final details are subject to change.)",
+     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are removed for this season. A limited-time 2v2 Tavern Brawl will also open. (Based on the official preview, final content is subject to change)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds ratings reset",
-      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Origin of Elements (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
-      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword excluded from bonus pools",
+      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds Rating reset",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New heroes: Eternus, Boss Vaneasa (Hero Power 'Sharp Strategy')",
+      "Timewarp Tavern returns: Purchase special cards with Chronum on turns 6 and 9",
+      "Trinkets rotated out of the season, Stealth keyword excluded from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -19223,19 +19335,19 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Uma Musume October 30 Update",
-     "summary": "In this maintenance-free update, new playable 3-star Uma Musume Aines Fujin and new support card pickup banners were released, alongside the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Umamusume October 30 Update",
+     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Aines Fujin and new support card pickups, along with the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
       "★3 Aines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event: \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
+      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home screen voice lines and training events",
-      "Fixed a line break issue in Tamamo Cross's SSR episode"
+      "Fixed mistranslations and spacing errors in Home voices and training events",
+      "Fixed line breaks in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -23600,7 +23712,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -26737,23 +26849,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include battle log viewing and battle data display on the selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features such as Battle Log viewing and battle data on the selection screen have been added.",
      "highlights": [
       "Added Pokémon and held items for Regulation M-C",
-      "New Feature: Battle Log (records all actions in the current battle)",
-      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "New feature: Battle Log (records all actions of the current battle)",
+      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Can now use Slash"
+      "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Pound",
-      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP changed from 12 to 8",
-      "Strength Sap PP changed from 12 to 8"
+      "Politoed: Cannot use Pound",
+      "Archaludon: Cannot use Mirror Coat and Metal Burst",
+      "Wish PP 12 → 8",
+      "Strength Sap PP 12 → 8"
      ],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -36693,7 +36805,7 @@
    }
   }
  ],
- "updated": 1796720518245,
+ "updated": 1796727531491,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -36725,7 +36837,8 @@
   "1851095567572590",
   "1851095567577502",
   "1851095567567853",
-  "1851095567586613"
+  "1851095567586613",
+  "1851095567590731"
  ],
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
