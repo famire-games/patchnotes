@@ -1,6 +1,319 @@
 {
  "items": [
   {
+   "gid": "1851095567591192",
+   "appid": 553850,
+   "game": "헬다이버즈 2",
+   "date": 1796735151,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567591192",
+   "origTitle": "Invasion of the Automatons in HELLDIVERS™ 2’s Wings of Annihilation Major Update",
+   "ev": {
+    "s": 1734220800,
+    "e": null
+   },
+   "title": "윙스 오브 어니힐레이션 대규모 업데이트",
+   "summary": "헬다이버즈 2에 오토마톤의 대규모 침공과 새로운 적, 행성 방어포 임무가 추가되었습니다. 메가시티 전장 개편, 신규 단말기 미니게임, 전투 벨트 시스템 및 '데저트 레기오네어' 등 신규 채권이 도입되었습니다.",
+   "highlights": [
+    "오토마톤 아르마다의 메가시티 침공 및 신규 적(공성 순양함, 자율 스트레이퍼 등) 추가",
+    "신규 '함대 항공모함 격추' 임무와 행성 방어포 등장",
+    "수류탄 및 유틸리티 아이템을 장착할 수 있는 신규 '전투 벨트' 시스템 추가",
+    "7가지 신규 단말기 미니게임 및 보안 업데이트",
+    "12월 15일 출시되는 '데저트 레기오네어' 및 '헬드라이버 에센셜' 채권 추가"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Wings of Annihilation Major Update",
+     "summary": "HELLDIVERS 2 has received a major update featuring an Automaton invasion of megacities, new enemies, and Planetary Defense Cannons. The update also introduces updated megacity biomes, new terminal minigames, combat belts, and upcoming Warbonds.",
+     "highlights": [
+      "Automaton armada invades Super Earth megacities with new enemies like Siege Cruisers and Autonomous Strafers",
+      "New 'Take Down Fleet Carriers' mission featuring Planetary Defense Cannons",
+      "New Combat Belts HUD wheel holding grenades and utility items",
+      "Seven new terminal minigames and security updates",
+      "Desert Legionnaires Legendary Warbond arriving December 15 and Helldrivers Essential Warbond"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "大型アップデート「Wings of Annihilation」",
+     "summary": "『HELLDIVERS 2』にオートマトンのメガシティ侵略、新エネミー、惑星防衛カノン砲が追加されました。また、都市バイオームの改修、新しい端末ミニゲーム、戦闘ベルト、新ウォーボンドが導入されています。",
+     "highlights": [
+      "オートマトン軍団によるメガシティ侵略と新エネミー（シージ・クルーザー、自律型ストレイファーなど）の登場",
+      "惑星防衛カノン砲を使用する新ミッション「艦隊空母撃墜」の追加",
+      "手榴弾やユーティリティアイテムを装備できる「戦闘ベルト」システムの追加",
+      "7種類の新しい端末ミニゲームとセキュリティ改修",
+      "12月15日配信の「デザート・レギオネア」および「ヘルダイバーズ・エッセンシャル」ウォーボンド"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "“湮灭之翼”大型更新",
+     "summary": "《地狱潜者2》迎来了宏大的“湮灭之翼”更新，自动化机器人大举入侵超级地球超级都市。本次更新带来了全新敌人、行星防御加农炮、都市重制、全新终端小游戏、战术腰带以及新战争债券。",
+     "highlights": [
+      "自动化机器人舰队入侵超级都市，新增攻城巡洋舰和自主扫射机等敌人",
+      "加入使用行星防御加农炮的全新“击落舰队航母”任务",
+      "新增可携带手榴弹和小型实用道具的“战斗腰带”系统",
+      "七款全新的终端黑客小游戏与安全升级",
+      "12月15日推出的“沙漠军团”传奇战争债券与“地狱驾驶员”核心战争债券"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Grande Atualização Wings of Annihilation",
+     "summary": "HELLDIVERS 2 recebeu uma grande atualização com a invasão de Autômatos em megacidades, novos inimigos e Canhões de Defesa Planetária. A atualização também traz reformulações nas megacidades, novos minigames de terminais, Cintos de Combate e novas Cadências.",
+     "highlights": [
+      "Invasão da armada Autômata nas megacidades com novos inimigos como Cruzadores de Cerco e Aeronaves de Ataque Autônomas",
+      "Nova missão 'Derrubar Porta-Frotas' com Canhões de Defesa Planetária",
+      "Novo sistema de Cintos de Combate para granadas e itens utilitários",
+      "Sete novos minigames de terminais e atualizações de segurança",
+      "Cadência Lendária Legionários do Deserto chegando em 15 de dezembro e Cadência Essencial dos Helldrivers"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1851095567591013",
+   "appid": 739630,
+   "game": "페스모포비아",
+   "date": 1796731248,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567591013",
+   "origTitle": "Phasmophobia v0.21.0.0 - December Update Patch Notes",
+   "title": "페스모포비아 v0.21.0.0 12월 업데이트 패치 노트",
+   "summary": "페스모포비아에 42 에지필드 로드 리워크, 플레이어 캐릭터 비주얼 업데이트, 그리고 겨울의 장난 이벤트가 추가되었습니다. 다양한 버그 수정과 최적화 작업도 함께 이루어졌습니다.",
+   "highlights": [
+    "42 에지필드 로드 맵 전면 리워크",
+    "플레이어 캐릭터 커스터마이징 및 비주얼 대규모 개편",
+    "계절 한정 '겨울의 장난' 이벤트 복귀",
+    "색맹 모드 및 각종 장비 관련 버그 수정",
+    "콘솔 및 VR 관련 다양한 버그 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "색맹 모드가 정상 작동하지 않던 문제 수정",
+    "트라이포드 장비가 빠른 불러오기에서 누락되던 문제 수정",
+    "장비 사용 중 소품으로 전환할 때 손 위치 애니메이션 문제 수정",
+    "유레이 사냥 시 비호스트에게 문 삐걱거림 소리가 지속되던 문제 수정",
+    "일부 VR 및 콘솔 환경에서의 캐릭터/장비 오류 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Phasmophobia v0.21.0.0 December Update Patch Notes",
+     "summary": "Phasmophobia's final update of 2026 brings the 42 Edgefield Road map rework, a massive player character visual update with new cosmetics, and the return of the Winter's Jest event. Numerous bug fixes for equipment, ghosts, locations, VR, and consoles are also included.",
+     "highlights": [
+      "Complete rework of 42 Edgefield Road map",
+      "Major Player Character Visual Update with new cosmetics and UI",
+      "Return of the seasonal Winter's Jest event",
+      "General and location-specific bug fixes",
+      "VR and console-specific improvements and fixes"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed Color Blind Mode not working correctly",
+      "Fixed missing Tripod entry in quick loadouts",
+      "Fixed Yurei hunt constant door creaking for non-hosts",
+      "Fixed Tier 3 Sanity Medication lacking sound effects when used",
+      "Fixed various VR equipment and disconnect issues"
+     ]
+    },
+    "ja": {
+     "title": "ファスマフォビア v0.21.0.0 12月アップデートパッチノート",
+     "summary": "ファスマフォビアの2026年最後のアップデートでは、「42 Edgefield Road」のリ워크、新コスチュームを含むプレイヤーキャラクターのビジュアルアップデート、そして季節限定イベント「Winter's Jest」が実装されました。多数のバグ修正も含まれています。",
+     "highlights": [
+      "「42 Edgefield Road」マップの完全リワーク",
+      "新コスチュームやUIを追加したプレイヤーキャラクターのビジュアル大型アップデート",
+      "季節限定イベント「Winter's Jest」の復活",
+      "各種ゲームプレイ、場所、ゴーストに関する不具合の修正",
+      "VRおよびコンソール向けの固有の修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "色覚多様性モードが正しく機能しない問題を修正",
+      "クイックロードアウトで三脚の項目が欠落していた問題を修正",
+      "マルチプレイヤーで幽霊（Yurei）がハント中に非ホスト向けにドアのきしみ音が鳴り続ける問題を修正",
+      "ティア3正気度薬の使用時に効果音が再生されない問題を修正",
+      "VRおよびコンソールの特定の位置でのスタックや表示の不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "恐鬼症 v0.21.0.0 十二月更新补丁说明",
+     "summary": "恐鬼症 2026 年最后一次更新带来了 42 Edgefield Road 地图重做、包含大量全新外观的玩家角色视觉更新，以及限时冬季恶作剧活动的回归。同时修复了大量游戏漏洞。",
+     "highlights": [
+      "42 Edgefield Road 地图完全重做",
+      "推出玩家角色视觉与自定义大更新及全新UI",
+      "季节限定“冬季恶作剧”活动回归",
+      "修复了全平台多项设备、幽灵及地图漏洞",
+      "针对 VR 和主机平台进行了专项修复"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复色盲模式无法正常工作的问题",
+      "修复快速配置中缺少三脚架条目的问题",
+      "修复多人游戏中怨灵猎杀时非主机玩家听到持续关门声的问题",
+      "修复 3 级理智药在使用时没有播放声音的问题",
+      "修复了多处 VR 和主机设备的显示与动画错误"
+     ]
+    },
+    "pt": {
+     "title": "Notas do Patch de Atualização de Dezembro de Phasmophobia v0.21.0.0",
+     "summary": "A última atualização de Phasmophobia para 2026 traz a reformulação do mapa 42 Edgefield Road, uma grande atualização visual dos personagens com novas opções cosméticas e o retorno do evento sazonal Winter's Jest. Várias correções de bugs também foram implementadas.",
+     "highlights": [
+      "Reformulação completa do mapa 42 Edgefield Road",
+      "Grande atualização visual do personagem do jogador com novos cosméticos e interface",
+      "Retorno do evento sazonal Winter's Jest",
+      "Correções gerais de bugs em equipamentos, fantasmas e locais",
+      "Melhorias e correções específicas para VR e consoles"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um problema onde o Modo para Daltônicos não funcionava corretamente",
+      "Corrigida a entrada ausente do Tripé nos carregamentos rápidos",
+      "Corrigido um problema com o rangido constante de portas para não-anfitriões durante a caçada de um Yurei",
+      "Corrigido um problema em que o Remédio de Sanidade Nível 3 não reproduzia som ao ser usado",
+      "Corrigidas diversas falhas de animação e conexão em VR e consoles"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1851095567590846",
+   "appid": 1091500,
+   "game": "사이버펑크 2077",
+   "date": 1796728272,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567590846",
+   "origTitle": "Patch 2.51 hits Cyberpunk 2077!",
+   "title": "사이버펑크 2077 패치 2.51 배포",
+   "summary": "사이버펑크 2077 패치 2.51이 배포되어 아이코닉 무기 조정, 이도류 및 모드 지원 개선, 다양한 퀘스트 및 오픈월드 버그 수정이 적용되었습니다. 보아 카버 나이프가 아이코닉 무기로 변경되었으며, 모드 관리 기능과 시각적 요소가 개선되었습니다.",
+   "highlights": [
+    "보아 카버 나이프가 고유 효과를 가진 아이코닉 무기로 변경",
+    "시힐의 아이코닉 효과 조정 및 이도류 사격 속도 제한 추가",
+    "70개 이상의 신규 모드 추가 및 크로스 플랫폼 모드 지원 개선",
+    "클램프다운, 자유, 낙원 등 다양한 퀘스트 진행 불가 및 버그 수정",
+    "3D 모드 시각 효과 개선 및 동적 조준선 깊이 조절 추가"
+   ],
+   "buffs": [
+    "보아 카버로 무력화된 적에게 모든 공격이 증가된 피해를 입히도록 시힐 효과 조정"
+   ],
+   "nerfs": [
+    "이도류 사용 시 무기 발사 속도 제한",
+    "더블 트러블 퍽의 헤이우드 허리케인 공격에 재사용 대기시간 추가"
+   ],
+   "fixes": [
+    "모드 없는 저장 파일이 모드 사용으로 잘못 표시되던 문제 수정",
+    "클램프다운 퀘스트에서 목표가 사라지던 진행 불가 문제 수정",
+    "일부 사이버웨어 보너스가 올바르게 적용되지 않던 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Cyberpunk 2077 Patch 2.51 Released",
+     "summary": "Patch 2.51 is now available for Cyberpunk 2077, bringing adjustments to Iconic weapons, dual wielding, over 70 new mods, and various quest and bug fixes. Key updates include changes to the Boar Carver knife and Sihil, enhanced mod support, and stability improvements.",
+     "highlights": [
+      "Boar Carver knife is now an Iconic weapon with a unique effect",
+      "Adjusted Sihil's Iconic effect and added a fire rate limit for dual-wielded weapons",
+      "Added over 70 new mods and improved cross-platform mod support",
+      "Fixed multiple quest progression issues in Clampdown, Freedom, and Welcome to Paradise",
+      "Improved 3D mode visual comfort and added dynamic crosshair depth adjustments"
+     ],
+     "buffs": [
+      "Sihil attacks now deal increased damage to enemies crippled by Boar Carver"
+     ],
+     "nerfs": [
+      "Limited the fire rate of weapons when dual-wielded",
+      "Added a cooldown to the Heywood Hurricane attack from the Double Trouble perk"
+     ],
+     "fixes": [
+      "Fixed an issue where unmodded saves could be incorrectly marked as modded",
+      "Fixed quest progression blocks in Clampdown and other open-world activities",
+      "Fixed an issue where cyberware bonuses were not applied correctly"
+     ]
+    },
+    "ja": {
+     "title": "『サイバーパンク2077』パッチ2.51配信",
+     "summary": "『サイバーパンク2077』にパッチ2.51が配信され、アイコニック武器や二刀流の調整、70種類以上の新規モดの追加、各種クエストやバグの修正が行われました。「ボア・カーヴァー」がアイコニック武器になり、MODサポートや視覚効果が改善されています。",
+     "highlights": [
+      "「ボア・カーヴァー」ナイフが固有効果を持つアイコニック武器に変更",
+      "シヒルのアイコニック効果の調整と、二刀流武器の連射速度制限を追加",
+      "70種類以上の新規MOD追加とクロスプラットフォームMODサポートの改善",
+      "『Clampdown』や『Freedom』などのクエスト進行不能バグを修正",
+      "3Dモードにおける視覚的快適性の向上と動的なクロスヘア深度調整の追加"
+     ],
+     "buffs": [
+      "ボア・カーヴァーで無力化された敵に対し、シヒルのすべての攻撃が追加ダメージを与えるよう調整"
+     ],
+     "nerfs": [
+      "二刀流時の武器の連射速度を制限",
+      "「ダブル・トラブル」パークのヘイウッド・ハリケーン攻撃にクールダウンを追加"
+     ],
+     "fixes": [
+      "MOD未導入のセーブデータが誤ってMOD導入済みと判定される問題を修正",
+      "『Clampdown』などでクエスト目標が消滅する進行不能バグを修正",
+      "一部のサイバーウェアボーナスが正しく適用されない問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "《赛博朋克 2077》2.51 版本更新上线",
+     "summary": "《赛博朋克 2077》现已推出 2.51 版本更新，带来了不朽武器与双持调整、跨平台模组支持改进、70 多个新模组以及各项任务和错误修复。野猪雕刻刀现已成为不朽武器，并对视觉效果和稳定性进行了优化。",
+     "highlights": [
+      "野猪雕刻刀现在是一把拥有独特效果的不朽武器",
+      "调整了席希尔的不朽效果，并限制了双持武器的射速",
+      "新增 70 多个模组，并改进了跨平台模组支持",
+      "修复了《镇压》、《自由》和《欢迎来到天堂》等任务中的卡关问题",
+      "改善了 3D 模式下的视觉舒适度并新增动态准星深度调整"
+     ],
+     "buffs": [
+      "席希尔现在对被野猪雕刻刀残废的敌人造成更高伤害"
+     ],
+     "nerfs": [
+      "限制了双持武器时的射速",
+      "为双倍麻烦专长的海伍德飓风攻击添加了冷却时间"
+     ],
+     "fixes": [
+      "修复了未安装模组的存档被错误标记为已安装模组的问题",
+      "修复了《镇压》等任务中失去目标导致无法推进的问题",
+      "修复了某些义体奖励未正确应用的问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização 2.51 de Cyberpunk 2077 Lançada",
+     "summary": "A atualização 2.51 para Cyberpunk 2077 já está disponível, trazendo ajustes em armas icônicas e empunhadura dupla, melhorias no suporte a mods com mais de 70 novos mods, e correções de missões e bugs. A faca Boar Carver agora é icônica, e melhorias visuais e de estabilidade foram aplicadas.",
+     "highlights": [
+      "A faca Boar Carver agora é uma arma Icônica com um efeito único",
+      "Ajustado o efeito Icônico da Sihil e adicionado limite de cadência para armas empunhadas duplas",
+      "Adicionados mais de 70 novos mods e melhorado o suporte a mods multiplataforma",
+      "Corrigidos vários problemas de progressão de missões em Clampdown, Freedom e Welcome to Paradise",
+      "Melhorado o conforto visual no modo 3D e adicionados ajustes dinâmicos de profundidade da mira"
+     ],
+     "buffs": [
+      "Ataques com a Sihil agora causam mais dano a inimigos incapacitados pela Boar Carver"
+     ],
+     "nerfs": [
+      "Limitada a cadência de tiro de armas quando usadas em empunhadura dupla",
+      "Adicionado um tempo de recarga ao ataque Heywood Hurricane da vantagem Double Trouble"
+     ],
+     "fixes": [
+      "Corrigido um problema em que salvamentos sem mods eram incorretamente marcados como modificados",
+      "Corrigidos travamentos de progressão de missões em Clampdown",
+      "Corrigido um problema em que alguns bônus de ciberware não eram aplicados corretamente"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1851095567590671",
    "appid": 767560,
    "game": "워 로봇",
@@ -10082,14 +10395,14 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are removed for this season. A limited-time 2v2 Tavern Brawl will also open. (Based on the official preview, final content is subject to change)",
+     "title": "Hearthstone 37.2 Patch Preview — Battlegrounds Season 15: Twisted Empire",
+     "summary": "Battlegrounds Season 15 begins with the 37.2 patch on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are removed for this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on official preview, final content may vary)",
      "highlights": [
       "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds Rating reset",
       "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Vaneasa (Hero Power 'Sharp Strategy')",
-      "Timewarp Tavern returns: Purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out of the season, Stealth keyword excluded from bonus pool",
+      "New heroes: Eternus, Boss Misha (Hero Power 'Sharp Strategy')",
+      "Return of the Timewarp Tavern: purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -19335,10 +19648,10 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Umamusume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Aines Fujin and new support card pickups, along with the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Uma Musume October 30 Update",
+     "summary": "A maintenance-free update introduced the new playable 3.5-star [sic: 3-star] Uma Musume Aines Fushin and new support card banners, along with the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fujin",
+      "3-Star Aines Fushin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
       "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
@@ -19347,7 +19660,7 @@
      "nerfs": [],
      "fixes": [
       "Fixed mistranslations and spacing errors in Home voices and training events",
-      "Fixed line breaks in Tamamo Cross SSR episode"
+      "Fixed line break in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -26849,17 +27162,17 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features such as Battle Log viewing and battle data on the selection screen have been added.",
+     "summary": "Pokémon and items for Regulation M-C have been added and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
      "highlights": [
       "Added Pokémon and held items for Regulation M-C",
-      "New feature: Battle Log (records all actions of the current battle)",
+      "New feature: Log View (records all actions of the current battle)",
       "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Cannot use Pound",
+      "Politoed: Cannot use Scratch",
       "Archaludon: Cannot use Mirror Coat and Metal Burst",
       "Wish PP 12 → 8",
       "Strength Sap PP 12 → 8"
@@ -36805,7 +37118,7 @@
    }
   }
  ],
- "updated": 1796727531491,
+ "updated": 1796735669928,
  "merged": [
   "1849827110445079",
   "1849827110428767",
