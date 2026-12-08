@@ -1,6 +1,231 @@
 {
  "items": [
   {
+   "gid": "1851095567591900",
+   "appid": 2807960,
+   "game": "배틀필드 6",
+   "date": 1796745698,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567591900",
+   "origTitle": "Battlefield 6 | REDSEC Season 5 Frozen Aces Live Now",
+   "title": "배틀필드 6 시즌 5: 프로즌 에이스 업데이트",
+   "summary": "배틀필드 6의 새로운 시즌 5 '프로즌 에이스'가 시작되었습니다. 신규 작전 모드와 프리즈아웃 컬렉션 이벤트, 맵 개편 및 새로운 장비가 추가됩니다.",
+   "highlights": [
+    "신규 작전 모드 '하이 롤러' 추가 (라스베이거스와 에리어 51 배경)",
+    "프리즈아웃 컬렉션 이벤트 개최 (겨울 테마 보상 및 카람빗 나이프 획득)",
+    "블랙웰 필드 및 뉴 소벡 시티 맵 업데이트",
+    "신규 근접 무기 '카람빗' 추가",
+    "신규 지정사수소총(DMR) 'MK 1 MOD 0' 추가"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Battlefield 6 | REDSEC Season 5 Frozen Aces Live Now",
+     "summary": "Season 5 Frozen Aces for Battlefield 6 is now live. Experience the new High Roller operation, participate in the Freezeout collection event, explore updated maps, and deploy new hardware.",
+     "highlights": [
+      "New Operation: High Roller in Las Vegas and Area 51",
+      "Freezeout Collection Event with winter-themed rewards and Karambit Knife",
+      "Map updates for Blackwell Fields and New Sobek City based on player feedback",
+      "New Melee Weapon: Karambit",
+      "New DMR: MK 1 MOD 0"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "バトルフィールド 6 | REDSEC シーズン5「フローズン・エース」開幕",
+     "summary": "『バトルフィールド 6』のシーズン5「フローズン・エース」が配信開始されました。新オペレーション、フローズンアウト・コレクションイベント、マップのアップデート、新ハードウェアが登場します。",
+     "highlights": [
+      "新オペレーション「ハイ・ローラー」追加（ラスベガスとエリア51が舞台）",
+      "フローズンアウト・コレクションイベント開催（冬をテーマにした報酬やカランビットナイフ）",
+      "「ブラック웰・フィールズ」および「ニュー・ソベック・シティ」のマップアップデート",
+      "新近接武器「カランビット」を追加",
+      "新DMR「MK 1 MOD 0」を追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "战地风云 6 | REDSEC 第 5 赛季“冰封王牌”现已上线",
+     "summary": "《战地风云 6》第 5 赛季“冰封王牌”现已推出。体验全新行动模式、参与极寒收藏活动、探索更新后的地图并使用全新武器装备。",
+     "highlights": [
+      "新增“豪赌客”行动模式（背景为拉斯维加斯与 51 区）",
+      "推出极寒收藏活动，可获取冬季主题奖励及爪刀",
+      "根据玩家反馈更新“布莱克韦尔旷野”与“新索贝克城”地图",
+      "新增近战武器：爪刀",
+      "新增特等射手步枪（DMR）：MK 1 MOD 0"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Battlefield 6 | A 5ª Temporada REDSEC: Frozen Aces já está disponível",
+     "summary": "A Temporada 5 Frozen Aces de Battlefield 6 já está no ar. Jogue a nova operação High Roller, participe do evento Freezeout, explore mapas atualizados e utilize novos equipamentos.",
+     "highlights": [
+      "Nova Operação: High Roller em Las Vegas e Área 51",
+      "Evento Freezeout Collection com recompensas temáticas de inverno e a Faca Karambit",
+      "Atualizações nos mapas Blackwell Fields e New Sobek City com base no feedback dos jogadores",
+      "Nova arma branca: Karambit",
+      "Novo fuzil de atirador designado (DMR): MK 1 MOD 0"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1851095567591880",
+   "appid": 381210,
+   "game": "데드 바이 데이라이트",
+   "date": 1796745646,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567591880",
+   "origTitle": "10.3.2 | Bugfix Patch",
+   "ev": {
+    "s": null,
+    "e": 1799164800
+   },
+   "title": "10.3.2 패치 노트 (버그 수정 및 밸런스 조정)",
+   "summary": "신규 살인마 '테리파이어'의 밸런스 조정과 함께 '뼈 시린 한기' 이벤트 및 향후 '카오스 셔플' 복귀 일정이 안내되었습니다. 다양한 오디오, 캐릭터, 맵 관련 버그 수정도 함께 진행되었습니다.",
+   "highlights": [
+    "테리파이어 능력 및 애드온 밸런스 조정",
+    "뼈 시린 한기(Bone Chill) 이벤트 진행 (~2027년 1월 5일 11:00 AM ET)",
+    "카오스 셔플(Chaos Shuffle) 복귀 예고 (2027년 1월 12일 ~ 19일)",
+    "각종 캐릭터 연출 및 오디오 겹침 버그 수정",
+    "기회주의 퍽 즉시 넘기 버그 수정"
+   ],
+   "buffs": [
+    "테리파이어: 장난감 자루 재사용 대기시간 8초로 감소 (기존 10초)",
+    "테리파이어: 장난감 최대 치명성 요구치 5점으로 감소 (기존 6점)",
+    "테리파이어: 도리깨가 여러 생존자를 타격할 수 있으며 장애물에 부딪혀도 휘두르기가 취소되지 않음",
+    "테리파이어: 인내가 피해는 막아주지만 고문 효과는 차단하지 못하도록 변경 (가장 최근 적용된 고문 효과 적용)"
+   ],
+   "nerfs": [
+    "테리파이어: '덕트 테이프' 애드온의 재사용 대기시간 감소 효과가 3초로 감소 (기존 4초)"
+   ],
+   "fixes": [
+    "기회주의(Windows of Opportunity) 사용 시 즉시 창틀을 넘을 수 있던 문제 수정",
+    "테리파이어의 최대 치명성 도리깨 공격이 고문당한 생존자의 데드 하드를 무시하던 문제 수정",
+    "기사(The Knight)의 '진홍빛 중대 깃발' 애드온 효과 중 경비대가 타격 시 탈출구 차단이 사라지던 문제 수정",
+    "생존자 신음 소리가 특정 상황에서 겹쳐 들리던 다수의 오디오 버그 수정",
+    "가스 헤븐 등 특정 맵 지형에서 발생하던 비정상 위치 이동 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "10.3.2 | Bugfix Patch",
+     "summary": "Patch 10.3.2 brings balance adjustments for The Terrifier along with the live Bone Chill event and the upcoming return of Chaos Shuffle. Numerous audio, character, perk, and map bug fixes have also been implemented.",
+     "highlights": [
+      "The Terrifier balance adjustments and Flail improvements",
+      "Bone Chill event is live until Jan 5, 2027 (11:00 AM ET)",
+      "Chaos Shuffle modifier returning Jan 12–19, 2027",
+      "Bug fixes for Perks including Windows of Opportunity",
+      "Audio and UI polish and bug fixes"
+     ],
+     "buffs": [
+      "The Terrifier: Reduced Bag of Toys cooldown to 8s (was 10s)",
+      "The Terrifier: Reduced maximum Deadliness cap for Toys to 5 points (was 6 points)",
+      "The Terrifier: Endurance now protects Survivors from damage but no longer prevents Torture",
+      "The Terrifier: Flail can now hit multiple Survivors and obstructions do not end the swing"
+     ],
+     "nerfs": [
+      "The Terrifier: Reduced Duct Tape addon cooldown reduction effect to 3s (was 4s)"
+     ],
+     "fixes": [
+      "Fixed an issue that allowed instantaneous vaults when using Windows of Opportunity",
+      "Fixed an issue where The Terrifier's Flail at max Deadliness could bypass Dead Hard on Tortured Survivors",
+      "Fixed an issue where The Knight's Iridescent Company Banner exit block disappeared when a Guard hit a Survivor",
+      "Fixed several audio issues where Survivor grunts overlapped in various interactions",
+      "Fixed collision and map issues in Hartshorne Mall, The MacMillan Estate, and Gas Heaven"
+     ]
+    },
+    "ja": {
+     "title": "10.3.2 | バグ修正パッチ",
+     "summary": "新キラー「テリファイアー」のバランス調整と、「冷酷な冬（Bone Chill）」イベントの開催および「カオスシャッフル」の復刻が告知されました。あわせて多数の音響、パーク、マップ関連の不具合が修正されています。",
+     "highlights": [
+      "テリファイアーの能力とアドオンのバランス調整",
+      "「冷酷な冬」イベント開催中（2027年1月5日 11:00 AM ETまで）",
+      "「カオスシャッフル」モディファイア復刻予告（2027年1月12日～19日）",
+      "「しなやか」「好機」などのパークや挙動の修正",
+      "オーディオやUIの各種不具合修正"
+     ],
+     "buffs": [
+      "テリファイアー：「おもちゃの袋」のクールダウンを8秒に短縮（以前は10秒）",
+      "テリファイアー：おもちゃの最大危険度上限を5ポイントに減少（以前は6ポイント）",
+      "テリファイアー：我慢ステータスがダメージを防いでも拷問効果は防げないように変更",
+      "テリファイアー：フレイルが複数の生存者に命中可能になり、障害物でスイングが中断されないよう変更"
+     ],
+     "nerfs": [
+      "テリファイアー：「ダクトテープ」アドオンのクールダウン短縮効果を3秒に減少（以前は4秒）"
+     ],
+     "fixes": [
+      "パーク「好機」使用時に即座に乗り越えができていた問題を修正",
+      "テリファイアーの最大危険度フレイルが拷問状態の生存者の「デッド・ハード」を無視していた問題を修正",
+      "ナイトのアドオン「玉虫色の軍旗」で衛兵が攻撃した際に脱出口の封鎖が消えてしまう問題を修正",
+      "生存者のうめき声が重複して再生される複数のオーディオ不具合を修正",
+      "ハートスホーン・モールやガス・ヘヴンなどのマップのコリジョン問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "10.3.2 | 漏洞修复补丁",
+     "summary": "10.3.2补丁对杀手“断魂小丑（The Terrifier）”进行了平衡性调整，同时“寒骨冰心（Bone Chill）”活动正在进行中，“混沌随机（Chaos Shuffle）”模式也将限时回归。本次更新还修复了多项音频、角色及地图问题。",
+     "highlights": [
+      "断魂小丑（The Terrifier）能力及附加品调整",
+      "寒骨冰心活动现已上线，持续至2027年1月5日 11:00 AM ET",
+      "混沌随机模式将于2027年1月12日至19日限时回归",
+      "修复“机遇之窗”可瞬时翻越的漏洞",
+      "多项音频重叠和界面Bug修复"
+     ],
+     "buffs": [
+      "断魂小丑：“玩具袋”冷却时间缩短至8秒（原为10秒）",
+      "断魂小丑：玩具的最高致命度上限下调至5点（原为6点）",
+      "断魂小丑：耐受状态虽可抵挡伤害，但不再阻止折磨效果生效",
+      "断魂小丑：连枷现可击中多名逃生者，且撞击障碍物不会中断挥击"
+     ],
+     "nerfs": [
+      "断魂小丑：“管道胶带”附加品的冷却缩减效果降至3秒（原为4秒）"
+     ],
+     "fixes": [
+      "修复了携带“机遇之窗”技能时可瞬时翻越窗户的问题",
+      "修复了断魂小丑满致命度连枷能够绕过被折磨逃生者“精疲力竭/死里逃生”的问题",
+      "修复了骑士附加品“荧光战旗”在卫兵命中逃生者时导致恶灵封门消失的问题",
+      "修复了逃生者呻吟声在多种交互下相互重叠的音频问题",
+      "修复了哈茨霍恩商场、麦克米伦庄园及煤气天堂等地图的异常点位问题"
+     ]
+    },
+    "pt": {
+     "title": "10.3.2 | Patch de Correção de Bugs",
+     "summary": "A atualização 10.3.2 traz ajustes de balanceamento para O Terrificador, o evento Bone Chill ativo no jogo e o anúncio do retorno do Chaos Shuffle. Vários bugs de áudio, personagens, vantagens e cenários foram corrigidos.",
+     "highlights": [
+      "Balanceamento do poder e acessórios d'O Terrificador",
+      "Evento Bone Chill disponível até 5 de janeiro de 2027 às 11:00 AM ET",
+      "Modificador Chaos Shuffle retornando de 12 a 19 de janeiro de 2027",
+      "Correção de bug de pulo instantâneo com a vantagem Oportunidade",
+      "Diversas correções de áudio e interface"
+     ],
+     "buffs": [
+      "O Terrificador: Recarga do Saco de Brinquedos reduzida para 8s (era 10s)",
+      "O Terrificador: Limite máximo de Letalidade dos Brinquedos reduzido para 5 pontos (era 6)",
+      "O Terrificador: Resistência protege contra dano, mas não impede mais a Tortura",
+      "O Terrificador: O Mangual agora atinge múltiplos Sobreviventes e obstáculos não cancelam o ataque"
+     ],
+     "nerfs": [
+      "O Terrificador: Redução de recarga do acessório Fita Adesiva reduzida para 3s (era 4s)"
+     ],
+     "fixes": [
+      "Correção de pulos instantâneos ao usar a vantagem Oportunidade (Windows of Opportunity)",
+      "Correção do Mangual no máximo de Letalidade ignorando Duro na Queda em Sobreviventes Torturados",
+      "Correção da Barreira da Entidade sumir quando um Guarda acertava um Sobrevivente com o Estandarte da Companhia Iridescente d'O Cavaleiro",
+      "Correção de sobreposição nos gemidos dos Sobreviventes em diversas ações",
+      "Correções de colisões em Hartshorne Mall, Propriedade MacMillan e Gas Heaven"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1851095567591349",
    "appid": 2300320,
    "game": "파밍 시뮬레이터 25",
@@ -10514,13 +10739,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotating out. A limited-time 2v2 Tavern Brawl will also open. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets rotate out of this season. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' launches December 1st; Battlegrounds Ratings reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Element Genesis (Tavern spells that synergize with Elementals)",
-      "New heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
-      "Timewarp Tavern returns: purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword excluded from bonus pool",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds Rating reset",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New heroes: Eternus, Boss Misha (Hero Power 'Sharpened Strategy')",
+      "Timewarp Tavern returns: purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotate out, Stealth keyword excluded from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -19766,19 +19991,19 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Uma Musume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fujin and new support card banners, along with the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Umamusume October 30 Update",
+     "summary": "A maintenance-free update introduced new playable ★3 Umamusume Ines Fujin and new support card pickups, along with the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fujin",
+      "★3 Ines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event: \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
+      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home screen voice lines and training events",
-      "Fixed line breaks in Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing issues in home voices and training events",
+      "Fixed line break issue in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -24143,7 +24368,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -27280,23 +27505,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data on the Pokémon selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
      "highlights": [
       "Added Pokémon and held items for Regulation M-C",
       "New feature: Battle Log (records all actions in the current battle)",
       "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Can now use Slash"
+      "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Scratch",
-      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP changed from 12 to 8",
-      "Strength Sap PP changed from 12 to 8"
+      "Politoed: False Swipe can no longer be used",
+      "Duraludon: Mirror Coat and Metal Burst can no longer be used",
+      "Wish PP 12 -> 8",
+      "Strength Sap PP 12 -> 8"
      ],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -37236,7 +37461,7 @@
    }
   }
  ],
- "updated": 1796742136499,
+ "updated": 1796749704061,
  "merged": [
   "1849827110445079",
   "1849827110428767",
