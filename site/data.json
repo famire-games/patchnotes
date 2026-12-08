@@ -1,6 +1,124 @@
 {
  "items": [
   {
+   "gid": "1851095567591349",
+   "appid": 2300320,
+   "game": "파밍 시뮬레이터 25",
+   "date": 1796737546,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567591349",
+   "origTitle": "Free Content Update #8 + Patch 1.26 for FS25",
+   "title": "파밍 시뮬레이터 25 무료 콘텐츠 업데이트 #8 및 1.26 패치",
+   "summary": "신규 무료 장비 2종이 추가되었으며, Xbox Series X|S와 Windows PC 간 크로스 플랫폼 세이브 동기화 기능이 도입되었습니다. 이와 함께 목초지 울타리, 과수원, 조향 보조 기능 관련 버그 수정 및 안정성 개선과 콩 & 알파카 확장팩 업데이트가 적용되었습니다.",
+   "highlights": [
+    "무료 신규 장비 2종 추가: J&M Manufacturing LC390, Summers Manufacturing Samurai",
+    "Xbox Series X|S 및 Windows PC(MS Store/Xbox 앱) 간 크로스 플랫폼 세이브 지원",
+    "과수원 식물 젖음 효과 개선 및 배치 관련 문제 수정",
+    "게임 충돌 방지를 위한 다양한 안정성 개선",
+    "콩 & 알파카 확장팩 1.2.0.0 업데이트 적용"
+   ],
+   "buffs": [],
+   "nerfs": [
+    "콩 & 알파카 확장팩: 커피 체리 수확 기간이 늦겨울로 단축"
+   ],
+   "fixes": [
+    "목초지 모서리에서 의도보다 많은 수풀이 제거되던 문제 수정",
+    "울타리 설치 시 겹쳐서 배치되던 현상 수정",
+    "다른 밭 코스로 전환 후 조향 보조 기능이 잠기던 문제 수정",
+    "Deutz-Fahr AgroStar 8.31 호스 및 Fendt Tigo 75 VR D 번호판 조명 수정",
+    "콩 & 알파카 확장팩: 알파카 목줄 착용 불가 문제 및 커피 식물 비시즌 성장 오류 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Farming Simulator 25 Free Content Update #8 & Patch 1.26",
+     "summary": "Free Content Update #8 introduces two new free machines alongside cross-platform savegame sync between Xbox Series X|S and Windows PC. The update also delivers various stability improvements, fence and orchard fixes, and updates for the Beans & Alpacas Expansion.",
+     "highlights": [
+      "2 new free machines: J&M Manufacturing LC390 and Summers Manufacturing Samurai",
+      "Cross-platform savegame sync between Xbox Series X|S and Windows PC (Microsoft Store / Xbox app)",
+      "Various stability improvements to prevent game crashes",
+      "Improved wetness effects on orchard plants",
+      "Beans & Alpacas Expansion updated to version 1.2.0.0"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "Beans & Alpacas Expansion: Shortened coffee cherry harvest window to late winter"
+     ],
+     "fixes": [
+      "Fixed sharp pasture corners removing more foliage than intended",
+      "Fixed fences doubling back on themselves during placement",
+      "Fixed Steering Assist locking steering after switching field courses",
+      "Fixed hoses on Deutz-Fahr AgroStar 8.31 and rear license plate light on Fendt Tigo 75 VR D",
+      "Fixed alpaca leashing issues and off-season coffee plant growth in Beans & Alpacas Expansion"
+     ]
+    },
+    "ja": {
+     "title": "Farming Simulator 25 無料コンテンツアップデート#8＆パッチ1.26",
+     "summary": "2台の新しい無料農機が追加され、Xbox Series X|SとWindows PC間でのクロスプラットフォームセーブ同期に対応しました。また、安定性の向上やフェンス・果樹園・操舵アシストの不具合修正に加え、「豆＆アルパカ拡張パック」のアップデートも実施されました。",
+     "highlights": [
+      "新規無料マシン2種追加：J&M Manufacturing LC390、Summers Manufacturing Samurai",
+      "Xbox Series X|SとWindows PC（MSストア／Xboxアプリ）間のクロスセーブ同期に対応",
+      "クラッシュを防ぐ各種安定性の向上",
+      "果樹園の植物の濡れエフェクト改善",
+      "「豆＆アルパカ拡張パック」バージョン1.2.0.0の更新"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "豆＆アルパカ拡張パック：コーヒーチェリーの収穫期間を晩冬に短縮"
+     ],
+     "fixes": [
+      "牧草地の急な角で意図した以上に草が刈り取られる問題を修正",
+      "設置中にフェンスが折り重なって配置される不具合を修正",
+      "別のフィールドのコースに切り替えた後に操舵アシストがロックされる問題を修正",
+      "Deutz-Fahr AgroStar 8.31のホースおよびFendt Tigo 75 VR Dのテールランプを修正",
+      "豆＆アルパカ拡張パック：アルパカのリード装着不可問題やコーヒーの時期外れな成長を修正"
+     ]
+    },
+    "zh": {
+     "title": "模拟农场25 免费内容更新#8与1.26补丁",
+     "summary": "本次更新免费加入了2款全新农机，并支持Xbox Series X|S与Windows PC之间的跨平台存档同步。同时带来了崩溃稳定性修复、牧场围栏与果园放置优化，以及“豆类与羊驼”拓展包的更新。",
+     "highlights": [
+      "新增2台免费农机：J&M Manufacturing LC390 与 Summers Manufacturing Samurai",
+      "支持Xbox Series X|S与Windows PC（微软商城/Xbox应用）跨平台存档同步",
+      "多项稳定性改进以防止游戏崩溃",
+      "优化果园作物的潮湿效果及放置规则",
+      "“豆类与羊驼”拓展包升级至1.2.0.0版本"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "豆类与羊驼拓展包：咖啡浆果的收获期缩短至晚冬"
+     ],
+     "fixes": [
+      "修复牧场尖锐角落清除过多植物的问题",
+      "修复放置围栏时出现反向重叠的问题",
+      "修复切换至其他田地路线后转向辅助可能锁死转向的问题",
+      "修复Deutz-Fahr AgroStar 8.31软管及Fendt Tigo 75 VR D车牌灯问题",
+      "豆类与羊驼拓展包：修复无法给羊驼拴绳及咖啡植物反季生长的问题"
+     ]
+    },
+    "pt": {
+     "title": "Farming Simulator 25: Atualização Gratuita de Conteúdo nº 8 e Patch 1.26",
+     "summary": "A nova atualização gratuita adiciona dois maquinários inéditos e sincronização de salvamento entre plataformas no Xbox Series X|S e Windows PC. O patch também traz melhorias de estabilidade, correções para cercas e pomares, além de ajustes na Expansão Beans & Alpacas.",
+     "highlights": [
+      "2 novas máquinas gratuitas: J&M Manufacturing LC390 e Summers Manufacturing Samurai",
+      "Sincronização de salvamento entre Xbox Series X|S e Windows PC (Microsoft Store / Xbox App)",
+      "Várias melhorias de estabilidade para evitar travamentos",
+      "Efeitos visuais de umidade aprimorados em plantas de pomares",
+      "Atualização 1.2.0.0 da Expansão Beans & Alpacas"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "Expansão Beans & Alpacas: Período de colheita do café encurtado para o final do inverno"
+     ],
+     "fixes": [
+      "Correção de cantos de pasto afiados que removiam mais folhagem do que o pretendido",
+      "Correção de cercas dobrando sobre si mesmas durante o posicionamento",
+      "Correção do Assistente de Direção que travava após trocar de trajeto para outro campo",
+      "Correção nas mangueiras do Deutz-Fahr AgroStar 8.31 e luz da placa do Fendt Tigo 75 VR D",
+      "Expansão Beans & Alpacas: Correção de alpacas sem coleira e crescimento fora de época do café"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1851095567591192",
    "appid": 553850,
    "game": "헬다이버즈 2",
@@ -10395,14 +10513,14 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Hearthstone 37.2 Patch Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins with the 37.2 patch on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are removed for this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on official preview, final content may vary)",
+     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotating out. A limited-time 2v2 Tavern Brawl will also open. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds Rating reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Misha (Hero Power 'Sharp Strategy')",
-      "Return of the Timewarp Tavern: purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword removed from bonus pool",
+      "Battlegrounds Season 15 'Twisted Empire' launches December 1st; Battlegrounds Ratings reset",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Element Genesis (Tavern spells that synergize with Elementals)",
+      "New heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
+      "Timewarp Tavern returns: purchase special cards with Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword excluded from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -19649,18 +19767,18 @@
    "i18n": {
     "en": {
      "title": "Uma Musume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable 3.5-star [sic: 3-star] Uma Musume Aines Fushin and new support card banners, along with the \"Agnes Tachyon's Factor Research\" event.",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fujin and new support card banners, along with the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "3-Star Aines Fushin",
+      "★3 Aines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
+      "Event: \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in Home voices and training events",
-      "Fixed line break in Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing errors in home screen voice lines and training events",
+      "Fixed line breaks in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -24025,7 +24143,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -27162,23 +27280,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data on the Pokémon selection screen.",
      "highlights": [
       "Added Pokémon and held items for Regulation M-C",
-      "New feature: Log View (records all actions of the current battle)",
+      "New feature: Battle Log (records all actions in the current battle)",
       "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Slash can now be used"
+      "Can now use Slash"
      ],
      "nerfs": [
-      "Politoed: Cannot use Scratch",
-      "Archaludon: Cannot use Mirror Coat and Metal Burst",
-      "Wish PP 12 → 8",
-      "Strength Sap PP 12 → 8"
+      "Politoed: Can no longer use Scratch",
+      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
+      "Wish PP changed from 12 to 8",
+      "Strength Sap PP changed from 12 to 8"
      ],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -37118,7 +37236,7 @@
    }
   }
  ],
- "updated": 1796735669928,
+ "updated": 1796742136499,
  "merged": [
   "1849827110445079",
   "1849827110428767",
