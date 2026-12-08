@@ -1,6 +1,220 @@
 {
  "items": [
   {
+   "gid": "lol:/ko-kr/news/game-updates/league-of-legends-patch-26-24-notes",
+   "appid": "lol",
+   "game": "리그 오브 레전드",
+   "date": 1796756400,
+   "url": "https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-24-notes",
+   "origTitle": "리그 오브 레전드 26.24 패치 노트",
+   "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/751f022d38016d2b0775e1114e775e86f66ad998-1920x1080.jpg?accountingTag=LoL?w=1200&h=630&fm=webp&fit=crop&crop=center",
+   "title": "리그 오브 레전드 26.24 패치 노트",
+   "summary": "2026년 마지막 패치인 26.24 패치에서는 소환사의 협곡 밸런스 조정, 팀 음성 채팅 도입, 그리고 아수라장 증강 밸런스 변경이 이루어졌습니다. 또한 2026 시즌 종료 일정과 LoL 클래식 관련 업데이트가 적용되었습니다.",
+   "highlights": [
+    "대한민국, 브라질 및 라틴 아메리카 서버에 팀 음성 채팅 기능 도입",
+    "산타 요릭, 눈싸움 대장 볼리베어, 승리의 리븐, 겨울 동화 나미 스킨 출시",
+    "2026 소환사의 협곡 랭크 시즌 3 종료 일정 안내 (2027년 1월 6일)",
+    "macOS 최소 시스템 사양 버전 13으로 상향 조정",
+    "아크샨, 아이번, 케넨, 니코, 녹턴, 럼블, 라이즈, 베인, 직스 상향",
+    "브라이어, 다리우스, 에코, 카이사, 레오나, 샤코, 오공, 자야 하향"
+   ],
+   "buffs": [
+    "아크샨",
+    "아이번",
+    "케넨",
+    "니코",
+    "녹턴",
+    "럼블",
+    "라이즈",
+    "베인",
+    "직스",
+    "우르곳(클래식)"
+   ],
+   "nerfs": [
+    "브라이어",
+    "다리우스",
+    "에코",
+    "카이사",
+    "레오나",
+    "샤코",
+    "오공",
+    "자야"
+   ],
+   "fixes": [
+    "아트록스가 속박 상태에서 Q - 어둠 강림을 사용할 수 있던 버그 수정",
+    "피즈의 Q - 성게 찌르기에 주문 흡혈이 적용되지 않던 버그 수정",
+    "오공이 속박 상태에서 W - 분신술을 사용할 수 없던 버그 수정",
+    "나서스 R - 사막의 분노 사용 중 크기가 커져도 오라 범위가 증가하지 않던 버그 수정",
+    "부활 상태 이후 여진 및 빙결 강화의 재사용 대기시간이 초기화되던 버그 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "League of Legends Patch 27.24 Notes",
+     "summary": "The final patch of 2026 introduces Summoner's Rift balance updates, team voice chat for select regions, and adjustments to ARAM Mayhem augments. It also details the upcoming end of the 2026 ranked season and LoL Classic updates.",
+     "highlights": [
+      "Team voice chat introduced for Korea, Brazil, and Latin America servers",
+      "New skins: Santa Yorick, Snow Day Volibear, Victorious Riven, and Winter Blessed Nami",
+      "2026 Summoner's Rift Ranked Season 3 ends on January 6, 2027",
+      "macOS minimum system requirements updated to version 13",
+      "Buffs to Akshan, Ivern, Kennen, Neeko, Nocturne, Rumble, Ryze, Vayne, and Ziggs",
+      "Nerfs to Briar, Darius, Ekko, Kai'Sa, Leona, Shaco, Wukong, and Xayah"
+     ],
+     "buffs": [
+      "Akshan",
+      "Ivern",
+      "Kennen",
+      "Neeko",
+      "Nocturne",
+      "Rumble",
+      "Ryze",
+      "Vayne",
+      "Ziggs",
+      "Urgot (Classic)"
+     ],
+     "nerfs": [
+      "Briar",
+      "Darius",
+      "Ekko",
+      "Kai'Sa",
+      "Leona",
+      "Shaco",
+      "Wukong",
+      "Xayah"
+     ],
+     "fixes": [
+      "Fixed a bug where Aatrox could cast Q - The Darkin Blade while rooted",
+      "Fixed a bug where Fizz's Q - Urchin Strike was not applying omnivamp",
+      "Fixed a bug where Wukong could not cast W - Decoy while rooted",
+      "Fixed a bug where Nasus's R - Fury of the Sands aura range didn't scale with size",
+      "Fixed a bug where Aftershock and Glacial Augment cooldowns reset after reviving"
+     ]
+    },
+    "ja": {
+     "title": "リーグ・オブ・レジェンド パッチノート 26.24",
+     "summary": "2026年最後のパッチとなるパッチ26.24では、サモナーズリフトのバランス調整、チームボイスチャットの実装、そしてARAM「メイヘム」のオーグメント調整が行われました。また、2026年ランクシーズン終了日やLoLクラシックのアップデート情報も掲載されています。",
+     "highlights": [
+      "韓国、ブラジル、ラテンアメリカサーバーにチームボイスチャット機能が導入",
+      "新スキン「サンタ・ヨリック」「スノウデイ・ボリベア」「勝利の栄光リヴン」「冬の奇跡ナミ」が登場",
+      "2026年サモナーズリフトランクシーズン3が2027年1月6日に終了",
+      "macOSの最小システム要件がバージョン13に引き上げ",
+      "アクシャン、アイバーン、ケネン、ニーコ、ノクターン、ランブル、ライズ、ヴェイン、ジグスを強化",
+      "ブライヤー、ダリウス、エコー、カイ＝サ、レオナ、シャコ、ウーコン、ザヤを弱体化"
+     ],
+     "buffs": [
+      "アクシャン",
+      "アイバーン",
+      "ケネン",
+      "ニーコ",
+      "ノクターン",
+      "ランブル",
+      "ライズ",
+      "ヴェイン",
+      "ジグス",
+      "アーゴット（クラシック）"
+     ],
+     "nerfs": [
+      "ブライヤー",
+      "ダリウス",
+      "エコー",
+      "カイ＝サ",
+      "レオナ",
+      "シャコ",
+      "ウーコン",
+      "ザヤ"
+     ],
+     "fixes": [
+      "エイトロックスがスネア中にQ「ダークインの剣」を使用できた不具合を修正",
+      "フィズのQ「ウニストライク」にオムニヴァンプが適用されていなかった不具合を修正",
+      "ウーコンがスネア中にW「分身の術」を使用できなかった不具合を修正",
+      "ナサスのR「砂漠の怒り」発動時にサイズが大きくなってもオーラ範囲が拡大していなかった不具合を修正",
+      "復活後に余震や氷結強化のクールダウンがリセットされていた不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "英雄联盟 26.24 版本公告",
+     "summary": "2026年的最后一次版本更新带来了召唤师峡谷平衡性调整、部分服务器团队语音聊天功能、以及极地大乱斗“混乱”强化符文调整。同时公布了2026排位赛季结束时间及经典模式更新。",
+     "highlights": [
+      "韩国、巴西及拉丁美洲服务器上线团队语音聊天功能",
+      "推出圣诞老人 约里克、冰雪节 沃利贝尔、胜利女神 锐雯、冬境仙灵 娜美皮肤",
+      "2026召唤师峡谷排位赛第三赛季将于2027年1月6日结束",
+      "macOS最低系统需求更新至版本13",
+      "加强阿克尚、艾翁、凯南、妮蔻、梦魇、兰博、瑞兹、薇恩、吉格斯",
+      "削弱布蕾尔、德莱厄斯、艾克、卡莎、蕾欧娜、萨科、孙悟空、霞"
+     ],
+     "buffs": [
+      "阿克尚",
+      "艾翁",
+      "凯南",
+      "妮蔻",
+      "梦魇",
+      "兰博",
+      "瑞兹",
+      "薇恩",
+      "吉格斯",
+      "厄加特（经典模式）"
+     ],
+     "nerfs": [
+      "布蕾尔",
+      "德莱厄斯",
+      "艾克",
+      "卡莎",
+      "蕾欧娜",
+      "萨科",
+      "孙悟空",
+      "霞"
+     ],
+     "fixes": [
+      "修复了亚托克斯在被禁锢状态下可以使用Q技能暗裔利刃的Bug",
+      "修复了菲兹的Q技能淘气打击未触发全能吸血的Bug",
+      "修复了孙悟空在被禁锢状态下无法使用W技能真假猴王的Bug",
+      "修复了内瑟斯开启R技能沙漠狂怒变大后光环范围未增加的Bug",
+      "修复了复活后余震和冰川增幅的冷却时间会被重置的Bug"
+     ]
+    },
+    "pt": {
+     "title": "Notas da Atualização 26.24 de League of Legends",
+     "summary": "A última atualização de 2026 traz ajustes de balanceamento para Summoner's Rift, a introdução do chat de voz de equipe para servidores selecionados e mudanças nos aprimoramentos do ARAM Caótico. Também detalha o fim da temporada ranqueada de 2026 e atualizações do LoL Clássico.",
+     "highlights": [
+      "Chat de voz de equipe introduzido para os servidores de Coreia, Brasil e América Latina",
+      "Novas skins: Yorick Noel, Volibear Senhor do Glaciar, Riven Vitoriosa e Nami Encantada de Inverno",
+      "A 3ª Temporada Ranqueada de Summoner's Rift de 2026 termina em 6 de janeiro de 2027",
+      "Requisitos mínimos de sistema do macOS atualizados para a versão 13",
+      "Buffs em Akshan, Ivern, Kennen, Neeko, Nocturne, Rumble, Ryze, Vayne e Ziggs",
+      "Nerfs em Briar, Darius, Ekko, Kai'Sa, Leona, Shaco, Wukong e Xayah"
+     ],
+     "buffs": [
+      "Akshan",
+      "Ivern",
+      "Kennen",
+      "Neeko",
+      "Nocturne",
+      "Rumble",
+      "Ryze",
+      "Vayne",
+      "Ziggs",
+      "Urgot (Clássico)"
+     ],
+     "nerfs": [
+      "Briar",
+      "Darius",
+      "Ekko",
+      "Kai'Sa",
+      "Leona",
+      "Shaco",
+      "Wukong",
+      "Xayah"
+     ],
+     "fixes": [
+      "Corrigido um bug em que Aatrox podia conjurar o Q - Lâmina Darkin enquanto estancado",
+      "Corrigido um bug em que o Q - Ataque Urchin de Fizz não aplicava onivampirismo",
+      "Corrigido um bug em que Wukong não conseguia usar o W - Pés Ligeiros enquanto estancado",
+      "Corrigido um bug em que o alcance da aura do R - Fúria das Areias de Nasus não aumentava com o tamanho",
+      "Corrigido um bug em que os Tempos de Recarga de Colosso e Aprimoramento Glacial eram resetados após ressuscitar"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1851095567592610",
    "appid": 291550,
    "game": "브롤할라",
@@ -10916,12 +11130,12 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1 with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets rotate out of this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on official preview, final content is subject to change)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1, Battlegrounds Rating reset",
-      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Meryl ('Sharp Strategy' Hero Power)",
-      "Timewarp Tavern returns: Purchase special cards with Chronum on turns 6 and 9",
+      "Battlegrounds Season 15 'Twisted Empire' starts Dec 1, Battlegrounds Rating reset",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New heroes: Eternus, Boss Misha (Hero Power 'Sharp Strategy')",
+      "Return of the Timewarp Tavern: purchase special cards using Chronum on turns 6 and 9",
       "Trinkets rotated out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
@@ -20168,19 +20382,19 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Uma Musume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Ines Fujin, new support card pick-ups, and the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Umamusume October 30 Update",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fujin and new support card pickups, along with the 'Agnes Tachyon's Factor Research' event.",
      "highlights": [
-      "★3 Ines Fujin",
+      "★3 Aines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
+      "Event 'Agnes Tachyon's Factor Research' (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing in home screen voices and training events",
-      "Fixed line breaks in Tamamo Cross SSR episodes"
+      "Fixed mistranslations and spacing errors in home voice lines and training events",
+      "Fixed line break in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -24545,7 +24759,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -27682,23 +27896,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
+     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include viewing battle logs and battle data on the selection screen.",
      "highlights": [
-      "Added Pokémon and held items for Regulation M-C",
-      "New Feature: Battle Log (records all actions from the current battle)",
-      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "Added Regulation M-C Pokémon and held items",
+      "New feature: Battle Log (records all actions of the current battle)",
+      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Slash can now be used"
+      "Slash is now usable"
      ],
      "nerfs": [
-      "Politoed: Cannot use Scratch",
-      "Archaludon: Cannot use Mirror Coat and Metal Burst",
-      "Wish PP reduced from 12 to 8",
-      "Strength Sap PP reduced from 12 to 8"
+      "Politoed: Scratch is no longer usable",
+      "Archaludon: Mirror Coat and Metal Burst are no longer usable",
+      "Wish PP changed from 12 to 8",
+      "Strength Sap PP changed from 12 to 8"
      ],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -37638,7 +37852,7 @@
    }
   }
  ],
- "updated": 1796756358003,
+ "updated": 1796763269687,
  "merged": [
   "1849827110445079",
   "1849827110428767",
