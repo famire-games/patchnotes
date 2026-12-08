@@ -1,6 +1,88 @@
 {
  "items": [
   {
+   "gid": "1851095567589979",
+   "appid": 2074920,
+   "game": "퍼스트 디센던트",
+   "date": 1796706027,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567589979",
+   "origTitle": "Server Maintenance Notice (12.09(Wed) 21:00 – 12.10(Thu) 07:00 PST)",
+   "maint": {
+    "s": 1796878800,
+    "e": 1796914800
+   },
+   "title": "퍼스트 디센던트 서버 점검 및 업데이트 안내",
+   "summary": "퍼스트 디센던트 서버 점검이 진행되며, 콜로세움-A, 신규 초월 근접 무기 '썬더클랩', 신규 초월 모듈 등이 추가됩니다. 점검 시간 동안 게임 접속이 제한되며 컴패니언 앱의 일부 기능이 일시 중단됩니다.",
+   "highlights": [
+    "콜로세움-A 추가",
+    "신규 초월 근접 무기 '썬더클랩' 추가",
+    "신규 초월 모듈 '모넷', '넬' 추가",
+    "계승자 밸런스 및 개선 (킬란, 글레이, 블레어, 디아, 해리스, 에이잭스, 넬)",
+    "컨텐츠 개선 및 버그 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "The First Descendant Server Maintenance Notice",
+     "summary": "Server maintenance will be conducted for The First Descendant, bringing new content like Colosseum-A, the new Transcendent Melee Weapon 'Thunderclap', and new Transcendent Modules. The game will be unavailable during this time, and some companion app features may be temporarily disabled.",
+     "highlights": [
+      "Added Colosseum-A",
+      "New Transcendent Melee Weapon: 'Thunderclap'",
+      "New Transcendent Modules: Monet, Nell",
+      "Descendant rebalance/improvements (Keelan, Gley, Blair, Dia, Harris, Ajax, Nell)",
+      "Content improvements and bug fixes"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "ザ・퍼스트・디센던트 서버 メンテナンスおよびアップデートのご案内",
+     "summary": "ザ・퍼스트・디센던트의 서버 メンテナンスが実施され、コロシアム-A、新超越近接武器「サン더클랩」、新超越モジュールなどが追加されます。メンテナンス中はゲームをプレイできず、コンパニオンアプリの一部機能が一時的に利用できなくなります。",
+     "highlights": [
+      "コロシアム-Aの追加",
+      "新超越近接武器「サン더클랩」の追加",
+      "新超越モジュール「モネット」、「ネル」の追加",
+      "継承者のバランス調整・改善（キラン、グレイ、ブレア、ディア、ハリス、エイジャックス、ネル）",
+      "コンテンツの改善および不具合の修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "《第一后裔》服务器维护公告",
+     "summary": "《第一后裔》将进行服务器维护，期间将推出Colosseum-A、全新超凡近战武器“Thunderclap”以及全新超凡模块。维护期间游戏将无法登录，伴侣应用的某些功能也可能暂时不可用。",
+     "highlights": [
+      "新增 Colosseum-A",
+      "新增全新超凡近战武器“Thunderclap”",
+      "新增全新超凡模块：Monet、Nell",
+      "继承者平衡调整与优化（Keelan、Gley、Blair、Dia、Harris、Ajax、Nell）",
+      "内容优化与问题修复"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Aviso de Manutenção de Servidor de The First Descendant",
+     "summary": "O servidor de The First Descendant passará por manutenção, trazendo novos conteúdos como o Colosseum-A, a nova Arma Melee Transcendente 'Thunderclap' e novos Módulos Transcendentes. O jogo ficará indisponível durante o período e alguns recursos do aplicativo complementar podem ser temporariamente desativados.",
+     "highlights": [
+      "Adicionado Colosseum-A",
+      "Nova Arma Melee Transcendente: 'Thunderclap'",
+      "Novos Módulos Transcendentes: Monet, Nell",
+      "Balanceamento/melhorias de Descendentes (Keelan, Gley, Blair, Dia, Harris, Ajax, Nell)",
+      "Melhorias de conteúdo e correções de bugs"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "lol-maint:13959",
    "appid": "lol",
    "game": "리그 오브 레전드",
@@ -9889,13 +9971,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Time-Warped Tavern returns, and Trinkets are rotated out of this season. A limited-time 2v2 Tavern Brawl will also open. (Based on the official preview; final content is subject to change)",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time Duos Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds ratings reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Misha (Hero Power 'Sharpened Strategy')",
-      "Return of Time-Warped Tavern: purchase special cards using Chronum on turns 6 and 9",
-      "Trinket season out, Stealth keyword excluded from bonus pool",
+      "Battlegrounds Season 15 'Twisted Empire' launches December 1st; Battlegrounds Ratings reset",
+      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Genesis (Tavern Spells that synergize well with Elementals)",
+      "New Heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
+      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
+      "Trinkets rotated out of the season; Stealth keyword excluded from bonus pools",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -19141,10 +19223,10 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Uma Musume October 30th Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fujin alongside new support card pickups, and the \"Agnes Tachyon's Factor Research\" event began.",
+     "title": "Uma Musume October 30 Update",
+     "summary": "In a maintenance-free update, new playable 3★ Uma Musume Aines Fujin and new support card pickup banners were released, alongside the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fujin",
+      "3★ Aines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
       "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
@@ -19152,8 +19234,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home voice lines and training events",
-      "Fixed line breaks in Tamamo Cross SSR episodes"
+      "Fixed mistranslations and spacing issues in Home voice lines and training events",
+      "Fixed line break issues in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -26655,20 +26737,20 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "New Pokémon and items for Regulation M-C have been added and battle balance has been adjusted. New features such as viewing battle logs and battle data on the team preview screen have been introduced.",
+     "summary": "Pokémon and held items for Regulation M-C have been added, and battle balance has been adjusted. New features such as Battle Log viewing and Battle Data display on the selection screen have been introduced.",
      "highlights": [
-      "Added Pokémon and held items for Regulation M-C",
-      "New feature: View Log (records all actions of the current battle)",
-      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "Added Regulation M-C Pokémon and held items",
+      "New Feature: Battle Log (records all actions in the current battle)",
+      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Slash can now be used"
+      "Can now use Slash"
      ],
      "nerfs": [
-      "Politoed: Cannot use Scratch",
-      "Archaludon: Cannot use Mirror Coat and Metal Burst",
-      "Wish PP reduced from 12 to 8",
-      "Strength Sap PP reduced from 12 to 8"
+      "Politoed: Can no longer use Scratch",
+      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
+      "Wish PP changed from 12 to 8",
+      "Strength Sap PP changed from 12 to 8"
      ],
      "fixes": [
       "Fixed some bugs"
@@ -36611,7 +36693,7 @@
    }
   }
  ],
- "updated": 1796698559489,
+ "updated": 1796706293483,
  "merged": [
   "1849827110445079",
   "1849827110428767",
