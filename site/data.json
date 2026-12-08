@@ -1,6 +1,161 @@
 {
  "items": [
   {
+   "gid": "lol-maint:13959",
+   "appid": "lol",
+   "game": "리그 오브 레전드",
+   "date": 1796689873.532,
+   "url": "https://status.riotgames.com/lol?region=kr1",
+   "origTitle": "점검 안내",
+   "maint": {
+    "s": 1796763600,
+    "e": 1796778000
+   },
+   "title": "리그 오브 레전드 16.23 패치 서버 점검 안내",
+   "summary": "16.23 패치 적용을 위해 서버 점검이 진행됩니다. 점검 시간 동안 랭크 게임이 비활성화되며 모든 게임이 종료됩니다.",
+   "highlights": [
+    "16.23 패치 준비를 위한 서버 점검 진행",
+    "랭크 게임 비활성화 및 서버 중단"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "League of Legends Patch Maintenance Notice",
+     "summary": "Server maintenance is scheduled in preparation for patch 16.23. Ranked queues will be disabled and servers will shut down during this time.",
+     "highlights": [
+      "Server maintenance for patch 16.23 preparation",
+      "Ranked queues and servers disabled"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "リーグ・オブ・レジェンド メンテナンスのお知らせ",
+     "summary": "パッチ16.23の実装に向けたサーバーメンテナンスを実施します。メンテナンス中はランクゲームが無効化され、サーバーが停止します。",
+     "highlights": [
+      "パッチ16.23に向けたサーバーメンテナンスの実施",
+      "ランクキューとサーバーの停止"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "英雄联盟版本维护公告",
+     "summary": "为了准备 16.23 版本更新，将进行服务器维护。维护期间排位赛将关闭，服务器将暂停运行。",
+     "highlights": [
+      "为 16.23 版本更新进行服务器维护",
+      "关闭排位赛并关闭服务器"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Aviso de Manutenção do League of Legends",
+     "summary": "Manutenção de servidor agendada em preparação para a atualização 16.23. As filas ranqueadas serão desativadas e os servidores serão desligados.",
+     "highlights": [
+      "Manutenção de servidor para preparação da atualização 16.23",
+      "Filas ranqueadas e servidores desativados"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1851095567589435",
+   "appid": 570,
+   "game": "도타 2",
+   "date": 1796687563,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567589435",
+   "origTitle": "Dota 2 Update - 12/7/2026",
+   "title": "도타 2 업데이트",
+   "summary": "이번 도타 2 업데이트에서는 '광기의 반쪽' 모드 개선과 다양한 게임플레이 오류 수정이 이루어졌습니다. 또한 커스텀 게임 활성 게임 순위표가 삭제되었으며 매치메이킹 관련 버그가 수정되었습니다.",
+   "highlights": [
+    "광기의 반쪽 모드 보상 및 난이도별 톱니바퀴 조정",
+    "보스 라운드 후 재사용 대기시간 초기화",
+    "커스텀 게임 활성 게임 순위표 제거"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "코글리아치 처치 및 피해량 관련 업적 오류 수정",
+    "가방 내 엘드리치 증강체 효과 미적용 문제 수정",
+    "파라스마가 공격 시 적용되지 않던 현상 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Dota 2 Update",
+     "summary": "This Dota 2 update brings improvements to Midway of Madness along with various bug fixes for gameplay and general features. The active games leaderboard for custom games has been removed to combat bot inflation.",
+     "highlights": [
+      "Midway of Madness adjustments to rewards and scaling",
+      "Cooldowns refreshed after boss rounds",
+      "Removal of the custom games active games leaderboard"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed achievements related to Cogliacci and damage dealt",
+      "Fixed eldritch augments not applying from the backpack",
+      "Fixed Parasma not applying on attack"
+     ]
+    },
+    "ja": {
+     "title": "Dota 2 アップデート",
+     "summary": "今回のDota 2アップデートでは、「Midway of Madness」の調整やゲームプレイの様々な不具合修正が行われました。また、カスタムゲームの「アクティブなゲーム」リーダーボードが削除され、マッチメイキングの修正も含まれています。",
+     "highlights": [
+      "Midway of Madnessの報酬とスケーリングの調整",
+      "ボスラウンド後のクールダウンリフレッシュ",
+      "カスタムゲームのアクティブゲームリーダーボードの削除"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "コグリアッチおよびダメージ関連の実績の不具合を修正",
+      "バックパックからのエルドリッチオーグメントの不適用を修正",
+      "パラスマが攻撃時に適用されない不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "Dota 2 更新",
+     "summary": "本次 Dota 2 更新带来了“疯狂中场”模式的调整以及各项游戏玩法和综合修复。同时移除了自定义游戏的活跃游戏排行榜，以打击机器人刷榜行为。",
+     "highlights": [
+      "调整“疯狂中场”的奖励与难度成长",
+      "首领回合后刷新冷却时间",
+      "移除自定义游戏的活跃游戏排行榜"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复柯利亚奇及伤害相关成就的错误",
+      "修复背包中的远古强化未能生效的问题",
+      "修复散失之刃等帕拉斯玛未能在攻击时触发的问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização do Dota 2",
+     "summary": "Esta atualização do Dota 2 traz melhorias para o modo Midway of Madness e várias correções de erros de jogabilidade e gerais. O placar de jogos ativos de jogos personalizados foi removido para combater o uso de bots.",
+     "highlights": [
+      "Ajustes nas recompensas e escalonamento do Midway of Madness",
+      "Tempos de recarga atualizados após rodadas de chefes",
+      "Remoção do placar de jogos ativos de modos personalizados"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigidos erros em conquistas relacionadas a Cogliacci e dano",
+      "Corrigido o aprimoramento Eldritch que não funcionava na mochila",
+      "Corrigido o Parasma que não aplicava ao atacar"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1851095567588007",
    "appid": 2807960,
    "game": "배틀필드 6",
@@ -9734,13 +9889,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are removed this season. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview, final content is subject to change)",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotating out. A limited-time 2v2 Tavern Brawl will also open. (Based on the official preview; final content is subject to change)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds ratings reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
-      "Timewarp Tavern returns: Purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword excluded from the bonus pool",
+      "Battlegrounds Season 15 'Twisted Empire' starts December 1st; Battlegrounds Ratings reset",
+      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New Heroes: Eternus, Boss Vancleef (Hero Power 'Sharp Strategy')",
+      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from bonus pools",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -18986,8 +19141,8 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Uma Musume October 30 Update",
-     "summary": "In a maintenance-free update, the new playable ★3 Uma Musume Aines Fujin and new support card banner were released, along with the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Uma Musume Pretty Derby October 30 Update",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
       "★3 Aines Fujin",
       "SSR Mejiro Ryan",
@@ -18997,8 +19152,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home voices and training events",
-      "Fixed line breaks in Tamamo Cross's SSR episode"
+      "Fixed mistranslations and spacing errors in home screen voices and training events",
+      "Fixed line breaks in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -26500,20 +26655,20 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include viewing battle logs and displaying battle data on the team preview screen.",
      "highlights": [
       "Added Pokémon and held items for Regulation M-C",
-      "New feature: Battle Log (records all actions in the current battle)",
-      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "New Feature: Battle Log (records all actions from the current battle)",
+      "New Feature: Team Preview Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Slash can now be used"
+      "Can now use Slash"
      ],
      "nerfs": [
-      "PoliToed: Scratch can no longer be used",
-      "Archaludon: Mirror Coat and Metal Burst can no longer be used",
-      "Wish PP changed from 12 to 8",
-      "Strength Sap PP changed from 12 to 8"
+      "Politoed: Can no longer use Scratch",
+      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
+      "Wish PP: 12 → 8",
+      "Strength Sap PP: 12 → 8"
      ],
      "fixes": [
       "Fixed several bugs"
@@ -36456,7 +36611,7 @@
    }
   }
  ],
- "updated": 1796684427669,
+ "updated": 1796691961197,
  "merged": [
   "1849827110445079",
   "1849827110428767",
