@@ -1,6 +1,183 @@
 {
  "items": [
   {
+   "gid": "1851095567592610",
+   "appid": 291550,
+   "game": "브롤할라",
+   "date": 1796754961,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567592610",
+   "origTitle": "Brawlhalla x My Hero Academia Crossover Event – Patch 11.02",
+   "ev": {
+    "s": 1765238400,
+    "e": 1767657599
+   },
+   "title": "브롤할라 x 나의 히어로 아카데미아 크로스오버 및 밸런스 패치",
+   "summary": "나의 히어로 아카데미아 크로스오버 이벤트가 시작되어 미도리야, 바쿠고, 토도로키 신규 미스틱 크로스오버와 U.S.J. 맵 등이 추가되었습니다. 브롤할라이데이 축제와 함께 배틀 패스 클래식 시즌 9가 시작되며, 다양한 무기 밸런스 조정 및 무기 스폰 실험 기능이 정식 적용되었습니다.",
+   "highlights": [
+    "나의 히어로 아카데미아 크로스오버 (미도리야, 바쿠고, 토도로키) 추가",
+    "올 마이트 어시스트 KO 효과 및 U.S.J. 시설 맵 추가",
+    "브롤할라이데이 이벤트 및 이벤트 센터 보상 진행",
+    "배틀 패스 클래식 시즌 9 (12월 16일 시작)",
+    "실험적 무기 스폰 업데이트가 모든 큐에 정식 적용",
+    "모르귄(Morgwyn)의 골드 가격 인하"
+   ],
+   "buffs": [
+    "도끼 (Axe) 중립 일반 및 중립 공중 공격 데미지 증가",
+    "배틀 부츠 (Battle Boots) 중립 일반 데미지 및 다운 일반 경직 증가",
+    "활 (Bow) 중립 공중 및 회피(Recovery) 위력 증가",
+    "해머 (Hammer) 사이드 공중 데미지 증가 및 후딜레이 감소",
+    "카타르 (Katar) 다운 공중 지상 적중 시 최대 데미지 증가",
+    "로켓 랜스 (Rocket Lance) 사이드 일반 선딜레이 감소 및 위력 증가",
+    "낫 (Scythe) 사이드 일반 및 다운 일반 데미지 증가",
+    "창 (Spear) 다운 일반 위력 증가"
+   ],
+   "nerfs": [
+    "블래스터 (Blasters) 사이드 일반 및 중립 공중 빗나갈 시 후딜레이 증가",
+    "캐논 (Cannon) 다운 일반 및 사이드 일반 빗나갈 시 후딜레이 증가",
+    "건틀릿 (Gauntlets) 중립 공중 및 사이드 공중 빗나갈 시 후딜레이 증가, 사이드 공중 데미지 및 위력 감소",
+    "맨손 (Unarmed) 다운 강공격 최소 차지 시간 증가 및 위력 감소"
+   ],
+   "fixes": [
+    "PC/Mac: 키보드로 임무 화면 이동 시 발생하던 치명적 오류 수정",
+    "16인 대진표 하단에서 드롭다운 메뉴가 잘리던 버그 수정",
+    "게임 내 토너먼트 알림 구독 취소 시 성공 여부가 표시되지 않던 버그 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Brawlhalla x My Hero Academia Crossover & Balance Patch",
+     "summary": "The Brawlhalla x My Hero Academia Crossover Event has arrived featuring new Mythic Crossovers, the U.S.J. Map, and themed items. Brawlhallidays celebrations and Battle Pass Classic 9 begin alongside significant weapon balance updates and the graduation of experimental weapon spawn changes into all queues.",
+     "highlights": [
+      "My Hero Academia Mythic Crossovers (Midoriya, Bakugo, Todoroki) added",
+      "All Might Assist KO Effect and U.S.J. Facility Map added",
+      "Brawlhallidays Event and Event Center rewards",
+      "Battle Pass Classic 9 starting December 16",
+      "Weapon Spawn updates graduated into all queues",
+      "Morgwyn Gold price reduced to 5400"
+     ],
+     "buffs": [
+      "Axe Neutral Light & Neutral Air damage increased",
+      "Battle Boots Neutral Light damage & Down Light stun increased",
+      "Bow Neutral Air & Recovery force increased",
+      "Hammer Side Air damage increased & recovery time decreased",
+      "Katar Down Air grounded maximum damage increased",
+      "Rocket Lance Side Air time to hit decreased & force increased",
+      "Scythe Side Light & Down Light damage increased",
+      "Spear Down Light force increased"
+     ],
+     "nerfs": [
+      "Blasters Side Light & Neutral Air recovery on miss increased",
+      "Cannon Down Light & Side Light recovery on miss increased",
+      "Gauntlets Neutral Air & Side Air recovery on miss increased, Side Air damage & force decreased",
+      "Unarmed Down Heavy minimum charge time increased & force decreased"
+     ],
+     "fixes": [
+      "PC/Mac: Fixed a fatal error when navigating to missions with a keyboard",
+      "Fixed a bug where the drop-down menu got cut off at the bottom of a 16 player bracket",
+      "Fixed a bug where in-game tournaments wouldn't show successful unsubscription from notifications"
+     ]
+    },
+    "ja": {
+     "title": "ブロウォールハラ × 僕のヒーローアカデミア コラボ＆バランスパッチ",
+     "summary": "『僕のヒーローアカデミア』とのコラボイベントが開催され、新ミシッククロスオーバーやU.S.J.マップなどが追加されました。ブロウォールハリデイズのお祝いやバトルパス・クラシック9の開始に加え、武器のバランス調整や武器スポーンの実験的アップデートが全キューに実装されました。",
+     "highlights": [
+      "僕のヒーローアカデミア クロスオーバー（緑谷、爆豪、轟）の追加",
+      "オールマイトアシストKOエフェクトとU.S.J.マップの追加",
+      "ブロウォールハリデイズイベントとイベントセンター報酬",
+      "バトルパス・クラシック9（12月16日開始）",
+      "武器スポーンのアップデートが全キューに正式実装",
+      "モルグウェン（Morgwyn）のゴールド価格が5400に低下"
+     ],
+     "buffs": [
+      "アックスのニュートラルライトおよびニュートラルエアーのダメージ増加",
+      "バトルブーツのニュートラルライトダメージおよびダウンライトスタン増加",
+      "ボウのニュートラルエアーおよびリカバリーのノックバック力増加",
+      "ハンマーのサイドエアーダメージ増加と隙（硬直）減少",
+      "カタールのダウンエアー（地上版）の最大ダメージ増加",
+      "ロケットランスのサイドエアー発生速度向上とノックバック力増加",
+      "サイスのサイドライトおよびダウンライトのダメージ増加",
+      "スピアのダウンライトのノックバック力増加"
+     ],
+     "nerfs": [
+      "ブラスターのサイドライトおよびニュートラルエアーのミス時硬直増加",
+      "キャノン等のダウンライトおよびサイドライトのミス時硬直増加",
+      "ガントレットのニュートラルエアーおよびサイドエアーのミス時硬直増加、サイドエアーのダメージとノックバック力減少",
+      "素手のダウンヘビーの最小チャージ時間増加とノックバック力減少"
+     ],
+     "fixes": [
+      "PC/Mac: キーボードでミッションに移動しようとした際の致命的なエラーを修正",
+      "16人トーナメント表の下部でドロップダウンメニューが途切れるバグを修正",
+      "ゲーム内トーナメントの通知解除が正常に表示されないバグを修正"
+     ]
+    },
+    "zh": {
+     "title": "英灵乱战 x 我的英雄学院 联动及平衡性补丁",
+     "summary": "英灵乱战与《我的英雄学院》联动活动现已开启，带来全新的神话跨界角色、U.S.J.地图及主题物品。英灵乱战节活动与经典通行证第9赛季同步登场，同时推出了多项武器平衡性调整，并将实验性武器生成更新应用至所有匹配队列。",
+     "highlights": [
+      "加入我的英雄学院神话跨界角色（绿谷出久、爆豪胜己、轰焦冻）",
+      "加入欧尔麦特支援KO特效及U.S.J.设施地图",
+      "英灵乱战节活动及活动中心奖励",
+      "经典通行证第9赛季将于12月16日开启",
+      "武器生成更新正式应用至所有队列",
+      "莫尔甘（Morgwyn）的金币价格下调至5400"
+     ],
+     "buffs": [
+      "战斧中性轻攻击和中性空中攻击伤害增加",
+      "战靴中性轻攻击伤害及下轻攻击眩晕时间增加",
+      "弓中性空中攻击及回击击飞力增加",
+      "锤子侧向空中攻击伤害增加、后摇减少",
+      "卡塔尔匕首地面下空中攻击最大伤害增加",
+      "火箭枪侧向空中攻击出招时间缩短、击飞力增加",
+      "镰刀侧向轻攻击和下轻攻击伤害增加",
+      "长枪下轻攻击击飞力增加"
+     ],
+     "nerfs": [
+      "双枪侧向轻攻击及中性空中攻击未命中后摇增加",
+      "加农炮下轻攻击及侧向轻攻击未命中后摇增加",
+      "铁拳中性空中及侧向空中未命中后摇增加，侧向空中伤害和击飞力减少",
+      "赤手空拳下重攻击最小蓄力时间增加、击飞力减少"
+     ],
+     "fixes": [
+      "PC/Mac：修复了使用键盘导航至任务时发生的致命错误",
+      "修复了16人赛程表底部下拉菜单被截断的Bug",
+      "修复了游戏内锦标赛取消订阅通知时不显示成功状态的Bug"
+     ]
+    },
+    "pt": {
+     "title": "Brawlhalla x My Hero Academia: Crossover e Patch de Balanceamento",
+     "summary": "O evento de crossover Brawlhalla x My Hero Academia chegou trazendo novos Crossovers Míticos, o mapa U.S.J. e itens temáticos. As celebrações de Brawlhallidays e o Passe de Batalha Clássico 9 começam junto com atualizações importantes de balanceamento de armas e a implementação definitiva das mudanças experimentais de surgimento de armas em todas as filas.",
+     "highlights": [
+      "Crossovers Míticos de My Hero Academia (Midoriya, Bakugo, Todoroki) adicionados",
+      "Efeito de KO de Assistência do All Might e mapa U.S.J. adicionados",
+      "Evento Brawlhallidays e recompensas do Centro de Eventos",
+      "Passe de Batalha Clássico 9 começando em 16 de dezembro",
+      "Atualizações de surgimento de armas graduadas para todas as filas",
+      "Preço em ouro de Morgwyn reduzido para 5400"
+     ],
+     "buffs": [
+      "Machado (Axe): Dano do Ataque Leve Neutro e Aéreo Neutro aumentado",
+      "Botas de Batalha (Battle Boots): Dano do Leve Neutro e atordoamento do Baixo Leve aumentados",
+      "Arco (Bow): Força do Aéreo Neutro e de Recuperação aumentada",
+      "Martelo (Hammer): Dano do Aéreo Lateral aumentado e tempo de recuperação reduzido",
+      "Katars: Dano máximo da versão no chão do Baixo Aéreo aumentado",
+      "Lança-foguetes (Rocket Lance): Tempo de acerto do Aéreo Lateral reduzido e força aumentada",
+      "Foice (Scythe): Dano do Leve Lateral e Baixo Leve aumentado",
+      "Lança (Spear): Força do Baixo Leve aumentada"
+     ],
+     "nerfs": [
+      "Blasters: Recuperação ao errar do Leve Lateral e Aéreo Neutro aumentada",
+      "Canhão (Cannon): Recuperação ao errar do Baixo Leve e Leve Lateral aumentada",
+      "Manoplas (Gauntlets): Recuperação ao errar do Aéreo Neutro e Lateral aumentada; dano e força do Aéreo Lateral reduzidos",
+      "Desarmado (Unarmed): Tempo mínimo de carga do Pesado Baixo aumentado e força reduzida"
+     ],
+     "fixes": [
+      "PC/Mac: Corrigido um erro fatal ao tentar navegar para as missões com um teclado",
+      "Corrigido um bug em que o menu suspensório era cortado na parte inferior de uma chave de 16 jogadores",
+      "Corrigido um bug em que torneios no jogo não mostravam o cancelamento bem-sucedido de notificações"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1851095567591900",
    "appid": 2807960,
    "game": "배틀필드 6",
@@ -10739,13 +10916,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets rotate out of this season. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins on December 1 with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds Rating reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Misha (Hero Power 'Sharpened Strategy')",
-      "Timewarp Tavern returns: purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotate out, Stealth keyword excluded from the bonus pool",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1, Battlegrounds Rating reset",
+      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New Heroes: Eternus, Boss Meryl ('Sharp Strategy' Hero Power)",
+      "Timewarp Tavern returns: Purchase special cards with Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -19991,8 +20168,8 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Umamusume October 30 Update",
-     "summary": "A maintenance-free update introduced new playable ★3 Umamusume Ines Fujin and new support card pickups, along with the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Uma Musume October 30 Update",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Ines Fujin, new support card pick-ups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
       "★3 Ines Fujin",
       "SSR Mejiro Ryan",
@@ -20002,8 +20179,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing issues in home voices and training events",
-      "Fixed line break issue in Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing in home screen voices and training events",
+      "Fixed line breaks in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -24368,7 +24545,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -27508,20 +27685,20 @@
      "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
      "highlights": [
       "Added Pokémon and held items for Regulation M-C",
-      "New feature: Battle Log (records all actions in the current battle)",
-      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "New Feature: Battle Log (records all actions from the current battle)",
+      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: False Swipe can no longer be used",
-      "Duraludon: Mirror Coat and Metal Burst can no longer be used",
-      "Wish PP 12 -> 8",
-      "Strength Sap PP 12 -> 8"
+      "Politoed: Cannot use Scratch",
+      "Archaludon: Cannot use Mirror Coat and Metal Burst",
+      "Wish PP reduced from 12 to 8",
+      "Strength Sap PP reduced from 12 to 8"
      ],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -37461,7 +37638,7 @@
    }
   }
  ],
- "updated": 1796749704061,
+ "updated": 1796756358003,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -38455,6 +38632,7 @@
   "hsr:112853",
   "hsr:112338",
   "maplestory-ev:1412",
-  "1851095567587101"
+  "1851095567587101",
+  "1851095567592444"
  ]
 }
