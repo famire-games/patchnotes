@@ -1,6 +1,84 @@
 {
  "items": [
   {
+   "gid": "1851729137111581",
+   "appid": 392160,
+   "game": "X4: 파운데이션",
+   "date": 1796842818,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137111581",
+   "origTitle": "Free Exploration Update (10.00) & New DLC Coming in 2027",
+   "title": "X4: 파운데이션 무료 탐험 업데이트(10.00) 및 장비 개조 시스템 개편 안내",
+   "summary": "X4: 파운데이션의 대규모 무료 업데이트(10.00)와 신규 DLC가 2027년에 출시될 예정입니다. 이번 업데이트에는 장비 개조 시스템의 전면 개편과 새로운 중고 선박 시장인 커스텀 함선 전시장(Custom Ship Emporium)이 포함됩니다.",
+   "highlights": [
+    "장비 개조 시스템이 확률적 요소 없이 확정적으로 업그레이드되는 튜닝 레벨 방식으로 변경됩니다.",
+    "장비 개조를 조선소와 장비 도크의 선박 장비 메뉴에서 직접 관리할 수 있습니다.",
+    "연구 및 크레딧 비용 없이 장비 개조를 바로 시작할 수 있으며, 연구는 튜닝을 확장하는 데 사용됩니다.",
+    "새로운 중고 선박 시장인 커스텀 함선 전시장이 추가되어 개조된 선박을 구매할 수 있습니다.",
+    "새로운 함선, 섹터, 내실 공간, 간소화된 스캔 게임플레이 등이 10.00 업데이트에 포함됩니다."
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "X4: Foundations Free Exploration Update (10.00) & Equipment Mods Rework",
+     "summary": "The free Exploration Update (10.00) and new DLC for X4: Foundations will arrive in 2027, bringing a comprehensive equipment mod rework and Custom Ship Emporiums. The update also introduces new ships, sectors, interior spaces, and streamlined scanning.",
+     "highlights": [
+      "Equipment mods are now upgraded deterministically through Tuning Levels, removing randomness.",
+      "Mods can now be managed directly from the ship outfitting menu at wharves and equipment docks.",
+      "Mods no longer require research or credits to install initially; research is used to tune beyond base levels.",
+      "Custom Ship Emporiums are added as used ship markets where you can buy prebuilt ships with preinstalled mods.",
+      "New base game content includes new ships, discoverable sectors, and a new Common visual theme."
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "X4: Foundations 無料探索アップデート（10.00）および装備改造システムの刷新",
+     "summary": "『X4: Foundations』の大型無料アップデート（10.00）および新DLCが2027年にリリースされます。今回のアップデートでは、装備改造システムの大規模な刷新や、中古船市場となる「カスタム・シップ・エンポリアム」が導入されます。",
+     "highlights": [
+      "装備改造のランダム性が廃止され、チューニングレベルを通じて確実に対象をアップグレードできるようになります。",
+      "造船所や装備ドックの船体装備メニューから直接装備改造を管理できるようになります。",
+      "改造のインストールに研究やクレジットが不要になり、研究はベースレベルを超えるチューニングに使用されます。",
+      "プレインストールされた改造船を購入できる中古船市場「カスタム・シップ・エンポリアム」が追加されます。",
+      "新しい宇宙船、セクター、インテリア空間、簡素化されたスキャンゲームプレイなどが追加されます。"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "X4: 基石 免费探索更新（10.00）及装备改装系统重做公告",
+     "summary": "《X4: 基石》的大型免费探索更新（10.00）及全新DLC将于2027年推出。本次更新带来了全面的装备改装系统重做，并引入了全新的二手船市场“自定义飞船商行”。",
+     "highlights": [
+      "装备改装属性不再随机生成，而是通过调谐等级进行确定性升级。",
+      "可以直接从船坞和装备码头的飞船配置菜单中管理装备改装，无需前往工作台。",
+      "安装改装不再需要研究和资金，研究仅用于将其调谐超越基础等级。",
+      "新增了名为“自定义飞船商行”的二手船市场，可购买预装改装件的预制飞船。",
+      "10.00更新还将带来新飞船、新星区、内舱空间以及精简的扫描玩法。"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "X4: Foundations - Atualização Gratuita de Exploração (10.00) e Reformulação de Mods",
+     "summary": "A atualização gratuita de Exploração (10.00) e a nova DLC para X4: Foundations serão lançadas em 2027, trazendo uma reformulação completa do sistema de modificações de equipamentos e os Emporérios de Naves Personalizadas.",
+     "highlights": [
+      "Os mods de equipamentos agora são atualizados deterministicamente por Níveis de Sintonia, removendo a aleatoriedade.",
+      "Os mods de equipamentos agora podem ser gerenciados diretamente no menu de equipagem de naves nas docas e estaleiros.",
+      "Mods não exigem mais pesquisa ou créditos para instalação inicial; a pesquisa é usada para sintonizar além do nível básico.",
+      "Novos Emporérios de Naves Personalizadas funcionam como mercados de naves usadas com mods pré-instalados.",
+      "O update 10.00 trará novas naves, setores para descobrir, espaços internos e jogabilidade de escaneamento otimizada."
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1851729137111087",
    "appid": 230410,
    "game": "워프레임",
@@ -11980,10 +12058,10 @@
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
      "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds ratings reset",
-      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Misha (Hero Power 'Sharp Strategy')",
-      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds Rating reset",
+      "New Keywords: Sturdy (takes 50% less damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New Heroes: Eternus, Boss Murozond (Hero Power 'Razor Strategy')",
+      "Return of Timewarp Tavern: Purchase special cards using Chronum on turns 6 and 9",
       "Trinkets rotated out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
@@ -21230,8 +21308,8 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Umamusume October 30 Update",
-     "summary": "In a maintenance-free update, new playable ★3 Umamusume Aines Fujin and new support card pickups were released, along with the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Uma Musume October 30 Update",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
       "★3 Aines Fujin",
       "SSR Mejiro Ryan",
@@ -21241,8 +21319,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing in home screen voices and training events",
-      "Fixed line breaks in Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing issues in home voices and training events",
+      "Fixed line break issues in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -25602,7 +25680,7 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.2 — Bug Fixes",
-     "summary": "Fixed several bugs. There are no balance changes.",
+     "summary": "Several bugs have been fixed. There are no balance changes.",
      "highlights": [],
      "buffs": [],
      "nerfs": [],
@@ -28744,18 +28822,18 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Added Pokémon and items for Regulation M-C and adjusted battle balance. New features include Battle Log viewing and battle data display on the selection screen.",
+     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
      "highlights": [
-      "Added Pokémon and Held Items for Regulation M-C",
+      "Added Regulation M-C Pokémon and Held Items",
       "New Feature: Battle Log (records all actions in the current battle)",
       "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Can now use Slash"
+      "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Scratch",
-      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
+      "Politoed: Cannot use Pound",
+      "Archaludon: Cannot use Mirror Coat and Metal Burst",
       "Wish PP changed from 12 to 8",
       "Strength Sap PP changed from 12 to 8"
      ],
@@ -38700,7 +38778,7 @@
    }
   }
  ],
- "updated": 1796842694711,
+ "updated": 1796850520910,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -39698,6 +39776,7 @@
   "1851095567592444",
   "1851095567593082",
   "1851729137109070",
-  "1851729137109611"
+  "1851729137109611",
+  "1851729137111579"
  ]
 }
