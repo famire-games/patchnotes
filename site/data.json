@@ -1,6 +1,339 @@
 {
  "items": [
   {
+   "gid": "1851729137109394",
+   "appid": 1049590,
+   "game": "이터널 리턴",
+   "date": 1796803302,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137109394",
+   "origTitle": "PATCH NOTES 13.3 - DECEMBER 10TH, 2026",
+   "maint": {
+    "s": 1796868000,
+    "e": 1796882400
+   },
+   "title": "패치 13.3 점검 안내",
+   "summary": "패치 13.3 업데이트를 위해 서버가 일시적으로 중단됩니다. 점검 시간 동안 게임을 이용하실 수 없습니다.",
+   "highlights": [
+    "패치 13.3 업데이트 진행",
+    "예상 점검 시간: 4시간"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Patch 13.3 Maintenance",
+     "summary": "Servers will be temporarily offline for the Patch 13.3 update. Game access will be restricted during the maintenance window.",
+     "highlights": [
+      "Patch 13.3 update",
+      "Estimated maintenance time: 4 hours"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "パッチ13.3メンテナンス案内",
+     "summary": "パッチ13.3アップデートのため、サーバーが一時的に停止します。メンテナンス時間中はゲームをご利用いただけません。",
+     "highlights": [
+      "パッチ13.3アップデートの実施",
+      "予想メンテナンス時間: 4時間"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "版本 13.3 维护公告",
+     "summary": "为了更新版本 13.3，服务器将进行临时维护。维护期间将无法登录游戏。",
+     "highlights": [
+      "进行版本 13.3 更新",
+      "预计维护时间：4小时"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Manutenção da Atualização 13.3",
+     "summary": "Os servidores ficarão temporariamente offline para a atualização da Versão 13.3. O acesso ao jogo será restrito durante este período.",
+     "highlights": [
+      "Atualização para a Versão 13.3",
+      "Tempo estimado de manutenção: 4 horas"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "trickcal:8564434",
+   "appid": "trickcal",
+   "game": "트릭컬 리바이브",
+   "date": 1796803232,
+   "url": "https://game.naver.com/lounge/Trickcal/board/detail/8564434",
+   "origTitle": "[업데이트] 12월 10일(목) 업데이트 예정 내역 안내",
+   "img": "https://nng-phinf.pstatic.net/MjAyNjEyMDlfNzEg/MDAxNzk2Nzk4OTk4NzI5.oSAnFo7siFaxXC83Uxxx4SKVALjem51QlhQU_AJ6sNQg.GJv3pg9oF1Y75KFNz7j_-tjO2mG36Tod9Fy8UZSekfIg.PNG/2_2.png",
+   "title": "12월 10일 업데이트 안내",
+   "summary": "트릭컬 리바이브 12월 10일 업데이트를 통해 차원 대충돌 신규 시즌 및 스테이지 확장, 빵주 투어 신규 시즌, 메인 스토리 시즌4 챕터1 등이 추가됩니다. 자동 전투 기능이 개선되고 리코타 사도의 이펙트가 수정됩니다.",
+   "highlights": [
+    "차원 대충돌 신규 시즌 [활발] 및 30단계 확장",
+    "빵주 투어 신규 시즌 및 성격 동굴 추가",
+    "메인 스토리 시즌4 챕터1 추가",
+    "재개봉관 테마극장 이벤트 스토리 2종 추가",
+    "구매 & 배틀 자동 기능 분리 등 자동 전투 개선",
+    "리코타 사도 강화 공격 및 저학년 스킬 이펙트 개선"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "일부 화면에서 사도 상호작용 불가 현상 수정",
+    "특정 상황에서 카드 목록 드롭다운 비정상 표기 수정",
+    "일부 모험 버튼 기본 정렬 순서 수정",
+    "특정 상황에서 리뉴아 사도 저학년 스킬 효과 오작동 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Dec 10 Update Notice",
+     "summary": "The Dec 10 update for Trickcal Revive introduces a new Dimension Clash season with stage extensions, a new Pangchu Tour season, Main Story Season 4 Chapter 1, and various improvements. Auto-battle features have been improved and Ricotta's skill effects have been updated.",
+     "highlights": [
+      "New Dimension Clash [Vivacious] season and expansion up to stage 30",
+      "New Pangchu Tour season and addition of Personality Caves",
+      "Main Story Season 4 Chapter 1 added",
+      "Two re-released Theme Theater event stories added",
+      "Improved auto-battle with separated purchase and battle auto features",
+      "Improved enhanced attack and low-grade skill visual effects for Ricotta"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed an issue where Apostle interactions were unavailable on certain screens",
+      "Fixed abnormal display of the card list dropdown in certain situations",
+      "Fixed awkward default sorting order of some adventure buttons",
+      "Fixed malfunction in Rinua's low-grade skill effects under specific conditions"
+     ]
+    },
+    "ja": {
+     "title": "12月10日アップデートのご案内",
+     "summary": "トリカルリバイブの12月10日アップデートにて、次元大衝突の新シーズンおよびステージ拡張、ぱんちゅツアーズの新シーズン、メインストーリーシーズン4チャプター1などが追加されます。オートバトル機能の改善やリコッタのエフェクト修正が行われます。",
+     "highlights": [
+      "次元大衝突の新シーズン「活発」およびステージ30段階までの拡張",
+      "ぱんちゅツアーズの新シーズンおよび性格洞窟の追加",
+      "メインストーリーシーズン4チャプター1の追加",
+      "再上映館テーマ劇場イベントストーリー2種の追加",
+      "「購入＆バトルオート」機能の分離などオートバトルの改善",
+      "リコッタの強化攻撃＆低学年スキルエフェクトの改善"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "一部画面で使徒とのインタラクションができない現象の修正",
+      "特定状況でカードリストのドロップダウンが異常に表示される現象の修正",
+      "一部の冒険ボタンのデフォルト整列順序が不自然な現象の修正",
+      "特定状況でリニュアの低学年スキル効果が誤作動する現象の修正"
+     ]
+    },
+    "zh": {
+     "title": "12月10日更新公告",
+     "summary": "《Trickcal Revive》12月10日更新将推出次元大冲突新赛季及关卡扩展、胖啾之旅新赛季、主线剧情第四季第一章等内容。同时优化了自动战斗功能并调整了里科塔的技能特效。",
+     "highlights": [
+      "次元大冲突新赛季[活泼]及关卡扩展至30阶段",
+      "胖啾之旅新赛季及性格洞窟添加",
+      "主线剧情第四季第一章添加",
+      "重映馆主题剧场活动剧情2种添加",
+      "分离购买与战斗自动功能等自动战斗优化",
+      "里科塔强化攻击及低年级技能特效优化"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复部分画面中无法与使徒进行交互的问题",
+      "修复特定情况下卡牌列表下拉菜单显示异常的问题",
+      "修复部分冒险按钮默认排序顺序不自然的问题",
+      "修复特定情况下リニュア低年级技能效果异常运作的问题"
+     ]
+    },
+    "pt": {
+     "title": "Aviso de Atualização (10/12)",
+     "summary": "A atualização de 10 de dezembro de Trickcal Revive traz uma nova temporada do Confronto Dimensional com expansão de estágios, nova temporada do Tour da Pangchu, Capítulo 1 da Temporada 4 da História Principal e muito mais. A batalha automática foi aprimorada e os efeitos de Ricotta foram ajustados.",
+     "highlights": [
+      "Nova temporada do Confronto Dimensional [Vivaz] e expansão até o estágio 30",
+      "Nova temporada do Tour da Pangchu e adição de Cavernas de Personalidade",
+      "Adicionado o Capítulo 1 da Temporada 4 da História Principal",
+      "Adicionadas 2 histórias de eventos do Teatro Temático relançadas",
+      "Melhorias na batalha automática com separação das funções de compra e batalha",
+      "Melhoria nos efeitos visuais do ataque aprimorado e da habilidade de baixo nível de Ricotta"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um problema onde a interação com Apóstolos ficava indisponível em algumas telas",
+      "Corrigido a exibição anormal da lista suspensa de cartas em certas situações",
+      "Corrigida a ordem de classificação padrão inadequada de alguns botões de aventura",
+      "Corrigido mau funcionamento nos efeitos da habilidade de baixo nível da Rinua em condições específicas"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "ow2:2026-12-9",
+   "appid": "ow2",
+   "game": "오버워치",
+   "date": 1796785200,
+   "url": "https://overwatch.blizzard.com/ko-kr/news/patch-notes/",
+   "origTitle": "오버워치 패치 노트 - 2026년 12월 9일",
+   "ev": {
+    "s": 1796774400,
+    "e": 1799107200
+   },
+   "title": "오버워치 6시즌: 그림자 추적 패치 노트",
+   "summary": "신규 공격 영웅 허드슨이 참전하며 4주간 진행되는 6대6 역할 고정 경쟁전 미니 시즌과 환상의 겨울 수사 이벤트가 시작됩니다. 전반적인 기동성 특전과 빠른 근접 공격을 포함한 소규모 밀쳐내기 효과가 대폭 축소되었으며, 6대6 전용 독자 밸런스가 도입되었습니다.",
+   "highlights": [
+    "신규 기동형 공격 영웅 '허드슨' 출시",
+    "4주간 진행되는 6대6 역할 고정 경쟁전 미니 시즌 (1월 5일 종료)",
+    "환상의 겨울 수사 이벤트 및 환상의 꼭꼭 숨어라 모드 복귀",
+    "빠른 근접 공격 밀쳐내기 삭제 및 전반적인 밀쳐내기·기동성 특전 하향",
+    "5대5와 6대6 모드별 개별 영웅 밸런싱 체계 도입 및 대규모 수치 조정",
+    "영웅 금지 단계 시간 단축 및 경기 후 칭찬 시간 감소"
+   ],
+   "buffs": [
+    "D.Mon: 돌진 강타 재사용 대기시간 감소 및 융합 연발총 분산도/회복 속도 개선",
+    "시온: 키라 쌍권총 공격력 증가 (35 -> 38)",
+    "솜브라: 긴급 패치 초당 치유량 증가 (25 -> 30)",
+    "레킹볼: 증기 롤러 특전 상향 및 신규 수집벽 특전 추가"
+   ],
+   "nerfs": [
+    "전체 영웅: 빠른 근접 공격 밀쳐내기 효과 삭제 및 다수 기술의 밀쳐내기 감소/삭제",
+    "기동성 특전: 다수 영웅의 이동 속도 및 이동 거리 보너스 일괄 하향",
+    "둠피스트: 철권포 재장전 시간 증가 (0.4초 -> 0.5초)",
+    "마우가: 방어도 감소 및 돌격군 점화 필요 탄수 증가 (10발 -> 15발)",
+    "윈스턴: 방벽 생성기 재사용 대기시간 증가 및 내구도 감소"
+   ],
+   "fixes": [
+    "고급 정보 패널의 부정확한 내용과 관련된 경미한 오류 수정",
+    "환상의 꼭꼭 숨어라 모드의 충돌 및 끼임 문제 개선"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Overwatch Season 6: Chasing Shadows Patch Notes",
+     "summary": "Season 6 introduces Hudson, a new high-mobility Damage hero, alongside a 4-week 6v6 Role Queue Competitive Mini-Season and the Winter Wonderland event. Minor knockbacks—including from Quick Melee—and perk mobility bonuses have been broadly trimmed, and separate hero balancing has been introduced for 6v6.",
+     "highlights": [
+      "New Damage hero Hudson added to the roster",
+      "4-week 6v6 Role Queue Competitive Mini-Season test (ends Jan 5)",
+      "Winter Wonderland Investigation event & Mischief and Magic mode return",
+      "Quick Melee knockback removed and wide reductions to displacement and mobility perks",
+      "Separate balancing framework and health/damage retuning for 6v6",
+      "Shortened Hero Ban and post-match endorsement durations"
+     ],
+     "buffs": [
+      "D.Mon: Dash Strike cooldown reduced; Fusion Repeaters spread and recovery improved",
+      "Sion: Kira Pistols damage increased from 35 to 38",
+      "Sombra: Emergency Patch healing increased from 25 to 30 HP/s",
+      "Wrecking Ball: Steamroller promoted and buffed; new Hoarder minor perk added"
+     ],
+     "nerfs": [
+      "General: Quick Melee knockback removed; knockback magnitudes reduced or removed on multiple abilities",
+      "Mobility Perks: Movement speed and distance bonuses reduced across numerous heroes",
+      "Doomfist: Hand Cannon reload time increased from 0.4s to 0.5s",
+      "Mauga: Armor reduced; shots to ignite tanks increased from 10 to 15",
+      "Winston: Barrier Projector cooldown increased and health reduced"
+     ],
+     "fixes": [
+      "Fixed minor inaccuracy issues within the Advanced Info Panel",
+      "Addressed collision and snagging issues in the Mischief and Magic prop hunt mode"
+     ]
+    },
+    "ja": {
+     "title": "オーバーウォッチ シーズン6「影の追跡」パッチノート",
+     "summary": "新ダメージヒーロー「ハドソン」の実装に加え、4週間にわたる6v6ロールキューライバルプレイミニシーズンとウィンター・ワンダーランドイベントが開幕します。クイック近接攻撃のノックバック廃止をはじめとする位置移動効果や移動速度パークが全体的に下方修正され、6v6専用の個別調整が導入されました。",
+     "highlights": [
+      "高機動の新ダメージヒーロー「ハドソン」登場",
+      "4週間の6v6ロールキューライバルプレイミニシーズン開催（1月5日まで）",
+      "ウィンター・ワンダーランドイベントおよびかくれんぼモードの復刻",
+      "クイック近接攻撃のノックバック削除とノックバック・機動力パークの全体縮小",
+      "5v5と6v6で分割された新バランス調整枠組みと大規模ステータス改変",
+      "ヒーローBAN時間および試合後推薦フェーズの所要時間短縮"
+     ],
+     "buffs": [
+      "D.Mon: ダッシュ・ストライクのクールダウン短縮、フュージョン・リピーターの拡散度と回復速度向上",
+      "シオン: キラ・ピストルのダメージ増加（35→38）",
+      "ソンブラ: 緊急パッチの毎秒回復量増加（25→30）",
+      "レッキング・ボール: スチームローラーの強化と新マイナーパーク「収集癖」の追加"
+     ],
+     "nerfs": [
+      "全般: クイック近接攻撃のノックバック削除、多数のアビリティのノックバック減少・削除",
+      "機動力パーク: 多数のヒーローの移動速度および移動距離ボーナスを一括減少",
+      "ドゥームフィスト: ハンド・キャノンのリロード時間延長（0.4秒→0.5秒）",
+      "マウガ: アーマー減少、タンクを炎上させるための必要弾数増加（10発→15発）",
+      "ウィンストン: バリア・プロジェクターのクールダウン延長および耐久度減少"
+     ],
+     "fixes": [
+      "詳細情報パネルの不正確な表示に関する軽微な不具合を修正",
+      "かくれんぼモードにおける衝突判定やスタックの不具合を改善"
+     ]
+    },
+    "zh": {
+     "title": "守望先锋 第6赛季：追寻阴影 更新说明",
+     "summary": "第6赛季迎来高机动性全新输出英雄“哈德森”，并开启为期4周的6v6预设职责竞技比赛迷你赛季与雪国调查活动。近战攻击击退效果被移除，大量击退效果与机动性特权被削弱，且6v6模式迎来了独立的新平衡体系。",
+     "highlights": [
+      "全新输出英雄“哈德森”正式登场",
+      "为期4周的6v6预设职责竞技比赛迷你赛季（1月5日截止）",
+      "雪国调查活动启动及躲猫猫模式回归",
+      "移除快速近战击退，全面下调击退强度与机动性特权",
+      "5v5与6v6采用独立平衡调整体系，大幅重调生命值与伤害/治疗",
+      "缩短英雄禁用阶段耗时及赛后赞赏等待时间"
+     ],
+     "buffs": [
+      "D.Mon：突冲猛击冷却时间缩短，手持聚变脉冲枪扩散与回复优化",
+      "锡安：基拉双枪伤害提高（35至38）",
+      "黑影：紧急修补每秒治疗量提升（25至30）",
+      "破坏球：蒸汽压路机特权增强并新增收集癖特权"
+     ],
+     "nerfs": [
+      "通用：移除快速近战击退效果，削弱或移除多项技能的击退",
+      "机动性特权：下调多名英雄的移动速度与位移距离加成",
+      "末日铁拳：手炮换弹时间增加（0.4秒至0.5秒）",
+      "毛加：护甲降低，点燃重装英雄所需命中发数增加（10至15发）",
+      "温斯顿：屏障发生器冷却时间延长且生命值降低"
+     ],
+     "fixes": [
+      "修复高级信息面板中部分描述不准确的轻微问题",
+      "改善躲猫猫模式中出现的碰撞与卡死问题"
+     ]
+    },
+    "pt": {
+     "title": "Overwatch Temporada 6: Rastro das Sombras - Notas da Atualização",
+     "summary": "A Temporada 6 traz o novo herói de Dano de alta mobilidade, Hudson, acompanhado por uma Mini-Temporada Competitiva 6v6 de 4 semanas e o evento Paraíso Congelado. Efeitos de repulsão—incluindo do Golpe Corpo a Corpo—e bônus de mobilidade de talentos foram amplamente reduzidos, além da estreia de um balanceamento separado para o 6v6.",
+     "highlights": [
+      "Novo herói de Dano 'Hudson' adicionado ao jogo",
+      "Mini-Temporada Competitiva 6v6 por Função de 4 semanas (termina em 5 de janeiro)",
+      "Evento Investigação do Paraíso Congelado e retorno do modo Esconde-Esconde",
+      "Repulsão do Golpe Corpo a Corpo removida e redução geral de repulsões e talentos de mobilidade",
+      "Separação de balanceamento entre 5v5 e 6v6 com ajustes de vida, dano e cura",
+      "Redução no tempo das etapas de banimento de heróis e de elogios pós-partida"
+     ],
+     "buffs": [
+      "D.Mon: Recarga do Golpe Fulminante reduzida; dispersão e recuperação do Canhão de Fusão aprimoradas",
+      "Sion: Dano das Pistolas Kira aumentado de 35 para 38",
+      "Sombra: Cura do Remendo de Emergência aumentada de 25 para 30 de vida/s",
+      "Wrecking Ball: Rolo Compressor aprimorado e adição do novo talento Acumulador"
+     ],
+     "nerfs": [
+      "Geral: Repulsão do Golpe Corpo a Corpo removida; repulsões de várias habilidades reduzidas ou removidas",
+      "Talentos de Mobilidade: Bônus de velocidade e alcance reduzidos em diversos heróis",
+      "Doomfist: Tempo de recarga do Canhão de Mão aumentado de 0,4s para 0,5s",
+      "Mauga: Armadura reduzida; disparos necessários para incendiar tanques aumentados de 10 para 15",
+      "Winston: Recarga do Projetor de Barreira aumentada e durabilidade reduzida"
+     ],
+     "fixes": [
+      "Correção de pequenos erros de imprecisão no Painel de Informações Avançadas",
+      "Melhorias em problemas de colisão e travamento no modo Esconde-Esconde"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1851729137108504",
    "appid": 440,
    "game": "팀 포트리스 2",
@@ -11315,13 +11648,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets rotate out. A limited-time Duos Tavern Brawl will also be available. (Based on the official preview; final details are subject to change.)",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets rotate out of this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on official preview, final content is subject to change)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' launches December 1st, Battlegrounds Rating reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Vaneasa (Hero Power 'Sharpened Strategy')",
-      "Return of the Timewarp Tavern: Purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword removed from the bonus pool",
+      "Battlegrounds Season 15 'Twisted Empire' starts Dec 1, Battlegrounds Rating reset",
+      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New Heroes: Eternus, Boss Misha (Hero Power 'Sharpened Strategy')",
+      "Timewarp Tavern returns: Purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword excluded from bonus pools",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -20567,19 +20900,19 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Uma Musume October 30 Update",
-     "summary": "A maintenance-free update introduced new 3-star playable Uma Musume Aines Fujin and new support card banners, along with the 'Agnes Tachyon's Factor Research' event.",
+     "title": "Umamusume October 30 Update",
+     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Ines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "3★ Aines Fujin",
+      "★3 Ines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event 'Agnes Tachyon's Factor Research' (10/30 - 11/10)"
+      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing issues in home screen voice lines and training events",
-      "Fixed line break issues in Tamamo Cross SSR episodes"
+      "Fixed mistranslations and spacing errors in home voices and training events",
+      "Fixed line breaks in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -28081,20 +28414,20 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the team preview screen.",
+     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include viewing battle logs and battle data on the selection screen.",
      "highlights": [
-      "Added Pokémon and held items for Regulation M-C",
-      "New feature: Log view (records all actions in the current battle)",
-      "New feature: Selection support (displays battle data on the Pokémon selection screen)"
+      "Added Regulation M-C Pokémon and held items",
+      "New Feature: Log View (records all actions of the current battle)",
+      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Pound can no longer be used",
-      "Archaludon: Mirror Coat and Metal Burst can no longer be used",
-      "Wish PP reduced from 12 to 8",
-      "Strength Sap PP reduced from 12 to 8"
+      "Politoed: Cannot use Scratch",
+      "Archaludon: Cannot use Mirror Coat and Metal Burst",
+      "Wish PP 12 → 8",
+      "Strength Sap PP 12 → 8"
      ],
      "fixes": [
       "Fixed several bugs"
@@ -38037,7 +38370,7 @@
    }
   }
  ],
- "updated": 1796802183851,
+ "updated": 1796810090864,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -39034,6 +39367,7 @@
   "1851095567587101",
   "1851095567592444",
   "1851095567593082",
-  "1851729137109070"
+  "1851729137109070",
+  "1851729137109611"
  ]
 }
