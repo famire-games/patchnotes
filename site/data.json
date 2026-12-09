@@ -1,6 +1,99 @@
 {
  "items": [
   {
+   "gid": "1851729137111087",
+   "appid": 230410,
+   "game": "워프레임",
+   "date": 1796834208,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137111087",
+   "origTitle": "Warframe: Tau - Free Update Available Now",
+   "title": "워프레임: 타우 업데이트",
+   "summary": "새로운 성계인 타우와 느와르 풍의 신규 워프레임 '브리스코'가 추가되는 대규모 업데이트가 적용되었습니다. 포르낙스와 페리타 지역에서 펼쳐지는 새로운 허브, 신규 적, 게임 모드 및 카드 게임 '포르타우'를 즐겨보세요.",
+   "highlights": [
+    "신규 성계 '타우' 및 신규 워프레임 '브리스코'와 동반자 '라이카' 추가",
+    "신규 허브 '라스트블룸 라운지' 및 '매니폴드 90-BF', '월드시더 오아시스' 추가",
+    "신규 게임 모드 '래킷', '메이헴 미션' 및 카드 게임 '포르타우' 출시",
+    "새로운 피해 유형(바인드, 마로우, 렌드) 및 포르낙스 스킬 트리 도입",
+    "신규 신디케이트 '라린데의 대즐러', '하울러', '클리빙 글레이브' 추가",
+    "신규 보스 및 철인 길(스틸 패스) 미니보스 '호크라 형제' 등장"
+   ],
+   "buffs": [
+    "포르낙스 Ante 스킬 트리를 통해 데미지 출력 증가 버프 획득 가능"
+   ],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Warframe: Tau Update",
+     "summary": "An ambitious new era has arrived with the Warframe: Tau update, featuring a brand-new star system, the noir-inspired Warframe Brysko, and diverse activities. Explore the lawless ring city of Fornax, return to the harsh wasteland of Perita, and play the new Portau card game.",
+     "highlights": [
+      "Introduces the new Tau star system, 67th Warframe Brysko, and companion Laika",
+      "New hubs: The Lastbloom Lounge, Manifold 90-BF, and World-Seeder Oasis",
+      "New game modes including Racket, Mayhem Missions, and the Portau card game",
+      "New damage types (Bind, Marrow, Rend) and Fornax Ante skill tree",
+      "New Syndicates: Larynde's Dazzlers, The Haulers, and The Cleaving Glaive",
+      "New bosses (The Twins, Raspos) and Steel Path minibosses (The Hokra Brothers)"
+     ],
+     "buffs": [
+      "Earn damage output buffs by progressing through the Fornax Ante skill tree"
+     ],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "Warframe：Tauアップデート",
+     "summary": "新たな星系「タウ」やノワール調の新規WARFRAME「BRYSKO」などが登場する大型アップデートが配信開始されました。法治の及ばないリングシティ「フォーナックス」や過酷な荒野「ペリタ」を探索し、新ゲームモードやカードゲーム「Portau」を体験しましょう。",
+     "highlights": [
+      "新星系「タウ」、第67のWARFRAME「BRYSKO」および仲間「Laika」を追加",
+      "新ハブ「The Lastbloom Lounge」「Manifold 90-BF」「World-Seeder Oasis」を追加",
+      "新ゲームモード「Racket」「Mayhem Missions」およびカードゲーム「Portau」の実装",
+      "新ダメージタイプ（Bind、Marrow、Rend）とフォーナックスのスキルツリーを追加",
+      "新シンジケート「Larynde's Dazzlers」「The Haulers」「The Cleaving Glaive」を追加",
+      "新ボスおよびスチール・パスのミニボス「The Hokra Brothers」が登場"
+     ],
+     "buffs": [
+      "フォーナックスのスキルツリーを進めることでダメージ増加バフを獲得可能"
+     ],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "星际战甲：陶化更新",
+     "summary": "全新的星系“陶”以及具有黑色电影风格的新战甲“布里斯科”现已登场。探索罪恶环城福尔纳克斯，重返荒凉的佩里塔，体验全新的游戏模式、辛迪加以及卡牌游戏“波尔陶”。",
+     "highlights": [
+      "推出全新“陶”星系、第67款战甲“布里斯科”及同伴“莱卡”",
+      "新增中心区：终花休息室、90-BF多岐坞和世种绿洲",
+      "新增“敲诈”与“混乱”游戏模式及卡牌游戏“波尔陶”",
+      "引入全新伤害类型（束缚、骨髓、撕裂）及福尔纳克斯技能树",
+      "新增辛迪加：拉林德的幻彩者、搬运工和裂地长刀",
+      "新增首领以及钢铁之路迷你首领“霍克拉兄弟”"
+     ],
+     "buffs": [
+      "通过推进福尔纳克斯技能树进度来获得伤害加成增益"
+     ],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Warframe: Atualização Tau",
+     "summary": "Uma nova era chegou com a atualização Tau, introduzindo um sistema estelar inédito, o Warframe inspirado em noir Brysko e diversas novidades. Explore a cidade anelar de Fornax, retorne ao ermo Perita e jogue o novo jogo de cartas Portau.",
+     "highlights": [
+      "Apresenta o novo sistema Tau, o 67º Warframe Brysko e a companheira Laika",
+      "Novas áreas sociais: The Lastbloom Lounge, Manifold 90-BF e World-Seeder Oasis",
+      "Novos modos de jogo como Racket, Missões Mayhem e o jogo de cartas Portau",
+      "Novos tipos de dano (Bind, Marrow, Rend) e árvore de habilidades Fornax Ante",
+      "Novos sindicatos: Larynde's Dazzlers, The Haulers e The Cleaving Glaive",
+      "Novos chefes e o minibofe do Caminho Aço: The Hokra Brothers"
+     ],
+     "buffs": [
+      "Ganhe bônus de dano ao progredir na árvore de habilidades Fornax Ante"
+     ],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1851729137110157",
    "appid": 236390,
    "game": "워 썬더",
@@ -11885,13 +11978,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins on December 1 with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts December 1, Battlegrounds Rating reset",
+      "Battlegrounds Season 15 'Twisted Empire' starts Dec 1, Battlegrounds Rating reset",
       "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Vaneasa (Hero Power 'Sharp Strategy')",
-      "Return of Timewarp Tavern: Purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword removed from bonus pool",
+      "New heroes: Eternus, Boss Vancleef (Hero Power 'Sharp Strategy')",
+      "Return of the Timewarp Tavern: Purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -21138,9 +21231,9 @@
    "i18n": {
     "en": {
      "title": "Umamusume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fujin along with new Support Card pickups, and the \"Agnes Tachyon's Factor Research\" event began.",
+     "summary": "A maintenance-free update introduced the new playable 3★ Uma Musume Aines Fujin and new Support Card pickup banners, alongside the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fujin",
+      "3★ Aines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
       "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
@@ -21148,8 +21241,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in Home voices and training events",
-      "Fixed line breaks in Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing errors in home screen voices and training events",
+      "Fixed line break issues in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -28651,20 +28744,20 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the team preview screen.",
+     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and team preview battle data.",
      "highlights": [
-      "Added Regulation M-C Pokémon and held items",
-      "New feature: Battle Log (records all actions of the current battle)",
-      "New feature: Team Preview Support (displays battle data on the Pokémon selection screen)"
+      "Added Regulation M-C Pokémon and Held Items",
+      "New feature: Log View (records all actions in the current battle)",
+      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Can now use Slash"
      ],
      "nerfs": [
       "Politoed: Can no longer use Pound",
-      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP changed from 12 to 8",
-      "Strength Sap PP changed from 12 to 8"
+      "Duraludon: Can no longer use Mirror Coat and Metal Burst",
+      "Wish PP: 12 -> 8",
+      "Strength Sap PP: 12 -> 8"
      ],
      "fixes": [
       "Fixed several bugs"
@@ -38607,7 +38700,7 @@
    }
   }
  ],
- "updated": 1796830622324,
+ "updated": 1796837234271,
  "merged": [
   "1849827110445079",
   "1849827110428767",
