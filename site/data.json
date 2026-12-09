@@ -1,6 +1,123 @@
 {
  "items": [
   {
+   "gid": "1851729137108401",
+   "appid": 440,
+   "game": "팀 포트리스 2",
+   "date": 1796772970,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137108401",
+   "origTitle": "Team Fortress 2 Update Released",
+   "ev": {
+    "s": null,
+    "e": 1799280000
+   },
+   "title": "팀 포트리스 2 스미스마스 2026 업데이트",
+   "summary": "팀 포트리스 2에 '스미스마스 2026' 이벤트가 시작되었습니다. 신규 커뮤니티 맵 5종, 겨울 장식 케이스, 커뮤니티 도발 및 장식 효과가 추가되었으며 다양한 버그 수정과 편의성 개선이 이루어졌습니다.",
+   "highlights": [
+    "스미스마스 2026 이벤트 및 무료 선물 양말 지급",
+    "신규 커뮤니티 맵 5종 추가 (Permafrost, Sawtooth 등)",
+    "겨울 2026 장식 케이스 및 신규 도발 출시",
+    "기본 시야각(FOV) 75에서 90으로 상향",
+    "타격/처격 음향 효과 및 스나이퍼 충전 완료 종소리 기본 활성화",
+    "메디 건 모드 기본값을 '누르고 있기'에서 '전환(토글)'로 변경"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "정찰병의 '그랜드 슬램' 도발 공격 관련 클라이언트 충돌 수정",
+    "끈질긴 악령 무기 및 울라풀 카바 폭발 킬 시 퇴마 효과 미작동 오류 수정",
+    "일부 아이템의 누락된 연기 효과 및 누락된 BLU 스킨 수정",
+    "은장도 장착 시 은신한 스파이가 들고 있을 때 보이지 않던 문제 수정",
+    "해변 공(Beach Ball) 피격 시 일시적으로 사라지는 현상 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Team Fortress 2 Smissmas 2026 Update",
+     "summary": "The Smissmas 2026 event has arrived in Team Fortress 2. This update introduces 5 new community maps, the Winter 2026 Cosmetic Case, new taunts, Unusual effects, and various bug fixes and quality-of-life improvements.",
+     "highlights": [
+      "Smissmas 2026 event with free Stuffed Stockings for players",
+      "Added 5 new community maps (Permafrost, Sawtooth, Outpost, Fjord, and Snowbank)",
+      "Added Winter 2026 Cosmetic Case and 3 new community taunts",
+      "Raised default FOV from 75 to 90",
+      "Enabled hit and kill sound effects and Sniper charge bell by default",
+      "Default Medi Gun to toggle instead of hold down"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed client crash related to the Scout's Grand Slam taunt attack",
+      "Fixed Exorcism not working properly for Stickybomb launcher and Ullapool Caber explosion kills",
+      "Fixed missing BLU skin for the Bird's Eye Viewer and missing smoke effects on several items",
+      "Fixed Half-Zatoichi being invisible when held by a disguised Spy",
+      "Fixed Beach Ball temporarily going invisible when shot at"
+     ]
+    },
+    "ja": {
+     "title": "チーム要塞 2 スミスマス 2026 アップデート",
+     "summary": "チーム要塞 2に「スミスマス 2026」イベントが到来しました。5つの新しいコミュニティマップ、冬のコスメティックケース、新しい挑発やアンユージュアル効果が追加され、様々な不具合修正とQoLの改善が行われました。",
+     "highlights": [
+      "スミスマス 2026イベント開催、プレイした全員にプレゼントの靴下を配布",
+      "新しいコミュニティマップ5種を追加（Permafrost、Sawtoothなど）",
+      "冬 2026コスメティックケースと3つのコミュニティ挑発を追加",
+      "デフォルトの視野角（FOV）を75から90に引き上げ",
+      "ヒット音・キル音およびスナイパーのチャージ完了ベルをデフォルトで有効化",
+      "メディガンの操作を長押しからトグルに変更"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "スカウトのグランドスラム挑発攻撃に関連するクライアントクラッシュを修正",
+      "スティッキーボム・ランチャーとウラプール・キャーバーの爆発キルで除霊（Exorcism）が正常に機能しない不具合を修正",
+      "一部アイテムのBLUスキン欠落や煙エフェクトの欠落を修正",
+      "変装したスパイが半ざとき（Half-Zatoichi）を持ったときに透明になる不具合を修正",
+      "撃たれたときにビーチボールが一時的に消える現象を修正"
+     ]
+    },
+    "zh": {
+     "title": "军团要塞 2 圣姆莱斯 2026 更新",
+     "summary": "《军团要塞 2》迎来了圣姆莱斯 2026 活动。本次更新推出了 5 张全新的社区地图、2026 冬季饰品箱、新嘲讽、奇异特效，并进行了多项错误修复和体验优化。",
+     "highlights": [
+      "开启圣姆莱斯 2026 活动，游玩即可获得填充的长袜礼物",
+      "加入 5 张全新的社区地图（Permafrost、Sawtooth 等）",
+      "推出冬季 2026 饰品箱及 3 款全新的社区嘲讽",
+      "将默认视野（FOV）从 75 提高到 90",
+      "默认启用命中与击杀音效及狙击手满充能提示钟声",
+      "将医疗枪默认设置为切换模式而非按住模式"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了与侦察兵“满贯全垒打”嘲讽攻击相关的客户端崩溃问题",
+      "修复了黏性炸弹发射器和乌拉普尔木柄棒爆破击杀时驱魔属性不正常工作的问题",
+      "修复了 Bird's Eye Viewer 缺少 BLU 皮肤及多款物品缺少烟雾特效的问题",
+      "修复了伪装间谍手持半宗秀吉时隐形的问题",
+      "修复了沙滩球被击中时短暂隐形的问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização Smissmas 2026 de Team Fortress 2",
+     "summary": "O evento Smissmas 2026 chegou ao Team Fortress 2. A atualização traz 5 novos mapas da comunidade, a Caixa Cosmética de Inverno 2026, novas provocações, efeitos Incomuns e várias correções de bugs e melhorias de qualidade de vida.",
+     "highlights": [
+      "Evento Smissmas 2026 com uma Meia Recheada de presente para todos os jogadores",
+      "Adicionados 5 novos mapas da comunidade (Permafrost, Sawtooth, Outpost, Fjord e Snowbank)",
+      "Adicionada a Caixa Cosmética de Inverno 2026 e 3 novas provocações da comunidade",
+      "Campo de visão (FOV) padrão aumentado de 75 para 90",
+      "Efeitos sonoros de acerto/abate e o sino de carga máxima do Sniper ativados por padrão",
+      "Arma de Medicação padrão alterada para alternar (toggle) em vez de segurar"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um travamento do cliente relacionado à provocação 'Grand Slam' do Scout",
+      "Corrigido o efeito Exorcismo que não funcionava corretamente para mortes por explosão com o Lançador de Bombas Adesivas e o Ullapool Caber",
+      "Corrigida skin BLU faltando para o Bird's Eye Viewer e efeitos de fumaça ausentes em vários itens",
+      "Corrigida a Half-Zatoichi ficando invisível quando empunhada por um Spy disfarçado",
+      "Corrigida a Bola de Praia ficando temporariamente invisível ao ser alvejada"
+     ]
+    }
+   }
+  },
+  {
    "gid": "lol:/ko-kr/news/game-updates/league-of-legends-patch-26-24-notes",
    "appid": "lol",
    "game": "리그 오브 레전드",
@@ -11130,13 +11247,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets rotate out of this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time Duos Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds Rating reset",
-      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Mharc (Hero Power 'Sharpened Strategy')",
+      "Battlegrounds Season 15 'Twisted Empire' launches December 1st; Battlegrounds Ratings reset",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New heroes: Eternus, Boss Vanyessa (Hero Power: 'Sharp Strategy')",
       "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword excluded from the bonus pool",
+      "Trinkets rotated out, Stealth keyword removed from bonus pools",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -20382,18 +20499,18 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Umamusume October 30 Update",
-     "summary": "A maintenance-free update introduced new playable ★3 Umamusume Aines Fujin and new support card pickups, alongside the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Uma Musume October 30 Update",
+     "summary": "A maintenance-free update introduced new playable Uma Musume [3-Star] Aines Fushigin and new support card banners, along with the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fujin",
-      "SSR Mejiro Ryan",
-      "SR Kawakami Princess",
-      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
+      "[3-Star] Aines Fushigin",
+      "[SSR] Mejiro Ryan",
+      "[SR] Kawakami Princess",
+      "Event: \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home voice lines and training events",
+      "Fixed mistranslations and spacing issues in Home voice lines and training events",
       "Fixed line breaks in Tamamo Cross SSR episodes"
      ]
     }
@@ -27896,18 +28013,18 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features such as battle log viewing and battle data on the selection screen have been introduced.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include viewing battle logs and battle data on the selection screen.",
      "highlights": [
-      "Added Regulation M-C Pokémon and held items",
-      "New Feature: Battle Log (records all actions from the current battle)",
-      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "Added Pokémon and held items for Regulation M-C",
+      "New feature: Log View (records all actions in the current battle)",
+      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Cannot use Pound",
-      "Duraludon: Cannot use Mirror Coat and Metal Burst",
+      "Politoed: Scratch can no longer be used",
+      "Archaludon: Mirror Coat and Metal Burst can no longer be used",
       "Wish PP reduced from 12 to 8",
       "Strength Sap PP reduced from 12 to 8"
      ],
@@ -37852,7 +37969,7 @@
    }
   }
  ],
- "updated": 1796770623799,
+ "updated": 1796778923893,
  "merged": [
   "1849827110445079",
   "1849827110428767",
