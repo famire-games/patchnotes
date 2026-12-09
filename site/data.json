@@ -1,6 +1,84 @@
 {
  "items": [
   {
+   "gid": "1851729137110157",
+   "appid": 236390,
+   "game": "워 썬더",
+   "date": 1796819020,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137110157",
+   "origTitle": "Update 2.61.0.67",
+   "title": "워 썬더 업데이트 2.61.0.67",
+   "summary": "워 썬더에 경제 및 연구, 조작감, 그래픽 관련 수정 사항이 적용되었습니다. P1Y1 mod. 11이 Firefly F.Mk.I와 그룹화되었으며, 키 입력 우선순위 로직이 개선되었습니다. 또한 최저 그래픽 설정에서 전차 조준경으로 수풀을 볼 때 발생하던 성능 저하 버그가 수정되었습니다.",
+   "highlights": [
+    "P1Y1 mod. 11이 Firefly F.Mk.I와 그룹화됨",
+    "동일 키의 길게, 두 번, 짧게 누르기 입력 우선순위 개선",
+    "최저 그래픽 설정 시 조준경 줌인 중 발생하던 성능 저하 버그 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "최저 그래픽 설정(울트라 로우 퀄리티)에서 전차 조준경으로 수풀을 확대해 볼 때 발생하던 대규모 성능 저하 버그 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "War Thunder Update 2.61.0.67",
+     "summary": "War Thunder has received a new update addressing economy, controls, and graphics. The P1Y1 mod. 11 has been grouped with the Firefly F.Mk.I, and key press prioritization has been updated. Additionally, a major performance drop bug on minimal graphics settings when viewing foliage through tank sights has been fixed.",
+     "highlights": [
+      "P1Y1 mod. 11 grouped with Firefly F.Mk.I",
+      "Key press prioritization updated for long, double, and single presses",
+      "Fixed performance drop bug on minimal graphics settings with tank sights"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed a bug that caused a major performance drop on minimal graphics settings (ULQ) when looking down tank sights and zooming onto foliage"
+     ]
+    },
+    "ja": {
+     "title": "War Thunder アップデート 2.61.0.67",
+     "summary": "『War Thunder』にエコノミー、操作性、グラフィックに関するアップデートが適用されました。P1Y1 mod. 11がFirefly F.Mk.Iとグループ化され、キー入力の優先順位付けが改善されました。また、最低グラフィック設定で戦車照準器から植生をズームした際に発生していた大幅なパフォーマンス低下の不具合が修正されました。",
+     "highlights": [
+      "P1Y1 mod. 11がFirefly F.Mk.Iとグループ化",
+      "長押し、2回押し、1回押しのキー入力の優先順位を改善",
+      "最低グラフィック設定時の照準器使用時のパフォーマンス低下を修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "最低グラフィック設定（ULQ）で戦車照準器から植生を拡大して見た際に発生していた大幅なパフォーマンス低下の不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "战争雷霆 更新 2.61.0.67",
+     "summary": "《战争雷霆》发布了包含经济与研发、按键操作以及图形优化在内的更新。P1Y1 mod. 11 已与“萤火虫”F.Mk.I 归为一组，同时优化了同一按键的长按、双击和单击的优先级逻辑。此外，还修复了极低画质下通过坦克瞄准镜观察植被时导致性能严重下降的 Bug。",
+     "highlights": [
+      "P1Y1 mod. 11 与 Firefly F.Mk.I 归为一组",
+      "优化了长按、双击和单击同一按键时的动作优先级",
+      "修复了极低画质下瞄准镜缩放植被时的性能掉帧问题"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了在极低画质（启用旧显卡支持）下通过坦克瞄准镜缩放观察植被时导致严重性能下降的 Bug"
+     ]
+    },
+    "pt": {
+     "title": "Atualização 2.61.0.67 do War Thunder",
+     "summary": "O War Thunder recebeu uma nova atualização com melhorias na economia, controlos e gráficos. O P1Y1 mod. 11 foi agrupado com o Firefly F.Mk.I e a priorização de comandos por teclas foi ajustada. Além disso, foi corrigido um erro de queda drástica de desempenho nas definições gráficas mínimas ao olhar pela mira do tanque para a folhagem.",
+     "highlights": [
+      "P1Y1 mod. 11 agrupado com o Firefly F.Mk.I",
+      "Priorização de ações para pressões longas, duplas e simples de uma tecla atualizada",
+      "Correção de queda de desempenho com gráficos mínimos e mira de tanques"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Correção de um erro que causava uma queda drástica de desempenho nas configurações gráficas mínimas (ULQ) ao olhar pela mira do tanque e dar zoom na folhagem"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1851729137109812",
    "appid": 5019180,
    "game": "에픽세븐",
@@ -11806,14 +11884,14 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Hearthstone 37.2 Patch Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
+     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
+     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds Rating reset",
-      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Vanessa (Hero Power 'Sharpened Strategy')",
-      "Timewarp Tavern returns: purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword removed from bonus pool",
+      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds ratings reset",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Origin of Elements (Tavern Spells that synergize well with Elementals)",
+      "New heroes: Eternus, Boss Vaneasa (Hero Power 'Sharpened Strategy')",
+      "Timewarp Tavern returns: Purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword excluded from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -21059,7 +21137,7 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Umamusume October 30th Update",
+     "title": "Umamusume October 30 Update",
      "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Ines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
       "★3 Ines Fujin",
@@ -21070,8 +21148,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in Home voice lines and training events",
-      "Fixed line breaks in Tamamo Cross SSR episodes"
+      "Fixed mistranslations and spacing issues in home voices and training events",
+      "Fixed line break issue in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -25436,7 +25514,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -28573,23 +28651,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the team selection screen.",
+     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features such as Battle Log viewing and Battle Data on the selection screen have been added.",
      "highlights": [
       "Added Pokémon and held items for Regulation M-C",
-      "New Feature: Battle Log (records all actions in the current battle)",
-      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "New feature: Battle Log (records all actions in the current battle)",
+      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Pound",
-      "Archaludon: Can no longer use Mirror Coat or Metal Burst",
-      "Wish PP 12 -> 8",
-      "Strength Sap PP 12 -> 8"
+      "Politoed: Cannot use Pound",
+      "Archaludon: Cannot use Mirror Coat and Metal Burst",
+      "Wish PP 12 → 8",
+      "Strength Sap PP 12 → 8"
      ],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -38529,7 +38607,7 @@
    }
   }
  ],
- "updated": 1796816470058,
+ "updated": 1796823005192,
  "merged": [
   "1849827110445079",
   "1849827110428767",
