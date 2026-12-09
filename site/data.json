@@ -1,6 +1,74 @@
 {
  "items": [
   {
+   "gid": "1851729137108504",
+   "appid": 440,
+   "game": "팀 포트리스 2",
+   "date": 1796776477,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137108504",
+   "origTitle": "Team Fortress 2 Update Released",
+   "title": "팀 포트리스 2 업데이트",
+   "summary": "팀 포트리스 2에 새로운 보안 패치가 적용되었습니다. 게임을 재시작하면 업데이트가 자동으로 적용됩니다.",
+   "highlights": [
+    "Mann vs. Machine 모드 보안 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "Mann vs. Machine 모드 보안 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Team Fortress 2 Update",
+     "summary": "An update has been released for Team Fortress 2. It will be applied automatically upon restarting the game.",
+     "highlights": [
+      "Security fixes for Mann vs. Machine"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Security fixes for Mann vs. Machine"
+     ]
+    },
+    "ja": {
+     "title": "チームフォートレス 2 アップデート",
+     "summary": "チームフォートレス 2 のアップデートがリリースされました。ゲームを再起動すると自動的に適用されます。",
+     "highlights": [
+      "マン・ツー・マシン（Mann vs. Machine）のセキュリティ修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "マン・ツー・マシン（Mann vs. Machine）のセキュリティ修正"
+     ]
+    },
+    "zh": {
+     "title": "军团要塞 2 更新",
+     "summary": "《军团要塞 2》已发布更新。重新启动游戏后将自动应用此更新。",
+     "highlights": [
+      "曼恩 vs. 机器模式（Mann vs. Machine）的安全修复"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "曼恩 vs. 机器模式（Mann vs. Machine）的安全修复"
+     ]
+    },
+    "pt": {
+     "title": "Atualização do Team Fortress 2",
+     "summary": "Uma atualização foi lançada para o Team Fortress 2. Ela será aplicada automaticamente ao reiniciar o jogo.",
+     "highlights": [
+      "Correções de segurança para o Mann vs. Machine"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Correções de segurança para o Mann vs. Machine"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1851729137108401",
    "appid": 440,
    "game": "팀 포트리스 2",
@@ -11247,13 +11315,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time Duos Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time Duos Tavern Brawl will also be held. (Based on official preview, final details are subject to change)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' launches December 1st; Battlegrounds Ratings reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Vanyessa (Hero Power: 'Sharp Strategy')",
-      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword removed from bonus pools",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds Rating reset",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Element Genesis (Tavern Spells that synergize well with Elementals)",
+      "New heroes: Eternus, Boss Vaneesa (Hero Power 'Sharpened Strategy')",
+      "Return of the Timewarp Tavern: Buy special cards with Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -20500,18 +20568,18 @@
    "i18n": {
     "en": {
      "title": "Uma Musume October 30 Update",
-     "summary": "A maintenance-free update introduced new playable Uma Musume [3-Star] Aines Fushigin and new support card banners, along with the \"Agnes Tachyon's Factor Research\" event.",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fushin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "[3-Star] Aines Fushigin",
-      "[SSR] Mejiro Ryan",
-      "[SR] Kawakami Princess",
-      "Event: \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
+      "★3 Aines Fushin",
+      "SSR Mejiro Ryan",
+      "SR Kawakami Princess",
+      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing issues in Home voice lines and training events",
-      "Fixed line breaks in Tamamo Cross SSR episodes"
+      "Fixed mistranslations and spacing errors in Home voices and training events",
+      "Fixed line breaks in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -28013,20 +28081,20 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include viewing battle logs and battle data on the selection screen.",
+     "summary": "Regulation M-C Pokémon and items have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
      "highlights": [
-      "Added Pokémon and held items for Regulation M-C",
-      "New feature: Log View (records all actions in the current battle)",
+      "Added Regulation M-C Pokémon and held items",
+      "New feature: Log View (records all actions of the current battle)",
       "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Slash can now be used"
+      "Can now use Slash"
      ],
      "nerfs": [
-      "Politoed: Scratch can no longer be used",
-      "Archaludon: Mirror Coat and Metal Burst can no longer be used",
-      "Wish PP reduced from 12 to 8",
-      "Strength Sap PP reduced from 12 to 8"
+      "Politoed: Can no longer use Scratch",
+      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
+      "Wish PP 12 → 8",
+      "Strength Sap PP 12 → 8"
      ],
      "fixes": [
       "Fixed some bugs"
@@ -37969,7 +38037,7 @@
    }
   }
  ],
- "updated": 1796778923893,
+ "updated": 1796785600001,
  "merged": [
   "1849827110445079",
   "1849827110428767",
