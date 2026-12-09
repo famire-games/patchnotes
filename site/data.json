@@ -1,6 +1,165 @@
 {
  "items": [
   {
+   "gid": "1851729137109812",
+   "appid": 5019180,
+   "game": "에픽세븐",
+   "date": 1796812252,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137109812",
+   "origTitle": "12/10 (Thu) Version 8.8 1st Update Content",
+   "ev": {
+    "s": 1765324800,
+    "e": 1799290740
+   },
+   "title": "12/10 버전 8.8 1차 업데이트 안내",
+   "summary": "에픽세븐의 12월 10일 업데이트를 통해 에피소드 6 파트 2 '재의 묵시록'이 추가되고, 신규 영웅 '프시케'와 '닐', 그리고 신규 속성인 '에테르'가 도입되었습니다. 또한 월드 아레나 2027 스프링 시즌이 새롭게 시작됩니다.",
+   "highlights": [
+    "에피소드 6 파트 2 '재의 묵시록' 및 신규 BGM·배경 팩 추가",
+    "신규 5성 영웅 '프시케' 및 기억각인 재료 추가",
+    "신규 5성 영웅 '닐' 및 5성 아티팩트 '잠들지 않는 꿈' 추가",
+    "신규 속성 '에테르' 및 관련 시스템(자동탑, 차원 탐사 등) 도입",
+    "월드 아레나 2027 스프링 시즌 개막"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "12/10 Version 8.8 1st Update Content",
+     "summary": "The December 10 update for Epic Seven introduces Episode 6 Part 2 'Ashen Apocalypse', new heroes Psyche and Nil, and the new Aether element. Additionally, the World Arena Spring 2027 Season has officially begun.",
+     "highlights": [
+      "Episode 6 Part 2 'Ashen Apocalypse' and new BGMs added",
+      "New 5★ Hero 'Psyche' and Memory Imprint items added",
+      "New 5★ Hero 'Nil' and 5★ Artifact 'Dreamless Sleep' added",
+      "New 'Aether' element and related systems introduced",
+      "World Arena Spring 2027 Season begins"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "12/10 バージョン8.8 1次アップデート内容",
+     "summary": "エピックセブンにて12月10日のアップデートが行われ、エピソード6 Part 2「灰の黙示録」や新英雄「プシュケ」「ニル」、そして新属性「エーテル」が追加されました。さらに、ワールドアリーナ2027スプリングシーズンが開幕します。",
+     "highlights": [
+      "エピソード6 Part 2「灰の黙示録」および新BGM・背景パックの追加",
+      "新5★英雄「プシュケ」および専用の記憶刻印素材の追加",
+      "新5★英雄「ニル」および5★古代遺物「眠らぬ夢」の追加",
+      "新属性「エーテル」および関連システムの導入",
+      "ワールドアリーナ2027スプリングシーズンの開始"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "12/10 版本 8.8 第一次更新内容",
+     "summary": "《第七史诗》于12月10日推出版本更新，开启了第六章第2部“灰烬启示录”，并推出了全新英雄“普绪克”与“涅尔”，以及全新属性“以太”。此外，世界竞技场 2027 春季赛季也正式拉开帷幕。",
+     "highlights": [
+      "开放第六章第2部“灰烬启示录”及新增BGM",
+      "推出全新5星英雄“普绪克”及记忆刻印材料",
+      "推出全新5星英雄“涅尔”与5星神器“无梦之眠”",
+      "新增全新属性“以太”及相关系统",
+      "世界竞技场 2027 春季赛季开幕"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Conteúdo da 1ª Atualização da Versão 8.8 (10/12)",
+     "summary": "A atualização de 10 de dezembro de Epic Seven traz o Episódio 6 Parte 2 'Apocalipse de Cinzas', novos heróis como Psique e Nil, e o novo elemento 'Éter'. Além disso, a Temporada de Primavera de 2027 da Arena Mundial teve início.",
+     "highlights": [
+      "Episódio 6 Parte 2 'Apocalipse de Cinzas' e novas músicas adicionados",
+      "Novo Herói 5★ 'Psique' e materiais de Impressão da Memória adicionados",
+      "Novo Herói 5★ 'Nil' e Artefato 5★ 'Sono Sem Sonhos' adicionados",
+      "Introdução do novo elemento 'Éter' e sistemas relacionados",
+      "Início da Temporada de Primavera de 2027 da Arena Mundial"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1851729137109721",
+   "appid": 3308670,
+   "game": "소녀전선2: 망명",
+   "date": 1796810451,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137109721",
+   "origTitle": "GIRLS' FRONTLINE 2: EXILIUM｜Update Overview 12/10",
+   "ev": {
+    "s": 1796893200,
+    "e": 1799470740
+   },
+   "title": "소녀전선2: 망명 12월 10일 업데이트 안내",
+   "summary": "신규 이벤트 '항해 일지', 출석 체크, 그리고 다양한 인형 및 무기 픽업 조달 이벤트가 시작됩니다. 또한 로멜라의 스토리 이벤트와 신규 의상 및 무기 스킨이 상점에 추가됩니다.",
+   "highlights": [
+    "7일 출석 이벤트 '견고한 서약'을 통해 지정 접근 허가증 10장 획득 가능",
+    "아스테리아, 소포, 레이니 인형 및 전용 무기 픽업 조달 진행",
+    "아스테리아, 레바, 그로자 신규 의상 및 무기 스킨 할인 판매",
+    "로멜라 전용 스토리 '달콤한 속삭임' 및 소모품 보상 이벤트 진행"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "GIRLS' FRONTLINE 2: EXILIUM Update Overview 12/10",
+     "summary": "A new series of events including Voyage Logs, check-ins, targeted procurements for elite dolls and weapons, and new outfits in the boutique are now available.",
+     "highlights": [
+      "7-day sign-in event 'Firmament's Vow' offering Targeted Access Permission ×10",
+      "Targeted procurement events for Asteria, Soppo, and Lainie with increased drop rates",
+      "New outfits for Asteria, Leva, and Groza available with limited-time discounts",
+      "Robella's exclusive story 'Dulcet Whisper' and various reward events"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "ドールズフロントライン2：亡命 12月10日アップデート概要",
+     "summary": "「航海日誌」をはじめとする各種イベントやログインボーナス、エリート人形・武器のピックアップ調達、ショップでの新スキン割引販売が開始されます。",
+     "highlights": [
+      "7日間ログインイベント「firmament's Vow」で指向性アクセス許可証×10を獲得可能",
+      "アステリア、ソッポ、レイニーの人形および専用武器のピックアップ調達を実施",
+      "アステリア、レバ、グローザの新衣装および武器スキンの期間限定割引販売",
+      "ロベラの専用ストーリー「Dulcet Whisper」および報酬獲得イベントの開催"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "少女前线2：追放 12月10日更新概览",
+     "summary": "全新活动“航海日志”及签到福利开启，同时推出多位精英人形与武器的定向采购，以及全新外观和武器皮肤限时折扣。",
+     "highlights": [
+      "参与7日签到活动“firmament's Vow”可获得定向访问许可×10",
+      "开启阿斯特丽亚、索泼莫德、莱妮的精英人形及专属武器定向采购",
+      "上架阿斯特丽亚、莉娜、葛罗沙的全新外观及武器皮肤限时折扣",
+      "推出罗贝拉专属剧情“Dulcet Whisper”及各类物资获取活动"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "GIRLS' FRONTLINE 2: EXILIUM - Visão Geral da Atualização 12/10",
+     "summary": "Uma nova série de eventos, incluindo Registros de Viagem, check-ins, aquisições direcionadas de bonecas e armas de elite, e novas roupas na boutique já estão disponíveis.",
+     "highlights": [
+      "Evento de login de 7 dias oferecendo Permissão de Acesso Direcionado ×10",
+      "Eventos de aquisição direcionada para Asteria, Soppo e Lainie",
+      "Novas roupas para Asteria, Leva e Groza com descontos por tempo limitado",
+      "História exclusiva de Robella e vários eventos de recompensa"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1851729137109394",
    "appid": 1049590,
    "game": "이터널 리턴",
@@ -11647,14 +11806,14 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets rotate out of this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on official preview, final content is subject to change)",
+     "title": "Hearthstone 37.2 Patch Preview — Battlegrounds Season 15: Twisted Empire",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts Dec 1, Battlegrounds Rating reset",
+      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds Rating reset",
       "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Misha (Hero Power 'Sharpened Strategy')",
-      "Timewarp Tavern returns: Purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword excluded from bonus pools",
+      "New Heroes: Eternus, Boss Vanessa (Hero Power 'Sharpened Strategy')",
+      "Timewarp Tavern returns: purchase special cards with Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -20900,7 +21059,7 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Umamusume October 30 Update",
+     "title": "Umamusume October 30th Update",
      "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Ines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
       "★3 Ines Fujin",
@@ -20911,8 +21070,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home voices and training events",
-      "Fixed line breaks in Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing errors in Home voice lines and training events",
+      "Fixed line breaks in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -25277,7 +25436,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -28414,23 +28573,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include viewing battle logs and battle data on the selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the team selection screen.",
      "highlights": [
-      "Added Regulation M-C Pokémon and held items",
-      "New Feature: Log View (records all actions of the current battle)",
+      "Added Pokémon and held items for Regulation M-C",
+      "New Feature: Battle Log (records all actions in the current battle)",
       "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Cannot use Scratch",
-      "Archaludon: Cannot use Mirror Coat and Metal Burst",
-      "Wish PP 12 → 8",
-      "Strength Sap PP 12 → 8"
+      "Politoed: Can no longer use Pound",
+      "Archaludon: Can no longer use Mirror Coat or Metal Burst",
+      "Wish PP 12 -> 8",
+      "Strength Sap PP 12 -> 8"
      ],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -38370,7 +38529,7 @@
    }
   }
  ],
- "updated": 1796810090864,
+ "updated": 1796816470058,
  "merged": [
   "1849827110445079",
   "1849827110428767",
