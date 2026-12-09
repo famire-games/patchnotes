@@ -1,6 +1,198 @@
 {
  "items": [
   {
+   "gid": "1851729137112123",
+   "appid": 440,
+   "game": "팀 포트리스 2",
+   "date": 1796854708,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137112123",
+   "origTitle": "Team Fortress 2 Update Released",
+   "title": "팀 포트리스 2 업데이트",
+   "summary": "팀 포트리스 2에 장비 화면의 PDA 및 새퍼 축제 장식 모델 오류, 축제 장식 날벼락 투척 도끼 문제 등을 해결하는 업데이트가 적용되었습니다. 게임을 재시작하면 자동으로 적용됩니다.",
+   "highlights": [
+    "장비 화면의 PDA 및 새퍼 축제 장식 모델 수정",
+    "축제 장식 날벼락 투척 도끼 버그 수정",
+    "파이로의 '땀 흘리지 않기!' 도발 사운드 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "장비 화면에서 PDA 및 새퍼 축제 장식 모델이 표시되지 않는 문제 수정",
+    "축제 장식이 적용된 날벼락 투척 도끼를 던지지 못하던 문제 수정",
+    "파이로의 '땀 흘리지 않기!' 도발 사운드 누락 수정",
+    "헤비의 '땀 흘리지 않기!' 도발 사운드 타이밍 문제 수정",
+    "'기사의 맹세' 및 '영구동토 주차장'의 겹침 현상 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Team Fortress 2 Update",
+     "summary": "An update has been released for Team Fortress 2, addressing issues with cosmetic models, weapon functionality, and taunt sounds. The update will apply automatically upon restarting the game.",
+     "highlights": [
+      "Fixed PDA and Sapper Festivizer models in loadout screen",
+      "Fixed issue with Festivized Flying Guillotine",
+      "Fixed Pyro and Heavy taunt sound issues"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed PDA and Sapper Festivizer models not drawing in the loadout screen",
+      "Fixed not being able to throw a Festivized Flying Guillotine",
+      "Fixed missing Pyro sounds for Taunt: No Sweat!",
+      "Fixed sound timing issue for Heavy's Taunt: No Sweat!",
+      "Updated the Knight's Oath and Permafrost Parka to fix clipping problems"
+     ]
+    },
+    "ja": {
+     "title": "チームフォートレス 2 アップデート",
+     "summary": "チームフォートレス 2のアップデートが配信され、装備画面のモデル表示や武器の不具合、挑発のサウンド問題などが修正されました。ゲームを再起動すると自動的に適用されます。",
+     "highlights": [
+      "装備画面のPDAおよびサッパーのロマン武器モデルを修正",
+      "ロマン武器仕様の空飛ぶギロチンが投げられない不具合を修正",
+      "パイロおよびヘビーの「汗をかくな！」挑発サウンドを修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "装備画面でPDAおよびサッパーのロマン武器モデルが表示されない不具合を修正",
+      "ロマン武器仕様の空飛ぶギロチンを投げられない不具合を修正",
+      "パイロの「汗をかくな！」挑発のサウンド欠落を修正",
+      "ヘビーの「汗をかくな！」挑発のサウンドタイミングを修正",
+      "「騎士の誓い」および「永久凍土のパーカー」のクリッピング問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "军团要塞 2 更新",
+     "summary": "军团要塞 2 发布了更新，修复了载入界面模型、武器投掷以及嘲讽音效等问题。重启游戏后将自动应用此更新。",
+     "highlights": [
+      "修复配置界面中的 PDA 及 圣诞节日武器化电子工兵模型",
+      "修复圣诞节日武器化飞刀无法投掷的问题",
+      "修复火焰兵与机枪手的“别流汗！”嘲讽音效问题"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复配置界面中 PDA 及 电子工兵圣诞节日武器化模型无法显示的问题",
+      "修复无法投掷圣诞节日武器化飞刀的问题",
+      "修复火焰兵“别流汗！”嘲讽缺失音效的问题",
+      "修复机枪手“别流汗！”嘲讽音效时间错位的问题",
+      "更新了骑士的誓言与永冻之帕卡大衣以修复穿模问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização do Team Fortress 2",
+     "summary": "Uma atualização foi lançada para o Team Fortress 2, corrigindo problemas com modelos de PDA e Sapper, a Guilhotina Voadora festivizada e sons de provocação. A atualização será aplicada automaticamente ao reiniciar o jogo.",
+     "highlights": [
+      "Corrigido modelos Festivized de PDA e Sapper na tela de equipamento",
+      "Corrigido problema ao arremessar a Guilhotina Voadora Festivizada",
+      "Corrigidos problemas de som nas provocações de Pyro e Heavy"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido modelos Festivized de PDA e Sapper não aparecendo na tela de equipamento",
+      "Corrigido não conseguir arremessar uma Guilhotina Voadora Festivizada",
+      "Corrigidos sons ausentes de Pyro na Provocação: Sem Suor!",
+      "Corrigido problema de sincronia de som na Provocação do Heavy: Sem Suor!",
+      "Atualizados o Juramento do Cavaleiro e a Parka do Permafrost para corrigir problemas de sobreposição"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1851729137111927",
+   "appid": 1172470,
+   "game": "에이펙스 레전드",
+   "date": 1796850515,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137111927",
+   "origTitle": "Apex Legends: Latest Update - 12/09/2026",
+   "title": "에이펙스 레전드 무기 조정 패치",
+   "summary": "C.A.R. 기관단총과 네메시스 돌격소총의 성능이 하향 조정되었습니다. 이번 패치를 통해 두 무기의 교전 능력이 조정되고 정밀한 운용이 요구됩니다.",
+   "highlights": [
+    "C.A.R. SMG 및 네메시스 버스트 AR 성능 조정",
+    "두 무기의 데미지 및 장탄수 감소",
+    "반동 및 명중률 조정"
+   ],
+   "buffs": [],
+   "nerfs": [
+    "C.A.R. SMG 데미지 13으로 감소 (기존 14)",
+    "C.A.R. SMG 장전 시간 소폭 증가 및 비주사격(힙파이어) 산탄도 증가",
+    "C.A.R. 장비 후 첫 발사 시간 증가",
+    "네메시스 수평 반동 및 수직 무작위성 증가",
+    "네메시스 기본 및 등급별 탄창 용량 감소"
+   ],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Apex Legends Weapon Adjustment Patch",
+     "summary": "The C.A.R. SMG and Nemesis Burst AR have received balance adjustments. These changes reduce their overall effectiveness and require greater precision in combat.",
+     "highlights": [
+      "Performance adjustments for C.A.R. SMG and Nemesis Burst AR",
+      "Reduced damage and magazine capacities for both weapons",
+      "Recoil and accuracy adjustments"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "Decreased C.A.R. SMG damage to 13 (was 14)",
+      "Increased C.A.R. SMG reload times, hipfire spread, and first draw time",
+      "Increased Nemesis horizontal recoil and vertical randomness",
+      "Reduced Nemesis magazine capacities across all tiers"
+     ],
+     "fixes": []
+    },
+    "ja": {
+     "title": "エーペックスレジェンズ 武器調整パッチ",
+     "summary": "C.A.R. SMGとネメシス バーストARの性能が調整されました。今回のパッチにより、これらの武器の戦闘力が低下し、より高い精度が求められます。",
+     "highlights": [
+      "C.A.R. SMGとネメシス バーストARの性能調整",
+      "両武器のダメージおよびマガジン容量の減少",
+      "反動と集弾性の調整"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "C.A.R. SMGのダメージが13に減少（従来は14）",
+      "C.A.R. SMGのリロード時間の微増、腰撃ち時の拡散率増加、初回抜刀時間の増加",
+      "ネメシスの水平反動と垂直方向のランダム性増加",
+      "ネメシスのベースおよび各レアリティのマガジン容量減少"
+     ],
+     "fixes": []
+    },
+    "zh": {
+     "title": "Apex 英雄武器平衡性补丁",
+     "summary": "C.A.R. 冲锋枪和复仇者突击步枪进行了平衡性调整。这些改动降低了它们的整体战斗力，并对玩家的操作精准度提出了更高要求。",
+     "highlights": [
+      "调整 C.A.R. 冲锋枪与复仇者突击步枪的性能",
+      "降低两把武器的伤害与弹匣容量",
+      "调整后坐力与精准度"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "C.A.R. 冲锋枪伤害降至 13（原为 14）",
+      "C.A.R. 冲锋枪换弹时间略微增加、腰射散布增大、首次出枪时间增加",
+      "复仇者水平后坐力与垂直随机性增加",
+      "复仇者各级弹匣容量减少"
+     ],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Patch de Ajuste de Armas de Apex Legends",
+     "summary": "A C.A.R. SMG e o Fuzil de Rajada Nemesis receberam ajustes de balanceamento. Essas mudanças reduzem a eficácia geral das armas e exigem maior precisão em combate.",
+     "highlights": [
+      "Ajustes de desempenho na C.A.R. SMG e Nemesis Burst AR",
+      "Redução de dano e capacidade de pentes para ambas as armas",
+      "Ajustes de recuo e precisão"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "Dano da C.A.R. SMG diminuído para 13 (era 14)",
+      "Tempo de recarga, dispersão de tiro quadril e tempo de saque inicial da C.A.R. aumentados",
+      "Recuo horizontal e aleatoriedade vertical da Nemesis aumentados",
+      "Capacidades de pentes da Nemesis reduzidas em todos os níveis"
+     ],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1851729137111581",
    "appid": 392160,
    "game": "X4: 파운데이션",
@@ -12059,10 +12251,10 @@
      "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
      "highlights": [
       "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds Rating reset",
-      "New Keywords: Sturdy (takes 50% less damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Murozond (Hero Power 'Razor Strategy')",
-      "Return of Timewarp Tavern: Purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword removed from bonus pool",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New heroes: Eternus, Boss Vancleef (Hero Power 'Razor Strategy')",
+      "Return of the Timewarp Tavern: Purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword excluded from bonus pools",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -21309,18 +21501,18 @@
    "i18n": {
     "en": {
      "title": "Uma Musume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
+     "summary": "A maintenance-free update introduced new playable Uma Musume ★3 Aines Fugue and new support card pickups, along with the 'Agnes Tachyon's Factor Research' event.",
      "highlights": [
-      "★3 Aines Fujin",
+      "★3 Aines Fugue",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
+      "Event 'Agnes Tachyon's Factor Research' (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing issues in home voices and training events",
-      "Fixed line break issues in Tamamo Cross SSR episodes"
+      "Fixed mistranslations and spacing in home voice lines and training events",
+      "Fixed line breaks in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -28824,15 +29016,15 @@
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
      "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
      "highlights": [
-      "Added Regulation M-C Pokémon and Held Items",
-      "New Feature: Battle Log (records all actions in the current battle)",
-      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "Added Regulation M-C Pokémon and held items",
+      "New feature: Log view (records all actions in the current battle)",
+      "New feature: Selection support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Cannot use Pound",
+      "Politoed: Cannot use Scratch",
       "Archaludon: Cannot use Mirror Coat and Metal Burst",
       "Wish PP changed from 12 to 8",
       "Strength Sap PP changed from 12 to 8"
@@ -38778,7 +38970,7 @@
    }
   }
  ],
- "updated": 1796850520910,
+ "updated": 1796857814576,
  "merged": [
   "1849827110445079",
   "1849827110428767",
