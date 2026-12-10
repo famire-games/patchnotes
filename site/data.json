@@ -1,6 +1,78 @@
 {
  "items": [
   {
+   "gid": "1851729137112437",
+   "appid": 1049590,
+   "game": "이터널 리턴",
+   "date": 1796864412,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137112437",
+   "origTitle": "Maintenance Notice",
+   "maint": {
+    "s": 1702173600,
+    "e": 1702188000
+   },
+   "title": "점검 안내 (패치 13.3)",
+   "summary": "패치 13.3 업데이트를 위한 서버 점검이 진행됩니다. 점검 시간 동안 이터널 리턴 게임을 이용하실 수 없습니다.",
+   "highlights": [
+    "패치 13.3 업데이트를 위한 서버 점검 진행",
+    "점검 시간: 2023년 12월 10일 02:00 ~ 06:00 (UTC)",
+    "점검 중 게임 이용 불가"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Maintenance Notice (Patch 13.3)",
+     "summary": "Servers will be offline for maintenance to update Patch 13.3. The game will be unavailable during this period.",
+     "highlights": [
+      "Server maintenance for Patch 13.3 update",
+      "Maintenance time: December 10, 2023, from 02:00 to 06:00 (UTC)",
+      "Game unavailable during maintenance"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "メンテナンスのお知らせ (パッチ13.3)",
+     "summary": "パッチ13.3アップデートのためのサーバーメンテナンスを実施いたします。メンテナンス期間中はゲームをご利用いただけません。",
+     "highlights": [
+      "パッチ13.3アップデートのためのサーバーメンテナンス",
+      "メンテナンス時間: 2023年12月10日 02:00 ～ 06:00 (UTC)",
+      "メンテナンス中はゲームプレイ不可"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "维护公告 (版本 13.3)",
+     "summary": "为了更新版本 13.3，服务器将进行临时维护。维护期间将无法进行永恒轮回游戏。",
+     "highlights": [
+      "为版本 13.3 更新进行服务器维护",
+      "维护时间：2023年12月10日 02:00 至 06:00 (UTC)",
+      "维护期间无法使用游戏"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Aviso de Manutenção (Patch 13.3)",
+     "summary": "Os servidores ficarão offline para manutenção a fim de atualizar o Patch 13.3. O jogo ficará indisponível durante este período.",
+     "highlights": [
+      "Manutenção dos servidores para atualização do Patch 13.3",
+      "Horário de manutenção: 10 de dezembro de 2023, das 02:00 às 06:00 (UTC)",
+      "Jogo indisponível durante a manutenção"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1851729137112123",
    "appid": 440,
    "game": "팀 포트리스 2",
@@ -593,73 +665,6 @@
       "Eventos de aquisição direcionada para Asteria, Soppo e Lainie",
       "Novas roupas para Asteria, Leva e Groza com descontos por tempo limitado",
       "História exclusiva de Robella e vários eventos de recompensa"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": []
-    }
-   }
-  },
-  {
-   "gid": "1851729137109394",
-   "appid": 1049590,
-   "game": "이터널 리턴",
-   "date": 1796803302,
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137109394",
-   "origTitle": "PATCH NOTES 13.3 - DECEMBER 10TH, 2026",
-   "maint": {
-    "s": 1796868000,
-    "e": 1796882400
-   },
-   "title": "패치 13.3 점검 안내",
-   "summary": "패치 13.3 업데이트를 위해 서버가 일시적으로 중단됩니다. 점검 시간 동안 게임을 이용하실 수 없습니다.",
-   "highlights": [
-    "패치 13.3 업데이트 진행",
-    "예상 점검 시간: 4시간"
-   ],
-   "buffs": [],
-   "nerfs": [],
-   "fixes": [],
-   "i18n": {
-    "en": {
-     "title": "Patch 13.3 Maintenance",
-     "summary": "Servers will be temporarily offline for the Patch 13.3 update. Game access will be restricted during the maintenance window.",
-     "highlights": [
-      "Patch 13.3 update",
-      "Estimated maintenance time: 4 hours"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": []
-    },
-    "ja": {
-     "title": "パッチ13.3メンテナンス案内",
-     "summary": "パッチ13.3アップデートのため、サーバーが一時的に停止します。メンテナンス時間中はゲームをご利用いただけません。",
-     "highlights": [
-      "パッチ13.3アップデートの実施",
-      "予想メンテナンス時間: 4時間"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": []
-    },
-    "zh": {
-     "title": "版本 13.3 维护公告",
-     "summary": "为了更新版本 13.3，服务器将进行临时维护。维护期间将无法登录游戏。",
-     "highlights": [
-      "进行版本 13.3 更新",
-      "预计维护时间：4小时"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": []
-    },
-    "pt": {
-     "title": "Manutenção da Atualização 13.3",
-     "summary": "Os servidores ficarão temporariamente offline para a atualização da Versão 13.3. O acesso ao jogo será restrito durante este período.",
-     "highlights": [
-      "Atualização para a Versão 13.3",
-      "Tempo estimado de manutenção: 4 horas"
      ],
      "buffs": [],
      "nerfs": [],
@@ -12248,13 +12253,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins on December 1 with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds Rating reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Vancleef (Hero Power 'Razor Strategy')",
-      "Return of the Timewarp Tavern: Purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword excluded from bonus pools",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1, Battlegrounds Rating reset",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Genesis (Tavern Spells that synergize well with Elementals)",
+      "New heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
+      "Timewarp Tavern returns: Purchase special cards with Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -21501,17 +21506,17 @@
    "i18n": {
     "en": {
      "title": "Uma Musume October 30 Update",
-     "summary": "A maintenance-free update introduced new playable Uma Musume ★3 Aines Fugue and new support card pickups, along with the 'Agnes Tachyon's Factor Research' event.",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fushin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fugue",
+      "★3 Aines Fushin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event 'Agnes Tachyon's Factor Research' (10/30 - 11/10)"
+      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing in home voice lines and training events",
+      "Fixed mistranslations and spacing in home voices and training events",
       "Fixed line breaks in Tamamo Cross SSR episodes"
      ]
     }
@@ -29014,18 +29019,18 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
+     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features such as Battle Log viewing and battle data on the selection screen have been introduced.",
      "highlights": [
-      "Added Regulation M-C Pokémon and held items",
+      "Added Pokémon and held items for Regulation M-C",
       "New feature: Log view (records all actions in the current battle)",
       "New feature: Selection support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Slash can now be used"
+      "Can now use Slash"
      ],
      "nerfs": [
-      "Politoed: Cannot use Scratch",
-      "Archaludon: Cannot use Mirror Coat and Metal Burst",
+      "Politoed: Can no longer use Pound",
+      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
       "Wish PP changed from 12 to 8",
       "Strength Sap PP changed from 12 to 8"
      ],
@@ -38970,7 +38975,7 @@
    }
   }
  ],
- "updated": 1796857814576,
+ "updated": 1796866305119,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -39003,7 +39008,8 @@
   "1851095567577502",
   "1851095567567853",
   "1851095567586613",
-  "1851095567590731"
+  "1851095567590731",
+  "1851729137109394"
  ],
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
