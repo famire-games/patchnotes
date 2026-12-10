@@ -1,6 +1,99 @@
 {
  "items": [
   {
+   "gid": "1851729137116521",
+   "appid": 440,
+   "game": "팀 포트리스 2",
+   "date": 1796943024,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137116521",
+   "origTitle": "Team Fortress 2 Update Released",
+   "title": "팀 포트리스 2 업데이트",
+   "summary": "팀 포트리스 2에 치장 아이템, 무기, 맵 관련 버그 수정 및 개선 사항이 적용되었습니다. 게임을 재시작하면 자동으로 업데이트됩니다.",
+   "highlights": [
+    "치장 아이템의 연기 효과에 영향을 주던 이상한 효과 슬라이더 버그 수정",
+    "클래스 선택 및 HUD에서 축제 장식 무기가 RED 팀에게 RED로 보이던 문제 수정",
+    "pd_nutcracker, pl_permafrost, pl_sawtooth, koth_fjord 맵 업데이트 및 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "이상한 효과 슬라이더가 치장 아이템의 연기 효과에 영향을 주던 문제 수정",
+    "축제 장식 무기가 BLU 팀인데도 RED 팀 화면에서 RED로 나타나던 문제 수정",
+    "pl_permafrost 맵에서 B점 근처 등 엔지니어의 전장 이탈 건설 버그 수정",
+    "koth_fjord 맵에서 엔지니어가 부활 지점 내부에 건물을 짓지 못하도록 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Team Fortress 2 Update Released",
+     "summary": "An update has been released for Team Fortress 2, featuring various bug fixes and improvements for cosmetics, weapons, and maps. The update applies automatically upon restarting the game.",
+     "highlights": [
+      "Fixed the Adjust Unusual slider affecting cosmetic smoke effects",
+      "Fixed Festivizer weapons appearing RED for the BLU team in various areas",
+      "Updated community maps including pd_nutcracker, pl_permafrost, pl_sawtooth, and koth_fjord"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed Adjust Unusual slider affecting the smoke effect for cosmetics",
+      "Fixed Festivizer weapons appearing RED for BLU team in class select and player HUD",
+      "Fixed exploit allowing Engineers to build out of bounds on pl_permafrost",
+      "Engineers can no longer build inside the spawn on koth_fjord"
+     ]
+    },
+    "ja": {
+     "title": "チームフォートレス 2 アップデート",
+     "summary": "チームフォートレス 2のアップデートがリリースされ、装飾品、武器、マップの様々なバグ修正や改善が行われました。ゲームを再起動すると自動的に適用されます。",
+     "highlights": [
+      "偏心スライダーが装飾品の煙エフェクトに影響を与える不具合を修正",
+      "クラス選択やプレイヤーHUDなどで、フェスティバル武器がBLUチームに対してもREDに見える不具合を修正",
+      "pd_nutcracker、pl_permafrost、pl_sawtooth、koth_fjordマップの更新と修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "変わった効果スライダーが装飾品の煙エフェクトに影響する不具合を修正",
+      "フェスティバル武器がBLUチームなのにREDに見える不具合を修正",
+      "pl_permafrostでエンジニアが範囲外に建設できる不具合を修正",
+      "koth_fjordでエンジニアがリスポーン内に建設できないように修正"
+     ]
+    },
+    "zh": {
+     "title": "军团要塞 2 更新发布",
+     "summary": "《军团要塞 2》发布了更新，包含了对饰品、武器和地图的各种错误修复与改进。重启游戏后将自动应用更新。",
+     "highlights": [
+      "修复了调整奇异滑块会影响饰品烟雾效果的问题",
+      "修复了节日武器在兵种选择和玩家 HUD 等区域对 BLU 团队显示为 RED 的问题",
+      "更新并修复了 pd_nutcracker、pl_permafrost、pl_sawtooth 和 koth_fjord 地图"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了奇异滑块影响饰品烟雾效果的问题",
+      "修复了节日武器在 BLU 队伍时显示为 RED 的问题",
+      "修复了 pl_permafrost 地图上工程师在 B 点附近违规建造的漏洞",
+      "修复了 koth_fjord 地图上工程师无法在复活点内建造的问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização do Team Fortress 2",
+     "summary": "Uma atualização foi lançada para o Team Fortress 2, trazendo várias correções de bugs e melhorias para cosméticos, armas e mapas. O jogo aplicará a atualização automaticamente ao ser reiniciado.",
+     "highlights": [
+      "Corrigido o controle deslizante do Efeito Incomum afetando o efeito de fumaça dos cosméticos",
+      "Corrigido armas festivas aparecendo em vermelho (RED) para a equipe BLU na seleção de classes e HUD",
+      "Atualizados e corrigidos mapas como pd_nutcracker, pl_permafrost, pl_sawtooth e koth_fjord"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido o controle deslizante de Efeito Incomum afetando a fumaça de cosméticos",
+      "Corrigido armas festivas aparecendo incorretamente como RED para a equipe BLU",
+      "Corrigido exploit que permitia aos Engenhocasconstruírem fora dos limites em pl_permafrost",
+      "Engenheiros não podem mais construir dentro do bônus de renascimento em koth_fjord"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1851729137115632",
    "appid": 1190970,
    "game": "하우스 플리퍼 2",
@@ -14285,11 +14378,11 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1 with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotating out. A limited-time Duos Tavern Brawl will also be available. (Based on the official preview; final details are subject to change.)",
+     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are removed this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview, final details are subject to change)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' launches December 1, Battlegrounds Rating reset",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds MMR reset",
       "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Vancleef (Hero Power 'Sharp Strategy')",
+      "New heroes: Eternus, Boss Misha (Hero Power 'Sharp Strategy')",
       "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
       "Trinkets rotated out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
@@ -23538,18 +23631,18 @@
    "i18n": {
     "en": {
      "title": "Uma Musume October 30 Update",
-     "summary": "In this maintenance-free update, the new 3-star playable Uma Musume Mejiro Ryan (Note: wait, text says Aines Fushin) Aines Fushin and new support card pickup banners were released, and the \"Agnes Tachyon's Factor Research\" event began.",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fujin and new Support Card pickup, alongside the 'Agnes Tachyon's Factor Research' event.",
      "highlights": [
-      "[3★] Aines Fushin",
-      "[SSR] Mejiro Ryan",
-      "[SR] Kawakami Princess",
-      "Event: \"Agnes Tachyon's Factor Research\" (10/30–11/10)"
+      "★3 Aines Fujin",
+      "SSR Mejiro Ryan",
+      "SR Kawakami Princess",
+      "Event 'Agnes Tachyon's Factor Research' (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing issues in home screen voice lines and training events",
-      "Fixed line break issues in Tamamo Cross SSR episodes"
+      "Fixed mistranslations and spacing errors in home voice lines and training events",
+      "Fixed line breaks in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -27914,7 +28007,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -31051,23 +31144,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features such as Battle Log viewing and battle data on the Pokémon selection screen have been added.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features such as viewing battle logs and battle data on the selection screen have been added.",
      "highlights": [
       "Added Regulation M-C Pokémon and held items",
-      "New feature: Battle Log (records all actions in the current battle)",
+      "New feature: Log View (records all actions in the current battle)",
       "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Slash can now be used"
+      "Can now use Slash"
      ],
      "nerfs": [
-      "Politoed: Cannot use Scratch",
-      "Archaludon: Cannot use Mirror Coat and Metal Burst",
-      "Wish PP changed from 12 to 8",
-      "Strength Sap PP changed from 12 to 8"
+      "Politoed: Can no longer use Scratch",
+      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
+      "Wish PP 12 → 8",
+      "Strength Sap PP 12 → 8"
      ],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -41007,7 +41100,7 @@
    }
   }
  ],
- "updated": 1796937061425,
+ "updated": 1796944580201,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -42014,6 +42107,7 @@
   "1851729137113664",
   "1851729137113884",
   "1851729137114810",
-  "1851729137115206"
+  "1851729137115206",
+  "1851729137116368"
  ]
 }
