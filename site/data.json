@@ -1,6 +1,319 @@
 {
  "items": [
   {
+   "gid": "1851729137113873",
+   "appid": 2073850,
+   "game": "더 파이널스",
+   "date": 1796896841,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137113873",
+   "origTitle": "Jingle Blast is live with update 12.7.0!",
+   "ev": {
+    "s": null,
+    "e": 1734998400
+   },
+   "title": "업데이트 12.7.0: 징글 블라스트 출시",
+   "summary": "더 파이널스 업데이트 12.7.0이 적용되어 6v6 '징글 블라스트' 모드와 겨울 테마의 스타라이트 홀로우를 즐길 수 있습니다. 일일 계약을 완료하고 무료 보상을 획득하며, PC에서는 엔비디아 리플렉스 2를 사용할 수 있습니다.",
+   "highlights": [
+    "6v6 징글 블라스트 모드 추가",
+    "눈으로 뒤덮인 스타라이트 홀로우 전장",
+    "21가지 무료 보상을 제공하는 룰렛 이벤트",
+    "PC버전 엔비디아 리플렉스 2(프레임 워프) 지원",
+    "신규 상점 상품 및 번들 추가"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Update 12.7.0: Jingle Blast Live",
+     "summary": "THE FINALS update 12.7.0 introduces the 6v6 Jingle Blast mode on a snow-covered Starlight Hollow map. Players can complete daily contracts for free holiday rewards and experience up to 74% lower latency with NVIDIA Reflex 2 on PC.",
+     "highlights": [
+      "6v6 Jingle Blast mode is back",
+      "Snow-covered Starlight Hollow map",
+      "Spin the Yule Breakers Wheel for 21 free rewards",
+      "NVIDIA Reflex 2 with Frame Warp now available on PC",
+      "New holiday store bundles available"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "アップデート 12.7.0：ジングル・ブラスト開幕",
+     "summary": "THE FINALSのアップデート12.7.0により、6v6の「ジングル・ブラスト」モードと雪景色となったスターライト・ホロウが登場しました。デイリー契約を完了して無料報酬を受け取り、PC版ではNVIDIA Reflex 2をご利用いただけます。",
+     "highlights": [
+      "6v6のジングル・ブラストモードを追加",
+      "雪に覆われたスターライト・ホロウ",
+      "21種類の無料報酬がもらえるイベント開催",
+      "PC版でNVIDIA Reflex 2（フレームワープ）に対応",
+      "新しいホリデーバンドルを追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "更新 12.7.0：铃儿轰鸣上线",
+     "summary": "《THE FINALS》推出 12.7.0 版本更新，带来 6v6 的“铃儿轰鸣”模式以及白雪皑皑的星光谷地图。玩家可以通过完成每日契约解锁免费节日奖励，PC 端现已支持 NVIDIA Reflex 2。",
+     "highlights": [
+      "加入 6v6 铃儿轰鸣模式",
+      "银装素裹的星光谷地图",
+      "转动轮盘获取 21 种免费奖励",
+      "PC 端现已支持 NVIDIA Reflex 2",
+      "推出全新节日商城捆绑包"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização 12.7.0: Jingle Blast Disponível",
+     "summary": "A atualização 12.7.0 de THE FINALS traz o modo Jingle Blast 6v6 no mapa Starlight Hollow coberto de neve. Os jogadores podem completar contratos diários para obter recompensas gratuitas e aproveitar o NVIDIA Reflex 2 no PC.",
+     "highlights": [
+      "Modo Jingle Blast 6v6 adicionado",
+      "Mapa Starlight Hollow coberto de neve",
+      "Gire a roda para desbloquear 21 recompensas gratuitas",
+      "Suporte ao NVIDIA Reflex 2 com Frame Warp no PC",
+      "Novos pacotes cosméticos de fim de ano na loja"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1851729137113865",
+   "appid": 3274580,
+   "game": "아노 117: 팍스 로마나",
+   "date": 1796896837,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137113865",
+   "origTitle": "Anno 117: Pax Romana – Patch 3.0.2",
+   "title": "아노 117: 팍스 로마나 패치 3.0.2 배포",
+   "summary": "아노 117: 팍스 로마나(Anno 117: Pax Romana) 패치 3.0.2가 배포되었습니다. 이번 패치에서는 피라미드 완성 보상 조정, AI 및 경쟁자 행동 개선, 그리고 다양한 버그와 충돌 현상이 수정되었습니다.",
+   "highlights": [
+    "피라미드 완성 시 모든 지역 섬에 영구적인 신앙 버프 제공 (아이깁투스에서 멀어질수록 효과 감소)",
+    "PS5 메모리 사용량 개선으로 대형 세이브 파일 충돌 감소",
+    "데키무스와 카슈타 여왕의 초기 전쟁 수정 및 데키무스의 함대 건조 능력 개선",
+    "스탬프를 통해 다른 지역 건물이 배치되던 문제 수정",
+    "아이깁투스 'Ulex & Agogae' 연구의 금 비옥도 미적용 문제 해결",
+    "'The Ill-Fated and the Odyssey' 퀘스트 적 함대 무한 스폰 수정"
+   ],
+   "buffs": [
+    "피라미드 완성 시 모든 지역 섬에 영구적인 신앙 버프 제공",
+    "'Lucky Washerwoman' 및 'Aulus Aurius Aureus' 전문가가 라티움과 아이깁투스의 금광 및 금 세척장 모두에 영향",
+    "'Ulex & Agogae' 연구가 아이깁투스의 금광 및 금 세척장에 금 비옥도 제공"
+   ],
+   "nerfs": [],
+   "fixes": [
+    "통계 메뉴가 열릴 때 현재 섬이 미리 선택되지 않던 문제 수정",
+    "지원하지 않는 그래픽 카테서 DLSS 활성화 시 PC 충돌 수정",
+    "비둘기집 건설이나 관개 변경 시 농장 및 농장 필드 카운터가 0으로 초기화되던 문제 수정",
+    "대각선 문 아래로 지나가는 도로에 새로운 도로가 연결되지 않던 문제 수정",
+    "아이깁투스 창고와 곡물 창고에 MSAA 사용 시 하얀 바닥판이 보이던 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Anno 117: Pax Romana – Patch 3.0.2",
+     "summary": "Anno 117: Pax Romana Patch 3.0.2 has been released. This update brings changes to Pyramids completion rewards, AI behavior improvements, and numerous bug and crash fixes.",
+     "highlights": [
+      "Completing the Pyramids now grants a permanent Belief buff across all regions",
+      "Improved PS5 memory usage to reduce crashes with large save games",
+      "Fixed Decimus and Queen of Kashta early war and improved rival ship building",
+      "Stamps no longer allow buildings from other regions to be placed",
+      "Fixed 'Ulex & Agogae' research not providing gold fertility in Aegyptus",
+      "Fixed endless enemy ship spawning during 'The Ill-Fated and the Odyssey' quest"
+     ],
+     "buffs": [
+      "Completing the Pyramids provides a permanent Belief buff on every island across all regions",
+      "'Lucky Washerwoman' and 'Aulus Aurius Aureus' affect both Gold Mines and Gold Washers",
+      "'Ulex & Agogae' research provides gold fertility to Gold Washers and Gold Mines in Aegyptus"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "Fixed Statistics Menu not preselecting the current island when opened",
+      "Fixed a PC crash when DLSS was enabled on unsupported graphics cards",
+      "Fixed farm and plantation field counters resetting when building a dovecote or changing irrigation",
+      "Fixed diagonal gates preventing new roads from connecting beneath them",
+      "Fixed Aegyptus warehouses and granaries showing a white ground plate with MSAA"
+     ]
+    },
+    "ja": {
+     "title": "アノ 117: パックス ロマナ パッチ 3.0.2",
+     "summary": "『アノ 117: パックス ロマナ』のパッチ 3.0.2が配信されました。ピラミッド完成報酬の調整、AIの挙動改善、多数のバグおよびクラッシュの修正が行われています。",
+     "highlights": [
+      "ピラミッド完成時に全地域の島で永続的な信仰バフを付与",
+      "PS5のメモリ使用量を改善し、大規模セーブデータでのクラッシュを軽減",
+      "デキ무스와 カ슈타女王の早期戦争を修正し、ライバルの艦隊建造を改善",
+      "スタンプによる他地域の建築物配置を禁止",
+      "アイギプ투スの「Ulex & Agogae」研究が金肥沃度を提供しない問題を修正",
+      "「The Ill-Fated and the Odyssey」クエストでの敵艦無限スポーンを修正"
+     ],
+     "buffs": [
+      "ピラミッド完成時、全地域の島で永続的な信仰バフを獲得",
+      "「Lucky Washerwoman」「Aulus Aurius Aureus」がラティウムとアイギプ투스의金鉱と洗金場に効果を発揮",
+      "「Ulex & Agogae」研究がアイギプ투스의洗金場と金鉱に金の肥沃度を付与"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "統計メニューを開いたときに現在の島が事前選択されない問題を修正",
+      "非対応グラフィックボードでDLSSを有効にした際のPCクラッシュを修正",
+      "鳩舎の建設や灌漑の変更時に農場や農園のフィールドカウンターがリセットされる問題を修正",
+      "対角線の門の下を走る道路に新しい道路を接続できない問題を修正",
+      "MSAA使用時にアイギプ투스의倉庫や穀倉に白い地面プレートが表示される問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "纪元 117：罗马和平 - 3.0.2 补丁",
+     "summary": "《纪元 117：罗马和平》3.0.2 补丁现已发布。本次更新调整了金字塔完成奖励，改进了 AI 行为，并修复了大量漏洞及崩溃问题。",
+     "highlights": [
+      "完成金字塔现在可为所有区域的岛屿提供永久的信仰增益",
+      "改进 PS5 内存使用，减少大型存档导致的崩溃",
+      "修复了德西穆斯与卡什塔女王的早期战争，并改善了竞争对手的造船能力",
+      "印章不再允许放置属于其他区域的建筑",
+      "修复了“Ulex & Agogae”研究未在埃及提供黄金肥沃度的问题",
+      "修复了“命运多舛与奥德赛”任务中敌方船只无限刷新的问题"
+     ],
+     "buffs": [
+      "完成金字塔可在所有区域的所有岛屿上提供永久的信仰增益",
+      "“Lucky Washerwoman”和“Aulus Aurius Aureus”现在影响拉丁姆和埃及的金矿与洗金厂",
+      "“Ulex & Agogae”研究为埃及的洗金厂和金矿提供黄金肥沃度"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "修复了打开统计菜单时未预先选择当前岛屿的问题",
+      "修复了在不支持的显卡上启用 DLSS 时 PC 崩溃的问题",
+      "修复了建造鸽舍或更改灌溉时农场和田地计数器重置为零的问题",
+      "修复了对角大门阻止新道路连接下方道路的问题",
+      "修复了在使用 MSAA 时埃及仓库和粮仓显示白色底板的问题"
+     ]
+    },
+    "pt": {
+     "title": "Anno 117: Pax Romana – Atualização 3.0.2",
+     "summary": "A atualização 3.0.2 de Anno 117: Pax Romana foi lançada. Esta atualização traz ajustes nas recompensas de conclusão das Pirâmides, melhorias no comportamento de IA e diversas correções de bugs e travamentos.",
+     "highlights": [
+      "Concluir as Pirâmides agora concede um bônus permanente de Crença em todas as ilhas de todas as regiões",
+      "Uso de memória do PS5 aprimorado para reduzir travamentos com salvamentos grandes",
+      "Corrigido o início antecipado de guerra entre Décimo e a Rainha de Kashta e melhoria na construção de frotas rivais",
+      "Carimbos não permitem mais a colocação de edifícios de outras regiões",
+      "Corrigido o problema da pesquisa 'Ulex & Agogae' não fornecer fertilidade de ouro no Egito",
+      "Corrigido o renascimento infinito de navios inimigos na missão 'The Ill-Fated and the Odyssey'"
+     ],
+     "buffs": [
+      "Concluir as Pirâmides fornece um bônus permanente de Crença em todas as ilhas",
+      "Os especialistas 'Lucky Washerwoman' e 'Aulus Aurius Aureus' afetam minas de ouro e lavadores de ouro no Lácio e no Egito",
+      "A pesquisa 'Ulex & Agogae' fornece fertilidade de ouro para lavadores e minas de ouro no Egito"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido o Menu de Estatísticas que não pré-selecionava a ilha atual ao ser aberto",
+      "Corrigido travamento no PC ao ativar DLSS em placas de vídeo sem suporte",
+      "Corrigido o reset do contador de campos de fazenda ao construir um pombal ou alterar irrigação",
+      "Corrigido portões diagonais impedindo a conexão de novas estradas",
+      "Corrigido armazéns e celeiros do Egito exibindo uma placa de base branca ao usar MSAA"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1851729137113717",
+   "appid": 1973530,
+   "game": "림버스 컴퍼니",
+   "date": 1796894184,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137113717",
+   "origTitle": "Notice: Dec. 10th, 2026 Known Issues and Hotfix ETA",
+   "title": "12월 10일 알려진 이슈 및 핫픽스 안내",
+   "summary": "림버스 컴퍼니 12월 10일 업데이트 이후 확인된 알려진 이슈와 임시 조치 사항이 안내되었습니다. 전투 진행 불가 현상 및 누락된 애니메이션 등의 수정이 이루어졌으며, 추가적인 이슈는 향후 정기 업데이트를 통해 해결될 예정입니다.",
+   "highlights": [
+    "특정 8.5-1 스테이지 전투 진행 불가 현상 임시 조치 (출혈 피해를 받지 않음 효과 추가)",
+    "흑운회 시지부 숙련자 뫼르소 스킬의 고유 합 승리 애니메이션 누락 수정",
+    "(영문) 도감 제작 업적 조건 오역 수정",
+    "8.5-1 오탈자 및 대사 누락 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "일부 8.5-1 스테이지 전투 진행 불가 현상 임시 수정",
+    "흑운회 시지부 숙련자 뫼르소의 '절사교살' 및 '백사절명사란' 고유 합 승리 애니메이션 추가",
+    "(영문) 스키마크래프트 업적 조건 오역 수정",
+    "8.5-1 오탈자 및 누락된 보이스 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Dec. 10th Known Issues and Hotfix Notice",
+     "summary": "Limbus Company has announced known issues identified after the Dec. 10th update along with hotfix details. Temporary fixes have been applied for progression blockers and missing animations, while other issues will be resolved in a future scheduled update.",
+     "highlights": [
+      "Temporary fix for battle progression issues in certain Ch. 8.5-1 stages by adding 'Does not take Bleed damage'",
+      "Fixed missing unique Clash Win animations for Heishou Pack - Si Branch Adept Meursault's skills",
+      "(EN Only) Fixed incorrect translation in Schemacraft Achievement condition",
+      "Fixed typos and missing voicelines in Ch. 8.5-1"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Addressed battle progression issues in certain Ch. 8.5-1 stages",
+      "Restored missing unique Clash Win animations for Heishou Pack - Si Branch Adept Meursault",
+      "Fixed incorrect translation in Schemacraft Achievement condition (EN Only)",
+      "Fixed typos and missing voicelines in Ch. 8.5-1"
+     ]
+    },
+    "ja": {
+     "title": "12月10日 既知の問題およびホットフィックスのご案内",
+     "summary": "『Limbus Company』の12月10日のアップデート後に確認された既知の問題とホットフィックス情報が案内されました。進行不能バグやアニメーションの欠落などが修正され、その他の問題は今後の定期メンテナンスで修正される予定です。",
+     "highlights": [
+      "特定のエピソード8.5-1ステージでの戦闘進行不可現象に対する一時的な修正（出血ダメージを受けない効果の追加）",
+      "黒雲会・巳支部熟練者グレゴールの代わりに뫼르소の該当スキルにおける固有のクラッシュ勝利アニメーションの欠落を修正",
+      "(ENのみ) スキーマクラフト実績条件の誤訳を修正",
+      "エピソード8.5-1の誤字およびボイスの欠落を修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "エピソード8.5-1の一部ステージにおける戦闘進行不可の一時的修正",
+      "黒雲会・巳支部熟練者 뫼르소の固有クラッシュ勝利アニメーションを追加",
+      "(ENのみ) スキーマクラフト実績条件の誤訳を修正",
+      "エピソード8.5-1の誤字と音声の欠落を修正"
+     ]
+    },
+    "zh": {
+     "title": "12月10日已知问题及热修公告",
+     "summary": "Limbus Company公布了12月10日更新后发现的已知问题及热修详情。官方已对战斗卡死及缺失动画等问题进行了临时处理，其余问题将在后续定期更新中修复。",
+     "highlights": [
+      "临时修复特定8.5-1关卡无法推进战斗的问题（添加“不受流血伤害”效果）",
+      "修复黑云会·巳支部熟练者默尔索相关技能缺少独特拼点胜利动画的问题",
+      "（仅英文）修复图纸制作成就条件的翻译错误",
+      "修复8.5-1中的错别字及缺失语音"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "临时修复特定8.5-1关卡战斗无法推进的问题",
+      "补全黑云会·巳支部熟练者默尔索技能的独特拼点胜利动画",
+      "（仅英文）修复图纸制作成就条件的翻译错误",
+      "修复8.5-1错别字与缺失语音"
+     ]
+    },
+    "pt": {
+     "title": "Problemas Conhecidos e Hotfix de 10 de Dez.",
+     "summary": "A Limbus Company divulgou os problemas conhecidos identificados após a atualização de 10 de dezembro e os detalhes do hotfix. Correções temporárias foram aplicadas para travamentos de progresso e animações ausentes, enquanto outros problemas serão resolvidos em uma atualização agendada.",
+     "highlights": [
+      "Correção temporária para problemas de progresso em certos estágios do Cap. 8.5-1 (adicionado efeito de não receber dano de Sangramento)",
+      "Corrigida a ausência de animações exclusivas de vitória de choque para as habilidades do Meursault Adepto do Ramo Si do Pacote Heishou",
+      "(Apenas EN) Corrigida tradução incorreta em condição de conquista do Schemacraft",
+      "Corrigidos erros de digitação e falas ausentes no Cap. 8.5-1"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Correção temporária para travamento de batalha em estágios do Cap. 8.5-1",
+      "Adicionadas animações exclusivas de vitória de choque para Meursault Adepto do Ramo Si do Pacote Heishou",
+      "Corrigida tradução incorreta em conquista (Apenas EN)",
+      "Corrigidos erros de digitação e falas ausentes no Cap. 8.5-1"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1851729137113395",
    "appid": 5019180,
    "game": "에픽세븐",
@@ -12470,13 +12783,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotating out this season. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview, final content is subject to change)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' launches on December 1st, Battlegrounds Ratings reset",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds Rating reset",
       "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
-      "Return of Timewarp Tavern: Use Chronum to purchase special cards on turns 6 and 9",
-      "Trinkets removed for the season, Stealth keyword excluded from the bonus pool",
+      "New Heroes: Eternus, Boss Vaneasa (Hero Power 'Sharp Strategy')",
+      "Timewarp Tavern Returns: Purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -21723,17 +22036,17 @@
    "i18n": {
     "en": {
      "title": "Uma Musume October 30 Update",
-     "summary": "In a maintenance-free update, new playable ★3 Uma Musume Aines Fujin and new support card pick-ups were released, along with the 'Agnes Tachyon's Factor Research' event.",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fugin, new support card pickups, and the 'Agnes Tachyon's Factor Research' event.",
      "highlights": [
-      "★3 Aines Fujin",
+      "★3 Aines Fugin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event 'Agnes Tachyon's Factor Research' (10/30 - 11/10)"
+      "Event 'Agnes Tachyon's Factor Research' (10/30 ~ 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home screen voices and training events",
+      "Fixed mistranslations and spacing errors in home voices and training events",
       "Fixed line breaks in Tamamo Cross SSR episode"
      ]
     }
@@ -26099,7 +26412,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -29236,23 +29549,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Regulation M-C Pokémon and items have been added, and battle balance has been adjusted. New features include Battle Log viewing and team preview battle data.",
+     "summary": "Regulation M-C Pokémon and items have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
      "highlights": [
-      "Added Regulation M-C Pokémon and Held Items",
-      "New Feature: Log View (records all actions from the current battle)",
-      "New Feature: Team Preview Support (displays battle data on the Pokémon selection screen)"
+      "Added Regulation M-C Pokémon and held items",
+      "New Feature: Log View (records all actions of the current battle)",
+      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Cannot use Scratch",
-      "Archaludon: Cannot use Mirror Coat and Metal Burst",
-      "Wish PP 12 → 8",
-      "Strength Sap PP 12 → 8"
+      "Poliroad: Scratch can no longer be used",
+      "Archaludon: Mirror Coat and Metal Burst can no longer be used",
+      "Wish PP 12 -> 8",
+      "Strength Sap PP 12 -> 8"
      ],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -39192,7 +39505,7 @@
    }
   }
  ],
- "updated": 1796889165086,
+ "updated": 1796896934172,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -40192,6 +40505,8 @@
   "1851095567593082",
   "1851729137109070",
   "1851729137109611",
-  "1851729137111579"
+  "1851729137111579",
+  "1851729137113792",
+  "1851729137113664"
  ]
 }
