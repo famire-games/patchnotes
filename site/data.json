@@ -1,6 +1,119 @@
 {
  "items": [
   {
+   "gid": "1851729137115632",
+   "appid": 1190970,
+   "game": "하우스 플리퍼 2",
+   "date": 1796925630,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137115632",
+   "origTitle": "❄️ New Update and Christmas Contest! 🎁",
+   "title": "겨울 업데이트 및 크리스마스 콘테스트 출시",
+   "summary": "하우스 플리퍼 2에 새로운 겨울 환경, 170개 이상의 신규 아이템, 그리고 다양한 구매자 및 편의성 개선 사항이 적용되었습니다. 또한 누락된 모드 콘텐츠 경고 및 자동 콘텐츠 라이브러리 새로고침 기능이 추가되었습니다.",
+   "highlights": [
+    "신규 겨울 환경 '눈 덮인 숲' 및 빈 부지 추가",
+    "170개 이상의 신규 아이템(커튼, 가구, 식물 시즌 카테고리 등) 추가",
+    "아이템 하이라이트 기능 개선 및 깜빡임 현상 수정",
+    "필수 모드 누락 시 경고 표시 및 모드 활성화 시 콘텐츠 복구",
+    "Steam 도전 과제 달성률 계산 방식 변경 (소유한 DLC 기준)",
+    "크리스마스 쇼핑을 주제로 한 신규 커뮤니티 콘테스트 개최"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "카펫 타일 및 패브릭 롤이 손에 들었을 때 하얗게 보이던 문제 수정",
+    "화면 중심에서 멀리 떨어진 벽과 아이템이 깜빡이던 현상 수정",
+    "mod.io에서 다운로드한 대형 작업 저장 실패 문제 수정",
+    "새로 업로드한 커스텀 사진이 필수 콘텐츠로 저장되지 않던 문제 수정",
+    "[협동] Sakura DLC 등의 하우스 판매 도전 과세가 세션의 모든 플레이어에게 해제되도록 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Winter Update and Christmas Contest",
+     "summary": "House Flipper 2 has received a festive winter update featuring a new snowy forest environment, over 170 new items, and various quality-of-life improvements. Buyers, performance, and mod handling have also been upgraded.",
+     "highlights": [
+      "Added a new winter environment: Snowy Forest with an empty plot",
+      "Over 170 new items including seasonal plants, new curtains, and custom text signs",
+      "Item highlighting is now faster, more precise, and flicker-free",
+      "Added warnings for missing mods and automatic restoration when enabled",
+      "Steam achievement completion percentage now depends only on owned content/DLCs",
+      "New Community Contest focused on holiday shopping spots"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed carpet tile and fabric rolls looking plain white in hand",
+      "Fixed walls, wallpapers, and items flickering far from level center",
+      "Fixed large jobs downloaded from mod.io failing to save",
+      "Fixed newly uploaded custom pictures not saving as required content",
+      "[Co-op] House-selling achievements now unlock for everyone in the session"
+     ]
+    },
+    "ja": {
+     "title": "冬のアップデート＆クリスマスコンテスト開催",
+     "summary": "『ハウスフリッパー2』に新しい冬の環境、170種類以上の新アイテム、および様々な品質改善を含むアップデートが配信されました。購入者の挙動やMODの管理機能も向上しています。",
+     "highlights": [
+      "新しい冬の環境「雪の森」と空き地を追加",
+      "シーズンごとの植物や新しいカーテンなど170点以上の新アイテムを追加",
+      "アイテムのハイライトがより高速で正確になり、ちらつきを解消",
+      "必要なMODが不足している場合の警告表示と、有効化時の自動復元機能",
+      "Steamの実績達成率が所持しているコンテンツ/DLCに基づいて計算される仕様に変更",
+      "ホリデーショッピングをテーマにした新しいコミュニティコンテストを開催"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "手に持ったカーペットタイルやファブリックロールが真っ白に見える不具合を修正",
+      "レベルの中心から離れた壁やアイテムがちらつく不具合を修正",
+      "mod.ioからダウンロードした大きなジョブの保存失敗を修正",
+      "新しくアップロードしたカスタム写真が必須コンテンツとして保存されない不具合を修正",
+      "[協力プレイ] 家の売却実績がセッション内の全員に正しく解除されるように修正"
+     ]
+    },
+    "zh": {
+     "title": "冬季更新与圣诞比赛上线",
+     "summary": "《房产达人 2》现已推出节日冬季更新，带来全新的雪地森林环境、170多件新物品以及多项便利性改进。同时优化了买家机制、MOD处理和成就系统。",
+     "highlights": [
+      "新增冬季环境：积雪森林及一块空地",
+      "加入170多件新物品，包括季节性植物、全新窗帘和自定义文本标牌",
+      "物品高亮显示变得更快、更精确且不再闪烁",
+      "进入缺少MOD的房产时会显示警告，启用MOD后自动恢复内容",
+      "Steam成就完成度现在基于实际拥有的内容和DLC计算",
+      "举办以节日购物为主题的全新社区比赛"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了地毯砖和布料卷拿在手中时显示为纯白色的问题",
+      "修复了远离关卡中心的墙壁、壁纸和物品闪烁的问题",
+      "修复了从 mod.io 下载的大型任务保存失败的问题",
+      "修复了新上传的自定义图片未被保存为所需内容的问题",
+      "[联机] 房屋出售成就现在会为战局中的所有玩家解锁"
+     ]
+    },
+    "pt": {
+     "title": "Atualização de Inverno e Concurso de Natal",
+     "summary": "House Flipper 2 recebeu uma atualização festiva de inverno com um novo ambiente de floresta nevada, mais de 170 novos itens e várias melhorias de qualidade de vida. O sistema de compradores e o gerenciamento de mods também foram aprimorados.",
+     "highlights": [
+      "Adicionado novo ambiente de inverno: Floresta Nevada com um terreno vazio",
+      "Mais de 170 novos itens, incluindo plantas sazonais, novas cortinas e placas personalizadas",
+      "O destaque de itens agora é mais rápido, preciso e sem piscar",
+      "Avisos para mods ausentes e restauração automática ao reativar os mods necessários",
+      "A porcentagem de conclusão de conquistas da Steam agora considera apenas o conteúdo que você possui",
+      "Novo Concurso da Comunidade focado em locais de compras de fim de ano"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido o visual branco liso de azulejos de carpete e rolos de tecido na mão",
+      "Corrigido piscar de paredes, papéis de parede e itens distantes do centro do nível",
+      "Corrigido erro de salvamento em trabalhos grandes baixados do mod.io",
+      "Corrigidas fotos personalizadas recém-enviadas que não salvavam como conteúdo necessário",
+      "[Co-op] Conquistas de venda de casas agora são desbloqueadas para todos na sessão"
+     ]
+    }
+   }
+  },
+  {
    "split": true,
    "gid": "hs:24323167",
    "appid": "hs",
@@ -14172,13 +14285,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are removed for this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on official preview, final details may vary)",
      "highlights": [
       "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds Rating reset",
-      "New Keywords: Sturdy (takes 50% less damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Murozond (Hero Power 'Razor Strategy')",
-      "Return of the Timewarp Tavern: Purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword excluded from the bonus pool",
+      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New Heroes: Eternus, Boss Vanesa (Hero Power 'Sharpened Strategy')",
+      "Return of the Timewarp Tavern: purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotated out of the season, Stealth keyword excluded from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -23425,18 +23538,18 @@
    "i18n": {
     "en": {
      "title": "Uma Musume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fushigin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fujin and new support card pickups, along with the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fushigin",
+      "★3 Aines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
+      "Event \"Agnes Tachyon's Factor Research\" (10/30 ~ 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home screen voices and training events",
-      "Fixed line break issues in Tamamo Cross SSR episodes"
+      "Fixed mistranslations and spacing errors in Home voices and training events",
+      "Fixed line break in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -30938,20 +31051,20 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features such as viewing battle logs and battle data on the selection screen have been added.",
+     "summary": "Pokémon and items for Regulation M-C have been added and battle balance has been adjusted. New features such as battle log viewing and battle data on the selection screen have been introduced.",
      "highlights": [
-      "Added Regulation M-C Pokémon and held items",
-      "New feature: Log View (records all actions in the current battle)",
-      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "Added Pokémon and held items for Regulation M-C",
+      "New Feature: Log View (records all actions of the current battle)",
+      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Slash can now be used"
+      "Can now use Slash"
      ],
      "nerfs": [
-      "Politoed: Cannot use Scratch",
-      "Archaludon: Cannot use Mirror Coat and Metal Burst",
-      "Wish PP reduced from 12 to 8",
-      "Strength Sap PP reduced from 12 to 8"
+      "Politoed: Can no longer use Scratch",
+      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
+      "Wish PP 12 → 8",
+      "Strength Sap PP 12 → 8"
      ],
      "fixes": [
       "Fixed some bugs"
@@ -40894,7 +41007,7 @@
    }
   }
  ],
- "updated": 1796923862914,
+ "updated": 1796930382137,
  "merged": [
   "1849827110445079",
   "1849827110428767",
