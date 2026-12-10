@@ -1,6 +1,73 @@
 {
  "items": [
   {
+   "gid": "1851729137113395",
+   "appid": 5019180,
+   "game": "에픽세븐",
+   "date": 1796888071,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137113395",
+   "origTitle": "12/10 (Thu) Maintenance Notice",
+   "ev": {
+    "s": 1607585400,
+    "e": 1607698740
+   },
+   "title": "12월 10일(목) 점검 완료 안내",
+   "summary": "에픽세븐 12월 10일(목) 정기 점검이 종료되었습니다. 점검 보상으로 생명의 잎사귀 4개가 지급되며, 우편함에서 수령하실 수 있습니다.",
+   "highlights": [
+    "12월 10일(목) 07:30 UTC 점검 종료",
+    "점검 보상: 생명의 잎사귀 4개 (보관 기간 7일)"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "12/10 (Thu) Maintenance Completion Notice",
+     "summary": "The Epic Seven maintenance on Thursday, 12/10 has concluded. Leif x4 has been provided as maintenance compensation and can be claimed from your mailbox.",
+     "highlights": [
+      "Maintenance ended on 12/10 (Thu) at 07:30 UTC",
+      "Maintenance Compensation: Leif x4 (Storage Period: 7 Days)"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "12/10(木) メンテナンス終了のお知らせ",
+     "summary": "エピックセブン 12/10(木)のメンテナンスが終了いたしました。メンテナンスのお詫びとして生命の葉4個がメールボックスに配布されます。",
+     "highlights": [
+      "12/10(木) 07:30 UTC メンテナンス終了",
+      "メンテナンス報酬：生命の葉 x4（受取期間7日）"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "12/10(周四)更新维护完成公告",
+     "summary": "《第七史诗》12/10(周四)的维护已结束。发放了叶子x4作为维护补偿，请在游戏内信箱中领取。",
+     "highlights": [
+      "12/10(周四) 07:30 UTC 维护结束",
+      "维护补偿：叶子 x4（保管期限7天）"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Aviso de Conclusão de Manutenção (10/12 Qui)",
+     "summary": "A manutenção do Epic Seven de quinta-feira, 10/12, foi concluída. Folhas x4 foram enviadas como compensação da manutenção e podem ser resgatadas na caixa de correio.",
+     "highlights": [
+      "Manutenção encerrada em 10/12 (Qui) às 07:30 UTC",
+      "Compensação de Manutenção: Folhas x4 (Prazo de Armazenamento: 7 Dias)"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1851729137113017",
    "appid": 2074920,
    "game": "퍼스트 디센던트",
@@ -12403,13 +12470,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time Duos Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotating out this season. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts December 1st; Battlegrounds ratings reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Vanescula (Hero Power 'Sharp Strategy')",
-      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword removed from the bonus pool",
+      "Battlegrounds Season 15 'Twisted Empire' launches on December 1st, Battlegrounds Ratings reset",
+      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New Heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
+      "Return of Timewarp Tavern: Use Chronum to purchase special cards on turns 6 and 9",
+      "Trinkets removed for the season, Stealth keyword excluded from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -21656,18 +21723,18 @@
    "i18n": {
     "en": {
      "title": "Uma Musume October 30 Update",
-     "summary": "In this maintenance-free update, the new playable ★3 Uma Musume Aines Fujin and new support card pickup banners were released, and the \"Agnes Tachyon's Factor Research\" event began.",
+     "summary": "In a maintenance-free update, new playable ★3 Uma Musume Aines Fujin and new support card pick-ups were released, along with the 'Agnes Tachyon's Factor Research' event.",
      "highlights": [
       "★3 Aines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
+      "Event 'Agnes Tachyon's Factor Research' (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing issues in home screen voice lines and training events",
-      "Fixed line break issues in Tamamo Cross SSR episodes"
+      "Fixed mistranslations and spacing errors in home screen voices and training events",
+      "Fixed line breaks in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -26032,7 +26099,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -29169,23 +29236,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features such as battle log viewing and battle data display on the selection screen have been added.",
+     "summary": "Regulation M-C Pokémon and items have been added, and battle balance has been adjusted. New features include Battle Log viewing and team preview battle data.",
      "highlights": [
-      "Added Pokémon and held items for Regulation M-C",
-      "New feature: Log View (records all actions in the current battle)",
-      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "Added Regulation M-C Pokémon and Held Items",
+      "New Feature: Log View (records all actions from the current battle)",
+      "New Feature: Team Preview Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Can now use Slash"
+      "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Scratch",
-      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP changed from 12 to 8",
-      "Strength Sap PP changed from 12 to 8"
+      "Politoed: Cannot use Scratch",
+      "Archaludon: Cannot use Mirror Coat and Metal Burst",
+      "Wish PP 12 → 8",
+      "Strength Sap PP 12 → 8"
      ],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -39125,7 +39192,7 @@
    }
   }
  ],
- "updated": 1796881389003,
+ "updated": 1796889165086,
  "merged": [
   "1849827110445079",
   "1849827110428767",
