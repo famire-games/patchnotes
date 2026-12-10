@@ -1,6 +1,499 @@
 {
  "items": [
   {
+   "gid": "1851729137114409",
+   "appid": 534380,
+   "game": "다잉 라이트 2",
+   "date": 1796907649,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137114409",
+   "origTitle": "Winter Update is here! – 1.31 – Dying Light 2: Stay Human",
+   "ev": {
+    "s": 1702166400,
+    "e": 1707955199
+   },
+   "title": "다잉 라이트 2 패치 1.31: 겨울 업데이트 및 하이스테이크 모드",
+   "summary": "다잉 라이트 2에 빌레도르를 겨울 배경으로 바꾸고 새로운 '하이스테이크 모드'와 6주간의 '윈터 테일즈' 이벤트, 무료 평판 패스를 추가하는 패치 1.31이 적용되었습니다. 플레이어는 제한된 장비와 아군 피해가 적용되는 하드코어 모드를 즐길 수 있으며, 다양한 이벤트 보상과 평판 패스 보상을 획득할 수 있습니다.",
+   "highlights": [
+    "새로운 6주간의 '윈터 테일즈' 이벤트 및 무료 평판 패스 추가",
+    "장비 제한, 아군 피해, 사망 시 장비 드롭이 적용되는 고난도 '하이스테이크 모드' 도입",
+    "냉동 효과가 있는 '퍼마프로스트' 무기 세트 및 '하이라이즈 로닌' 복장 제공",
+    "테클랜드 35주년 기념 'Survivor Since '91' 부적 지급",
+    "오픈 월드 현상금, 타워 레이드, UGC 맵을 통한 평판 포인트 획득 가능"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Dying Light 2 Patch 1.31: Winter Update & High-Stakes Mode",
+     "summary": "Patch 1.31 brings the Winter Update to Dying Light 2, featuring a six-week Winter Tales event, a hardcore High-Stakes Mode, and a free Reputation Pass. Survivors can brave the snowy Villedor while managing restricted gear, friendly fire, and earning unique holiday rewards.",
+     "highlights": [
+      "Introduces a 6-week 'Winter Tales' seasonal event and a free Reputation Pass",
+      "Adds the hardcore 'High-Stakes Mode' with restricted gear, friendly fire, and item drops on death",
+      "Unlock the 'Permafrost' weapon set, 'Highrise Ronin' outfit, and ammo blueprints via the Pass",
+      "Techland 35th anniversary celebration rewards players with the 'Survivor Since '91' charm",
+      "Earn Reputation Points through Open World Bounties, Tower Raid, and UGC maps"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "ダイイングライト2 パッチ1.31：ウィンターアップデート＆ハイステークスモード",
+     "summary": "『ダイイングライト2』にパッチ1.31が配信され、冬仕様のビルドール、6週間の「ウィンターテイルズ」イベント、ハードコアな「ハイステークスモード」、無料のレピュテーションパスが追加されました。プレイヤーは制限された装備やフレンドリーファイアのある過酷な環境で、新しい報酬を獲得できます。",
+     "highlights": [
+      "6週間の季節イベント「ウィンターテイルズ」と無料レピュテーションパスを追加",
+      "装備制限・フレンドリーファイア・死亡時アイテムドロップがある「ハイステークスモード」を導入",
+      "凍結効果のある「パーマフロスト」武器セットや「ハイライズ・ローニン」衣装を入手可能",
+      "テクランド35周年を記念して「Survivor Since '91」チャームを配布",
+      "オープンワールドバウンティ、タワーレイド、UGCマップでレピュテーションポイントを獲得可能"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "消逝的光芒2 补丁 1.31：冬季更新与高风险模式",
+     "summary": "《消逝的光芒2》推出 1.31 版本补丁，为维勒多带来冬季风貌，并加入长达六周的“冬日童话”活动、全新的“高风险模式”以及免费声望通行证。玩家可以在更具挑战性的规则下体验游戏，并赢取独特的节日奖励。",
+     "highlights": [
+      "推出为期 6 周的“冬日童话”季节活动与免费声望通行证",
+      "加入包含装备限制、友军伤害及死亡掉落物品的高难度“高风险模式”",
+      "通过声望通行证解锁“永久冻土”武器套装和“高层浪人”服装",
+      "为庆祝 Techland 35 周年，向玩家发放“Survivor Since '91”护符",
+      "可通过开放世界赏金、尖塔突袭和 UGC 地图赚取声望点数"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Dying Light 2 Update 1.31: Atualização de Inverno e Modo de Alto Risco",
+     "summary": "A atualização 1.31 de Dying Light 2 traz o evento de inverno com Villedor coberta de neve, um Passe de Reputação gratuito e o desafiador Modo de Alto Risco. Os sobreviventes podem aproveitar novos conteúdos sazonais, itens exclusivos e mecânicas hardcore de sobrevivência.",
+     "highlights": [
+      "Adiciona o evento sazonal 'Contos de Inverno' de 6 semanas e um Passe de Reputação gratuito",
+      "Introduz o 'Modo de Alto Risco' com equipamento limitado, fogo amigo e perda de itens ao morrer",
+      "Desbloqueie o conjunto de armas 'Permafrost' e a roupa 'Highrise Ronin' através do Passe",
+      "Recompensa de aniversário de 35 anos da Techland com o amuleto 'Survivor Since '91'",
+      "Ganhe Pontos de Reputação em Caçadas de Mundo Aberto, Tower Raid e mapas do UGC"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1851729137114405",
+   "appid": 2507950,
+   "game": "델타 포스",
+   "date": 1796907647,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137114405",
+   "origTitle": "Cozy Winter Is Coming & Mid-Season Balance Adjustments",
+   "ev": {
+    "s": 1796947200,
+    "e": 1799539199
+   },
+   "title": "아늑한 겨울 업데이트 및 시즌 중반 밸런스 조정",
+   "summary": "델타 포스가 무점검 업데이트를 통해 사일런트 비기닝 뽑기 이벤트, 타지의 행복 실험 등 다양한 신규 이벤트를 시작하고 무기 및 오퍼레이터 밸런스를 조정했습니다. 또한 데토네이션 아레나 D0 시즌 후반부 돌입과 함께 전장 및 게임 내 최적화가 적용되었습니다.",
+   "highlights": [
+    "사일런트 비기닝 시리즈 레전더리 총기 외형 뽑기 이벤트 진행",
+    "타지의 행복 실험 및 코지 윈터 교환소 이벤트 개방",
+    "블랙 사이트 사격장 업그레이드 및 신규 수집품 퀸 피스 추가",
+    "데토네이션 아레나 D0 시즌 후반부 시작",
+    "RM277, SVCH, 카르-15 등 주요 무기 및 N-Two, 마르텔로 등 오퍼레이터 밸런스 조정",
+    "제니스 포트 전장 구조 및 점령 시간 조정"
+   ],
+   "buffs": [
+    "RM277 돌격소총 정확도 증가",
+    "SVCH 지정사수소총 확장 탄창 용량 증가 (20발 -> 25발)",
+    "CAR-15 및 AKS-74 돌격소총 데미지 상향",
+    "오퍼레이터 '마르텔로' 아리에테 점프 슬램 범위 및 각도 증가",
+    "오퍼레이터 'N-Two' 프로스트 런처 조작감 개선 및 퓨즈 지속시간 단축"
+   ],
+   "nerfs": [
+    "5.56x45mm 소이탄 번 효과 스택당 데미지 및 최대 중첩 감소",
+    "AN-94 돌격소총 헤드샷 배율 및 데미지 감소",
+    "KC-17 돌격소총 데미지 감소",
+    "스팅어 하이브테크 권총 치유량 및 지속시간 감소",
+    "셰퍼드 GE2 수류탄 최대 데미지 감소"
+   ],
+   "fixes": [
+    "콘솔 버전에서 특수 블렌드 음료를 사용할 수 없던 문제 수정",
+    "GTQ-35 아스트로나비게이션 부품 파괴 확률 비정상 현상 수정",
+    "모바일 버전 라얄리 그로브에서 끼임 현상이 발생하던 위치 수정",
+    "사격장 지면 텍스트 표시 문제 수정",
+    "5.56x45mm 소이탄 반동 페널티가 적용되지 않던 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Cozy Winter Update & Mid-Season Balance Adjustments",
+     "summary": "Delta Force has rolled out a seamless update introducing the Silent Beginning draw event, Taj's Happiness Experiment, and mid-season balance adjustments. The update also marks the start of the second half of Detonation Arena D0 alongside various gameplay and map optimizations.",
+     "highlights": [
+      "Silent Beginning Legendary firearm Lucky Draw event launched",
+      "Taj's Happiness Experiment and Cozy Winter Exchange events now open",
+      "New Black Site Firing Range upgrade and Queen Piece collectible added",
+      "Second half of Detonation Arena D0 season begins",
+      "Weapon and Operator balance adjustments for RM277, SVCH, N-Two, Martelo, and more",
+      "Zenith Port Warfare map optimizations and objective duration changes"
+     ],
+     "buffs": [
+      "RM277 Assault Rifle accuracy increased from 44 to 50",
+      "SVCH Marksman Rifle extended mag capacity increased to 25",
+      "CAR-15 and AKS-74 damage increased",
+      "Operator Martelo's Ariete jump-slam radius and charge angle increased",
+      "Operator N-Two's Frost Launcher handling feel and fuse duration improved"
+     ],
+     "nerfs": [
+      "5.56x45mm CINDER Incendiary Round burn damage per stack and max stacks reduced",
+      "AN-94 Assault Rifle headshot damage multiplier and damage falloff reduced",
+      "KC-17 Assault Rifle damage reduced from 31 to 29",
+      "Stinger's Hive-Tech Pistol instant heal and duration reduced",
+      "Shepherd's GE2 Frag Grenade max damage reduced from 98 to 90"
+     ],
+     "fixes": [
+      "Fixed an issue on console where special blend beverage could not be used in Operations",
+      "Fixed abnormal part destruction probability for GTQ-35 - Astronavigation",
+      "Fixed several locations on mobile causing players to get stuck in Layali Grove",
+      "Fixed display issues with ground text in the Firing Range",
+      "Fixed an issue where recoil penalty for 5.56x45mm CINDER was not applied"
+     ]
+    },
+    "ja": {
+     "title": "コージーウィンターアップデート＆シーズン中盤バランス調整",
+     "summary": "デルタフォースはダウンタイムなしのアップデートを実施し、「サイレント・ビギニング」抽選イベントやタジの幸福実験などの新イベント、およびシーズン中盤のバランス調整を適用しました。デトネーションアリーナD0シーズン後半戦の開始や、様々なマップの最適化も含まれています。",
+     "highlights": [
+      "「サイレント・ビギニング」レジェンダリー銃器スキン抽選イベント開催",
+      "「タジの幸福実験」および「コージーウィンター交換所」イベント開放",
+      "ブラックサイト射撃場のアップグレードと新規収集品「クイーンの駒」の追加",
+      "デトネーションアリーナD0シーズン後半戦の開始",
+      "RM277、SVCH、N-Two、マルテロなどの武器およびオペレーターのバランス調整",
+      "「ゼニスポート」マップの構造および占領時間の調整"
+     ],
+     "buffs": [
+      "RM277 アサルトライフルの精度が44から50に増加",
+      "SVCH マークスマンライフル拡張マガジンの容量が25に増加",
+      "CAR-15およびAKS-74のアサルトライフルのダメージが増加",
+      "オペレーター「マルテロ」のアリエテのジャンプスラム範囲とチャージ角度が拡大",
+      "オペレーター「N-Two」のフロストランチャーの操作感とヒューズ時間が改善"
+     ],
+     "nerfs": [
+      "5.56x45mm CINDER焼夷弾のスタックごとの炎上ダメージおよび最大スタック数が減少",
+      "AN-94 アサルトライフルのヘッドショット倍率とダメージ減衰が減少",
+      "KC-17 アサルトライフルのダメージが31から29に減少",
+      "スティンガーのハイブテックピストルの即時回復量と持続時間が減少",
+      "シェパードのGE2破片手榴弾の最大ダメージが98から90に減少"
+     ],
+     "fixes": [
+      "コンソール版でスペシャルブレンド飲料を使用できなかった問題を修正",
+      "GTQ-35 - アストラナビゲーションのパーツ破壊確率の異常を修正",
+      "モバイル版ライアリ・グローブでプレイヤーが挟まる場所を修正",
+      "射撃場の地表テキストの表示に関する問題を修正",
+      "5.56x45mm CINDERの反動ペナルティが適用されていなかった問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "温馨冬日更新与赛季中期平衡性调整",
+     "summary": "三角洲行动推出了免停机更新，带来“静谧初现”抽奖活动、塔吉的快乐实验等丰富活动以及赛季中期的平衡性调整。同时开启了爆破竞技场D0赛季下半场，并对多项游戏内容与地图进行了优化。",
+     "highlights": [
+      "推出“静谧初现”系列传奇枪械外观幸运抽奖活动",
+      "开启“塔吉的快乐实验”与“温馨冬日兑换”活动",
+      "全新黑区靶场升级并加入全新可收集物品“王后棋子”",
+      "爆破竞技场D0赛季下半场正式开始",
+      "对RM277、SVCH、N-Two、马泰洛等武器和干员进行平衡性调整",
+      "调整了航天基地（Zenith Port）地图的据点占领时间与机制"
+     ],
+     "buffs": [
+      "RM277突击步枪精准度从44提升至50",
+      "SVCH精确射手步枪扩容弹匣容量从20增至25",
+      "CAR-15与AKS-74突击步枪伤害提升",
+      "干员“马泰洛”的战羊冲撞跳砸范围与蓄力角度增加",
+      "干员“恩图”的冰霜发射器手感优化及引信时间缩短"
+     ],
+     "nerfs": [
+      "5.56x45mm灰烬燃烧弹的每层燃烧伤害与最大层数下调",
+      "AN-94突击步枪爆头伤害倍率与伤害衰减下调",
+      "KC-17突击步枪伤害从31下调至29",
+      "蜂医（Stinger）的蜂群科技手枪瞬间治疗量与持续时间下调",
+      "牧羊人（Shepherd）的GE2破片手榴弹最大伤害从98下调至90"
+     ],
+     "fixes": [
+      "修复了主机端在行动模式中无法使用特调饮料的问题",
+      "修复了GTQ-35星航部件破坏概率异常的问题",
+      "修复了移动端拉亚利格罗夫部分位置导致玩家卡住的问题",
+      "修复了靶场地面文字显示异常的问题",
+      "修复了5.56x45mm灰烬弹药后坐力惩罚未生效的问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização Aconchegante de Inverno e Ajustes de Balanceamento",
+     "summary": "Delta Force lançou uma atualização sem interrupções trazendo o evento de sorteio 'Início Silencioso', o Experimento de Felicidade do Taj e ajustes de balanceamento de meio de temporada. A atualização também marca o início da segunda metade da Arena de Detonação D0 e otimizações gerais.",
+     "highlights": [
+      "Evento de Sorteio da Sorte de visuais de armas lendárias 'Início Silencioso' lançado",
+      "Eventos Experimento de Felicidade do Taj e Troca de Inverno Aconchegante abertos",
+      "Nova atualização do Estande de Tiro do Sítio Negro e item colecionável Peça da Rainha adicionados",
+      "Início da segunda metade da temporada da Arena de Detonação D0",
+      "Ajustes de balanceamento de armas e operadores (RM277, SVCH, N-Two, Martelo, etc.)",
+      "Otimizações de mapa e tempos de objetivos em Porto Zenith"
+     ],
+     "buffs": [
+      "Precisão do Fuzil de Assalto RM277 aumentada de 44 para 50",
+      "Capacidade do carregador estendido do Fuzil de Atirador SVCH aumentada para 25",
+      "Dano dos fuzis CAR-15 e AKS-74 aumentado",
+      "Raio do pisão com salto e ângulo de carga do operador Martelo aumentados",
+      "Sensibilidade de manuseio e tempo de fusível do Lançador de Gelo do operador N-Two melhorados"
+     ],
+     "nerfs": [
+      "Dano por acúmulo e limite máximo de pilhas de queima da Munição Incendiária CINDER de 5,56x45mm reduzidos",
+      "Multiplicador de dano de tiro na cabeça e queda de dano do Fuzil de Assalto AN-94 reduzidos",
+      "Dano do Fuzil de Assalto KC-17 reduzido de 31 para 29",
+      "Cura instantânea e duração da Pistola Hive-Tech da Stinger reduzidas",
+      "Dano máximo da Granada de Fragmentação GE2 do Shepherd reduzido de 98 para 90"
+     ],
+     "fixes": [
+      "Corrigido um problema no console onde a bebida especial misturada não podia ser usada em Operações",
+      "Corrigida probabilidade anormal de destruição de peças da GTQ-35 - Astronavigation",
+      "Corrigidos vários locais no mobile que podiam fazer os jogadores ficarem presos em Bosque Layali",
+      "Corrigidos problemas de exibição de texto no chão no Estande de Tiro",
+      "Corrigido um problema onde a penalidade de recuo para a CINDER de 5,56x45mm não era aplicada"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1851729137113922",
+   "appid": 2767030,
+   "game": "마블 라이벌즈",
+   "date": 1796897622,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137113922",
+   "origTitle": "Marvel Rivals Version 20261211 Patch Notes - Season 11.5 Begins!",
+   "maint": {
+    "s": 1796979600,
+    "e": 1796986800
+   },
+   "ev": {
+    "s": 1796979600,
+    "e": 1801126800
+   },
+   "title": "마블 라이벌즈 시즌 11.5 패치 노트",
+   "summary": "새로운 영웅 드라큘라의 합류와 함께 시즌 11.5가 시작되었습니다. '메리 윈터 나이트' 이벤트, 다양한 신규 상점 아이템, 그리고 성능 최적화 및 영웅 버그 수정이 적용되었습니다.",
+   "highlights": [
+    "신규 영웅 '드라큘라' 참전",
+    "신규 이벤트 '메리 윈터 나이트' 개최",
+    "컨트롤러 플레이어를 위한 스마트 프리셋 채팅 시스템 도입",
+    "그래픽 및 성능 최적화 (VRAM 사용량 감소 및 셰이더 프리컴파일 단축)"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "데어데블 레이더 센스 적 강조 오류 수정",
+    "제프와 휴먼 토치 궁극기 상호작용 후 클라이언트 이상 수정",
+    "미스터 판타스틱과 씽의 팀업 어빌리티 판정 수정",
+    "루나 스노우 처치 후 체력바 보너스 체력 표시 오류 수정",
+    "클록과 대거 팀업 어빌리티의 의도치 않은 침묵 효과 제거"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Marvel Rivals Season 11.5 Patch Notes",
+     "summary": "Season 11.5 has arrived, introducing the new hero Dracula and a wealth of winter-themed content. Players can enjoy the new 'Merry Winter Night' event, technical performance upgrades, and various bug fixes.",
+     "highlights": [
+      "New Hero: Dracula joins the roster",
+      "New Event: 'Merry Winter Night' with free Gorr the God Butcher costume",
+      "Smart Preset Chat added for controller players",
+      "Graphics and performance optimizations across all platforms"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed Daredevil's Radar Sense occasionally failing to highlight enemies",
+      "Fixed client anomalies when Human Torch was swallowed by Jeff's ultimate",
+      "Resolved Mister Fantastic and The Thing's Team-Up Ability damage detection",
+      "Fixed Luna Snow health bar displaying phantom bonus health after defeat",
+      "Removed unintended 0.5-second silence effect from Cloak & Dagger's Team-Up Ability"
+     ]
+    },
+    "ja": {
+     "title": "マーベル・ライバルズ シーズン11.5パッチノート",
+     "summary": "新ヒーロー「ドラキュラ」の参戦とともにシーズン11.5が開幕しました。「メリー・ウィンター・ナイト」イベントの開催や、各種パフォーマンスの最適化、不具合の修正が行われています。",
+     "highlights": [
+      "新ヒーロー「ドラキュラ」が参戦",
+      "新イベント「メリー・ウィンター・ナイト」開催",
+      "コントローラープレイヤー向けのスマートプリセットチャットを導入",
+      "全プラットフォームにおけるグラフィックとパフォーマンスの最適化"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "デアデビルレーダーセンスの敵ハイライト不具合を修正",
+      "ジェフのウルトで飲み込まれたヒューマン・トーチのクライアント異常を修正",
+      "ミスター・ファンタスティックとザ・シングのチームアップアビリティの判定を修正",
+      "ルナ・スノウ敗北後の体力バー表示の不具合を修正",
+      "クローク＆ダガーのチームアップアビリティにおける意図しない沈黙効果を削除"
+     ]
+    },
+    "zh": {
+     "title": "漫威对决 赛季 11.5 更新说明",
+     "summary": "赛季 11.5 现已开启，吸血鬼领主德古拉作为新英雄震撼登场。本次更新带来了全新“快乐冬夜”活动、性能优化以及多项英雄修复。",
+     "highlights": [
+      "新英雄：德古拉加入战场",
+      "新活动：“快乐冬夜”冰雪庆典",
+      "为手柄玩家引入智能预设聊天系统",
+      "全平台图形与性能优化（降低VRAM消耗、提升流畅度）"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复夜魔侠雷达感应偶尔无法扫描高亮敌人的问题",
+      "修复人类火炬被杰夫终极技能吞噬后可能出现的客户端异常",
+      "修复神奇先生与石头人团队技能的判定问题",
+      "修复月神雪战败后血条残留护盾显示的问题",
+      "移除了斗篷与匕首团队技能中意外附加的 0.5 秒沉默效果"
+     ]
+    },
+    "pt": {
+     "title": "Notas da Atualização de Marvel Rivals - Temporada 11.5",
+     "summary": "A Temporada 11.5 chegou trazendo o novo herói Dracula, o evento de inverno 'Feliz Noite de Inverno', além de diversas otimizações de desempenho e correções de bugs.",
+     "highlights": [
+      "Novo Herói: Dracula entra para o elenco",
+      "Novo Evento: 'Feliz Noite de Inverno'",
+      "Novo sistema de Chat Inteligente Predefinido para jogadores no controle",
+      "Otimizações de gráficos e desempenho em todas as plataformas"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido o Radar do Demolidor falhando ocasionalmente ao destacar inimigos",
+      "Corrigida anomalia no cliente ao engolir o Tocha Humana com a suprema do Jeff",
+      "Resolvido problema de detecção de dano da Habilidade de Dupla do Senhor Fantástico e do Coisa",
+      "Corrigido bug visual de Vida Bônus na barra de vida da Luna Snow após ser derrotada",
+      "Removido efeito de silêncio de 0,5 segundos não intencional na Habilidade de Dupla de Manto e Adaga"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1851729137113921",
+   "appid": 2767030,
+   "game": "마블 라이벌즈",
+   "date": 1796897605,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137113921",
+   "origTitle": "Marvel Rivals Version 20261211 Balance Post",
+   "title": "마블 라이벌즈 밸런스 패치 안내",
+   "summary": "마블 라이벌즈에 영웅 밸런스 조정 패치가 적용되었습니다. 캡틴 아메리카, 데드풀, 클록 앤 대거 등이 상향되었고, 데블 디노사우루스, 닥터 스트레인지, 그루트 등이 하향 조정되었습니다.",
+   "highlights": [
+    "캡틴 아메리카 방패 투척 데미지 상향 및 방어력 회복 대기시간 감소",
+    "데드풀의 모든 역할군에서 레벨업에 필요한 경험치 요구량 감소",
+    "데블 디노사우루스 및 닥터 스트레인지의 일부 광역 압박 능력 하향",
+    "그루트 기초 생명력 감소 및 궁극기 지속 데미지 상향",
+    "블랙 카드의 일부 보물 포춘 비용 인하 및 멘토 피시 효과 변경"
+   ],
+   "buffs": [
+    "캡틴 아메리카: 센티넬 스트라이크 방패 투척 데미지 45에서 50으로 증가",
+    "데드풀: 모든 역할군의 '업그레이드!' 경험치 요구량이 기존의 80%로 감소",
+    "블랙 카드의 멘토 피시 및 체르노보그의 크리스탈 포춘 비용 감소"
+   ],
+   "nerfs": [
+    "데블 디노사우루스: 임팩트 빔의 둔화 효과 제거 및 광란의 잔치 체력 비례 데미지 감소",
+    "닥터 스트레인지: 어둠의 마력 당 마엘스트롬 오브 매드니스 데미지 전환율 감소",
+    "그루트: 기본 생명력 850에서 825로 감소",
+    "페니 파커: 사이버 웹의 아군 치유 및 이동 속도 버프 제거"
+   ],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Marvel Rivals Balance Update",
+     "summary": "A new wave of adjustments has arrived in Marvel Rivals, bringing balance changes to various heroes. Captain America, Deadpool, Black Cat, and Cloak & Dagger receive enhancements, while Devil Dinosaur, Doctor Strange, Groot, and others face adjustments.",
+     "highlights": [
+      "Captain America shield throw damage increased and shield recovery delay reduced.",
+      "Deadpool experiences reduced XP requirements to level up across all roles.",
+      "Devil Dinosaur and Doctor Strange frontline pressure toned down.",
+      "Groot base health reduced while ultimate continuous damage is increased.",
+      "Black Cat fortune costs for treasures adjusted and Mento-Fish reworked."
+     ],
+     "buffs": [
+      "Captain America: Increased Sentinel Strike shield throw damage from 45 to 50.",
+      "Deadpool: Reduced experience required for every 'Upgrade!' to 80% of original values.",
+      "Black Cat: Reduced Fortune cost for Mento-Fish and Chernobog's Crystal."
+     ],
+     "nerfs": [
+      "Devil Dinosaur: Removed Slow effect from Impact Beam and reduced Frenzied Feast max health percentage damage.",
+      "Doctor Strange: Reduced Maelstrom of Madness damage conversion per point of Dark Magic.",
+      "Groot: Reduced base Health from 850 to 825.",
+      "Peni Parker: Removed ally healing and movement speed boost from Cyber-Webs."
+     ],
+     "fixes": []
+    },
+    "ja": {
+     "title": "マーベル・ライバルズ バランス調整アップデート",
+     "summary": "『マーベル・ライバルズ』に新たな英雄の調整パッチが適用されました。キャプテン・アメリカ、デッドプール、ブラック・キャットなどが強化され、デビル・ダイナソー、ドクター・ストレンジ、グルートなどが弱体化調整されています。",
+     "highlights": [
+      "キャプテン・アメリカのシールド投げダメージ増加とシールド回復遅延の短縮",
+      "デッドプールの全役割におけるレベルアップの必要経験値が減少",
+      "デビル・ダイナソーとドクター・ストレンジのプレッシャー能力を下方修正",
+      "グルートの基礎ライフ減少とウルトの継続ダメージ増加",
+      "ブラック・キャットの宝物のフォーチュンコスト引き下げ"
+     ],
+     "buffs": [
+      "キャプテン・アメリカ：センティネル・ストライクのシールド投げダメージが45から50に増加",
+      "デッドプール：「アップグレード！」の必要経験値が元の80%に減少",
+      "ブラック・キャット：メント＝フィッシュとチェルノボグのクリスタルのフォーチュンコストが減少"
+     ],
+     "nerfs": [
+      "デビル・ダイナソー：インパクト・ビームのスロウ効果削除および最大体力比例ダメージ減少",
+      "ドクター・ストレンジ：ダーク・マジックあたりのマエルスト롬・オブ・マドネスのダメージ変換率減少",
+      "グルート：基礎体力画850から825に減少",
+      "ペニー・パーカー：サイバー・ウェブの味方回復および移動速度バフを削除"
+     ],
+     "fixes": []
+    },
+    "zh": {
+     "title": "漫威争锋平衡性调整更新",
+     "summary": "《漫威争锋》迎来了新一轮的英雄平衡性调整。美国队长、死侍、黑猫等英雄得到了增强，而魔龙、奇异博士、格鲁特等英雄则进行了削弱与调整。",
+     "highlights": [
+      "美国队长盾牌投掷伤害提高，护盾恢复延迟缩短",
+      "死侍全职业升级所需的经验值减少",
+      "魔龙与奇异博士的压制能力略有下调",
+      "格鲁特基础生命值降低，大招持续伤害提高",
+      "黑猫部分宝藏的财富消耗降低，心智之鱼效果重做"
+     ],
+     "buffs": [
+      "美国队长：哨兵打击盾牌投掷伤害从45提高至50",
+      "死侍：每次升级所需的经验值减少至原值的80%",
+      "黑猫：降低心智之鱼和切尔诺伯格水晶的财富消耗"
+     ],
+     "nerfs": [
+      "魔龙：移除冲击光束的减速效果，降低狂热盛宴的最大生命值百分比伤害",
+      "奇异博士：降低每点黑暗魔法转化的疯狂漩涡伤害",
+      "格鲁特：基础生命值从850降低至825",
+      "潘妮·帕克：移除网络蛛网对友军的治疗和移动速度加成"
+     ],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização de Balanceamento de Marvel Rivals",
+     "summary": "Uma nova onda de ajustes chegou a Marvel Rivals, trazendo mudanças de balanceamento para vários heróis. Capitão América, Deadpool, Gata Negra e Manto & Adaga receberam melhorias, enquanto Dinossauro Demônio, Doutor Estranho, Groot e outros passaram por ajustes.",
+     "highlights": [
+      "Dano do arremesso de escudo do Capitão América aumentado e atraso de recuperação reduzido.",
+      "Deadpool tem requisitos de EXP reduzidos para subir de nível em todas as funções.",
+      "Pressão na linha de frente de Dinossauro Demônio e Doutor Estranho atenuada.",
+      "Vida base do Groot reduzida enquanto o dano contínuo da ultimate é aumentado.",
+      "Custos de Fortuna da Gata Negra ajustados e Peixe-Mento reformulado."
+     ],
+     "buffs": [
+      "Capitão América: Aumento do dano do arremesso de escudo de Golpe Sentinela de 45 para 50.",
+      "Deadpool: Experiência necessária para 'Upgrade!' reduzida para 80% dos valores originais.",
+      "Gata Negra: Custo de Fortuna reduzido para Peixe-Mento e Cristal de Chernobog."
+     ],
+     "nerfs": [
+      "Dinossauro Demônio: Removido o efeito de Lentidão do Raio de Impacto e reduzido o dano percentual de vida máxima do Banquete Frenético.",
+      "Doutor Estranho: Reduzida a conversão de dano do Maelstrom da Loucura por ponto de Magia Negra.",
+      "Groot: Vida base reduzida de 850 para 825.",
+      "Peni Parker: Removidos os bônus de cura e velocidade de movimento concedidos aos aliados pelas Teias Cibernéticas."
+     ],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1851729137113873",
    "appid": 2073850,
    "game": "더 파이널스",
@@ -12782,14 +13275,14 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview, final content is subject to change)",
+     "title": "Hearthstone 37.2 Patch Preview — Battlegrounds Season 15: Twisted Empire",
+     "summary": "Battlegrounds Season 15 begins on December 1 with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are removed this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview, final content is subject to change)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds Rating reset",
+      "Battlegrounds Season 15 'Twisted Empire' starts December 1, Battlegrounds Rating reset",
       "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Vaneasa (Hero Power 'Sharp Strategy')",
-      "Timewarp Tavern Returns: Purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword removed from bonus pool",
+      "New Heroes: Eternus, Boss Misha (Hero Power 'Sharp Strategy')",
+      "Timewarp Tavern returns: Purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword excluded from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -22035,18 +22528,18 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Uma Musume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fugin, new support card pickups, and the 'Agnes Tachyon's Factor Research' event.",
+     "title": "Umamusume October 30 Update",
+     "summary": "A maintenance-free update introduced the new playable 3-Star Umamusume Aines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fugin",
+      "3-Star Aines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event 'Agnes Tachyon's Factor Research' (10/30 ~ 11/10)"
+      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home voices and training events",
+      "Fixed mistranslations and spacing errors in Home screen voice lines and training events",
       "Fixed line breaks in Tamamo Cross SSR episode"
      ]
     }
@@ -29549,9 +30042,9 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Regulation M-C Pokémon and items have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
      "highlights": [
-      "Added Regulation M-C Pokémon and held items",
+      "Added Regulation M-C Pokémon and Held Items",
       "New Feature: Log View (records all actions of the current battle)",
       "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
@@ -29559,10 +30052,10 @@
       "Slash can now be used"
      ],
      "nerfs": [
-      "Poliroad: Scratch can no longer be used",
+      "Politoed: False Swipe can no longer be used",
       "Archaludon: Mirror Coat and Metal Burst can no longer be used",
-      "Wish PP 12 -> 8",
-      "Strength Sap PP 12 -> 8"
+      "Wish PP 12 → 8",
+      "Strength Sap PP 12 → 8"
      ],
      "fixes": [
       "Fixed some bugs"
@@ -39505,7 +39998,7 @@
    }
   }
  ],
- "updated": 1796896934172,
+ "updated": 1796910194634,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -39539,7 +40032,9 @@
   "1851095567567853",
   "1851095567586613",
   "1851095567590731",
-  "1851729137109394"
+  "1851729137109394",
+  "1851729137113923",
+  "1851729137113913"
  ],
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
@@ -40507,6 +41002,7 @@
   "1851729137109611",
   "1851729137111579",
   "1851729137113792",
-  "1851729137113664"
+  "1851729137113664",
+  "1851729137113884"
  ]
 }
