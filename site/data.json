@@ -1,6 +1,442 @@
 {
  "items": [
   {
+   "split": true,
+   "gid": "hs:24323167",
+   "appid": "hs",
+   "game": "하스스톤",
+   "date": 1796921700,
+   "url": "https://news.blizzard.com/ko-kr/article/24323167/37-2-2",
+   "origTitle": "37.2.2 패치 노트",
+   "img": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/i7/I71BH6WUMUU81796772873448.png",
+   "title": "37.2.2 패치 노트",
+   "summary": "하스스톤 37.2.2 패치가 적용되어 정규전 메타 안정을 위한 카드 하향 조정과 투기장 밸런스 패치가 진행되었습니다. 흑막 요그사론, 시간제독 후크테일, 눈알망치의 성능이 조정되었으며, 투기장 출현 확률 감소 및 카드 제외 조치가 이루어졌습니다.",
+   "highlights": [
+    "흑막 요그사론 마나 비용 9에서 10으로 증가",
+    "시간제독 후크테일 마나 비용 5에서 6으로 증가",
+    "눈알망치가 소환하는 정령의 생명력이 2에서 1로 감소",
+    "투기장 특정 카드 출현 확률 감소 및 일부 카드 제거",
+    "메타 안정성을 우선하여 이번 패치에서는 상향 조정 없음"
+   ],
+   "buffs": [],
+   "nerfs": [
+    "흑막 요그사론",
+    "시간제독 후크테일",
+    "눈알망치"
+   ],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Patch 37.2.2 Notes",
+     "summary": "Patch 37.2.2 for Hearthstone brings balance changes to Standard and the Arena to stabilize the meta. Adjustments have been made to Yogg-Saron, Master of Fate (or Master of Fate/Yogg variant mentioned in source), Hooktusk, and Eyegorger, along with Arena card adjustments.",
+     "highlights": [
+      "Yogg-Saron mana cost increased from 9 to 10",
+      "Time Pirate Hooktusk mana cost increased from 5 to 6",
+      "Eyegorger summons elementals with 2/1 stats instead of 2/2",
+      "Arena card appearance rates reduced and certain cards banned",
+      "No card buffs included to prioritize meta stability"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "흑막 요그사론",
+      "시간제독 후크테일",
+      "눈알망치"
+     ],
+     "fixes": []
+    },
+    "ja": {
+     "title": "パッチ37.2.2ノート",
+     "summary": "ハースストーンにパッチ37.2.2が適用され、スタンダード環境の安定化に向けたカードのバランス調整と闘技場のアップデートが行われました。ヨグ＝サロン、フックタスク、アイボールハンマー（눈알망치）などの性能が調整されています。",
+     "highlights": [
+      "「黒き心のヨグ＝サロン」のマナコストが9から10に増加",
+      "「時空提督フックタスク」のマナコストが5から6に増加",
+      "「アイボールハンマー」が召喚するエレメンタルの体力減少",
+      "闘技場の出現率減少および一部カードの除外",
+      "メタの安定性を優先し、今回はカードの強化調整なし"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "흑막 요그사론",
+      "시간제독 후크테일",
+      "눈알망치"
+     ],
+     "fixes": []
+    },
+    "zh": {
+     "title": "37.2.2 补丁说明",
+     "summary": "《炉石传说》37.2.2补丁现已上线，对标准模式和竞技模式进行了平衡性调整以稳定环境。对尤格萨隆、钩尾船长和眼球锤等卡牌进行了削弱，并调整了竞技模式的可用卡牌。",
+     "highlights": [
+      "尤格萨隆法力值消耗从 9 提高到 10",
+      "时空总督钩尾船长法力值消耗从 5 提高到 6",
+      "眼球锤召唤的元素生命值从 2 降低到 1",
+      "降低了竞技场部分卡牌的出现概率并移除了部分卡牌",
+      "为了优先保证环境稳定，本次补丁未包含任何卡牌增强"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "흑막 요그사론",
+      "시간제독 후크테일",
+      "눈알망치"
+     ],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Notas do Patch 37.2.2",
+     "summary": "O patch 37.2.2 de Hearthstone traz alterações de balanceamento para o Padrão e a Arena para estabilizar o meta. Foram feitos ajustes em Yogg-Saron, Capitã Ganchotorpe e Martelo Ocular, além de mudanças nas cartas da Arena.",
+     "highlights": [
+      "Custo de mana de Yogg-Saron aumentado de 9 para 10",
+      "Custo de mana de Capitã Ganchotorpe aumentado de 5 para 6",
+      "Martelo Ocular agora invoca elementais 2/1 em vez de 2/2",
+      "Taxa de aparição de cartas na Arena reduzida e remoção de cartas específicas",
+      "Nenhum buff de carta incluído para priorizar a estabilidade do meta"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "흑막 요그사론",
+      "시간제독 후크테일",
+      "눈알망치"
+     ],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "split": true,
+   "gid": "hsbg:24323167",
+   "appid": "hsbg",
+   "game": "하스스톤 (전장)",
+   "date": 1796921700,
+   "url": "https://news.blizzard.com/ko-kr/article/24323167/37-2-2",
+   "origTitle": "37.2.2 패치 노트 (전장)",
+   "img": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/i7/I71BH6WUMUU81796772873448.png",
+   "title": "하스스톤 전장 37.2.2 패치 노트",
+   "summary": "하스스톤 전장 37.2.2 패치가 적용되어 야수, 기계, 정령 등은 상향되고 언데드, 가시멧돼지, 해적, 돌연변이, 용족 등은 하향 조정되었습니다. 또한 신도레이 직격 사수의 성능 조정 및 시간왜곡 카드들의 밸런스와 비용이 대거 개편되었습니다.",
+   "highlights": [
+    "야수, 기계, 정령 하수인 및 주문 상향 조정",
+    "언데드, 가시멧돼지, 해적, 돌연변이, 용족 하향 조정",
+    "신도레이 직격 사수의 보너스 키워드 제거 효과 변경",
+    "시간왜곡 카드 대다수의 비용 및 능력치 조정",
+    "일부 영웅 방어도 변경"
+   ],
+   "buffs": [
+    "사원 수호자 (5단계로 변경, 능력치 상향)",
+    "장로 달빛괴수 (능력치 상향)",
+    "위대한 늑대 골드린 (능력치 상향)",
+    "대지 융기 정령 (능력치 상향)",
+    "자동 조립기 (3단계로 변경)"
+   ],
+   "nerfs": [
+    "집착하는 장인 (능력치 하향)",
+    "신도레이 직격 사수 (제거 가능한 보너스 키워드 축소)",
+    "썩은굴 피조물 (4단계로 변경)",
+    "괴물 앵무 (4단계로 변경)",
+    "시간왜곡의 부족 훈련교관 (비용 증가)"
+   ],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Hearthstone Battlegrounds Patch 37.2.2 Notes",
+     "summary": "Patch 37.2.2 for Hearthstone Battlegrounds brings balance updates that buff Beasts, Mechs, and Elementals while nerfing Undead, Quilboars, Pirates, Mutants, and Dragons. It also adjusts Sindorei Straightshot, various anomaly-like Time Distortion cards, and hero armor values.",
+     "highlights": [
+      "Buffs to Beasts, Mechs, and Elementals",
+      "Nerfs to Undead, Quilboars, Pirates, Mutants, and Dragons",
+      "Sindorei Straightshot keyword removal adjusted",
+      "Extensive cost and stat adjustments to Time Distortion cards",
+      "Hero armor values updated"
+     ],
+     "buffs": [
+      "Temple Guardian (Moved to Tier 5, stats increased)",
+      "Elder Moonlight Behemoth (Stats increased)",
+      "Ghoulacabra / Great Wolf Goldrinn (Stats increased)",
+      "Earth-Rift Elemental (Stats increased)",
+      "Auto-Assembly (Moved to Tier 3)"
+     ],
+     "nerfs": [
+      "Obsessed Craftsman (Stats decreased)",
+      "Sindorei Straightshot (Removed keyword list restricted)",
+      "Putrid Gulch Creature (Moved to Tier 4)",
+      "Monstrous Macaw (Moved to Tier 4)",
+      "Time Distortion Tribe Trainer (Cost increased)"
+     ],
+     "fixes": []
+    },
+    "ja": {
+     "title": "ハースストーン バトルグラウンド パッチ37.2.2ノート",
+     "summary": "ハースストーン バトルグラウンドのパッチ37.2.2が適用され、ビースト、メカ、エレメンタルが強化され、アンデッド、キルボア、海賊、ミュータント、ドラゴンが弱体化されました。また、「サンドレイの狙撃手」の調整や、時空歪曲カードの多数のコスト・ステータス調整、ヒーローのアーマー値変更が行われました。",
+     "highlights": [
+      "ビースト、メカ、エレメンタルの強化",
+      "アンデッド、キルボア、海賊、ミュータント、ドラゴンの弱体化",
+      "「サンドレイの狙撃手」のキーワード削除効果を変更",
+      "多数の時空歪曲カードのコストと能力値を調整",
+      "一部ヒーローのアーマー値を変更"
+     ],
+     "buffs": [
+      "神殿の守り手（ティア5に変更、ステータス上昇）",
+      "長老月光ビースト（ステータス上昇）",
+      "大いなる狼ゴルドリン（ステータス上昇）",
+      "地割れのエレメンタル（ステータス上昇）",
+      "自動組立機（ティア3に変更）"
+     ],
+     "nerfs": [
+      "執着の職人（ステータス低下）",
+      "サンドレイの狙撃手（削除できるボーナスキーワードが減少）",
+      "腐敗の渓谷の生物（ティア4に変更）",
+      "モンスター・オウム（ティア4に変更）",
+      "時空歪曲の部族訓練教官（コスト増加）"
+     ],
+     "fixes": []
+    },
+    "zh": {
+     "title": "炉石传说：战场 37.2.2补丁说明",
+     "summary": "《炉石传说》战场模式发布了 37.2.2 补丁，对野兽、机械、元素进行了加强，并对亡灵、野猪人、海盗、变异人和龙进行了削弱。同时调整了辛多雷射手、大量时空扭曲卡牌的费用与属性，以及部分英雄的护甲值。",
+     "highlights": [
+      "野兽、机械、元素随从及法术得到加强",
+      "亡灵、野猪人、海盗、变异人和龙遭到削弱",
+      "辛多雷射手移除的额外关键词效果调整",
+      "大量时空扭曲卡牌的费用和属性调整",
+      "部分英雄护甲值更新"
+     ],
+     "buffs": [
+      "神庙守护者（移至等级 5，属性提升）",
+      "月光巨兽长老（属性提升）",
+      "伟大的狼神戈德林（属性提升）",
+      "地裂元素（属性提升）",
+      "自动组装机（移至等级 3）"
+     ],
+     "nerfs": [
+      "执着工匠（属性下调）",
+      "辛多雷射手（可移除的额外关键词减少）",
+      "腐臭沟渠生物（移至等级 4）",
+      "怪兽鹦鹉（移至等级 4）",
+      "时空扭曲部族训练教官（费用增加）"
+     ],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Notas do Patche 37.2.2 de Hearthstone: Campos de Batalha",
+     "summary": "O patch 37.2.2 de Hearthstone: Campos de Batalha traz atualizações de balanceamento que melhoram Feras, Mecanoides e Elementais, enquanto enfraquecem Mortos-vivos, Javali-micos, Piratas, Mutantes e Dragões. Além disso, ajusta a Atiradora de Sinda'rai, várias cartas de Distorção Temporal e a armadura de heróis.",
+     "highlights": [
+      "Melhorias em Feras, Mecanoides e Elementais",
+      "Enfraquecimentos em Mortos-vivos, Javali-micos, Piratas, Mutantes e Dragões",
+      "Efeito de remoção de palavras-chave da Atiradora de Sinda'rai ajustado",
+      "Extensos ajustes de custo e atributos em cartas de Distorção Temporal",
+      "Valores de armadura dos heróis atualizados"
+     ],
+     "buffs": [
+      "Guardião do Templo (Movido ao Nível 5, atributos aumentados)",
+      "Gigante da Lua Ancião (Atributos aumentados)",
+      "Grande Lobo Goldrinn (Atributos aumentados)",
+      "Elemental da Fenda da Terra (Atributos aumentados)",
+      "Auto-Montador (Movido ao Nível 3)"
+     ],
+     "nerfs": [
+      "Artífice Obsessivo (Atributos reduzidos)",
+      "Atiradora de Sinda'rai (Lista de palavras-chave removidas reduzida)",
+      "Criatura da Ravina Pútrida (Movido ao Nível 4)",
+      "Arara Monstruosa (Movido ao Nível 4)",
+      "Instrutor de Tribo da Distorção Temporal (Custo aumentado)"
+     ],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1851729137115177",
+   "appid": 381210,
+   "game": "데드 바이 데이라이트",
+   "date": 1796918619,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137115177",
+   "origTitle": "Live Balance Update | December 10, 2026",
+   "title": "데드 바이 데이라이트 라이브 밸런스 업데이트",
+   "summary": "데드 바이 데이라이트에서 백엔드 튜너블 시스템을 '라이브 밸런스 업데이트'로 개칭하고 라이브 패치를 진행했습니다. 이번 패치는 심판, 군단, 웨스커, 종구, 해골 상인의 능력 조정 및 성능 개선에 초점을 맞추었습니다. 본 업데이트는 다운로드 없이 게임 재시작만으로 적용됩니다.",
+   "highlights": [
+    "심판의 열광 상태 지속시간 감소 및 신성한 빛 재사용 대기시간 증가",
+    "군단의 광란 이동 속도 및 게이지 충전 속도 상향",
+    "웨스커의 바이러스성 도약 속도 및 감염당 쿨다운 감소 상향",
+    "종구의 공포 범위 축소 및 은신 해제 후 이동 속도 지속시간 증가",
+    "해골 상인의 드론 배치, 초기화, 해킹 시간 등 대폭 조정 및 일부 너프 적용"
+   ],
+   "buffs": [
+    "군단: 광란 이동 속도 5.6 m/s로 증가, 게이지 충전 시간 13초로 단축",
+    "웨스커: 바이러스성 도약 이동 속도 15 m/s로 증가, 감염당 쿨다운 감소량 0.75초로 증가",
+    "종구: 공포 범위 24m로 감소, 은신 해제 후 이동 속도 보너스 지속시간 1.1초로 증가",
+    "해골 상인: 드론 배치 쿨다운, 초기화 시간, 해킹 시간, 무력화 상태 지속시간, 레이더 조작 시간 등 전반적 단축 및 기본 회전 각도 120으로 증가, 레이더 가시성 30초로 증가"
+   ],
+   "nerfs": [
+    "심판: 열광 지속시간 30초로 감소, 신성한 빛 쿨다운 8초로 증가",
+    "해골 상인: 무력화된 드론 회수 기능 삭제, 이격 상태 이상 지속시간 3초로 감소, 드론 타겟팅 각도 20도로 축소"
+   ],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Dead by Daylight Live Balance Update",
+     "summary": "The Backend Tunables system has been renamed to Live Balance Updates, bringing adjustments to several Killers including The Judgment, The Legion, The Mastermind, The Wraith, and The Skull Merchant. This update does not require a download and takes effect upon restarting the game.",
+     "highlights": [
+      "Adjustments to The Judgment's Zealous and Divine Light abilities",
+      "Buffs to popular but underperforming Killers like The Legion and The Mastermind",
+      "Wraith receives a smaller Terror Radius and adjusted post-Uncloak speed duration",
+      "Extensive tweaks to The Skull Merchant's Drones, radar, and stealth mechanics",
+      "Update applies instantly across platforms upon restarting the game without requiring a download"
+     ],
+     "buffs": [
+      "The Legion: Feral Frenzy speed increased to 5.6 m/s, gauge recharge time decreased to 13s",
+      "The Mastermind: Virulent Bound speed increased to 15 m/s, cooldown reduction per infection increased to 0.75s",
+      "The Wraith: Terror Radius decreased to 24m, post-Uncloak speed bonus duration increased to 1.1s",
+      "The Skull Merchant: Faster drone deployment, initialization, hacking time, radar speed, increased base rotation to 120, and increased scanned Survivor visibility on radar to 30s"
+     ],
+     "nerfs": [
+      "The Judgment: Zealous duration decreased to 30s, Divine Light cooldown increased to 8s",
+      "The Skull Merchant: Removed ability to recall Disabled Drones, Hindered status effect duration decreased to 3s, drone targeting angle decreased to 20"
+     ],
+     "fixes": []
+    },
+    "ja": {
+     "title": "Dead by Daylight ライブバランスアップデート",
+     "summary": "「バックエンドチューナブル」システムが「ライブバランスアップデート」へと名称を改め、複数のキラーに対する調整が行われました。処刑人、リージョン、マスターマインド、レイス、スカルマーチャントの性能が調整されています。このアップデートはダウンロード不要で、ゲームを再起動することで適用されます。イキイキとした調整内容が含まれています。",
+     "highlights": [
+      "処刑人の「熱狂」持続時間短縮と「神聖な光」クールダウン増加",
+      "リージョンとマスターマインドの上方修正による機動力強化",
+      "レイスの心音範囲縮小とクローク解除後移動速度ボーナス調整",
+      "スカルマーチャントのドローンやレーダーに関する多数の調整と高速化",
+      "ダウンロード不要、ゲーム再起動のみで全プラットフォームに適用"
+     ],
+     "buffs": [
+      "リージョン：狂暴化中の移動速度が5.6 m/sに増加、ゲージチャージ時間が13秒に短縮",
+      "マスターマインド：猛毒の結合の移動速度が15 m/sに増加、感染ごとのクールダウン短縮が0.75秒に増加",
+      "レイス：心音範囲が24mに縮小、クローク解除後の移動速度ボーナス持続時間が1.1秒に増加",
+      "スカルマーチャント：ドローン配置や初期化、ハッキング時間が短縮され、基本回転が120に増加、レーダーでの生存者視認時間が30秒に増加"
+     ],
+     "nerfs": [
+      "処刑人：熱狂の持続時間が30秒に短縮、神聖な光のクールダウンが8秒に増加",
+      "スカルマーチャント：無効化されたドローンの回収能力削除、移動妨害効果の持続時間が3秒に短縮、ドローンスキャン角度が20度に縮小"
+     ],
+     "fixes": []
+    },
+    "zh": {
+     "title": "《黎明杀机》实时平衡性更新",
+     "summary": "后端可调系统现已更名为“实时平衡性更新”，本次更新针对多名杀手进行了调整，包括厄咒、军团、威斯克、幽灵和骷髅商贩。本次更新无需下载，重启游戏即可生效。",
+     "highlights": [
+      "调整了厄咒的狂热持续时间与神圣之光冷却时间",
+      "增强了军团和威斯克的机动性与能力表现",
+      "缩减了幽灵的心跳范围并调整了解除隐身后的速度加成持续时间",
+      "全面优化和加快了骷髅商贩的无人机、雷达及扫描机制",
+      "更新无需下载，全平台重启游戏即可应用"
+     ],
+     "buffs": [
+      "军团：狂暴状态移动速度增至 5.6 m/s，能量槽充满时间缩短至 13 秒",
+      "威斯克：猛毒跃动移动速度增至 15 m/s，每层感染带来的冷却缩减增至 0.75 秒",
+      "幽灵：心跳范围缩减至 24 米，解除隐身后的速度加成持续时间增至 1.1 秒",
+      "骷髅商贩：加快了无人机部署、初始化、骇入及雷达操作时间，基础旋转增至 120，雷达上的受扫描幸存者可见时间增至 30 秒"
+     ],
+     "nerfs": [
+      "厄咒：狂热持续时间缩减至 30 秒，神圣之光冷却时间增至 8 秒",
+      "骷髅商贩：移除了回收已禁用无人机的能力，减速状态持续时间缩减至 3 秒，无人机瞄准角度缩减至 20 度"
+     ],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização de Balanceamento ao Vivo de Dead by Daylight",
+     "summary": "O sistema de ajustes de backend foi renomeado para Atualizações de Balanceamento ao Vivo, trazendo melhorias para vários Assassinos, incluindo O Julgamento, A Legião, O Mestre-Mindir, O Espectro e A Comerciante de Caveiras. A atualização não requer download e entra em vigor ao reiniciar o jogo.",
+     "highlights": [
+      "Ajustes nas habilidades de O Julgamento",
+      "Buffs em Assassinos populares com baixo desempenho, como A Legião e O Mestre-Mindir",
+      "Redução do Raio de Terror do Espectro e ajuste na velocidade pós-desocultação",
+      "Modificações extensas nos drones, radar e mecânicas de furtividade da Comerciante de Caveiras",
+      "A atualização é aplicada instantaneamente em todas as plataformas ao reiniciar o jogo, sem precisar baixar arquivos"
+     ],
+     "buffs": [
+      "A Legião: Velocidade do Frenesí Feral aumentada para 5.6 m/s, tempo de recarga da barra diminuído para 13s",
+      "O Mestre-Mindir: Velocidade de Vínculo Virulento aumentada para 15 m/s, redução de recarga por Infecção Uroboros aumentada para 0.75s",
+      "O Espectro: Raio de Terror diminuído para 24m, duração do bônus de velocidade após sair da invisibilidade aumentada para 1.1s",
+      "A Comerciante de Caveiras: Implantação de drone, inicialização e tempo de hack reduzidos; rotação base aumentada para 120; visibilidade de sobreviventes escaneados no radar aumentada para 30s"
+     ],
+     "nerfs": [
+      "O Julgamento: Duração de Zeloso diminuída para 30s, recarga de Luz Divina aumentada para 8s",
+      "A Comerciante de Caveiras: Removida a habilidade de recuperar Drones Desativados, duração do efeito Lentidão diminuída para 3s, ângulo de mira do drone diminuído para 20"
+     ],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1851729137115143",
+   "appid": 236390,
+   "game": "워 썬더",
+   "date": 1796918387,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137115143",
+   "origTitle": "Update 2.61.0.69 and a Server Update",
+   "title": "업데이트 2.61.0.69 및 서버 업데이트",
+   "summary": "비행장 착륙 장치 주변의 표식 소실 문제와 마우스 및 키보드 입력 지연 현상이 수정되었습니다.",
+   "highlights": [
+    "비행장 어레스팅 케이블 근처의 노란색 원형 표식이 사라지던 버그 수정",
+    "마우스 및 키보드 입력이 간헐적으로 지연되던 버그 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "비행장 어레스팅 케이블 근처의 노란색 원형 표식이 사라지던 버그 수정",
+    "마우스 및 키보드 입력이 간헐적으로 지연되던 버그 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Update 2.61.0.69 and a Server Update",
+     "summary": "This update fixes a bug with missing airfield markings and resolves an input lag issue for mouse and keyboard.",
+     "highlights": [
+      "Fixed a bug where yellow circle markings near airfield arresting cables disappeared",
+      "Fixed a bug causing occasional mouse and keyboard input lag"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed a bug where yellow circle markings near airfield arresting cables disappeared",
+      "Fixed a bug causing occasional mouse and keyboard input lag"
+     ]
+    },
+    "ja": {
+     "title": "アップデート 2.61.0.69 およびサーバーアップデート",
+     "summary": "飛行場の着陸拘束索周辺のマーカー消失問題や、マウスおよびキーボードの入力遅延が修正されました。",
+     "highlights": [
+      "飛行場の着陸拘束索付近の黄色い円形マーカーが消えていた不具合を修正",
+      "マウスとキーボードの入力が時々遅延していた不具合を修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "飛行場の着陸拘束索付近の黄色い円形マーカーが消えていた不具合を修正",
+      "マウスとキーボードの入力が時々遅延していた不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "更新 2.61.0.69 与服务器更新",
+     "summary": "本次更新修复了机场拦阻索附近标记消失的漏洞，并解决了鼠标和键盘输入延迟的问题。",
+     "highlights": [
+      "修复了机场拦阻索附近的黄色圆形标记消失的漏洞",
+      "修复了有时导致鼠标和键盘输入延迟的漏洞"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了机场拦阻索附近的黄色圆形标记消失的漏洞",
+      "修复了有时导致鼠标和键盘输入延迟的漏洞"
+     ]
+    },
+    "pt": {
+     "title": "Atualização 2.61.0.69 e Atualização de Servidor",
+     "summary": "Esta atualização corrige um bug que fazia com que as marcações nos aeródromos desaparecessem e resolve problemas de atraso de entrada do mouse e teclado.",
+     "highlights": [
+      "Corrigido um bug em que as marcações circulares amarelas perto dos ganchos de parada dos aeródromos desapareciam",
+      "Corrigido um bug que às vezes causava atraso na entrada do mouse e do teclado"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um bug em que as marcações circulares amarelas perto dos ganchos de parada dos aeródromos desapareciam",
+      "Corrigido um bug que às vezes causava atraso na entrada do mouse e do teclado"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1851729137114925",
    "appid": 552990,
    "game": "월드 오브 워쉽",
@@ -13736,13 +14172,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds ratings reset",
-      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Genesis (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Misha (Hero Power 'Sharp Strategy')",
-      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword removed from the bonus pool",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds Rating reset",
+      "New Keywords: Sturdy (takes 50% less damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New Heroes: Eternus, Boss Murozond (Hero Power 'Razor Strategy')",
+      "Return of the Timewarp Tavern: Purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword excluded from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -22989,9 +23425,9 @@
    "i18n": {
     "en": {
      "title": "Uma Musume October 30 Update",
-     "summary": "In this maintenance-free update, new playable Uma Musume ★3 Aines Fujin and new support card pickups were released, along with the \"Agnes Tachyon's Factor Research\" event.",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fushigin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fujin",
+      "★3 Aines Fushigin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
       "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
@@ -22999,7 +23435,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing issues in home voices and training events",
+      "Fixed mistranslations and spacing errors in home screen voices and training events",
       "Fixed line break issues in Tamamo Cross SSR episodes"
      ]
     }
@@ -30502,11 +30938,11 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include battle log viewing and battle data display on the selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features such as viewing battle logs and battle data on the selection screen have been added.",
      "highlights": [
       "Added Regulation M-C Pokémon and held items",
-      "New Feature: Battle Log (records all actions in the current battle)",
-      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "New feature: Log View (records all actions in the current battle)",
+      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Slash can now be used"
@@ -30514,8 +30950,8 @@
      "nerfs": [
       "Politoed: Cannot use Scratch",
       "Archaludon: Cannot use Mirror Coat and Metal Burst",
-      "Wish PP changed from 12 to 8",
-      "Strength Sap PP changed from 12 to 8"
+      "Wish PP reduced from 12 to 8",
+      "Strength Sap PP reduced from 12 to 8"
      ],
      "fixes": [
       "Fixed some bugs"
@@ -40458,7 +40894,7 @@
    }
   }
  ],
- "updated": 1796917434106,
+ "updated": 1796923862914,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -41464,6 +41900,7 @@
   "1851729137113792",
   "1851729137113664",
   "1851729137113884",
-  "1851729137114810"
+  "1851729137114810",
+  "1851729137115206"
  ]
 }
