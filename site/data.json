@@ -1,6 +1,466 @@
 {
  "items": [
   {
+   "gid": "1851729137114925",
+   "appid": 552990,
+   "game": "월드 오브 워쉽",
+   "date": 1796915253,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137114925",
+   "origTitle": "Work in Progress: Update 16.0",
+   "title": "월드 오브 워쉽 업데이트 16.0 미리보기",
+   "summary": "월드 오브 워쉽 업데이트 16.0에서는 PvE 베테랑을 위한 최고 난도 작전과 네덜란드 전함 사전 운항이 시작됩니다. 또한 겨울 테마의 신규 항구와 설날 이벤트가 진행될 예정입니다.",
+   "highlights": [
+    "하드 모드 작전 추가",
+    "네덜란드 전함 5척 사전 운항",
+    "신규 영구 항구 '얼음 함정' 추가",
+    "설날 이벤트 및 관련 보상 진행"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "World of Warships Update 16.0 Work in Progress",
+     "summary": "Update 16.0 for World of Warships kicks off the new year with Hard Mode Operations, Early Access to Dutch battleships, and a new permanent Port. Players can also look forward to themed events like the Lunar New Year celebration.",
+     "highlights": [
+      "Hard Mode Operations added for Tier X ships",
+      "Early Access for five Dutch battleships",
+      "New permanent Port named Ice Trap",
+      "Lunar New Year celebrations and rewards"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "World of Warships 開発 0.16.0 アップデート",
+     "summary": "World of Warshipsのアップデート16.0では、PvEベテラン向けのハードモード作戦やオランダ戦艦の早期アクセスが導入されます。また、新しい恒久港や旧正月イベントも開催されます。",
+     "highlights": [
+      "ハードモード作戦の追加",
+      "オランダ戦艦5隻の早期アクセス",
+      "新恒久港「アイス・トラップ」の追加",
+      "旧正月イベントと報酬の実施"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "战舰世界 16.0 版本开发中预览",
+     "summary": "《战舰世界》16.0版本为PvE老兵带来了困难模式行动、荷兰战舰抢先体验以及全新永久港口。同时，游戏中还将举办农历新年庆祝活动和相关奖励。",
+     "highlights": [
+      "加入针对十级船只的困难模式行动",
+      "五艘荷兰战舰开启抢先体验",
+      "新增名为“冰陷阱”的永久港口",
+      "农历新年庆祝活动与奖励"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "World of Warships: Prévia da Atualização 16.0",
+     "summary": "A Atualização 16.0 do World of Warships traz Operações no Modo Difícil para veteranos de PvE, Acesso Antecipado a encouraçados holandeses e um novo Porto permanente. Os jogadores também poderão aproveitar as comemorações do Ano Novo Lunar.",
+     "highlights": [
+      "Adicionadas Operações no Modo Difícil",
+      "Acesso Antecipado a cinco encouraçados holandeses",
+      "Novo Porto permanente 'Armadilha de Gelo'",
+      "Comemorações e recompensas do Ano Novo Lunar"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1851729137114877",
+   "appid": 236390,
+   "game": "워 썬더",
+   "date": 1796914833,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137114877",
+   "origTitle": "New Locations and the Exhibition Center in the Spectre 35 Update!",
+   "title": "스펙터 35 업데이트: 신규 전장 및 전시관 추가",
+   "summary": "워 썬더 스펙터 35 업데이트를 통해 크리스마스 쾰른 및 북방 제도 전장이 추가되고, 군사 장비를 직접 걸어서 둘러볼 수 있는 전시관이 도입되었습니다. 또한 기갑 장비용 겨울 테스트 드라이브 모드가 추가되어 다양한 환경에서 전투를 연습할 수 있게 되었습니다.",
+   "highlights": [
+    "지상 전투용 신규 '크리스마스 쾰른' 맵 추가",
+    "보유하지 않은 프리미엄 및 이벤트 장비를 1인칭 시점으로 관람할 수 있는 '전시관' 추가",
+    "기갑 장비용 겨울 테마 테스트 드라이브 모드 추가",
+    "핵 에스컬레이션 모드용 신규 '북방 제도' 맵 추가"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Spectre 35 Update: New Locations and Exhibition Center",
+     "summary": "The Spectre 35 update for War Thunder brings the new Christmas Cologne and Northern Islands maps, alongside an immersive Exhibition Center to view military hardware from a human-scale perspective. Players can also now experience a winter-themed test drive for armored vehicles.",
+     "highlights": [
+      "Added the new 'Christmas Cologne' map for Ground Battles",
+      "Added an 'Exhibition Center' to view unowned premium and event vehicles in first-person",
+      "Added a winter-themed Test Drive mode for armored vehicles",
+      "Added the new 'Northern Islands' map for the Nuclear Escalation mode"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "スペクター35アップデート：新ロケーションと展示センター",
+     "summary": "『ウォーサンダー』のスペクター35アップデートでは、新たな戦場となる「クリスマス・ケルン」や「北部諸島」が追加され、軍事装備を人間の視点で歩いて見学できる「展示センター」が実装されました。さらに、装甲車両向けの冬仕様テストドライブも利用可能になりました。",
+     "highlights": [
+      "地上戦用の新マップ「クリスマス・ケルン」を追加",
+      "未所有のプレミアム・イベント車両を一人称視点で見学できる「展示センター」を追加",
+      "装甲車両向けの冬仕様テストドライブモードを追加",
+      "「核エスカレーション」モード用の新マップ「北部諸島」を追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "“幽灵35”版本更新：全新地图与展厅",
+     "summary": "《战争雷霆》“幽灵35”重大更新带来了全新的“圣诞科隆”与“北方群岛”地图，并引入了可以从第一人称视角参观军事装备的“展厅”功能。此外，游戏还为地面载具新增了冬季主题的试驾模式。",
+     "highlights": [
+      "地面战斗新增“圣诞科隆”地图",
+      "新增“展厅”功能，可从第一人称视角查看尚未拥有的高级和活动载具",
+      "为装甲载具新增冬季主题试驾模式",
+      "“核升级”模式新增“北方群岛”地图"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização Spectre 35: Novos Locais e Centro de Exposições",
+     "summary": "A atualização Spectre 35 do War Thunder traz os novos mapas Colônia de Natal e Ilhas do Norte, além de um Centro de Exposições imersivo para visualizar veículos militares na perspectiva humana. Os jogadores também podem experimentar um modo de Test Drive com tema de inverno para veículos blindados.",
+     "highlights": [
+      "Adicionado o novo mapa 'Colônia de Natal' para Batalhas Terrestres",
+      "Adicionado um 'Centro de Exposições' para ver veículos premium e de evento não adquiridos em primeira pessoa",
+      "Adicionado um modo de Test Drive com tema de inverno para veículos blindados",
+      "Adicionado o novo mapa 'Ilhas do Norte' para o modo Escalonamento Nuclear"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "kartrush:3600364",
+   "appid": "kartrush",
+   "game": "카트라이더 러쉬플러스",
+   "date": 1796912580,
+   "url": "https://forum.nexon.com/kartrush/board_view?board=839&thread=3600364",
+   "origTitle": "12/10(목) 무중단 패치 안내 (오후 11시 23분 이후 재접속 시 적용)",
+   "img": "https://dszw1qtcnsa5e.cloudfront.net/community/20261015/8a3a9b4f-7945-4ded-b4b8-b8eb6d703ed4/%EC%83%81%EB%8B%A8%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD.jpg",
+   "title": "12월 10일(목) 무중단 패치 안내",
+   "summary": "카트라이더 러쉬플러스의 무중단 패치가 진행되었습니다. 오후 11시 23분 이후 재접속 시 수정 사항이 적용됩니다.",
+   "highlights": [
+    "판타지 가든 서리 버튼 연속 터치 시 시스템 메시지 오류 수정",
+    "창고에서 시크릿 키 사용 시 카트 센터로 이동하지 않는 현상 수정",
+    "배찌 스쿨 카트의 '연속 물파리' 피격 시 터치 탈출 불가 현상 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "판타지 가든에서 서리 버튼 연속 터치 시 시스템 메시지가 잘못 출력되는 현상 수정",
+    "창고에서 시크릿 키 사용 시 카트 센터로 이동하지 않는 현상 수정",
+    "배찌 스쿨 카트의 '연속 물파리'에 피격되었을 시 터치로 탈출할 수 없는 현상 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Dec 10 (Thu) Non-stop Patch Notice",
+     "summary": "A non-stop patch has been released for KartRider Rush+. Please reconnect after 11:23 PM to apply the fixes.",
+     "highlights": [
+      "Fixed incorrect system message when continuously tapping the frost button in Fantasy Garden",
+      "Fixed issue where using a Secret Key in the garage does not move you to the Kart Center",
+      "Fixed issue where tapping to escape does not work when hit by the Bazzi School Kart's consecutive water flies"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed incorrect system message when continuously tapping the frost button in Fantasy Garden",
+      "Fixed issue where using a Secret Key in the garage does not move you to the Kart Center",
+      "Fixed issue where tapping to escape does not work when hit by the Bazzi School Kart's consecutive water flies"
+     ]
+    },
+    "ja": {
+     "title": "12/10(木) メンテナンスなしパッチのご案内",
+     "summary": "カートライダーラッシュプラスのメンテナンスなしパッチが実施されました。午後11時23分以降に再接続すると適用されます。",
+     "highlights": [
+      "ファンタジーガーデンで霜取りボタンを連続タップした際にシステムメッセージが誤って出力される現象の修正",
+      "倉庫でシークレットキー使用時にカートセンターに移動しない現象の修正",
+      "バッジースクールカートの「連続水爆弾」被弾時にタップで脱出できない現象の修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "ファンタジーガーデンで霜取りボタンを連続タップした際にシステムメッセージが誤って出力される現象の修正",
+      "倉庫でシークレットキー使用時にカートセンターに移動しない現象の修正",
+      "バッジースクールカートの「連続水爆弾」被弾時にタップで脱出できない現象の修正"
+     ]
+    },
+    "zh": {
+     "title": "12/10(周四)不停机更新公告",
+     "summary": "跑跑卡丁车官方竞速版已进行不停机更新。请在晚上11点23分之后重新登录以应用修复内容。",
+     "highlights": [
+      "修复了梦幻花园中连续点击偷菜按钮时系统消息显示错误的问题",
+      "修复了仓库中使用秘密钥匙时未跳转至卡丁车中心的问题",
+      "修复了被宝宝学校车型的“连续水苍蝇”击中时无法通过点击脱困的问题"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了梦幻花园中连续点击偷菜按钮时系统消息显示错误的问题",
+      "修复了仓库中使用秘密钥匙时未跳转至卡丁车中心的问题",
+      "修复了被宝宝学校车型的“连续水苍蝇”击中时无法通过点击脱困的问题"
+     ]
+    },
+    "pt": {
+     "title": "Aviso de Atualização sem Parar (10/12)",
+     "summary": "Uma atualização sem interrupção do servidor foi aplicada no KartRider Rush+. Reconecte-se após as 23:23 para aplicar as correções.",
+     "highlights": [
+      "Corrigido o erro na mensagem do sistema ao tocar repetidamente no botão de geada no Jardim de Fantasia",
+      "Corrigido o problema em que usar a Chave Secreta no inventário não levava ao Centro de Karts",
+      "Corrigido o problema em que não era possível escapar com toques ao ser atingido pelos mísseis d'água consecutivos do Kart da Escola do Bazzi"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido o erro na mensagem do sistema ao tocar repetidamente no botão de geada no Jardim de Fantasia",
+      "Corrigido o problema em que usar a Chave Secreta no inventário não levava ao Centro de Karts",
+      "Corrigido o problema em que não era possível escapar com toques ao ser atingido pelos mísseis d'água consecutivos do Kart da Escola do Bazzi"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1851729137114658",
+   "appid": 394360,
+   "game": "하츠 오브 아이언 IV",
+   "date": 1796911673,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137114658",
+   "origTitle": "HOI IV | Patch 1.20.2 & Open Beta 1.20.3",
+   "title": "하츠 오브 아이언 IV 패치 1.20.2 및 오픈 베타 1.20.3",
+   "summary": "하츠 오브 아이언 IV의 올해 마지막 정식 패치 1.20.2와 기술 개선 중심의 1.20.3 오픈 Beta가 공개되었습니다. 이번 패치에는 루마니아 포커스 및 이벤트 개편, 공군 및 전략 폭격기 밸런스 조정, 대규모 AI 개선, 그리고 다수의 버그 수정이 포함되어 있습니다.",
+   "highlights": [
+    "루마니아 국가 포커스 개편 및 파쇼 루트 수정 (왕위 유지 등)",
+    "전략 폭격기 및 공중전 메커니즘 개편 (야간 공중 탐지 감소, 적 전투기 공격 기능 등)",
+    "주요 국가(독일, 소련, 영국 등)의 AI 생산, 연구 및 전선 운용 능력 대폭 개선",
+    "1.20.3 오픈 베타를 통한 렌더링 성능 향상 및 메모리 사용량 감소",
+    "OSX 15, Ubuntu 24.04 요구 및 윈도우 DirectX 9 지원 중단"
+   ],
+   "buffs": [
+    "전략 폭격기가 이제 출격 시마다 명중 여부와 관계없이 교리 숙련도를 획득합니다.",
+    "항공기 방어 포탑의 대공 공격력이 약 2배로 증가했습니다.",
+    "루마니아는 '과거를 돌아보며' 또는 '과거로부터 배우기'를 통해 25의 육군 경험치를 추가로 얻습니다."
+   ],
+   "nerfs": [
+    "전격전 2단계의 돌파력이 7.5%에서 5%로 감소했습니다.",
+    "야간 공중 탐지 감소 효과가 -20%에서 -50%로 강화되어 공중 탐지가 어려워졌습니다."
+   ],
+   "fixes": [
+    "저장 파일 로드 시 해군 생산 대기열의 함선 이름이 유실되던 버그 수정",
+    "전략 폭격기가 밤에 목표를 맞추지 못했을 때 대공포에 다시 노출되던 버그 수정",
+    "슈데텐란트를 거부한 체코슬로바키아가 독일과 영국의 전쟁 시 히틀러의 실책으로 카운트되지 않던 문제 수정",
+    "함선 회복 확률이 전혀 적용되지 않던 버그 수정",
+    "장갑 유지보수 중대의 회복 보너스가 적용되지 않던 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Hearts of Iron IV Patch 1.20.2 & Open Beta 1.20.3",
+     "summary": "Hearts of Iron IV has released Patch 1.20.2 along with an Open Beta for 1.20.3 focusing on technical updates. This update brings extensive balance tweaks, a major overhaul of Romanian content, comprehensive AI improvements, and numerous bug fixes.",
+     "highlights": [
+      "Overhauled Romanian focus tree, fascist branch, and related historical events",
+      "Rebalanced air warfare and strategic bombers (night air detection lowered to -50%, bombers can hit fighters)",
+      "Extensive AI improvements for major nations regarding templates, production, and deployment",
+      "Open Beta 1.20.3 focuses on rendering performance, reduced memory consumption, and font rendering",
+      "Updated OS requirements (Mac OSX 15, Ubuntu 24.04) and dropped DirectX 9 support on Windows"
+     ],
+     "buffs": [
+      "Strategic bombers now gain doctrine mastery for every sortie even if they miss or get disrupted.",
+      "Defensive turrets on planes now have roughly double the air attack.",
+      "Romania now gets an extra +25 army XP from historical focuses."
+     ],
+     "nerfs": [
+      "Blitzkrieg level 2 breakthrough bonus lowered from 7.5% to 5%.",
+      "Night now reduces air detection from -20% to -50%."
+     ],
+     "fixes": [
+      "Fixed ship names in the naval production queue being lost after loading a save.",
+      "Fixed a bug where strategic bombers that missed their target at night were exposed to anti-air again.",
+      "Fixed ship recovery chance never applying.",
+      "Fixed the Armored Maintenance Company's recovery bonus not applying.",
+      "Fixed Czechoslovakia refusing the Sudetenland not counting as a Hitler blunder when Germany is at war with the UK."
+     ]
+    },
+    "ja": {
+     "title": "ハーツ オブ アイアン IV パッチ 1.20.2 ＆ オープンベータ 1.20.3",
+     "summary": "『ハーツ オブ アイアン IV』の今年最後となるパッチ1.20.2および、技術的なアップデートを行う1.20.3オープンベータが配信されました。ルーマニアの国家方針やイベントの刷新、空戦および戦略爆撃機のバランス調整、AIの大幅な改善、多数のバグ修正が行われています。",
+     "highlights": [
+      "ルーマニアの国家方針ツリーやファシスト分岐の刷新とイベントの調整",
+      "戦略爆撃機と空戦メカニズムの調整（夜間の制空探知減少が-50%に、爆撃機が迎撃戦闘機を攻撃可能に）",
+      "主要国のAIの生産、研究、戦線構築における動作の大幅な改善",
+      "1.20.3オープンベータによるレンダリング性能の向上とメモリ消費量の削減",
+      "OS要件の更新（Mac OSX 15、Ubuntu 24.04）およびWindowsのDirectX 9サポート終了"
+     ],
+     "buffs": [
+      "戦略爆撃機が、命中しなかったり妨害された場合でも、出撃ごとにドクトリン熟練度を獲得するようになりました。",
+      "航空機の防御用砲塔の対空攻撃力が約2倍に増加しました。",
+      "ルーマニアが国家方針から追加で+25の陸軍経験値を獲得できるようになりました。"
+     ],
+     "nerfs": [
+      "電撃戦レベル2の突破ボーナスが7.5%から5%に低下しました。",
+      "夜間による空中探知のペナルティが-20%から-50%に強化されました。"
+     ],
+     "fixes": [
+      "セーブデータロード後に海軍生産キューの艦船名が失われる不具合を修正",
+      "夜間に目標を外した戦略爆撃機が再び対空砲にさらされる不具合を修正",
+      "艦船の修理確率が適用されていなかった不具合を修正",
+      "装甲整備中隊の修理ボーナスが適用されていなかった不具合を修正",
+      "ズデーテンラントの割譲を拒否したチェコスロバキアが、ドイツとイギリスの交戦時にヒトラーの失策としてカウントされない不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "钢铁雄心4 补丁 1.20.2 与公开测试版 1.20.3",
+     "summary": "《钢铁雄心4》发布了今年最后一次正式补丁 1.20.2 以及专注于技术优化的 1.20.3 公开测试版。本次更新带来了罗马尼亚内容重做、空战与战略轰炸机平衡性调整、全面的人工智能（AI）升级以及大量错误修复。",
+     "highlights": [
+      "重做罗马尼亚国策树、法西斯分支及相关历史事件",
+      "重新平衡空战与战略轰炸机（夜间空中侦测惩罚增至-50%，轰炸机可攻击敌方战斗机）",
+      "大幅提升主要国家 AI 在兵力配置、生产与前线作战方面的智能表现",
+      "1.20.3 公开测试版专注于提升渲染性能、降低内存消耗并重做字体渲染",
+      "更新操作系统最低要求（Mac OSX 15、Ubuntu 24.04）并终止对 Windows DirectX 9 的支持"
+     ],
+     "buffs": [
+      "战略轰炸机现在每次出击都能获得学说熟练度，即使未命中或受干扰也会获得。",
+      "飞机上的防卫炮塔的对空攻击力大约翻倍。",
+      "罗马尼亚现在可以通过国策额外获得 +25 陆军经验值。"
+     ],
+     "nerfs": [
+      "闪击战第 2 级的突破加成从 7.5% 降至 5%。",
+      "夜间对空中侦测的减益从 -20% 扩大至 -50%。"
+     ],
+     "fixes": [
+      "修复了加载存档后海军建造队列中的舰船名称丢失的问题",
+      "修复了夜间未命中目标的战略轰炸机会再次暴露给防空火力的问题",
+      "修复了舰船修复几率从未生效的问题",
+      "修复了装甲维修连的恢复加成未生效的问题",
+      "修复了捷克斯洛伐克拒绝苏台德后，在德国与英国交战时未被计入希特勒失误的问题"
+     ]
+    },
+    "pt": {
+     "title": "Hearts of Iron IV - Patch 1.20.2 e Beta Aberto 1.20.3",
+     "summary": "Hearts of Iron IV lançou o Patch 1.20.2 junto com um Beta Aberto para a versão 1.20.3 com foco em atualizações técnicas. Esta atualização traz ajustes de balanceamento, uma grande reformulação do conteúdo romeno, melhorias abrangentes de IA e várias correções de bugs.",
+     "highlights": [
+      "Foco romeno, ramificação fascista e eventos históricos reformulados",
+      "Bombardeiros estratégicos e combate aéreo rebalanceados (detecção aérea noturna reduzida para -50%, bombardeiros podem atingir caças)",
+      "IA de nações principais aprimorada em termos de modelos, produção e posicionamento",
+      "Beta Aberto 1.20.3 focado em desempenho de renderização, menor consumo de memória e novas fontes",
+      "Requisitos de SO atualizados (Mac OSX 15, Ubuntu 24.04) e fim do suporte ao DirectX 9 no Windows"
+     ],
+     "buffs": [
+      "Bombardeiros estratégicos agora ganham maestria de doutrina a cada missão, mesmo se errarem ou forem interrompidos.",
+      "Torretas defensivas em aviões agora possuem aproximadamente o dobro de ataque aéreo.",
+      "A Romênia agora ganha +25 de XP do exército extra através de focos históricos."
+     ],
+     "nerfs": [
+      "O bônus de rompimento da doutrina Guerra-Relâmpago nível 2 foi reduzido de 7.5% para 5%.",
+      "A noite agora reduz a detecção aérea de -20% para -50%."
+     ],
+     "fixes": [
+      "Corrigido o problema em que os nomes dos navios na fila de produção naval eram perdidos após carregar um salvamento.",
+      "Corrigido um bug em que bombardeiros estratégicos que erravam o alvo à noite ficavam expostos à antiaérea novamente.",
+      "Corrigida a chance de recuperação de navios que nunca era aplicada.",
+      "Corrigido o bônus de recuperação da Companhia de Manutenção Blindada que não era aplicado.",
+      "Corrigido o fato da Tchecoslováquia recusar os Sudetos não contar como um erro de Hitler quando a Alemanha está em guerra com o Reino Unido."
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1851729137114549",
+   "appid": 1172620,
+   "game": "씨 오브 시브즈",
+   "date": 1796910317,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137114549",
+   "origTitle": "Sea of Thieves Release Notes – 3.10.0",
+   "ev": {
+    "s": 1765324800,
+    "e": 1767052799
+   },
+   "title": "씨 오브 시브즈 시즌 22 및 패치 3.10.0 업데이트",
+   "summary": "씨 오브 시브즈 3.10.0 패치에서는 새로운 스포트라이트 모드 '세일러의 스크랩'과 커스텀 시즈의 전설적인 장소 '잃어버린 모래(Lost Sands)'가 추가되었습니다. 또한 퀘스트 테이블에서 잠수 기능이 제거되고 모험 모드의 진영 전투 빈도가 제한되었으며, 시즌 22 패스 및 신규 외형 아이템이 출시되었습니다.",
+   "highlights": [
+    "신규 스포트라이트 모드 '세일러의 스크랩' 추가 (12월 10일~17일)",
+    "커스텀 시즈에 '잃어버린 모래' 전설적인 장소 추가",
+    "퀘스트 테이블을 통한 잠수 기능 및 진영 전투 횟수 제한 변경",
+    "시즌 22 패스 및 50레벨 보상 추가",
+    "상점 및 해적 상점의 신규 의상, 선박 세트, 마법 부여 돛 출시"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Sea of Thieves Update 3.10.0 & Season 22",
+     "summary": "Sea of Thieves update 3.10.0 introduces the new Spotlight mode 'Sailor's Scrap', Custom Seas' legendary location 'Lost Sands', and removes diving from the quest table. Season 22 also begins with a new Season Pass, quality of life changes, and various new cosmetic items.",
+     "highlights": [
+      "New Spotlight mode 'Sailor's Scrap' added (Dec 10–17)",
+      "Custom Seas expanded with the 'Lost Sands' legendary location",
+      "Diving from the Quest Table has been removed",
+      "Season 22 Pass and new cosmetic sets released",
+      "Added Sail Enchantments and new Pirate Emporium items"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "シー・オブ・シーヴズ アップデート 3.10.0 ＆ シーズン 22",
+     "summary": "『シー・オブ・シーヴズ』のアップデート3.10.0では、新スポットライトモード「セイラーズ・スクラップ」やカスタムシーズの伝説的ロケーション「ロスト・サンズ」が追加されました。また、クエストテーブルからのダイブ機能の廃止や、シーズン22の開始に伴う多数の報酬・新アイテムが実装されています。",
+     "highlights": [
+      "新スポットライトモード「セイラーズ・スクラップ」追加（12月10日〜17日）",
+      "カスタムシーズに「ロスト・サンズ」を追加",
+      "クエストテーブルからのダイブ機能を削除",
+      "シーズン22パスと新規報酬を追加",
+      "セイルエンチャントおよび新たなパイレーツエンポリアムアイテムを追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "盗贼之海 3.10.0 版本更新与第 22 赛季",
+     "summary": "《盗贼之海》3.10.0 版本更新带来了全新的聚光灯模式“水手的废料”、自定义海洋的传奇地点“迷失沙滩”，并移除了任务桌的潜水功能。同时开启了第 22 赛季，推出了全新的赛季通行证、外观装饰及各项游戏性改进。",
+     "highlights": [
+      "新增聚光灯模式“水手的废料”（12月10日至17日）",
+      "自定义海洋新增传奇地点“迷失沙滩”",
+      "移除了通过任务桌进行潜水的功能",
+      "推出第 22 赛季通行证及 50 级奖励",
+      "新增帆面附魔及海盗商城物品"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização 3.10.0 de Sea of Thieves e Temporada 22",
+     "summary": "A atualização 3.10.0 de Sea of Thieves traz o novo modo Spotlight 'Sailor's Scrap', o local lendário 'Lost Sands' para os Custom Seas e remove o mergulho na mesa de missões. A Temporada 22 também começa com um novo Passe de Temporada, melhorias de jogabilidade e novos itens cosméticos.",
+     "highlights": [
+      "Adicionado o novo modo Spotlight 'Sailor's Scrap' (10 a 17 de dez)",
+      "Custom Seas expandido com o local lendário 'Lost Sands'",
+      "Removido o recurso de mergulho na Mesa de Missões",
+      "Lançamento do Passe da Temporada 22 e novas recompensas",
+      "Adicionados Encantamentos de Velas e novos itens no Empório dos Piratas"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1851729137114409",
    "appid": 534380,
    "game": "다잉 라이트 2",
@@ -13275,14 +13735,14 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Hearthstone 37.2 Patch Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1 with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are removed this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview, final content is subject to change)",
+     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
+     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts December 1, Battlegrounds Rating reset",
-      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds ratings reset",
+      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Genesis (Tavern Spells that synergize well with Elementals)",
       "New Heroes: Eternus, Boss Misha (Hero Power 'Sharp Strategy')",
-      "Timewarp Tavern returns: Purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword excluded from bonus pool",
+      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -22528,10 +22988,10 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Umamusume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable 3-Star Umamusume Aines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Uma Musume October 30 Update",
+     "summary": "In this maintenance-free update, new playable Uma Musume ★3 Aines Fujin and new support card pickups were released, along with the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "3-Star Aines Fujin",
+      "★3 Aines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
       "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
@@ -22539,8 +22999,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in Home screen voice lines and training events",
-      "Fixed line breaks in Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing issues in home voices and training events",
+      "Fixed line break issues in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -30042,20 +30502,20 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include battle log viewing and battle data display on the selection screen.",
      "highlights": [
-      "Added Regulation M-C Pokémon and Held Items",
-      "New Feature: Log View (records all actions of the current battle)",
+      "Added Regulation M-C Pokémon and held items",
+      "New Feature: Battle Log (records all actions in the current battle)",
       "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: False Swipe can no longer be used",
-      "Archaludon: Mirror Coat and Metal Burst can no longer be used",
-      "Wish PP 12 → 8",
-      "Strength Sap PP 12 → 8"
+      "Politoed: Cannot use Scratch",
+      "Archaludon: Cannot use Mirror Coat and Metal Burst",
+      "Wish PP changed from 12 to 8",
+      "Strength Sap PP changed from 12 to 8"
      ],
      "fixes": [
       "Fixed some bugs"
@@ -39998,7 +40458,7 @@
    }
   }
  ],
- "updated": 1796910194634,
+ "updated": 1796917434106,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -41003,6 +41463,7 @@
   "1851729137111579",
   "1851729137113792",
   "1851729137113664",
-  "1851729137113884"
+  "1851729137113884",
+  "1851729137114810"
  ]
 }
