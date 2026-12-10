@@ -1,6 +1,156 @@
 {
  "items": [
   {
+   "gid": "1851729137113017",
+   "appid": 2074920,
+   "game": "퍼스트 디센던트",
+   "date": 1796878912,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137113017",
+   "origTitle": "(In-game) 12.10 (Thu) Event Info",
+   "ev": {
+    "s": 1796860800,
+    "e": 1801090799
+   },
+   "title": "겨울 솔저 집결 작전 및 대규모 이벤트 안내",
+   "summary": "퍼스트 디센던트의 대규모 업데이트 이후 다양한 인게임 이벤트가 시작됩니다. 매일 접속하여 인에스의 겨울 솔저 코스튬과 결정화 촉진제 등의 보상을 획득하세요. 또한 콜로세움-A 시즌 콘텐츠와 넬 관련 성장 미션이 진행됩니다.",
+   "highlights": [
+    "최대 49일 동안 진행되는 '겨울 솔저 집결 작전' 출석 이벤트 실시",
+    "인에스 '겨울 솔저 코스튬' 및 넬 메이크업 '프로스트 로즈' 획득 가능",
+    "시즌 콘텐츠 '콜로세움-A' 기반 '디센트 쇼다운 미션' 오픈",
+    "계승자 개편을 기념하는 '넬' 성장 및 출격 특수 미션 진행"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Winter Soldier Muster Operation and Event Information",
+     "summary": "Various in-game events begin following the update in The First Descendant. Log in daily to acquire rewards including Ines's Winter Soldier Costume skin and Crystallization Catalysts. Additionally, participate in the Colosseum-A season content and Nell-focused overhaul missions.",
+     "highlights": [
+      "Launch of the 'Winter Soldier Muster Operation' attendance event spanning up to 49 days",
+      "Obtain Ines's 'Winter Soldier Costume' skin and Nell Makeup 'Frost Rose'",
+      "Complete 'Descent Showdown Mission' tied to the new 'Colosseum-A' seasonal content",
+      "Take on special growth and sortie missions centered around the Descendant Nell"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "ウィンター・ソルジャー結集作戦および各種イベントのご案内",
+     "summary": "『ザ・ファースト・デセンダンツ』のアップデート後、様々なインゲームイベントが開催されます。毎日ログインして、イネスの「ウィンター・ソルジャー・コスチューム」スキンや結晶化の触媒などの報酬を獲得しましょう。また、コロシアム-Aシーズンコンテンツやネルの成長ミッションも登場します。",
+     "highlights": [
+      "最大49日間に及ぶ「ウィンター・ソルジャー結集作戦」出席イベントの開催",
+      "イネスの「ウィンター・ソルジャー・コスチューム」やネルメイク「フロスト・ローズ」を入手可能",
+      "新シーズンコンテンツ「コロシアム-A」に関連する「ディセント・ショーダウン・ミッション」を実施",
+      "継承者ネルに関連する成長および出撃の特殊ミッションが登場"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "冬季士兵集结行动及各项活动指南",
+     "summary": "《第一后裔》更新后将开启多项游戏内活动。每日登录即可获得伊内丝的“冬季士兵服装”皮肤及晶化催化剂等奖励。此外，还有Colosseum-A赛季内容与娜尔相关的成长任务等待玩家挑战。",
+     "highlights": [
+      "开启长达49天的“冬季士兵集结行动”签到活动",
+      "可获得伊内丝“冬季士兵服装”皮肤及娜尔妆容“冰霜玫瑰”",
+      "进行基于全新赛季内容“Colosseum-A”的“降临对决任务”",
+      "推出以继承者娜尔为中心的成长与出击特殊任务"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Operação de Mobilização Soldado do Inverno e Informações de Eventos",
+     "summary": "Vários eventos in-game começam após a atualização em The First Descendant. Faça login diariamente para adquirir recompensas, incluindo a skin de traje 'Soldado do Inverno' da Ines e Catalisadores de Cristalização. Além disso, participe do conteúdo de temporada Colosseum-A e missões de reformulação da Nell.",
+     "highlights": [
+      "Lançamento do evento de presença 'Operação de Mobilização Soldado do Inverno' com duração de até 49 dias",
+      "Obtenha o traje 'Soldado do Inverno' da Ines e a Maquiagem 'Rosa de Gelo' da Nell",
+      "Conclua a 'Missão de Confronto da Descida' vinculada ao novo conteúdo sazonal 'Colosseum-A'",
+      "Participe de missões especiais de crescimento e sortimento focadas na Descendente Nell"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1851729137113011",
+   "appid": 2074920,
+   "game": "퍼스트 디센던트",
+   "date": 1796878824,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137113011",
+   "origTitle": "The First Descendant Update 1.4.11",
+   "title": "퍼스트 디센던트 업데이트 1.4.11",
+   "summary": "퍼스트 디센던트 업데이트 1.4.11을 통해 신규 콘텐츠 '콜로세움-A'와 시즌 콘텐츠 시스템이 추가되었습니다. 콜로세움-A는 3대3 팀 대결(PvPvE) 모드로, 거신으로 변신해 적을 침공하거나 방어하며 전술 점수를 겨룹니다.",
+   "highlights": [
+    "신규 콘텐츠 '콜로세움-A' (3v3 PvPvE 모드) 추가",
+    "거신 변신 및 기지 점령, 고가치 개체 처치 등 다양한 전투 요소 도입",
+    "매치 결과 및 기여도에 따른 보상(골드, 카이퍼 조각 등) 지급",
+    "신규 '시즌 콘텐츠' 시스템 및 주간 목표, 시즌 퀘스트 추가"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "The First Descendant Update 1.4.11",
+     "summary": "Update 1.4.11 introduces the new 'Colosseum-A' content and the Season Content system to The First Descendant. Colosseum-A is a 3v3 team battle (PvPvE) mode where players compete for Tactical Points by capturing bases, eliminating entities, and transforming into a Colossus.",
+     "highlights": [
+      "Added new 'Colosseum-A' (3v3 PvPvE) mode",
+      "Colossus transformation, base capturing, and high-value entity mechanics",
+      "Basic, victory, and contribution-based rewards including Gold and Kuiper Shards",
+      "Added new Season Content system with weekly goals and season quests"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "ザ・ファースト・ディセンダンツ アップデート 1.4.11",
+     "summary": "『ザ・ファースト・ディセンダンツ』アップデート1.4.11では、新コンテンツ「コロシアム-A」およびシーズンコンテンツシステムが追加されました。「コロシアム-A」は3対3のチーム戦（PvPvE）モードで、基地の制圧やコロッサスへの変身などを駆使して戦います。",
+     "highlights": [
+      "新コンテンツ「コロシアム-A」（3v3 PvPvEモード）を追加",
+      "コロッサス変身、拠点制圧、高価値個体の排除などの戦闘要素",
+      "試合結果や貢献度に応じた報酬（ゴールド、カイパーのかけら等）の獲得",
+      "新シーズンコンテンツシステムと週間目標、シーズンクエストの追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "第一后裔 1.4.11 更新",
+     "summary": "《第一后裔》1.4.11 更新推出了全新的“斗兽场-A”内容和赛季内容系统。“斗兽场-A”是一种 3v3 团队对战（PvPvE）模式，玩家通过占领据点、击败实体以及变身巨像来争夺战术点数。",
+     "highlights": [
+      "新增“斗兽场-A”（3v3 PvPvE）模式",
+      "巨像变身、占领据点与高价值实体机制",
+      "根据比赛结果和贡献度发放金币、柯伊伯碎片等奖励",
+      "新增赛季内容系统、每周目标与赛季任务"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "The First Descendant - Atualização 1.4.11",
+     "summary": "A Atualização 1.4.11 traz o novo conteúdo 'Coliseu-A' e o sistema de Conteúdo de Temporada para The First Descendant. O Coliseu-A é um modo de batalha em equipe 3v3 (PvPvE) onde os jogadores competem por Pontos Táticos capturando bases e se transformando em Colossos.",
+     "highlights": [
+      "Adicionado o novo modo 'Coliseu-A' (3v3 PvPvE)",
+      "Mecânicas de transformação em Colosso, captura de bases e entidades de alto valor",
+      "Recompensas básicas, de vitória e de contribuição, incluindo Ouro e Fragmentos de Kuiper",
+      "Adicionado o novo sistema de Conteúdo de Temporada com objetivos semanais e missões"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1851729137112437",
    "appid": 1049590,
    "game": "이터널 리턴",
@@ -12253,13 +12403,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets rotate out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change)",
+     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time Duos Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts December 1st; Battlegrounds rating reset",
+      "Battlegrounds Season 15 'Twisted Empire' starts December 1st; Battlegrounds ratings reset",
       "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
-      "Return of the Timewarp Tavern: Purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword excluded from the bonus pool",
+      "New heroes: Eternus, Boss Vanescula (Hero Power 'Sharp Strategy')",
+      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -21506,17 +21656,17 @@
    "i18n": {
     "en": {
      "title": "Uma Musume October 30 Update",
-     "summary": "In this maintenance-free update, new 3-star playable Uma Musume Aines Fujin and new support card pick-ups were released, along with the 'Agnes Tachyon's Factor Research' event.",
+     "summary": "In this maintenance-free update, the new playable ★3 Uma Musume Aines Fujin and new support card pickup banners were released, and the \"Agnes Tachyon's Factor Research\" event began.",
      "highlights": [
       "★3 Aines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event 'Agnes Tachyon's Factor Research' (10/30 - 11/10)"
+      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home screen voices and training events",
+      "Fixed mistranslations and spacing issues in home screen voice lines and training events",
       "Fixed line break issues in Tamamo Cross SSR episodes"
      ]
     }
@@ -29019,17 +29169,17 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and held items for Regulation M-C have been added, and battle balance has been adjusted. New features include viewing battle logs and battle data on the selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features such as battle log viewing and battle data display on the selection screen have been added.",
      "highlights": [
       "Added Pokémon and held items for Regulation M-C",
-      "New feature: Log Viewer (records all actions from the current battle)",
+      "New feature: Log View (records all actions in the current battle)",
       "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Now able to use Slash"
+      "Can now use Slash"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Pound",
+      "Politoed: Can no longer use Scratch",
       "Archaludon: Can no longer use Mirror Coat and Metal Burst",
       "Wish PP changed from 12 to 8",
       "Strength Sap PP changed from 12 to 8"
@@ -38975,7 +39125,7 @@
    }
   }
  ],
- "updated": 1796874089112,
+ "updated": 1796881389003,
  "merged": [
   "1849827110445079",
   "1849827110428767",
