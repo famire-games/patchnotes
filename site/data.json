@@ -1,6 +1,69 @@
 {
  "items": [
   {
+   "gid": "maplestory-ev:1425",
+   "appid": "maplestory",
+   "game": "메이플스토리",
+   "date": 1797123600,
+   "url": "https://maplestory.nexon.com/News/Event/1425",
+   "origTitle": "썬데이 메이플",
+   "ev": {
+    "s": 1797087600,
+    "e": 1797173999
+   },
+   "img": "https://file.nexon.com/NxFile/download/FileDownloader.aspx?oidFile=4909016081659594240",
+   "title": "썬데이 메이플 이벤트",
+   "summary": "메이플스토리에서 썬데이 메이플 이벤트가 진행됩니다. 이벤트 기간 동안 다양한 혜택을 만나보실 수 있습니다.",
+   "highlights": [
+    "썬데이 메이플 이벤트 진행"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Sunday Maple Event",
+     "summary": "The Sunday Maple event is taking place in MapleStory. Enjoy various benefits during the event period.",
+     "highlights": [
+      "Sunday Maple event ongoing"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "サンデーメイプルイベント",
+     "summary": "メイプルストーリーでサンデーメイプルイベントが開催されます。イベント期間中、様々な特典をお楽しみいただけます。",
+     "highlights": [
+      "サンデーメイプルイベント開催"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "周日冒险岛活动",
+     "summary": "《冒险岛》将进行周日冒险岛活动。在活动期间您可以体验到各种福利。",
+     "highlights": [
+      "进行周日冒险岛活动"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Evento Domingo de Maple",
+     "summary": "O evento Domingo de Maple está acontecendo no MapleStory. Aproveite vários benefícios durante o período do evento.",
+     "highlights": [
+      "Evento Domingo de Maple em andamento"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1851729137116521",
    "appid": 440,
    "game": "팀 포트리스 2",
@@ -14378,13 +14441,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are removed this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview, final details are subject to change)",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets rotate out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds MMR reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Misha (Hero Power 'Sharp Strategy')",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds Rating reset",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Origin of Elements (Tavern Spells that synergize well with Elementals)",
+      "New heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
       "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword removed from bonus pool",
+      "Trinkets rotated out, Stealth keyword excluded from bonus pools",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -23631,18 +23694,18 @@
    "i18n": {
     "en": {
      "title": "Uma Musume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fujin and new Support Card pickup, alongside the 'Agnes Tachyon's Factor Research' event.",
+     "summary": "In an unmaintained update, the new playable ★3 Uma Musume Aines Fujin and new support card pickup were released, along with the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
       "★3 Aines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event 'Agnes Tachyon's Factor Research' (10/30 - 11/10)"
+      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home voice lines and training events",
-      "Fixed line breaks in Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing errors in home screen voices and training events",
+      "Fixed line break issues in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -28007,7 +28070,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -31144,23 +31207,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features such as viewing battle logs and battle data on the selection screen have been added.",
+     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
      "highlights": [
-      "Added Regulation M-C Pokémon and held items",
-      "New feature: Log View (records all actions in the current battle)",
+      "Added Regulation M-C Pokémon and Held Items",
+      "New feature: Battle Log (records all actions from the current battle)",
       "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Can now use Slash"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Scratch",
+      "Politoed: Can no longer use Pound",
       "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP 12 → 8",
-      "Strength Sap PP 12 → 8"
+      "Wish PP changed from 12 to 8",
+      "Strength Sap PP changed from 12 to 8"
      ],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -41100,7 +41163,7 @@
    }
   }
  ],
- "updated": 1796944580201,
+ "updated": 1796952495182,
  "merged": [
   "1849827110445079",
   "1849827110428767",
