@@ -15004,13 +15004,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets rotate out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotating out of this season. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1st; Battlegrounds rating reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Vancleef (Hero Power: 'Sharp Strategy')",
+      "Battlegrounds Season 15 'Twisted Empire' launches December 1st, Battlegrounds rating reset",
+      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New Heroes: Eternus, Boss Vancleef (Hero Power 'Sharp Strategy')",
       "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword excluded from the bonus pool",
+      "Trinkets rotated out of the season, Stealth keyword excluded from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -24257,18 +24257,18 @@
    "i18n": {
     "en": {
      "title": "Uma Musume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable 3★ Uma Musume Aines Fujin and new support card banners, along with the \"Agnes Tachyon's Factor Research\" event.",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fujin and new support card pickups, alongside the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "3★ Aines Fujin",
+      "★3 Aines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event: \"Agnes Tachyon's Factor Research\" (10/30–11/10)"
+      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing issues in home screen voice lines and training events",
-      "Fixed line break issues in Tamamo Cross SSR episodes"
+      "Fixed mistranslations and spacing errors in home screen voices and training events",
+      "Fixed line breaks in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -28633,7 +28633,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -31770,11 +31770,11 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include viewing battle logs and battle data on the team selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
      "highlights": [
       "Added Pokémon and held items for Regulation M-C",
-      "New feature: Log View (records all actions from the current battle)",
-      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "New Feature: Battle Log (records all actions in the current battle)",
+      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Slash can now be used"
@@ -31786,7 +31786,7 @@
       "Strength Sap PP reduced from 12 to 8"
      ],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -41726,7 +41726,7 @@
    }
   }
  ],
- "updated": 1797009822100,
+ "updated": 1797016561621,
  "merged": [
   "1849827110445079",
   "1849827110428767",
