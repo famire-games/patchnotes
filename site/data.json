@@ -64,6 +64,103 @@
    }
   },
   {
+   "gid": "1851729137119834",
+   "appid": 1696810,
+   "game": "레일로드 온라인",
+   "date": 1797001996,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137119834",
+   "origTitle": "Railroads Online - Kinetic Update - Patch 3",
+   "title": "레일로드 온라인 패치 3 업데이트",
+   "summary": "레일로드 온라인에 구름 저항 시뮬레이션이 추가되고 여러 오류가 수정되었습니다. 이제 열차의 총 질량에 따른 저항이 적용되어 스로틀을 닫아도 끝없이 타력 주행하던 문제가 해결됩니다.",
+   "highlights": [
+    "구름 저항 시뮬레이션 추가",
+    "곡선 구간 과속 시 탈선 확률 증가"
+   ],
+   "buffs": [],
+   "nerfs": [
+    "곡선 구간 과속 시 탈선 확률 증가"
+   ],
+   "fixes": [
+    "클라이언트가 슈트 파티클 및 움직임을 볼 수 없는 문제 수정",
+    "타력 주행 중 분리가 불가능하던 문제 수정",
+    "게임 시작 시 긴 열차의 차량 위치 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Railroad Online Patch 3 Update",
+     "summary": "A new rolling-resistance-simulation has been added to Railroads Online along with various bug fixes. Vehicles now simulate rolling resistance based on mass, fixing the endless coasting issue.",
+     "highlights": [
+      "Added Rolling-Resistance-Simulation",
+      "Increased probability of derailments while speeding in curves"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "Increased probability of derailments while speeding in curves"
+     ],
+     "fixes": [
+      "Fixed an issue where rolling stock was coasting forever",
+      "Fixed an issue where Clients could not see chute particle effects or chute movement",
+      "Fixed an issue where uncoupling was not possible while coasting",
+      "Fixed a positioning issue for cars in long trains at begin play"
+     ]
+    },
+    "ja": {
+     "title": "レイルロード オンライン パッチ3アップデート",
+     "summary": "レイルロード オンラインに転がり抵抗シミュレーションが追加され、様々な不具合が修正されました。車両の総質量に応じた抵抗が適用され、惰性走行に関する問題が改善されました。",
+     "highlights": [
+      "転がり抵抗シミュレーションの追加",
+      "カーブでの速度超過時の脱線確率の増加"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "カーブでの速度超過時の脱線確率の増加"
+     ],
+     "fixes": [
+      "車両が永遠に惰性走行し続ける問題の修正",
+      "クライアントでシュートのパーティクル効果や動きが見えない問題の修正",
+      "惰性走行中に切り離しができない問題の修正",
+      "ゲーム開始時に長い列車の車両の位置がずれる問題の修正"
+     ]
+    },
+    "zh": {
+     "title": "铁路在线 3号补丁更新",
+     "summary": "《铁路在线》现已推出全新补丁，加入了滚动阻力模拟功能并修复了多项问题。现在所有车辆会根据总质量模拟滚动阻力，解决了此前关闭油门后无限滑行的Bug。",
+     "highlights": [
+      "新增滚动阻力模拟功能",
+      "增加了在弯道超速时的脱离轨道概率"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "增加了在弯道超速时的脱离轨道概率"
+     ],
+     "fixes": [
+      "修复了车辆无限滑行的问题",
+      "修复了客户端无法看到溜槽粒子效果或运动的问题",
+      "修复了滑行时无法解挂的问题",
+      "修复了游戏开始时超长列车中车辆定位的问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização do Patch 3 de Railroads Online",
+     "summary": "Uma nova simulação de resistência ao rolamento foi adicionada a Railroads Online, juntamente com várias correções de bugs. Os veículos agora simulam a resistência ao rolamento com base na massa, corrigindo o problema de deslize infinito.",
+     "highlights": [
+      "Adicionada simulação de resistência ao rolamento",
+      "Aumentada a probabilidade de descarriamentos ao acelerar em curvas"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "Aumentada a probabilidade de descarriamentos ao acelerar em curvas"
+     ],
+     "fixes": [
+      "Corrigido um problema em que o material rodante deslizava para sempre",
+      "Corrigido um problema em que os Clientes não conseguiam ver os efeitos de partículas ou o movimento da calha",
+      "Corrigido um problema em que o desacoplamento não era possível durante o deslize",
+      "Corrigido um problema de posicionamento de vagões em trens longos no início do jogo"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1851729137118664",
    "appid": 386180,
    "game": "크로스아웃",
@@ -14907,12 +15004,12 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins on December 1 with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotating out. A limited-time 2v2 Tavern Brawl will also open. (Based on the official preview; final details are subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds Rating reset",
-      "New Keywords: Sturdy (takes 50% less damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Murozond (Hero Power 'Razor Strategy')",
-      "Return of the Timewarp Tavern: Purchase special cards using Chronum on turns 6 and 9",
+      "Battlegrounds Season 15 'Twisted Empire' launches December 1, Battlegrounds Rating reset",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
+      "Return of the Timewarp Tavern: purchase special cards using Chronum on turns 6 and 9",
       "Trinkets rotated out, Stealth keyword removed from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
@@ -24159,19 +24256,19 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Uma Musume October 30 Update",
-     "summary": "In an unmaintained update, the new playable ★3 Uma Musume Aines Fujin and new support card banner were released, alongside the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Umamusume October 30 Update",
+     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Ines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fujin",
+      "★3 Ines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
+      "Event: \"Agnes Tachyon's Factor Research\" (10/30–11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in Home voices and training events",
-      "Fixed line breaks in Tamamo Cross's SSR episode"
+      "Fixed mistranslations and spacing errors in home screen voices and training events",
+      "Fixed line break issues in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -31673,20 +31770,20 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features such as Battle Log viewing and battle data display on the selection screen have been added.",
+     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data on the Pokémon selection screen.",
      "highlights": [
       "Added Pokémon and held items for Regulation M-C",
-      "New Feature: Log View (records all actions from the current battle)",
-      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "New feature: Battle Log (records all actions in the current battle)",
+      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Slash can now be used"
      ],
      "nerfs": [
-      "PoliToed: Scratch can no longer be used",
+      "Politoed: Scratch can no longer be used",
       "Archaludon: Mirror Coat and Metal Burst can no longer be used",
-      "Wish PP changed from 12 to 8",
-      "Strength Sap PP changed from 12 to 8"
+      "Wish PP reduced from 12 to 8",
+      "Strength Sap PP reduced from 12 to 8"
      ],
      "fixes": [
       "Fixed several bugs"
@@ -41629,7 +41726,7 @@
    }
   }
  ],
- "updated": 1796995784237,
+ "updated": 1797003215636,
  "merged": [
   "1849827110445079",
   "1849827110428767",
