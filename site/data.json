@@ -64,6 +64,157 @@
    }
   },
   {
+   "gid": "1851729137118664",
+   "appid": 386180,
+   "game": "크로스아웃",
+   "date": 1796983250,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137118664",
+   "origTitle": "What to expect in the upcoming update. December 2026",
+   "title": "크로스아웃 다가오는 연말 업데이트 안내",
+   "summary": "크로스아웃에 겨울과 새해를 맞이하여 신규 난투, 유물 등기 캐논 및 다양한 편의 기능이 추가될 예정입니다. 전장을 얼려버리는 신규 무기와 겨울 테마 모드를 통해 황무지에서 새로운 전투를 즐겨보세요.",
+   "highlights": [
+    "겨울 테마의 새로운 팀 PvP 난투 및 기존 인기 난투 복귀",
+    "신규 유물 등기 캐논 '펜리르' 추가 (2가지 발사 모드 지원)",
+    "축제 분위기의 어드벤트 캘린더 및 테마 차고 추가",
+    "전투 남은 시간을 표시하는 알림 기능 추가"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Upcoming Crossout New Year Update",
+     "summary": "Winter has arrived in Crossout, bringing upcoming festive brawls, a new relic cryo cannon, and various improvements. Prepare for icy battlefields with new winter-themed game modes and gear.",
+     "highlights": [
+      "New winter team PvP brawl and returning favorite modes",
+      "New relic cryo cannon 'Fenrir' with two firing modes",
+      "Festive advent calendar and themed garage",
+      "New notification indicating remaining battle time"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "クロスアウト 次回ニューイヤーアップデート情報",
+     "summary": "クロスアウトに冬が訪れ、冬をテーマにした新しい乱闘、新レリック極低温カノン、そして様々な改善が予定されています。新しいゲームモードや装備で、凍てつく戦場での戦いを楽しみましょう。",
+     "highlights": [
+      "冬をテーマにした新しいチームPvP乱闘と人気の既存乱闘の復活",
+      "2つの発射モードを持つ新レリック極低温カノン「フェンリル」の追加",
+      "お祝いのアドベントカレンダーとテーマに沿ったガレージの追加",
+      "戦闘の残り時間を表示する通知機能の追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "创世战车 即将到来的新年更新预告",
+     "summary": "冬季已降临《创世战车》，将带来全新的节日乱斗、全新的遗物冷冻加农炮以及多项改进。通过全新的冬日主题游戏模式和装备，在冰封的战场上体验战斗。",
+     "highlights": [
+      "全新的冬季团队PvP乱斗及回归的经典模式",
+      "新增拥有两种射击模式的遗物冷冻加农炮“芬里尔”",
+      "节日降临日历与主题车库",
+      "新增显示战斗剩余时间的提示功能"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Próxima Atualização de Ano Novo do Crossout",
+     "summary": "O inverno chegou ao Crossout, trazendo novas contendas festivas, um novo canhão criogênico de relíquia e várias melhorias. Prepare-se para campos de batalha congelantes com novos modos de jogo e equipamentos temáticos de inverno.",
+     "highlights": [
+      "Nova contenda JxJ de equipe de inverno e retorno de modos favoritos",
+      "Novo canhão criogênico de relíquia 'Fenrir' com dois modos de disparo",
+      "Calendário festivo do advento e garagem temática",
+      "Nova notificação indicando o tempo restante na batalha"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1851729137118616",
+   "appid": 1049590,
+   "game": "이터널 리턴",
+   "date": 1796982418,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137118616",
+   "origTitle": "Glory Token Boxes: Season Fragment Packs Now Open Normally",
+   "title": "영광의 토큰 상자 오류 수정",
+   "summary": "영광의 토큰 상자에서 획득한 시즌 파편 팩이 정상적으로 열리지 않던 문제가 수정되었습니다. 수정 전 상자를 열어 보상을 받지 못한 플레이어는 로비 내 메뉴를 통해 미수령 보상을 획득할 수 있습니다.",
+   "highlights": [
+    "영광의 토큰 상자 오류 수정 완료",
+    "시즌 파편 팩이 정상적으로 개봉되도록 조치",
+    "로비 메뉴에서 미수령 보상 수령 가능"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "영광의 토큰 상자에서 시즌 파편 팩이 수령 보상으로 저장되던 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Glory Token Box Fixes",
+     "summary": "An issue where Season Fragment Packs obtained from Glory Token Boxes were stored instead of opening immediately has been fixed. Players who opened boxes before the fix can now claim their rewards through the lobby menu.",
+     "highlights": [
+      "Fixed Glory Token Box issue",
+      "Season Fragment Packs now open normally",
+      "Unclaimed rewards can be claimed from the lobby menu"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed an issue where Season Fragment Packs were stored as unclaimed rewards from Glory Token Boxes"
+     ]
+    },
+    "ja": {
+     "title": "栄光のトークンボックスの修正",
+     "summary": "栄光のトークンボックスから獲得したシーズン破片パックがすぐに開封されず保管されていた問題が修正されました。修正前にボックスを開けて報酬を受け取れなかったプレイヤーは、ロビーメニューから未受取の報酬を獲得できます。",
+     "highlights": [
+      "栄光のトークンボックスのエラー修正完了",
+      "シーズン破片パックが正常に開封されるよう措置",
+      "ロビーメニューから未受取報酬の獲得が可能"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "栄光のトークンボックスからシーズン破片パックが未受取報酬として保存されていた問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "荣耀代币宝箱修复",
+     "summary": "修复了从荣耀代币宝箱中获得的赛季碎片礼包无法正常开启的问题。在修复前开启宝箱但未获得奖励的玩家可以通过大厅菜单领取未领取的奖励。",
+     "highlights": [
+      "荣耀代币宝箱问题修复完成",
+      "赛季碎片礼包现在可以正常开启",
+      "可在游戏大厅领取未收到的奖励"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了荣耀代币宝箱中的赛季碎片礼包被存为未领取奖励的问题"
+     ]
+    },
+    "pt": {
+     "title": "Correção das Caixas de Token da Glória",
+     "summary": "Foi corrigido um problema em que os Pacotes de Fragmentos de Temporada obtidos nas Caixas de Token da Glória eram armazenados em vez de abertos imediatamente. Os jogadores que abriram as caixas antes da correção podem resgatar suas recompensas através do menu do lobby.",
+     "highlights": [
+      "Problema nas Caixas de Token da Glória corrigido",
+      "Pacotes de Fragmentos de Temporada agora abrem normalmente",
+      "Recompensas não resgatadas podem ser obtidas no menu do lobby"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido o problema em que os Pacotes de Fragmentos de Temporada ficavam armazenados como recompensas não resgatadas"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1851729137118396",
    "appid": 1049590,
    "game": "이터널 리턴",
@@ -14756,13 +14907,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets rotate out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview, final details are subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds MMR reset",
-      "New Keywords: Tough (halves damage taken when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern spells that synergize with Elementals)",
-      "New Heroes: Eternus, Boss Vancleef (Hero Power 'Sharp Strategy')",
-      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword excluded from bonus pools",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds Rating reset",
+      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New Heroes: Eternus, Boss Misha (Hero Power 'Sharp Strategy')",
+      "Return of Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -24008,8 +24159,8 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Umamusume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Aines Fujin and new support card pickups, along with the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Uma Musume October 30 Update",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fujin and new support card pickups, along with the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
       "★3 Aines Fujin",
       "SSR Mejiro Ryan",
@@ -31522,20 +31673,20 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Regulation M-C Pokémon and items have been added, and battle balance has been adjusted. New features include battle log viewing and battle data display on the selection screen.",
+     "summary": "New Pokémon and items for Regulation M-C have been added and battle balance has been adjusted. New features such as Battle Log viewing and Battle Data on the selection screen have been introduced.",
      "highlights": [
-      "Added Regulation M-C Pokémon and held items",
-      "New Feature: Battle Log (records all actions from the current battle)",
+      "Added Pokémon and Held Items for Regulation M-C",
+      "New Feature: Battle Log (records all actions of the current battle)",
       "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Can now use Slash"
+      "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Pound",
-      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP changed from 12 to 8",
-      "Strength Sap PP changed from 12 to 8"
+      "Politoed: Cannot use Scratch",
+      "Archaludon: Cannot use Mirror Coat and Metal Burst",
+      "Wish PP reduced from 12 to 8",
+      "Strength Sap PP reduced from 12 to 8"
      ],
      "fixes": [
       "Fixed some bugs"
@@ -41478,7 +41629,7 @@
    }
   }
  ],
- "updated": 1796982493688,
+ "updated": 1796988732494,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -41515,7 +41666,8 @@
   "1851729137109394",
   "1851729137113923",
   "1851729137113913",
-  "1851729137117786"
+  "1851729137117786",
+  "1851729137118772"
  ],
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
