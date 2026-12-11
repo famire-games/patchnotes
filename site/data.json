@@ -64,6 +64,99 @@
    }
   },
   {
+   "gid": "1851729137116747",
+   "appid": 1172470,
+   "game": "에이펙스 레전드",
+   "date": 1796950530,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137116747",
+   "origTitle": "Apex Legends: Latest Update 12/10/2026",
+   "title": "에이펙스 레전드 패치 노트 (2026년 12월 10일)",
+   "summary": "크립토의 EMP 전체 실드 피해량이 50으로 감소했습니다. 또한 다이아몬드 골리앗 매치 입장료 표시 오류와 윈터 익스프레스 리스폰 무적 관련 버그가 수정되었습니다.",
+   "highlights": [
+    "크립토 EMP 실드 피해량 50으로 감소",
+    "다이아몬드 골리앗 매치 요약 탭 입장료 오류 수정",
+    "윈터 익스프레스 리스폰 무적 중 공격 가능 버그 수정"
+   ],
+   "buffs": [],
+   "nerfs": [
+    "크립토: EMP 최대 실드 피해량이 50으로 감소"
+   ],
+   "fixes": [
+    "다이아몬드 골리앗 매치 요약 > 경험치 탭에서 입장료가 잘못 표시되던 문제 수정",
+    "윈터 익스프레스 열차에서 리스폰 후 일시적 무적 상태인 동안 적을 공격할 수 있던 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Apex Legends Update (December 10, 2026)",
+     "summary": "Crypto's EMP has been adjusted to reduce full shield damage to 50. Several bug fixes have also been implemented for Diamond Goliath Matches and Winter Express.",
+     "highlights": [
+      "Crypto EMP full shield damage reduced to 50",
+      "Diamond Goliath match entry cost display fix",
+      "Winter Express respawn invulnerability exploit fix"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "Crypto: EMP full shield damage reduced to 50"
+     ],
+     "fixes": [
+      "Fixed an issue where Diamond Goliath Matches displayed an incorrect entry cost in the Summary > Experience tab",
+      "Fixed an issue where players could attack enemies while temporarily invulnerable after respawning on the train in Winter Express"
+     ]
+    },
+    "ja": {
+     "title": "『Apex Legends』最新アップデート（2026年12月10日）",
+     "summary": "クリプトのEMPによるシールド最大ダメージが50に減少しました。また、ダイヤモンド・ゴライアスマッチの参加費表示やウィンターエクスプレスのリスポーン時に関する不具合が修正されました。",
+     "highlights": [
+      "クリプトのEMPシールドダメージが50に低下",
+      "ダイヤモンド・ゴライアスマッチの参加コスト表示不具合を修正",
+      "ウィンターエクスプレスでのリスポーン無敵中の攻撃バグを修正"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "クリプト：EMPのシールド最大ダメージを50に減少"
+     ],
+     "fixes": [
+      "ダイヤモンド・ゴライアスマッチの概要＞経験値タブで参加コストが誤って表示される問題を修正",
+      "ウィンターエクスプレスの列車でリスポーン後、一時的な無敵状態のまま敵を攻撃できた問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "《Apex 英雄》最新更新（2026年12月10日）",
+     "summary": "密客的电磁脉冲（EMP）造成的最大护盾伤害已削减至50。此外，还修复了钻石歌利亚比赛的入场费显示错误以及冬季快车重生的漏洞。",
+     "highlights": [
+      "密客电磁脉冲最大护盾伤害削减至50",
+      "修复钻石歌利亚比赛入场费显示错误",
+      "修复冬季快车复活无敌期间可攻击敌人的漏洞"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "密客：电磁脉冲（EMP）对满护盾的伤害降至50"
+     ],
+     "fixes": [
+      "修复了钻石歌利亚比赛中“结算 > 经验”标签页显示错误入场费用的问题",
+      "修复了在冬季快车火车上复活后，玩家在短暂无敌状态下仍可攻击敌人的问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização do Apex Legends (10 de dezembro de 2026)",
+     "summary": "O PEM do Crypto teve seu dano total a escudos reduzido para 50. Também foram corrigidos erros na exibição de custos de entrada em Partidas Diamante Golias e no Expresso do Inverno.",
+     "highlights": [
+      "Dano a escudo total do PEM do Crypto reduzido para 50",
+      "Correção na exibição de custo de entrada nas Partidas Diamante Golias",
+      "Correção de exploit de invulnerabilidade ao renascer no Expresso do Inverno"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "Crypto: dano do PEM a escudos cheios reduzido para 50"
+     ],
+     "fixes": [
+      "Correção de problema em que a aba Resumo > Experiência exibia custos de entrada incorretos nas Partidas Diamante Golias",
+      "Correção de problema em que jogadores podiam atacar inimigos enquanto estavam temporariamente invulneráveis após renascer no trem do Expresso do Inverno"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1851729137116521",
    "appid": 440,
    "game": "팀 포트리스 2",
@@ -14441,13 +14534,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets rotate out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Time-Warped Tavern returns, and Trinkets rotate out. A limited-time Duos Tavern Brawl is also opening. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds Rating reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Origin of Elements (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
-      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword excluded from bonus pools",
+      "Battlegrounds Season 15 'Twisted Empire' launches December 1st, Battlegrounds ratings reset",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New heroes: Eternus, Boss Milonas (Hero Power 'Sharp Strategy')",
+      "Return of the Time-Warped Tavern: purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotate out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -23693,19 +23786,19 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Uma Musume October 30 Update",
-     "summary": "In an unmaintained update, the new playable ★3 Uma Musume Aines Fujin and new support card pickup were released, along with the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Uma Musume October 30th Update",
+     "summary": "A maintenance-free update introduced new playable 3★ Uma Musume Agnes Digital, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fujin",
+      "3★ Agnes Digital",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
+      "Event \"Agnes Tachyon's Factor Research\" (10/30–11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home screen voices and training events",
-      "Fixed line break issues in Tamamo Cross SSR episodes"
+      "Fixed mistranslations and spacing errors in home voices and training events",
+      "Fixed line breaks in Tamamo Cross's SSR episode"
      ]
     }
    }
@@ -28070,7 +28163,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -31207,23 +31300,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include viewing battle logs and battle data on the selection screen.",
      "highlights": [
-      "Added Regulation M-C Pokémon and Held Items",
-      "New feature: Battle Log (records all actions from the current battle)",
+      "Added Pokémon and held items for Regulation M-C",
+      "New feature: Battle Log (records all actions of the current match)",
       "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Can now use Slash"
+      "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Pound",
-      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP changed from 12 to 8",
-      "Strength Sap PP changed from 12 to 8"
+      "PoliToed: Can no longer use Scratch",
+      "Archaludon: Can no longer use Mirror Coat or Metal Burst",
+      "Wish PP reduced from 12 to 8",
+      "Strength Sap PP reduced from 12 to 8"
      ],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -41163,7 +41256,7 @@
    }
   }
  ],
- "updated": 1796952495182,
+ "updated": 1796960236954,
  "merged": [
   "1849827110445079",
   "1849827110428767",
