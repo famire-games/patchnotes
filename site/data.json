@@ -64,6 +64,160 @@
    }
   },
   {
+   "gid": "1851729137118396",
+   "appid": 1049590,
+   "game": "이터널 리턴",
+   "date": 1796979071,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137118396",
+   "origTitle": "13.3a Hotfix",
+   "maint": {
+    "s": 1697707800,
+    "e": null
+   },
+   "title": "13.3a 핫픽스 안내",
+   "summary": "이터널 리턴 13.3a 핫픽스가 적용되었습니다. 게임을 재시작하여 업데이트를 다운로드해 주세요.",
+   "highlights": [
+    "메이사이 사운드 및 시각 효과 수정",
+    "코발트 프로토콜 전적 기록 반영"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "특정 상황에서 메이사이의 사운드 및 시각 효과가 정상적으로 출력되지 않던 문제 수정",
+    "대전 기록에서 코발트 프로토콜 통계를 확인할 수 있도록 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "13.3a Hotfix",
+     "summary": "The 13.3a Hotfix has been released. Please restart your game to download the update.",
+     "highlights": [
+      "Meissa SFX/VFX fixes",
+      "Cobalt Protocol match history stats"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed Meissa's sound and visual effects not playing correctly in certain situations.",
+      "Cobalt Protocol stats can now be viewed in Match History."
+     ]
+    },
+    "ja": {
+     "title": "13.3a ホットフィックス",
+     "summary": "이터널 리턴(이터널 리턴) 13.3aホットフィックスが適用されました。ゲームを再起動してアップデートをダウンロードしてください。",
+     "highlights": [
+      "メイ사이のサウンドおよびエフェクト修正",
+      "コバルト・プロトコルの戦績統計追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "特定状況下でメイ사이のサウンドや視覚効果が正常に再生されない問題を修正しました。",
+      "対戦履歴でコバルト・プロトコルの統計を確認できるようになりました。"
+     ]
+    },
+    "zh": {
+     "title": "13.3a 热补丁",
+     "summary": "永恒轮回 13.3a 热补丁已发布。请重启游戏以下载更新。",
+     "highlights": [
+      "梅丽莎音效及视觉效果修复",
+      "钴蓝协议战绩统计支持"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了梅丽莎在某些情况下音效和视觉效果无法正常播放的问题。",
+      "现在可以在战绩中查看钴蓝协议的统计数据。"
+     ]
+    },
+    "pt": {
+     "title": "Hotfix 13.3a",
+     "summary": "O Hotfix 13.3a foi lançado. Reinicie o jogo para baixar a atualização.",
+     "highlights": [
+      "Correções de efeitos da Meissa",
+      "Estatísticas do Protocolo Cobalto no Histórico"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido o problema em que os efeitos sonoros e visuais da Meissa não eram reproduzidos corretamente em certas situações.",
+      "As estatísticas do Protocolo Cobalto agora podem ser visualizadas no Histórico de Partidas."
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1851729137118271",
+   "appid": 1049590,
+   "game": "이터널 리턴",
+   "date": 1796976573,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137118271",
+   "origTitle": "Cadet Emma's Login Event X ER Pass Point Boost Event",
+   "ev": {
+    "s": 1765440000,
+    "e": 1766001540
+   },
+   "title": "사관생도 엠마 접속 & ER 패스 포인트 부스트 이벤트",
+   "summary": "시즌 13 골드 이상 달성 시 지급되는 '사관생도 엠마' 스킨이 공개되었습니다. 또한 ER 패스 성장을 돕기 위한 접속 및 포인트 부스트 이벤트가 진행됩니다.",
+   "highlights": [
+    "시즌 13 랭크 보상으로 '사관생도 엠마' 스킨 공개 (골드 이상 달성 시 지급)",
+    "기간 내 접속 시 매일 보상 및 EP, XP 부스트 획득 가능",
+    "이벤트 기간: 2025년 12월 11일 08:00 ~ 12월 17일 19:59 (UTC)"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Cadet Emma's Login & ER Pass Point Boost Event",
+     "summary": "The Season 13 ranked reward skin, 'Cadet Emma', has been revealed for players reaching Gold or higher. Additionally, a login and point boost event is underway to help you complete the ER Pass.",
+     "highlights": [
+      "Season 13 Ranked Reward skin 'Cadet Emma' revealed for Gold and higher",
+      "Log in daily during the event period for rewards, EP, and XP boosts",
+      "Event Period: Dec 11th, 2025 08:00 to Dec 17th, 2025 19:59 (UTC)"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "士官候補生エマログイン＆ERパスポイントブーストイベント",
+     "summary": "シーズン13でゴールド以上に到達すると獲得できる「士官候補生エマ」スキンが公開されました。さらに、ERパスの進行を早めるためのログインおよびポイントブーストイベントが開催されます。",
+     "highlights": [
+      "シーズン13ランク報酬「士官候補生エマ」スキン公開（ゴールド以上達成時）",
+      "イベント期間中、ログインして毎日報酬やEP・XPブーストを獲得可能",
+      "イベント期間: 2025年12月11日 08:00 ～ 12月17日 19:59 (UTC)"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "军校生 艾玛 登录与 ER通行证积分加速活动",
+     "summary": "赛季13达到黄金及以上段位即可获得的“军校生 艾玛”皮肤公开。此外，为了帮助大家更快完成ER通行证，现正举办登录及积分加速活动。",
+     "highlights": [
+      "公开赛季13排位奖励“军校生 艾玛”皮肤（黄金及以上段位获得）",
+      "活动期间登录即可获得每日奖励以及EP和XP加速",
+      "活动时间：2025年12月11日 08:00 至 12月17日 19:59 (UTC)"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Evento de Login da Emma Cadete e Boost de Pontos do Passe ER",
+     "summary": "A skin de recompensa ranqueada da Temporada 13, 'Emma Cadete', foi revelada para jogadores que alcançarem Ouro ou superior. Além disso, um evento de login e boost de pontos está rolando para ajudar no Passe ER.",
+     "highlights": [
+      "Skin de recompensa ranqueada da Temporada 13 'Emma Cadete' revelada para Ouro ou superior",
+      "Faça login diariamente durante o evento para resgatar recompensas e boosts de EP e XP",
+      "Período do Evento: 11 de dez de 2025, 08:00 a 17 de dez de 2025, 19:59 (UTC)"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1851729137117874",
    "appid": 2074920,
    "game": "퍼스트 디센던트",
@@ -14602,13 +14756,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets rotate out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds Rating reset",
-      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Misha (Hero Power 'Sharp Strategy')",
-      "Return of the Timewarp Tavern: Purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword removed from the bonus pool",
+      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds MMR reset",
+      "New Keywords: Tough (halves damage taken when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern spells that synergize with Elementals)",
+      "New Heroes: Eternus, Boss Vancleef (Hero Power 'Sharp Strategy')",
+      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword excluded from bonus pools",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -23855,9 +24009,9 @@
    "i18n": {
     "en": {
      "title": "Umamusume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Ines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
+     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Aines Fujin and new support card pickups, along with the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Ines Fujin",
+      "★3 Aines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
       "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
@@ -28231,7 +28385,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed various bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -31368,23 +31522,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
+     "summary": "Regulation M-C Pokémon and items have been added, and battle balance has been adjusted. New features include battle log viewing and battle data display on the selection screen.",
      "highlights": [
-      "Added Pokémon and Held Items for Regulation M-C",
-      "New Feature: Log Viewer (records all actions in the current battle)",
+      "Added Regulation M-C Pokémon and held items",
+      "New Feature: Battle Log (records all actions from the current battle)",
       "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Slash can now be used"
+      "Can now use Slash"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Scratch",
+      "Politoed: Can no longer use Pound",
       "Archaludon: Can no longer use Mirror Coat and Metal Burst",
       "Wish PP changed from 12 to 8",
       "Strength Sap PP changed from 12 to 8"
      ],
      "fixes": [
-      "Fixed various bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -41324,7 +41478,7 @@
    }
   }
  ],
- "updated": 1796975034544,
+ "updated": 1796982493688,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -42333,6 +42487,7 @@
   "1851729137113884",
   "1851729137114810",
   "1851729137115206",
-  "1851729137116368"
+  "1851729137116368",
+  "1851729137118484"
  ]
 }
