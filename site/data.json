@@ -64,6 +64,74 @@
    }
   },
   {
+   "gid": "1851729137117874",
+   "appid": 2074920,
+   "game": "퍼스트 디센던트",
+   "date": 1796968490,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137117874",
+   "origTitle": "The First Descendant Hotfix 1.4.11b",
+   "title": "퍼스트 디센던트 핫픽스 1.4.11b 안내",
+   "summary": "퍼스트 디센던트 핫픽스 1.4.11b가 적용되었습니다. 본 패치는 별도의 클라이언트 다운로드 없이 타이틀 화면에서 재접속 시 곧바로 적용됩니다.",
+   "highlights": [
+    "콜로세움-A 오류 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "'콜로세움-A'에서 플레이어가 거신으로 변신 중인 상태로 페이즈가 종료될 때 게임이 간헐적으로 강제 종료되던 현상 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "The First Descendant Hotfix 1.4.11b",
+     "summary": "The First Descendant Hotfix 1.4.11b has been released. This hotfix is applied without a client update and requires a simple reconnection to the title screen.",
+     "highlights": [
+      "Colosseum-A bug fix"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed an issue in 'Colosseum-A' where the game would intermittently close if a phase ended while the player was still transformed into a Colossus"
+     ]
+    },
+    "ja": {
+     "title": "퍼스트 디센던트 ホットフィックス 1.4.11bのお知らせ",
+     "summary": "퍼스트 디센던트のホットフィックス1.4.11bが配信されました。本パッチはクライアントのアップデートなしで、タイトル画面に戻り再接続することで即時適用されます。",
+     "highlights": [
+      "コロシアム-Aの不具合修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "「コロシアム-A」にて、プレイヤーが巨神に変身した状態でフェーズが終了した際、ゲームが間欠的に強制終了する現象を修正"
+     ]
+    },
+    "zh": {
+     "title": "퍼스트 디센던트 热修 1.4.11b说明",
+     "summary": "퍼스트 디센던트已发布热修 1.4.11b。本次补丁无需客户端更新，返回标题画面重新连接即可应用。",
+     "highlights": [
+      "修复“竞技场-A”相关问题"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了在“竞技场-A”中，当玩家处于巨神变身状态时若阶段结束，游戏会间歇性关闭的问题"
+     ]
+    },
+    "pt": {
+     "title": "The First Descendant Hotfix 1.4.11b",
+     "summary": "A atualização Hotfix 1.4.11b de The First Descendant foi lançada. Este patch é aplicado sem a necessidade de baixar novos arquivos, bastando retornar à tela de título e reconectar.",
+     "highlights": [
+      "Correção de erro no Coliseu-A"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um problema no 'Coliseu-A' onde o jogo fechava intermitentemente se uma fase terminasse enquanto o jogador ainda estivesse transformado em Colosso"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1851729137116747",
    "appid": 1172470,
    "game": "에이펙스 레전드",
@@ -14533,14 +14601,14 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Hearthstone 37.2 Patch Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are removed for this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on official preview, final content is subject to change)",
+     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds MMR reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Mharasa (Hero Power 'Sharpened Strategy')",
-      "Timewarp Tavern returns: Purchase special cards with Chronum on turns 6 and 9",
-      "Trinket season ends, Stealth keyword excluded from bonus pool",
+      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds Rating reset",
+      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New Heroes: Eternus, Boss Misha (Hero Power 'Sharp Strategy')",
+      "Return of the Timewarp Tavern: Purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -23786,10 +23854,10 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Umamusume October 30th Update",
-     "summary": "A maintenance-free update introduced new playable ★3 Uma Musume Aines Fujin and new support card pickups, along with the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Umamusume October 30 Update",
+     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Ines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fujin",
+      "★3 Ines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
       "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
@@ -23797,7 +23865,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home voices and training events",
+      "Fixed mistranslations and spacing errors in home voice lines and training events",
       "Fixed line breaks in Tamamo Cross SSR episodes"
      ]
     }
@@ -28163,7 +28231,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed various bugs"
      ]
     }
    }
@@ -31300,23 +31368,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added and battle balance has been adjusted. New features include viewing battle logs and battle data on the selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
      "highlights": [
-      "Added Regulation M-C Pokémon and held items",
-      "New feature: Battle Log (records all actions of the current battle)",
-      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "Added Pokémon and Held Items for Regulation M-C",
+      "New Feature: Log Viewer (records all actions in the current battle)",
+      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Cannot use Pound",
-      "Archaludon: Cannot use Mirror Coat and Metal Burst",
+      "Politoed: Can no longer use Scratch",
+      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
       "Wish PP changed from 12 to 8",
       "Strength Sap PP changed from 12 to 8"
      ],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed various bugs"
      ]
     }
    }
@@ -41256,7 +41324,7 @@
    }
   }
  ],
- "updated": 1796967349804,
+ "updated": 1796975034544,
  "merged": [
   "1849827110445079",
   "1849827110428767",
