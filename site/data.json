@@ -64,6 +64,79 @@
    }
   },
   {
+   "gid": "1851729137121631",
+   "appid": 440,
+   "game": "팀 포트리스 2",
+   "date": 1797031761,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137121631",
+   "origTitle": "Team Fortress 2 Update Released",
+   "title": "팀 포트리스 2 업데이트",
+   "summary": "팀 포트리스 2의 새로운 업데이트가 배포되었습니다. 게임을 재시작하면 자동으로 적용되며 보안 및 안정성이 개선되었습니다.",
+   "highlights": [
+    "보안 및 안정성 개선",
+    "Celestial Aegis, Celestial Dial, Celestial Gyre 특이한 효과 위치 및 떨림 현상 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "Celestial Aegis, Celestial Dial, Celestial Gyre 특이한 효과의 위치 및 떨림 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Team Fortress 2 Update",
+     "summary": "An update for Team Fortress 2 has been released and will apply automatically upon restarting the game. This update brings security and stability improvements.",
+     "highlights": [
+      "Security and stability improvements",
+      "Updated Celestial Aegis, Celestial Dial, and Celestial Gyre Unusual effects"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed position and jittering issues for the Celestial Aegis, Celestial Dial, and Celestial Gyre Unusual effects"
+     ]
+    },
+    "ja": {
+     "title": "チームフォートレス 2 アップデート",
+     "summary": "「チームフォートレス 2」のアップデートがリリースされました。ゲームを再起動すると自動的に適用され、セキュリティと安定性が向上しています。",
+     "highlights": [
+      "セキュリティと安定性の向上",
+      "Celestial Aegis、Celestial Dial、Celestial Gyreの異次元エフェクトの位置およびジッターの修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Celestial Aegis、Celestial Dial、Celestial Gyreの異次元エフェクトの位置およびジッターの問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "军团要塞 2 更新",
+     "summary": "《军团要塞 2》已发布更新，重新启动游戏后将自动应用。本次更新包含安全性和稳定性改进。",
+     "highlights": [
+      "安全性和稳定性改进",
+      "更新了 Celestial Aegis、Celestial Dial 和 Celestial Gyre 奇异特效"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了 Celestial Aegis、Celestial Dial 和 Celestial Gyre 奇异特效的位置和抖动问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização do Team Fortress 2",
+     "summary": "Uma atualização para o Team Fortress 2 foi lançada e será aplicada automaticamente ao reiniciar o jogo. A atualização traz melhorias de segurança e estabilidade.",
+     "highlights": [
+      "Melhorias de segurança e estabilidade",
+      "Atualizados os efeitos Incomuns Celestial Aegis, Celestial Dial e Celestial Gyre"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigidos problemas de posição e trepidação nos efeitos Incomuns Celestial Aegis, Celestial Dial e Celestial Gyre"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1851729137119834",
    "appid": 1696810,
    "game": "레일로드 온라인",
@@ -15004,13 +15077,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets rotate out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1st; Battlegrounds rating reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
+      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds Rating reset",
+      "New Keywords: Tough (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New Heroes: Eternus, Boss Mucks (Hero Power 'Sharpened Strategy')",
       "Return of the Timewarp Tavern: Purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotated out of the season; Stealth keyword excluded from the bonus pool",
+      "Trinkets rotated out, Stealth keyword excluded from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -24256,19 +24329,19 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Uma Musume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fugue, new support card pickup banners, and the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Umamusume October 30 Update",
+     "summary": "A maintenance-free update introduced new playable ★3 Umamusume Aines Fusin and new Support Card pickup banners, along with the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fugue",
+      "★3 Aines Fusin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event: \"Agnes Tachyon's Factor Research\" (10/30–11/10)"
+      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home screen voices and training events",
-      "Fixed line break issues in Tamamo Cross SSR episodes"
+      "Fixed mistranslations and spacing errors in home voice lines and training events",
+      "Fixed line breaks in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -31770,20 +31843,20 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and held items for Regulation M-C have been added, and battle balance has been adjusted. New features such as battle log viewing and battle data on the selection screen have been added.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
      "highlights": [
-      "Added Regulation M-C Pokémon and held items",
-      "New feature: Log View (records all actions from the current battle)",
-      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "Added Regulation M-C Pokémon and Held Items",
+      "New Feature: Battle Log (records all actions in the current battle)",
+      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Now able to use Slash"
+      "Slash can now be used"
      ],
      "nerfs": [
       "Politoed: Cannot use Pound",
       "Archaludon: Cannot use Mirror Coat and Metal Burst",
-      "Wish PP reduced from 12 to 8",
-      "Strength Sap PP reduced from 12 to 8"
+      "Wish PP 12 → 8",
+      "Strength Sap PP 12 → 8"
      ],
      "fixes": [
       "Fixed some bugs"
@@ -41726,7 +41799,7 @@
    }
   }
  ],
- "updated": 1797030288713,
+ "updated": 1797038766269,
  "merged": [
   "1849827110445079",
   "1849827110428767",
