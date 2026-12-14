@@ -1,6 +1,244 @@
 {
  "items": [
   {
+   "gid": "1851729137129583",
+   "appid": 236390,
+   "game": "워 썬더",
+   "date": 1797260478,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137129583",
+   "origTitle": "Aircraft & Helicopter Camera & Interface Improvements in the Spectre 35 Update!",
+   "title": "스펙터 35 업데이트: 항공기 및 헬기 카메라와 인터페이스 개선",
+   "summary": "워 썬더 스펙터 35 업데이트를 앞두고 항공기와 헬기의 카메라 순환 전환 방식, 대전차미사일(ATGM) 발사 구역 표시, 관심 지점 마커 등이 대폭 개선되었습니다. 이제 플레이어는 필요에 따라 카메라 뷰 순서와 목록을 직접 설정할 수 있습니다.",
+   "highlights": [
+    "항공기 및 헬기 카메라 순환 전환 시 포함될 뷰와 순서를 전투 및 조작 설정에서 독립적으로 설정 가능",
+    "헬기 3인승 시점에서 반자동 ATGM 및 유도 미사일 발사 구역 경계 표시 추가",
+    "표적과의 거리를 반영하여 발사 구역 크기가 더욱 정확해짐",
+    "항공기 및 헬기 관심 지점 마커에 자동 표적 추적 시스템 상태 표시 추가",
+    "헬기의 관심 지점 마커를 항공기 버전과 동일하게 표준화"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "비정사각형 발사 구역이 잘못 표시되던 버그 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Aircraft & Helicopter Camera & Interface Improvements in Spectre 35",
+     "summary": "Ahead of the Spectre 35 update in War Thunder, several refinements have been made to aircraft and helicopter camera switching, ATGM launch zones, and point-of-interest markers. Players can now customize their camera cycling lists and enjoy more accurate missile launch indicators.",
+     "highlights": [
+      "Configure the list of views and order for cyclic camera switching in aircraft and helicopter controls",
+      "Added third-person ATGM and beam-riding missile launch zone frame for helicopters",
+      "Launch zone size now accurately accounts for the current distance to the selected target",
+      "Added automatic target-tracking status indicators to aircraft and helicopter point-of-interest markers",
+      "Standardized helicopter point-of-interest markers to match the aircraft version"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed a bug that caused non-square launch zones to display incorrectly"
+     ]
+    },
+    "ja": {
+     "title": "「スペクター35」アップデート：航空機とヘリコプターのカメラとインターフェースの改善",
+     "summary": "『ウォーサンダー（War Thunder）』の「スペクター35」アップデートに向け、航空機やヘリコプターのカメラ切り替え、ATGM発注ゾーン、関心地点マーカーなどが大幅に改善されました。カメラの循環切り替えを自由にカスタマイズできるようになります。",
+     "highlights": [
+      "航空機やヘリコプターの操作設定で、カメラの循環切り替えに含まれるビューとその順序を個別に設定可能に",
+      "ヘリコプターの3人称視点に半自動ATGMおよびビームライディング・ミサイルの発走ゾーンフレームを追加",
+      "ターゲットまでの距離を反映して発射ゾーンのサイズがより正確に描画されるように変更",
+      "航空機とヘリコプターの関心地点マーカーに自動目標追跡システムのステータス表示を追加",
+      "ヘリコプターの関心地点マーカーを航空機版に合わせて標準化"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "非正方形の発射ゾーンが正しく表示されない不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "“幽灵35”更新：飞机与直升机摄像头及界面优化",
+     "summary": "在《战争雷霆》“幽灵35”更新到来之前，官方对飞机和直升机的摄像头循环切换、反坦克导弹（ATGM）发射区以及兴趣点标记进行了多项改进。玩家现在可以自定义摄像头切换列表并获得更精确的导弹发射指示。",
+     "highlights": [
+      "可在飞机与直升机战斗和控制设置中独立配置摄像头循环切换的视图列表及顺序",
+      "为直升机第三人称视角添加了半自动反坦克导弹及束流制导导弹的发射区边界框",
+      "发射区大小现在能够更准确地根据目标当前距离进行计算",
+      "在飞机和直升机兴趣点标记中添加了自动目标追踪系统的状态显示",
+      "将直升机的兴趣点标记标准化，以匹配飞机版本"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了非正方形发射区显示不正确的问题"
+     ]
+    },
+    "pt": {
+     "title": "Melhorias de Câmera e Interface de Aeronaves e Helicópteros na Atualização Spectre 35",
+     "summary": "Antes da atualização Spectre 35 do War Thunder, várias melhorias foram feitas na alternância de câmeras de aeronaves e helicópteros, zonas de lançamento de ATGM e marcadores de pontos de interesse. Os jogadores agora podem personalizar suas listas de ciclo de câmeras e aproveitar indicadores de mísseis mais precisos.",
+     "highlights": [
+      "Configure a lista de visualizações e a ordem para a alternância cíclica de câmeras nas configurações de controles",
+      "Adicionado enquadramento de zona de lançamento de ATGM em terceira pessoa para helicópteros",
+      "O tamanho da zona de lançamento agora considera com precisão a distância atual até o alvo selecionado",
+      "Adicionados indicadores de status do sistema de rastreamento automático de alvos nos marcadores de pontos de interesse",
+      "Padronizados os marcadores de pontos de interesse dos helicópteros para corresponder à versão das aeronaves"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um bug que fazia com que zonas de lançamento não quadradas fossem exibidas incorretamente"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1851729137129014",
+   "appid": 1172620,
+   "game": "씨 오브 시브즈",
+   "date": 1797250807,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137129014",
+   "origTitle": "Stride into the Spotlight in Sea of Thieves Season 22",
+   "ev": {
+    "s": 1765324800,
+    "e": null
+   },
+   "title": "씨 오브 시브즈 시즌 22 업데이트",
+   "summary": "씨 오브 시브즈에 새로운 시즌 22가 시작되어 스포트라이트 모드, 기부의 축제 등 다양한 라이브 이벤트와 신규 치장품이 추가됩니다. 제한 시간 동안 진행되는 '세일러즈 스크랩'을 시작으로 다양한 이벤트가 순차적으로 열리며, 신규 시즌 패스를 통해 다양한 보상을 획득할 수 있습니다. 해적 엠포리움에도 겨울 테마의 다양한 아이템과 신규 샹티가 추가되었습니다.",
+   "highlights": [
+    "신규 게임 모드인 '스포트라이트'와 첫 모드 '세일러즈 스크랩' 추가",
+    "기부의 축제 이벤트 및 전설 해적 보상 복귀",
+    "시즌 22 패스를 통해 50레벨 보상 및 스타 프라이즈 획득 가능",
+    "해적 엠포리움에 겨울 테마 의상, 펫, 신규 샹티 추가"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Sea of Thieves Season 22 Update",
+     "summary": "Season 22 of Sea of Thieves arrives with the introduction of Spotlights, returning Live Events like the Festival of Giving, and fresh cosmetic additions. Players can dive into the first Spotlight mode, Sailor's Scrap, progress through a new 50-tier Season Pass, and check out wintery offerings in the Pirate Emporium. A variety of community events and new shanties are also rolled out for the season.",
+     "highlights": [
+      "Introduction of Spotlights starting with Sailor's Scrap",
+      "Return of the Festival of Giving and related community events",
+      "New Season Pass featuring 50 levels of rewards including Crab Jab Throwing Knives",
+      "Pirate Emporium updates with winter items, pets, and new shanties"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "シー・オブ・シーヴス シーズン22アップデート",
+     "summary": "『シー・オブ・シーヴス』シーズン22が開幕し、新しいスポットライトモードや「贈るフェスティバル」をはじめとするライブイベント、多彩な新コスメティックが登場します。最初のスポットライトモード「セーラーズ・スクラップ」のほか、50レベルのシーズンパスや海賊 엠포리움의 겨울 아이템이 추가되었습니다。새로운 샴티와 함께 연말연시를 즐겨보세요.",
+     "highlights": [
+      "新ゲームモード「スポットライト」と初モード「セーラーズ・スクラップ」の追加",
+      "「贈るフェスティバル」などのライブイベントの開催",
+      "50レベルのシーズンパスと新報酬の追加",
+      "海賊エンポリアムに冬のテーマアイテムや新しいシャンティが登場"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "盗贼之海 第 22 赛季更新",
+     "summary": "《盗贼之海》第 22 赛季正式开启，带来了全新的“聚光灯”模式、回归的“赠礼节”等丰富直播活动以及大量外观物品。玩家可以体验首个聚光灯模式“水手的残羹”，通过全新的 50 级赛季通行证获取丰厚奖励，并在海盗 Emporium 中选购冬季主题的新商品和全新什锦歌曲。",
+     "highlights": [
+      "推出全新聚光灯模式及首发“水手的残羹”",
+      "“赠礼节”及多项社区直播活动回归",
+      "包含 50 级奖励及星级大奖的全新赛季通行证",
+      "海盗 Emporium 上架冬季主题物品、宠物与全新什锦歌曲"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização da Temporada 22 de Sea of Thieves",
+     "summary": "A Temporada 22 de Sea of Thieves já está no ar, trazendo os novos modos Destaque, o retorno do Festival da Dádiva e uma grande variedade de eventos ao vivo e itens cosméticos. Os jogadores podem aproveitar o primeiro modo Destaque, 'Retalhos do Marinheiro', progredir pelo novo Passe de Temporada de 50 níveis e conferir as novidades invernais no Empório dos Piratas.",
+     "highlights": [
+      "Introdução dos modos Destaque começando com 'Retalhos do Marinheiro'",
+      "Retorno do Festival da Dádiva e eventos comunitários",
+      "Novo Passe de Temporada com 50 níveis de recompensas",
+      "Novos itens de inverno, animais de estimação e canções no Empório dos Piratas"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "bluearchive:3604517",
+   "appid": "bluearchive",
+   "game": "블루 아카이브",
+   "date": 1797237600,
+   "url": "https://forum.nexon.com/bluearchive/board_view?board=1076&thread=3604517",
+   "origTitle": "12/14(월) 무중단 패치 안내",
+   "maint": {
+    "s": 1639471500,
+    "e": 1639471800
+   },
+   "img": "https://dszw1qtcnsa5e.cloudfront.net/community/20261214/38ad7acd-3ddc-48e7-9c1e-717c399ef882/image202612141620281.png",
+   "title": "12월 14일(월) 무중단 패치 안내",
+   "summary": "게임 개선 및 안정성을 위한 무중단 패치가 진행됩니다. 작업 시간 동안 게임 이용이 가능하며, 완료 후 재접속 시 패치가 다운로드됩니다.",
+   "highlights": [
+    "이로하(수영복)의 EX 스킬 공격이 모두 빗나갈 경우 대미지가 정상 적용되지 않는 현상 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "이로하(수영복)의 EX 스킬 공격이 모두 빗나갈 경우, 이후 축적되는 대미지가 정상적으로 적용되지 않는 현상 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "12/14 (Mon) Seamless Patch Notice",
+     "summary": "A seamless patch will be conducted for game improvements and stability. The game remains playable during the work, and restarting after completion downloads the patch.",
+     "highlights": [
+      "Fixed an issue where accumulated damage is not applied properly if Swimsuit Iroha's EX skill attacks all miss."
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed an issue where Swimsuit Iroha's EX skill attacks all miss and subsequent accumulated damage is not applied normally."
+     ]
+    },
+    "ja": {
+     "title": "12/14(月) メンテナンスなしパッチのご案内",
+     "summary": "ゲームの改善および安定性向上のためのメンテナンスなしパッチが実施されます。作業中もゲームをご利用いただけ、完了後に再接続するとパッチがダウンロードされます。",
+     "highlights": [
+      "水着イロハのEXスキル攻撃がすべて外れた際、以降蓄積されるダメージが正常に適用されない現象の修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "水着イロハのEXスキル攻撃がすべて外れた際、以降蓄積されるダメージが正常に適用されない現象の修正"
+     ]
+    },
+    "zh": {
+     "title": "12/14(周一)不停机更新说明",
+     "summary": "为了游戏改善与稳定性将进行不停机更新。作业期间可正常进行游戏，完成后重新登录即可下载补丁。",
+     "highlights": [
+      "修复泳装伊ロ哈的EX技能攻击全部未命中时，后续累积伤害无法正常套用的现象"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复泳装伊ロ哈的EX技能攻击全部未命中时，后续累积伤害无法正常套用的现象"
+     ]
+    },
+    "pt": {
+     "title": "Aviso de Atualização Sem Interrupção (14/12)",
+     "summary": "Uma atualização sem interrupção será realizada para melhoria e estabilidade do jogo. O jogo continuará jogável durante o processo e, ao reiniciar após a conclusão, o patch será baixado.",
+     "highlights": [
+      "Correção de um erro onde o dano acumulado não é aplicado corretamente se todos os ataques da EX Skill da Iroha (Roupa de Banho) errarem."
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Correção de um erro onde o dano acumulado subsequente não é aplicado corretamente se todos os ataques da EX Skill da Iroha (Roupa de Banho) errarem."
+     ]
+    }
+   }
+  },
+  {
    "gid": "1851729137124912",
    "appid": 2694490,
    "game": "패스 오브 엑자일 2",
@@ -15422,12 +15660,12 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotating out. A limited-time 2v2 Tavern Brawl will also open. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1st; Battlegrounds ratings reset",
-      "New Keywords: Sturdy (takes 50% reduced damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
-      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
+      "Battlegrounds Season 15 'Twisted Empire' launches December 1st; Battlegrounds Ratings reset",
+      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Genesis (Tavern Spells that synergize with Elementals)",
+      "New Heroes: Eternus, Boss Vancleef (Hero Power: 'Sharpened Strategy')",
+      "Return of the Timewarp Tavern: Purchase special cards using Chronum on turns 6 and 9",
       "Trinkets rotated out, Stealth keyword removed from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
@@ -24674,19 +24912,19 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Umamusume October 30 Update",
-     "summary": "In this maintenance-free update, new playable ★3 Umamusume Aines Fushigin and new support card banners were released, and the \"Agnes Tachyon's Factor Research\" event began.",
+     "title": "Uma Musume October 30 Update",
+     "summary": "In an unmaintained update, the new 3-star playable Uma Musume Aines Fugue and new support card banners were released, and the \"Agnes Tachyon's Factor Research\" event began.",
      "highlights": [
-      "★3 Aines Fushigi",
-      "SSR Mejiro Ryan",
-      "SR Kawakami Princess",
-      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
+      "[3-Star] Aines Fugue",
+      "[SSR] Mejiro Ryan",
+      "[SR] Kawakami Princess",
+      "Event: \"Agnes Tachyon's Factor Research\" (10/30 ~ 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home screen voice lines and training events",
-      "Fixed a line break issue in the Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing errors in Home screen voice lines and training events",
+      "Fixed line breaks in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -28218,6 +28456,84 @@
    }
   },
   {
+   "gid": "1846018067943119",
+   "appid": 1364780,
+   "game": "스트리트 파이터 6",
+   "date": 1791874883,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846018067943119",
+   "origTitle": "Arjun is out now!",
+   "title": "아르주나 참전 및 신규 콘텐츠 업데이트",
+   "summary": "스트리트 파이터 6에 4년 차 두 번째 캐릭터인 아르주나가 참전했습니다. 아케이드 모드, 아바타 아케이드 배틀 투어, C. 바이퍼의 오복 4 수영복 코스튬이 새롭게 추가되었습니다.",
+   "highlights": [
+    "신규 캐릭터 아르주나 참전",
+    "아케이드 모드에 아르주나 스토리 추가",
+    "아바타 아케이드 배틀 투어 업데이트",
+    "C. 바이퍼 Outfit 4(수영복) 출시",
+    "패스 소유자 자동 지급 및 파이터 코인으로 개별 구매 가능"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Arjun Release and New Content Update",
+     "summary": "Arjun, the second Year 4 character, has joined Street Fighter 6. Experience his story in Arcade mode, check out the new Battle Tour in Avatar Arcade, and get C. Viper's Outfit 4 swimsuit.",
+     "highlights": [
+      "New character Arjun joins the roster",
+      "Arjun's story added to Arcade mode",
+      "Avatar Arcade Battle Tour update",
+      "C. Viper's Outfit 4 swimsuit now available",
+      "Automatically added for Year 4 Pass owners or available via Fighter Coins"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "アルジュナ参戦および新コンテンツアップデート",
+     "summary": "『ストリートファイター6』にYear 4の2人目のキャラクター「アルジュナ」が参戦しました。アーケードモードでのストーリー追加、アバターアーケードのバトルツアー、C.バイパーの Outfit 4の水着コスチュームが追加されました。",
+     "highlights": [
+      "新キャラクター「アルジュナ」参戦",
+      "アーケードモードにアルジュナのストーリーを追加",
+      "アバターアーケード「バトルツアー」アップデート",
+      "C.バイパーのOutfit 4（水着）が登場",
+      "Year 4パス所有者は自動追加、ファイターコインで個別購入も可能"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "阿尊参战与新内容更新",
+     "summary": "《街头霸王6》迎来第四年第二位角色阿尊参战！玩家可以在街头模式体验他的故事，参与全新的avatar街机对战之旅，并获取C. 毒药（C. Viper）的4号泳装外观。",
+     "highlights": [
+      "新角色阿尊正式参战",
+      "街机模式新增阿尊的故事",
+      "Avatar街机模式推出全新的对战之旅",
+      "C. 毒药的Outfit 4泳装外观上线",
+      "持有Year 4通行证者自动解锁，也可使用Fighter Coins单独购买"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Lançamento de Arjun e Atualização de Conteúdo",
+     "summary": "Arjun, o segundo personagem do Ano 4, chegou ao Street Fighter 6! Confira a história dele no modo Arcade, experimente o novo Torneio de Batalha no Fliperama de Avatar e adquira a Roupa 4 de C. Viper.",
+     "highlights": [
+      "Novo personagem Arjun entra na luta",
+      "História de Arjun adicionada ao modo Arcade",
+      "Atualização do Torneio de Batalha no Fliperama de Avatar",
+      "Roupa 4 de C. Viper (traje de banho) disponível",
+      "Adicionado automaticamente para detentores do Passe do Ano 4 ou via Fighter Coins"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "split": true,
    "gid": "hs:24301454",
    "appid": "hs",
@@ -29806,6 +30122,79 @@
       "Corrigidos trituradores de fardos que pegavam fardos próximos que não podiam processar",
       "Corrigidas as correias e rolos do paletizador que continuavam girando após a parada da produção"
      ]
+    }
+   }
+  },
+  {
+   "gid": "1844751498233758",
+   "appid": 292030,
+   "game": "위쳐 3: 와일드 헌트",
+   "date": 1790676255,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1844751498233758",
+   "origTitle": "The Witcher 3: The Wild Hunt — Remastered is available now",
+   "title": "위쳐 3: 와일드 헌트 리마스터 출시",
+   "summary": "위쳐 3: 와일드 헌트 리마스터 버전이 출시되었습니다. 비주얼과 성능, 게임플레이 등에서 수많은 개선 사항이 적용된 무료 업그레이드입니다.",
+   "highlights": [
+    "비주얼 및 성능 개선",
+    "게임플레이 개선 사항 적용",
+    "하네스의 돌 및 피와 와인 확장팩 포함",
+    "기존 소유자 대상 무료 업그레이드"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "The Witcher 3: Wild Hunt — Remastered is available now",
+     "summary": "The Witcher 3: Wild Hunt — Remastered is now available as a free upgrade for owners of the game. It brings numerous improvements to visuals, performance, and gameplay, along with the expansions.",
+     "highlights": [
+      "Visual and performance improvements",
+      "Gameplay improvements",
+      "Includes Hearts of Stone and Blood and Wine expansions",
+      "Free upgrade for current owners"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "『ウィッチャー3 ワイルドハント リマスター』配信開始",
+     "summary": "『ウィッチャー3 ワイルドハント リマスター』が配信開始されました。ビジュアル、パフォーマンス、ゲームプレイなどに多数の改善をもたらす無料アップグレードです。",
+     "highlights": [
+      "ビジュアルとパフォーマンスの改善",
+      "ゲームプレイの改善",
+      "「無慈悲な心」と「血塗られた美酒」の拡張パックを含む",
+      "既存所有者向けの無料アップグレード"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "《巫师3：狂猎》重制版现已推出",
+     "summary": "《巫师3：狂猎》重制版现已推出，为游戏所有者提供免费升级。本次更新带来了画面、性能和游戏玩法等方面的无数改进。",
+     "highlights": [
+      "画面与性能提升",
+      "游戏玩法改进",
+      "包含“石之心”与“血与酒”扩展包",
+      "现有拥有者可免费升级"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "The Witcher 3: Wild Hunt — Remastered já está disponível",
+     "summary": "The Witcher 3: Wild Hunt — Remastered já está disponível como uma atualização gratuita para os proprietários do jogo. Ele traz inúmeras melhorias visuais, de desempenho e de jogabilidade.",
+     "highlights": [
+      "Melhorias visuais e de desempenho",
+      "Melhorias na jogabilidade",
+      "Inclui as expansões Hearts of Stone e Blood and Wine",
+      "Atualização gratuita para proprietários atuais"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
     }
    }
   },
@@ -32266,20 +32655,20 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
+     "summary": "Regulation M-C Pokémon and items have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
      "highlights": [
-      "Added Pokémon and held items for Regulation M-C",
-      "New Feature: Battle Log (records all actions from the current battle)",
+      "Added Regulation M-C Pokémon and held items",
+      "New Feature: Battle Log (records all actions in the current battle)",
       "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Slash can now be used"
+      "Slash can now be learned/used"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Pound",
+      "Politoed: Can no longer use Scratch",
       "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP changed from 12 to 8",
-      "Strength Sap PP changed from 12 to 8"
+      "Wish PP reduced from 12 to 8",
+      "Strength Sap PP reduced from 12 to 8"
      ],
      "fixes": [
       "Fixed several bugs"
@@ -33548,6 +33937,144 @@
      "fixes": [
       "Fixed an issue where a character's hair appeared compressed on the website when wearing Tier Stella without a hat or with a transparent hat",
       "Fixed locations of reported quest errors and item errors"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1841579228663704",
+   "appid": 105600,
+   "game": "테라리아",
+   "date": 1787172337,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1841579228663704",
+   "origTitle": "Terraria 1.4.5.7 - Out Now for PC! (Console/Mobile Soon)",
+   "title": "테라리아 1.4.5.7 업데이트",
+   "summary": "테라리아 1.4.5.7 버전이 PC에 출시되었으며, 밸런스 조정과 신규 아이템 추가 및 다양한 개선 사항이 포함되어 있습니다. 젬 스태프와 젬 로브 전면 개편, 팔(Pal) 육성을 위한 친족 복숭아 추가 등이 이루어졌습니다.",
+   "highlights": [
+    "PC 버전 1.4.5.7 핫픽스 출시 (콘솔 및 모바일은 추후 지원)",
+    "젬 스태프 및 젬 로브 전면 리워크 및 효과 추가",
+    "장비 공유 기능(즐겨찾기 항목) 추가",
+    "다양한 신규 아이템 및 시크릿 시드 추가",
+    "팔(Pal)을 위한 친족 복숭아 추가"
+   ],
+   "buffs": [
+    "모든 부메랑이 근접 공격 속도에 비례해 더 빨리 돌아오도록 상향",
+    "슬라임 창의 데미지가 9에서 12로 증가",
+    "클로로파이트 세이버가 찌기 형태의 무기로 리워크 및 데미지 증가 (57 -> 80)"
+   ],
+   "nerfs": [
+    "맨디블 블레이드와 스타일리시 시저스의 투사체 거리가 감소",
+    "팔라딘의 해머 사거리가 감소"
+   ],
+   "fixes": [
+    "에테르 바이옴이 심머 없이 생성되던 문제 수정",
+    "스팀 호스트가 친구가 아닌 플레이어의 추방 사유를 전송하지 못하던 문제 수정",
+    "마르코프 패킷 취약점 수정",
+    "죽은 플레이어 화면에 마라톤 메달리스트 아이콘의 회색 픽셀 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Terraria 1.4.5.7 Update",
+     "summary": "Terraria 1.4.5.7 is now available on PC, featuring heavy balance changes, new items, and various quality-of-life improvements. Key updates include a complete rework of gem staves and robes, loadout equipment sharing, and the addition of kinship peaches for pals.",
+     "highlights": [
+      "Patch 1.4.5.7 released for PC (Console and Mobile coming soon)",
+      "Gem staves and robes completely reworked with unique effects",
+      "Added loadout equipment sharing via favorited items",
+      "Added numerous new items and secret seeds",
+      "Added Kinship Peach to empower pals"
+     ],
+     "buffs": [
+      "All boomerangs fly back faster based on melee attack speed",
+      "Slime Spear damage increased from 9 to 12 in non-skyblock worlds",
+      "Chlorophyte Saber reworked into a stabbing weapon with increased damage (57 to 80)"
+     ],
+     "nerfs": [
+      "Mandible Blade and Stylish Scissors throwing range reduced",
+      "Paladin's Hammer range reduced"
+     ],
+     "fixes": [
+      "Fixed Aether biome sometimes generating without Shimmer",
+      "Fixed Steam hosts not sending kick reason for non-friends",
+      "Fixed a malicious packet exploit",
+      "Fixed a gray pixel in the Marathon Medalist icon"
+     ]
+    },
+    "ja": {
+     "title": "テラリア 1.4.5.7アップデート",
+     "summary": "PC版『テラリア』に1.4.5.7アップデートが配信され、バランス調整や新アイテムの追加、多数のQoL改善が行われました。宝石スタッフと宝石ローブの大幅リメイクや、装備のロードアウト共有機能などが追加されています。",
+     "highlights": [
+      "PC版パッチ1.4.5.7配信開始（コンソール版・モバイル版は後日）",
+      "宝石スタッフと宝石ローブの完全リワークと効果追加",
+      "お気に入り登録によるロードアウト装備共有機能の追加",
+      "多数の新アイテムおよびシークレットシードの追加",
+      "仲間（パル）を強化できるキップピーチの追加"
+     ],
+     "buffs": [
+      "全てのブーメランが近接攻撃速度に応じてより速く手元に戻るように変更",
+      "スライムスピアのダメージが9から12に増加",
+      "クロロファイトのサーベルが突き武器にリワークされ、ダメージが57から80に増加"
+     ],
+     "nerfs": [
+      "マンディブルブレードとスタイリッシュシザーズの投擲射程が減少",
+      "パラディンのハンマーの射程が減少"
+     ],
+     "fixes": [
+      "エーテルバイオームがシマーなしで生成されることがある不具合を修正",
+      "Steamのホストがフレンド以外をキックした際に理由を送信していなかった不具合を修正",
+      "悪意あるパケットの脆弱性を修正",
+      "マラソンメダリストのアイコンにあったグレーのピクセルを修正"
+     ]
+    },
+    "zh": {
+     "title": "泰拉瑞亚 1.4.5.7 更新",
+     "summary": "《泰拉瑞亚》1.4.5.7 版本现已登陆 PC 端，带来了重磅平衡性调整、全新物品以及各项生活质量优化。其中包括宝石法杖与长袍的全面重做、装备配置共享功能以及用于强化伙伴的同族桃子。",
+     "highlights": [
+      "PC 端 1.4.5.7 补丁现已推出（主机与移动端即将推出）",
+      "宝石法杖与长袍彻底重做并附带独特效果",
+      "新增通过收藏装备实现的配置共享功能",
+      "加入大量全新物品与秘密种子",
+      "新增用于强化所有伙伴的同族桃子"
+     ],
+     "buffs": [
+      "所有回旋镖现在会根据近战攻击速度更快地飞回玩家身边",
+      "史莱姆长矛在非空岛世界中的伤害从 9 提高到 12",
+      "叶绿军刀重做为突刺武器，伤害从 57 提高到 80"
+     ],
+     "nerfs": [
+      "下颚刀与时尚剪刀的投掷范围缩短",
+      "圣骑士之锤的射程缩短"
+     ],
+     "fixes": [
+      "修复了以太群落有时生成时没有微光（Shimmer）的问题",
+      "修复了 Steam 主机在踢出非好友时未发送踢出原因的问题",
+      "修复了一项恶意数据包漏洞",
+      "修复马拉松奖章图标中的一个灰色像素"
+     ]
+    },
+    "pt": {
+     "title": "Atualização 1.4.5.7 de Terraria",
+     "summary": "A versão 1.4.5.7 de Terraria já está disponível para PC, trazendo grandes ajustes de equilíbrio, novos itens e várias melhorias de qualidade de vida. Os destaques incluem uma reformulação completa dos cajados e robes de gema, compartilhamento de equipamentos entre conjuntos e pêssegos de afinidade.",
+     "highlights": [
+      "Patch 1.4.5.7 lançado para PC (Console e Dispositivos Móveis em breve)",
+      "Cajados e robes de gema completamente reformulados com efeitos exclusivos",
+      "Adicionado compartilhamento de equipamentos de conjuntos via itens favoritos",
+      "Adicionados vários novos itens e sementes secretas",
+      "Adicionado Pêssego de Afinidade para fortalecer companheiros"
+     ],
+     "buffs": [
+      "Todos os bumerangues retornam mais rápido com base na velocidade de ataque corpo a corpo",
+      "Dano da Lança de Geleia aumentado de 9 para 12 em mundos que não são Skyblock",
+      "Sabre de Clorofita reformulado em arma de estocada com dano aumentado (de 57 para 80)"
+     ],
+     "nerfs": [
+      "Alcance de arremesso da Lâmina de Mandíbula e da Tesoura Estilosa reduzido",
+      "Alcance do Martelo do Paladino reduzido"
+     ],
+     "fixes": [
+      "Corrigido o bioma Éter gerando ocasionalmente sem Cintilação (Shimmer)",
+      "Corrigido o anfitrião da Steam não enviando o motivo da expulsão para não-amigos",
+      "Corrigido um exploit de pacote malicioso",
+      "Corrigido um pixel cinza no ícone da Medalha de Maratonista"
      ]
     }
    }
@@ -37125,6 +37652,129 @@
       "Fixed an issue where teleporting to Hellsweep in War Plans across all pre-Torment difficulties failed",
       "Fixed an issue where Rogue Dash dealt abnormal damage when using Shadow Step variants",
       "Fixed an issue where Mythic Unique items could not be salvaged"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1835871199315474",
+   "appid": 1601580,
+   "game": "프로스트펑크 2",
+   "date": 1782219622,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1835871199315474",
+   "origTitle": "Breach of Trust Expansion is Available Now!",
+   "title": "프로스트펑크 2 '신뢰의 위반' 확장팩 및 업데이트",
+   "summary": "신규 스토리와 독립된 식민지 시스템, 화산 재해 등이 포함된 '신뢰의 위반' 확장팩이 출시되었습니다. 모든 플레이어를 위한 무료 콘텐츠 업데이트와 함께 연구 속도, 전초기지, 자원 생산량 등이 조정되었습니다.",
+   "highlights": [
+    "신규 스토리 시나리오 및 '오로라' 식민지 시스템 추가",
+    "5개의 신규 커뮤니티 및 팩션 추가",
+    "신규 환경 재해(지진, 화산의 밤) 추가",
+    "유토피아 빌더용 신규 맵 및 챌린지 추가",
+    "건설 패널 및 사망자 수 위젯 등 인터페이스 개선"
+   ],
+   "buffs": [
+    "석유 채굴기++ 석유 생산량 250에서 300으로 증가"
+   ],
+   "nerfs": [
+    "'연구 서두르기' 지속 시간 30주에서 20주로 감소 및 연구 속도 보너스 감소",
+    "석탄 채굴 단지 석탄 생산량 감소",
+    "제국 제철소 자재 생산량 감소"
+   ],
+   "fixes": [
+    "인구 수가 수백만 명까지 급증하던 계산 오류 수정",
+    "제국 공장++ 커뮤니티 유지비 오류 수정 (300에서 2000으로 설정)"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Frostpunk 2 'Breach of Trust' Expansion & Update",
+     "summary": "The 'Breach of Trust' expansion is now available, featuring a new story scenario, independent colony system, and volcanic hazards. A free content update is also out for all players, alongside various balance changes to research, outposts, and production.",
+     "highlights": [
+      "New scenario and Aurora colony system added",
+      "5 new communities and factions introduced",
+      "New environmental hazards: Tremors and Volcano Night",
+      "New Utopia Builder map and challenge",
+      "UI improvements including new death count widget and construction panel updates"
+     ],
+     "buffs": [
+      "Oil Rig ++ Oil output increased from 250 to 300"
+     ],
+     "nerfs": [
+      "'Rush Researches' duration decreased from 30 to 20 weeks with lower research speed bonus",
+      "Coal Mining Complex coal output reduced",
+      "Imperial Smelter materials output reduced"
+     ],
+     "fixes": [
+      "Fixed calculation issue causing sudden population spikes into the millions",
+      "Fixed incorrect 300 community upkeep for Imperial Manufactory and set it to 2000"
+     ]
+    },
+    "ja": {
+     "title": "Frostpunk 2 「信頼の決裂」拡張パック＆アップデート",
+     "summary": "新ストーリーシナリオや独立コロニーシステム、火山災害を追加する「信頼の決裂」拡張パックが配信開始されました。全プレイヤー向けの無料アップデートも同時配信され、研究速度や前哨基地、生産量の調整が行われています。",
+     "highlights": [
+      "新シナリオおよび「オーロラ」コロニーシステムの追加",
+      "5つの新しいコミュニティとファクションを追加",
+      "新しい環境災害（地動、火山の夜）の追加",
+      "ユートピアビルダー用の新マップとチャレンジの追加",
+      "死亡者数ウィジェットや建設パネルの改善などUIを刷新"
+     ],
+     "buffs": [
+      "オイルリグ++の石油産出量が250から300に増加"
+     ],
+     "nerfs": [
+      "「研究急ぎ」の持続期間が30週から20週に短縮され、研究速度ボーナスが低下",
+      "石炭採掘コンプレックスの石炭産出量が減少",
+      "帝国製錬所の資材産出量が減少"
+     ],
+     "fixes": [
+      "人口が数百万人にまで急増する計算上の不具合を修正",
+      "帝国製造所のコミュニティ維持費の誤り（300）を2000に修正"
+     ]
+    },
+    "zh": {
+     "title": "《冰汽时代2》“背信弃义”DLC及更新",
+     "summary": "“背信弃义”扩展包现已推出，包含全新剧情战役、独立殖民地系统和火山灾害。所有玩家还将获得免费内容更新，同时对研究速度、前哨站和资源产出进行了多项平衡性调整。",
+     "highlights": [
+      "加入全新剧情战役与“极光”殖民地系统",
+      "引入5个全新的群体与派系",
+      "新增环境灾害：地震与火山之夜",
+      "为乌托邦建设者模式添加新地图与挑战",
+      "界面优化，包括新增死亡人数小部件及建设面板改进"
+     ],
+     "buffs": [
+      "石油钻机++ 的石油产出从 250 增加到 300"
+     ],
+     "nerfs": [
+      "“加紧研究”持续时间从 30 周缩减至 20 周，研究速度加成降低",
+      "煤炭开采综合体的煤炭产出减少",
+      "帝国冶炼厂的材料产出减少"
+     ],
+     "fixes": [
+      "修复了导致人口数量暴增至数百万的计算问题",
+      "修复了帝国制造厂错误的 300 社区维护费，并将其设为 2000"
+     ]
+    },
+    "pt": {
+     "title": "Expansão 'Breach of Trust' de Frostpunk 2 e Atualização",
+     "summary": "A expansão 'Breach of Trust' já está disponível, trazendo um novo cenário de história, sistema de colônia independente e perigos vulcânicos. Uma atualização de conteúdo gratuita também foi lançada, juntamente com ajustes de balanceamento em pesquisas, postos avançados e produção.",
+     "highlights": [
+      "Novo cenário e sistema de colônia Aurora adicionados",
+      "5 novas comunidades e facções introduzidas",
+      "Novos perigos ambientais: Tremores e Noite do Vulcão",
+      "Novo mapa e desafio para o Construtor de Utopia",
+      "Melhorias na interface, incluindo novo widget de contagem de mortes e painel de construção"
+     ],
+     "buffs": [
+      "Plataforma de Petróleo ++: produção de petróleo aumentada de 250 para 300"
+     ],
+     "nerfs": [
+      "Duração de 'Acelerar Pesquisas' reduzida de 30 para 20 semanas com menor bônus de velocidade",
+      "Produção de carvão do Complexo de Mineração de Carvão reduzida",
+      "Produção de materiais da Fundição Imperial reduzida"
+     ],
+     "fixes": [
+      "Corrigido o problema de cálculo que causava picos repentinos na população para milhões",
+      "Corrigida a manutenção incorreta de 300 da comunidade na Fábrica Imperial, definida para 2000"
      ]
     }
    }
@@ -42222,7 +42872,7 @@
    }
   }
  ],
- "updated": 1797224171085,
+ "updated": 1797263084919,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -43248,6 +43898,13 @@
   "1847286114045998",
   "1847286114036213",
   "1847286114029043",
-  "1846651706696446"
+  "1846651706696446",
+  "1851729137128546",
+  "1846018067942269",
+  "1844751498224251",
+  "1844751498224099",
+  "1842212951303612",
+  "1833968530898025",
+  "1825727806709759"
  ]
 }
