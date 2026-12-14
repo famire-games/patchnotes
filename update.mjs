@@ -9,7 +9,7 @@ db.items = db.items.filter(i => !(i.appid === 'hs' && !i.manual && !i.split));
 const seen = new Set([...db.items.map(i => i.gid), ...(db.merged || []), ...(db.skipped || [])]); // merged = 중복이라 합쳐 버린 글 (다시 요약하지 않음)
 const KEY = process.env.GEMINI_API_KEY;
 const MODELS = (process.env.GEMINI_MODEL || 'gemini-flash-lite-latest,gemini-3.8-flash').split(',');
-const PATCH_RE = /patch|update|hotfix|fix|changelog|release notes|version|v\d|season|업데이트|패치/i;
+const PATCH_RE = /patch|update|hotfix|fix|changelog|release notes|full release|available now|out now|expansion|dlc|version|v\d|season|업데이트|패치/i;
 const EVENT_RE = /event|giveaway|redeem|coupon|promo code|gift code|free weekend|sale|reward|campaign|이벤트|쿠폰|교환 코드|리딤|선물|보상|기념|출석|무료/i;
 const MAINT_RE = /maintenance|downtime|server (?:down|outage)|점검|メンテナンス|维护/i;
 const MAX_NEW = +(process.env.MAX_NEW || 20);
