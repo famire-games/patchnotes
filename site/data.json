@@ -1,6 +1,84 @@
 {
  "items": [
   {
+   "gid": "1851729137124912",
+   "appid": 2694490,
+   "game": "패스 오브 엑자일 2",
+   "date": 1797132418,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137124912",
+   "origTitle": "Path of Exile 2 1.0 Full Release is Here!",
+   "title": "패스 오브 엑자일 2 정식 출시",
+   "summary": "패스 오브 엑자일 2가 정식 출시되었습니다. 캠페인 대단원, 신규 클래스 2개, 어센던시 클래스 4개, 신규 리그 및 다양한 게임 개선 사항이 추가되었습니다.",
+   "highlights": [
+    "캠페인의 에픽 결말 추가",
+    "신규 플레이 가능 클래스 2개 추가",
+    "신규 어센던시 클래스 4개 추가",
+    "야심 찬 신규 리그 시작",
+    "게임 전반의 다양한 개선 사항 적용"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Path of Exile 2 Full Release",
+     "summary": "Path of Exile 2 is now fully released with the epic conclusion to the campaign, two new playable classes, four new Ascendancy classes, and an ambitious new league.",
+     "highlights": [
+      "Epic conclusion to the campaign",
+      "Two new playable classes",
+      "Four new Ascendancy classes",
+      "An ambitious new league",
+      "A wealth of improvements across the game"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "「パス・オブ・엑자일 2」正式リリース",
+     "summary": "『パス・オブ・엑자일 2』が正式リリースされました。キャンペーンの壮大な結末、2つの新しいプレイアブルクラス、4つの新しいアセンダンシークラス、そして野心的な新しいリーグが追加されています。",
+     "highlights": [
+      "キャンペーンの壮大な結末を追加",
+      "2つの新しいプレイアブルクラスを追加",
+      "4つの新しいアセンダンシークラスを追加",
+      "野心的な新しいリーグの開始",
+      "ゲーム全体にわたる豊富な改善"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "流放之路 2 正式上线",
+     "summary": "《流放之路 2》现已正式上线！带来了史诗般的剧情终章、两个全新可玩职业、四个全新升华职业、一个宏大的全新联赛以及全方位的游戏优化。",
+     "highlights": [
+      "剧情战役的史诗级终章",
+      "两个全新可玩职业",
+      "四个全新升华职业",
+      "宏大的全新联赛",
+      "全方位的游戏改进与优化"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Lançamento Oficial de Path of Exile 2",
+     "summary": "Path of Exile 2 já está totalmente lançado! Apresentando a conclusão épica da campanha, duas novas classes jogáveis, quatro novas classes de Ascendência, uma nova liga ambiciosa e várias melhorias.",
+     "highlights": [
+      "Conclusão épica da campanha",
+      "Duas novas classes jogáveis",
+      "Quatro novas classes de Ascendência",
+      "Uma nova liga ambiciosa",
+      "Diversas melhorias em todo o jogo"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "maplestory-ev:1425",
    "appid": "maplestory",
    "game": "메이플스토리",
@@ -463,6 +541,104 @@
       "Corrigido o problema em que os efeitos sonoros e visuais da Meissa não eram reproduzidos corretamente em certas situações.",
       "As estatísticas do Protocolo Cobalto agora podem ser visualizadas no Histórico de Partidas."
      ]
+    }
+   }
+  },
+  {
+   "gid": "1851729137118272",
+   "appid": 2074920,
+   "game": "퍼스트 디센던트",
+   "date": 1796976575,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137118272",
+   "origTitle": "Colosseum-A Out Now! Become the Colossus and Face the Descendants",
+   "title": "퍼스트 디센던트 12월 10일 업데이트 안내",
+   "summary": "퍼스트 디센던트 12월 10일 업데이트를 통해 신규 3v3 팀전 콘텐츠 콜로세움-A와 최초의 초월 등급 근접 무기 우뢰가 추가되었습니다. 또한 넬 상향 및 근접 전투 개편, 외부 부품 파밍 개선 등이 적용되었습니다.",
+   "highlights": [
+    "신규 3v3 팀전 콘텐츠 '콜로세움-A' 추가",
+    "최초의 초월 등급 근접 무기 '우뢰가' 추가",
+    "다이야, 블레어, 글레이, 켈란, 에이잭스, 해리스 등 근접 전투 개선",
+    "계승자 '넬' 스킬 및 초월 모듈 대폭 상향",
+    "외부 부품 세트 단위 획득 및 하드 침투 작전 100% 드랍 적용",
+    "프리셋 자동 저장 및 편의성 개선 적용"
+   ],
+   "buffs": [
+    "계승자 '넬' 스킬 및 초월 모듈 상향",
+    "다이야, 블레어, 글레이, 켈란, 에이잭스, 해리스 근접 전투 및 무기 성능 향상"
+   ],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "The First Descendant December 10 Update",
+     "summary": "The December 10 update for The First Descendant introduces the new 3v3 team content 'Colosseum-A', the first Transcendent Melee Weapon 'Thunderclap', Nell rebalance, and melee combat improvements. Players can also enjoy easier external component farming and various quality-of-life updates.",
+     "highlights": [
+      "Added new 3v3 team content 'Colosseum-A'",
+      "Added first Transcendent Melee Weapon 'Thunderclap'",
+      "Improved melee combat for Dia, Blair, Gley, Keelan, Ajax, and Harris",
+      "Broadly enhanced Descendant 'Nell' skills and Transcendent Modules",
+      "External components can now be acquired in set units with Hard Infiltration Operations at 100%",
+      "Added preset auto-save and quality-of-life improvements"
+     ],
+     "buffs": [
+      "Enhanced Descendant 'Nell' skills and Transcendent Modules",
+      "Improved melee combat and weapon upgrade values for Dia, Blair, Gley, Keelan, Ajax, and Harris"
+     ],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "ザ・ファースト・デセンダント 12月10日アップデート案内",
+     "summary": "ザ・ファースト・デセンダントの12月10日アップデートでは、新規3v3チーム戦コンテンツ「コロセウム-A」、初の超越等級近接武器「雷鳴」、ネルのリバランス、近接戦闘の改善などが実装されました。",
+     "highlights": [
+      "新規3v3チーム戦コンテンツ「コロセウム-A」を追加",
+      "初の超越等級近接武器「雷鳴」を追加",
+      "ダイヤ、ブレア、グレイ、キーラン、エイジャックス、ハリスの近接戦闘を改善",
+      "継承者「ネル」のスキルと超越モジュールを大幅に上方修正",
+      "外部パーツのセット単位獲得およびハード浸透作戦での100%ドロップを適用",
+      "プリセットの自動保存など各種利便性を改善"
+     ],
+     "buffs": [
+      "継承者「ネル」のスキルと超越モジュールを上方修正",
+      "ダイヤ、ブレア、グレイ、キーラン、エイジャックス、ハリスの近接戦闘および武器性能を向上"
+     ],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "第一后裔 12月10日更新公告",
+     "summary": "第一后裔12月10日更新带来了全新的3v3团队对战内容“竞技场-A”、首个超凡级近战武器“轰雷”、妮儿平衡性调整以及近战战斗优化，同时优化了外部部件获取方式。",
+     "highlights": [
+      "新增3v3阵营对抗内容“竞技场-A”",
+      "新增首个超凡级近战武器“轰雷”",
+      "优化戴亚、布莱尔、葛雷、凯兰、埃贾克斯和哈里斯的近战战斗",
+      "大幅增强继承者“妮儿”的技能与超凡模块",
+      "外部部件现可以套装为单位获取，困难 infiltrations 100%掉落",
+      "新增配装方案自动保存及各项便利性优化"
+     ],
+     "buffs": [
+      "增强继承者“妮儿”的技能与超凡模块",
+      "提升戴亚、布莱尔、葛雷、凯兰、埃贾克斯和哈里斯的近战战斗及武器升级价值"
+     ],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização de 10 de dezembro de The First Descendant",
+     "summary": "A atualização de 10 de dezembro de The First Descendant traz o novo conteúdo de batalha em equipe 3v3 'Coliseu-A', a primeira Arma de Combate Próximo Transcendente 'Clamor', rebalanceamento da Descendente Nell e melhorias no combate corpo a corpo.",
+     "highlights": [
+      "Adicionado o novo conteúdo 3v3 'Coliseu-A'",
+      "Adicionada a primeira Arma de Combate Próximo Transcendente 'Clamor'",
+      "Melhorias no combate corpo a corpo para Dia, Blair, Gley, Keelan, Ajax e Harris",
+      "Melhorias amplas nas habilidades e Módulos Transcendentes de Nell",
+      "Componentes Externos agora podem ser obtidos em unidades de conjunto e em Operações de Infiltração Difíceis (100%)",
+      "Adicionado salvamento automático de predefinições e melhorias de conveniência"
+     ],
+     "buffs": [
+      "Aprimoramento nas habilidades e Módulos Transcendentes de Nell",
+      "Melhoria no desempenho de combate corpo a corpo e no valor de melhoria de armas para Dia, Blair, Gley, Keelan, Ajax e Harris"
+     ],
+     "nerfs": [],
+     "fixes": []
     }
    }
   },
@@ -4335,6 +4511,88 @@
       "Corrigido um bug em que o menu suspensório era cortado na parte inferior de uma chave de 16 jogadores",
       "Corrigido um bug em que torneios no jogo não mostravam o cancelamento bem-sucedido de notificações"
      ]
+    }
+   }
+  },
+  {
+   "gid": "1851095567592441",
+   "appid": 945360,
+   "game": "어몽 어스",
+   "date": 1796752806,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567592441",
+   "origTitle": "Avatar: The Last Airbender x Among Us Is Out Now!",
+   "ev": {
+    "s": null,
+    "e": 1804464000
+   },
+   "title": "아바타: 아앙의 전설 x 어몽 어스 콜라보 출시",
+   "summary": "파라마운트와의 신규 콜라보를 통해 어몽 어스에 아바타: 아앙의 전설 콘텐츠가 출시되었습니다. 110 스타로 상점에서 ATLA 코스믹큐브를 구매하여 다양한 아바타 테마의 의상과 펫 등을 잠금 해제할 수 있습니다. 해당 코스믹큐브는 2027년 3월 8까지만 판매됩니다.",
+   "highlights": [
+    "아바타: 아앙의 전설 코스믹큐브 출시 (110 스타)",
+    "아앙, 카타라, 주코, 소카, 토프, 사가 등 테마 의상 및 모자 추가",
+    "모모 및 아파 펫 추가",
+    "물, 흙, 불, 공기 부족 네임플레이트 추가",
+    "판매 기간: 2027년 3월 8일까지"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Avatar: The Last Airbender x Among Us Is Out Now!",
+     "summary": "The Avatar: The Last Airbender collaboration is now live in Among Us, brought to you in partnership with Paramount. Head to the in-game shop to purchase the ATLA Cosmicube for 110 Stars and unlock iconic character cosmetics. This Cosmicube is available until March 8, 2027.",
+     "highlights": [
+      "Released Avatar: The Last Airbender Cosmicube for 110 Stars",
+      "Unlocked themed hats, skins, and visors for Aang, Katara, Zuko, Sokka, Toph, and Sokka",
+      "Added Momo and Appa pets",
+      "Added Fire, Air, Earth, and Water Nation nameplates",
+      "Available until March 8, 2027"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "アバター 伝説の少年アン × アング・アス コラボ開催！",
+     "summary": "パラマウントとの新たなコラボレーションにより、「アバター 伝説の少年アン」のコンテンツがアング・アス（Among Us）に登場しました。ショップで110スターを支払ってATLAコズミックキューブを入手し、様々なテーマのコスチュームをアンロックしましょう。このコズミックキューブは2027年3月8日まで販売されます。",
+     "highlights": [
+      "ATLAコズミックキューブが110スターで登場",
+      "アン、カタラ、ズッコ、サッカ、トフ、スガたちの帽子やスキンを追加",
+      "モモとアッパのペットを追加",
+      "4つの民族（水の部族、土の王国、火の国家、大気の寺院）のネームプレートを追加",
+      "販売期間は2027年3月8日まで"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "降世神通：最后的气宗 x Among Us 联动现已上线！",
+     "summary": "与派拉蒙合作的全新联动“降世神通：最后的气宗”现已登陆 Among Us。前往游戏内商店即可花费 110 星星购买 ATLA 宇宙方块，解锁丰富的主题外观。该宇宙方块将限时售卖至 2027 年 3 月 8 日。",
+     "highlights": [
+      "上线降世神通主题宇宙方块，售价 110 星星",
+      "包含安昂、卡塔拉、祖克、索卡、拓芙等角色的帽子与皮肤",
+      "新增 Momo 和 Appa 宠物",
+      "新增四大水、土、火、气国家名牌",
+      "售卖截止至 2027 年 3 月 8 日"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Avatar: O Último Mestre do Ar x Among Us já está disponível!",
+     "summary": "A nova colaboração de Avatar: O Último Mestre do Ar chegou ao Among Us em parceria com a Paramount. Vá até a loja do jogo para adquirir o Cósmico ATLA por 110 Estrelas e desbloquear visuais temáticos incríveis. O Cósmico estará disponível até 8 de março de 2027.",
+     "highlights": [
+      "Lançamento do Cósmico ATLA por 110 Estrelas",
+      "Adicionados chapéus, roupas e viseiras de Aang, Katara, Zuko, Sokka, Toph e Sokka",
+      "Adicionados os pets Momo e Appa",
+      "Adicionadas placas de identificação das Nações da Água, Terra, Fogo e Ar",
+      "Disponível até 8 de março de 2027"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
     }
    }
   },
@@ -9099,6 +9357,93 @@
      "buffs": [],
      "nerfs": [],
      "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1850460853004625",
+   "appid": 526870,
+   "game": "새티스팩토리",
+   "date": 1796149298,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004625",
+   "origTitle": "FICS*MAS 2026 available now!",
+   "ev": {
+    "s": 1796083200,
+    "e": 1800316799
+   },
+   "title": "픽스마스 2026 이벤트 및 패치",
+   "summary": "새티스팩토리에서 픽스마스 이벤트가 시작되었습니다. HUB 터미널 근처에서 픽스마스 캘린더를 통해 보상을 획득하고 전용 건물과 생산 라인을 건설할 수 있습니다. 또한 이전 년도에 캘린더를 완료한 플레이어가 올해 보상을 받지 못하던 문제가 수정되었습니다.",
+   "highlights": [
+    "픽스마스 이벤트 기간: 12월 1일부터 1월 18일까지",
+    "HUB 터미널 근처에서 픽스마스 캘린더 보상 획득 가능",
+    "이전 년도 캘린더 완료자의 보상 미지급 버그 수정",
+    "옵션에서 계절 이벤트 비활성화 가능"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "이전 년도 캘린더 완료 플레이어가 올해 보상을 받지 못하던 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "FICS*MAS 2026 Available Now and Patch",
+     "summary": "The FICS*MAS event has arrived in Satisfactory, running from December 1st to January 18th. Players can collect daily rewards from the FICS*MAS calendar near the HUB terminal to build exclusive themed buildings and production lines. Additionally, a patch was released to address an issue where players who completed the calendar in previous years could not receive rewards this year.",
+     "highlights": [
+      "FICS*MAS event runs from December 1st to January 18th",
+      "Collect rewards from the FICS*MAS calendar near the HUB terminal",
+      "Seasonal events can be turned off in the gameplay options",
+      "Fixed an issue preventing past calendar completers from getting rewards"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed issues where players who had completed the Calendar in previous years were unable to get rewards this year"
+     ]
+    },
+    "ja": {
+     "title": "FICS*MAS 2026イベントとパッチ",
+     "summary": "『サティスファクトリー』でFICS*MASイベントが開始されました。12月1日から1月18日まで、HUBターミナル近くのFICS*MASカレンダーから報酬を受け取り、専用の建物や生産ラインを構築できます。また、過去にカレンダーを完了したプレイヤーが今年の報酬を受け取れなかった問題が修正されました。",
+     "highlights": [
+      "FICS*MASイベント期間：12月1日～1月18日",
+      "HUBターミナル付近のカレンダーから報酬を獲得可能",
+      "オプションから季節イベントをオフにすることが可能",
+      "過去にカレンダーを完了したプレイヤーの報酬不具合を修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "前年度にカレンダーを完了したプレイヤーが今年の報酬を受け取れなかった問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "2026 节日庆典活动与补丁",
+     "summary": "《满意加》现已开启 FICS*MAS 节日活动，活动时间为 12 月 1 日至 1 月 18 日。玩家可以在 HUB 终端附近通过 FICS*MAS 日历收集奖励，用于建造专属的节日主题建筑和生产线。此外，本次更新还修复了往年已完成日历的玩家今年无法获得奖励的问题。",
+     "highlights": [
+      "FICS*MAS 活动时间：12 月 1 日至 1 月 18 日",
+      "在 HUB 终端附近的日历领取每日奖励",
+      "可在游戏设置中关闭季节性活动",
+      "修复了往年完成日历者今年无法获得奖励的问题"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了往年已完成日历的玩家今年无法获得奖励的问题"
+     ]
+    },
+    "pt": {
+     "title": "FICS*MAS 2026 Disponível Agora e Atualização",
+     "summary": "O evento FICS*MAS chegou ao Satisfactory e vai de 1º de dezembro a 18 de janeiro. Os jogadores podem coletar recompensas no calendário FICS*MAS perto do terminal do HUB para construir edifícios e linhas de produção temáticas exclusivas. Além disso, foi corrigido um problema em que jogadores que haviam concluído o calendário em anos anteriores não conseguiam obter recompensas este ano.",
+     "highlights": [
+      "O evento FICS*MAS acontece de 1º de dezembro a 18 de janeiro",
+      "Colete recompensas no calendário FICS*MAS perto do terminal do HUB",
+      "Eventos sazonais podem ser desativados nas opções de jogo",
+      "Correção para jogadores que completaram calendários em anos anteriores e não recebiam recompensas"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido problemas em que jogadores que haviam completado o Calendário em anos anteriores não conseguiam obter recompensas este ano"
+     ]
     }
    }
   },
@@ -15076,14 +15421,14 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Hearthstone 37.2 Patch Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1 with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are removed this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview, final content is subject to change)",
+     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts December 1, Battlegrounds Rating reset",
-      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Misha (Hero Power 'Sharp Strategy')",
-      "Timewarp Tavern returns: Purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword excluded from bonus pools",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1st; Battlegrounds ratings reset",
+      "New Keywords: Sturdy (takes 50% reduced damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New Heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
+      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -24330,18 +24675,18 @@
    "i18n": {
     "en": {
      "title": "Umamusume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Ines Fujin, new support card pickups, and the 'Agnes Tachyon's Factor Research' event.",
+     "summary": "In this maintenance-free update, new playable ★3 Umamusume Aines Fushigin and new support card banners were released, and the \"Agnes Tachyon's Factor Research\" event began.",
      "highlights": [
-      "★3 Ines Fujin",
+      "★3 Aines Fushigi",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event 'Agnes Tachyon's Factor Research' (10/30 - 11/10)"
+      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home voices and training events",
-      "Fixed line break issues in Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing errors in home screen voice lines and training events",
+      "Fixed a line break issue in the Tamamo Cross SSR episode"
      ]
     }
    }
@@ -25588,6 +25933,84 @@
       "Corrigido o Exército Phayap declarando guerras separadas à China em vez de entrar na guerra existente",
       "Corrigidos vários bugs de demandas das Facções Imperiais Japonesas e exploits de conclusão instantânea"
      ]
+    }
+   }
+  },
+  {
+   "gid": "1847286114048929",
+   "appid": 2300320,
+   "game": "파밍 시뮬레이터 25",
+   "date": 1793107837,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114048929",
+   "origTitle": "Beans & Alpacas: Major New Expansion Now Available!",
+   "title": "파밍 시뮬레이터 25: 콩과 알파카 대규모 확장팩 출시",
+   "summary": "파밍 시뮬레이터 25의 신규 대규모 확장팩 '콩과 알파카(Beans & Alpacas)'가 출시되었습니다. 브라질에서 영감을 받은 신규 맵 카투아이(Catuaí)에서 커피와 바나나 경작, 귀여운 알파카와 브라만 소 사육 등 다양한 신규 콘텐츠를 즐길 수 있습니다.",
+   "highlights": [
+    "남미풍의 신규 맵 '카투아이' 추가",
+    "커피와 바나나 신규 재배 및 가공 시스템 도입",
+    "알파카와 브라만 소 등 신규 동물 추가",
+    "25종 이상의 신규 기계 및 장비 추가",
+    "새로운 생산 체인 및 건설 프로젝트 도입"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Farming Simulator 25: Beans & Alpacas Major Expansion Released",
+     "summary": "The new major expansion 'Beans & Alpacas' is now available for Farming Simulator 25. Players can explore the Brazil-inspired map Catuaí, grow coffee and bananas, raise fluffy alpacas and Brahman cattle, and utilize over 25 new machines.",
+     "highlights": [
+      "New South America-inspired map 'Catuaí' added",
+      "New coffee and banana cultivation and production systems",
+      "New animals including alpacas and Brahman cattle",
+      "Over 25 new machines and implements added",
+      "New production chains and construction projects"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "ファーミングシミュレーター 25：「豆とアルパカ」大型拡張パック配信開始",
+     "summary": "『ファーミングシミュレーター 25』の新しい大型拡張パック「豆とアルパカ」が配信開始されました。ブラジルをモチーフにした新マップ「カトゥアイ」で、コーヒーやバナナの栽培、アルパカやブラーマン牛の飼育、25種類以上の新機材を使った農業を楽しむことができます。",
+     "highlights": [
+      "ブラジルをインスパイアした新マップ「カトゥアイ」を追加",
+      "コーヒーとバナナの新しい栽培および加工システム",
+      "アルパカやブラーマン牛などの新動物を追加",
+      "25種類以上の新機材や農機具を追加",
+      "新しい生産チェーンと建設プロジェクト"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "模拟农场 25：“豆类与羊驼”大型资料片现已推出",
+     "summary": "《模拟农场 25》全新大型资料片“豆类与羊驼”现已正式上线。玩家可以在受巴西启发的全新地图“卡图艾”中种植咖啡和香蕉、饲养可爱的羊驼与婆罗门牛，并体验 25 款以上的全新农机。",
+     "highlights": [
+      "加入受南美启发的全新地图“卡图艾”",
+      "引入咖啡和香蕉的全新种植与生产系统",
+      "新增羊驼和婆罗门牛等动物",
+      "加入 25 款以上的全新机器与农具",
+      "引入全新生产链与建筑项目"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Farming Simulator 25: Nova Expansão Beans & Alpacas Disponível",
+     "summary": "A nova grande expansão 'Beans & Alpacas' para Farming Simulator 25 já está disponível. Os jogadores podem explorar o novo mapa Catuaí inspirado no Brasil, cultivar café e bananas, criar alpacas fofas e gado Brahman, além de utilizar mais de 25 novas máquinas.",
+     "highlights": [
+      "Novo mapa 'Catuaí' inspirado na América do Sul",
+      "Novos sistemas de cultivo e produção de café e banana",
+      "Novos animais, incluindo alpacas e gado Brahman",
+      "Mais de 25 novas máquinas e implementos adicionados",
+      "Novas cadeias de produção e projetos de construção"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
     }
    }
   },
@@ -31845,18 +32268,18 @@
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
      "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
      "highlights": [
-      "Added Regulation M-C Pokémon and held items",
-      "New Feature: Battle Log (records all actions in the current battle)",
+      "Added Pokémon and held items for Regulation M-C",
+      "New Feature: Battle Log (records all actions from the current battle)",
       "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Cannot use Pound",
-      "Archaludon: Cannot use Mirror Coat and Metal Burst",
-      "Wish PP 12 -> 8",
-      "Strength Sap PP 12 -> 8"
+      "Politoed: Can no longer use Pound",
+      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
+      "Wish PP changed from 12 to 8",
+      "Strength Sap PP changed from 12 to 8"
      ],
      "fixes": [
       "Fixed several bugs"
@@ -41799,7 +42222,7 @@
    }
   }
  ],
- "updated": 1797212495774,
+ "updated": 1797224171085,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -41837,7 +42260,8 @@
   "1851729137113923",
   "1851729137113913",
   "1851729137117786",
-  "1851729137118772"
+  "1851729137118772",
+  "1851095567568744"
  ],
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
@@ -42810,6 +43234,20 @@
   "1851729137114810",
   "1851729137115206",
   "1851729137116368",
-  "1851729137118484"
+  "1851729137118484",
+  "1851729137125215",
+  "1851729137121525",
+  "1851729137116083",
+  "1851095567591890",
+  "1851095567590894",
+  "1851095567582568",
+  "1851095567578763",
+  "1850460852986596",
+  "1847920302249132",
+  "1847920302229254",
+  "1847286114045998",
+  "1847286114036213",
+  "1847286114029043",
+  "1846651706696446"
  ]
 }
