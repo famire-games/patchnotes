@@ -1,6 +1,222 @@
 {
  "items": [
   {
+   "gid": "1851729137130707",
+   "appid": 1568590,
+   "game": "구스구스덕",
+   "date": 1797276259,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137130707",
+   "origTitle": "v4.13 - The Upstairs",
+   "title": "v4.13 - 윗층 업데이트",
+   "summary": "구스구스덕 v4.13 업데이트로 새로운 맵 '윗층'이 추가되었습니다. 플레이어 수에 따라 크기가 변하는 동적 맵, 거울 이동 포탈, 돌진하는 기사 방해 공작 등 다양한 신규 콘텐츠와 버그 수정이 포함되어 있습니다.",
+   "highlights": [
+    "신규 맵 '윗층(The Upstairs)' 추가",
+    "플레이어 수에 따라 크기가 변하는 동적 맵 기능",
+    "거울 방을 통한 빠른 이동 및 공허 포탈",
+    "기사 방해 공작 및 지옥불 방해 공작 추가",
+    "숨기 장소 재도입"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "그레이비의 패시브 능력이 근처 오리에게 처치를 유도하지 못하던 문제 수정",
+    "다양한 버그 수정 및 최적화 진행"
+   ],
+   "i18n": {
+    "en": {
+     "title": "v4.13 - The Upstairs",
+     "summary": "Update 4.13 introduces 'The Upstairs', a brand-new map set in the mysterious upper floor of Mallard Manor. Experience dynamic map sizing based on player count, traversal mirrors, new sabotages like charging knights and hellfire, and various bug fixes.",
+     "highlights": [
+      "Added new map 'The Upstairs'",
+      "Dynamic map size scaling with player count",
+      "Traversal mirrors and portal to The Void",
+      "New sabotages: Charging Knights and Hellfire",
+      "Return of hiding places"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed an issue where the Gravy's passive ability would not redirect kills to nearby Ducks",
+      "Various bug fixes and optimizations"
+     ]
+    },
+    "ja": {
+     "title": "v4.13 - 上階",
+     "summary": "구스구스덕 v4.13アップデートでは、マラード・マナーの神秘的な上階を舞台にした新しいマップ「上階」が登場します。プレイヤー数に応じて変化するダイナミックマップ、移動用ミラー、新たなサボタージュ、そして様々なバグ修正が含まれています。",
+     "highlights": [
+      "新マップ「上階(The Upstairs)」の追加",
+      "プレイヤー数に適応するダイナミックマップサイズ",
+      "ミラーチャンバーを通じた移動およびヴォイドへのポータル",
+      "新サボタージュ：突撃する騎士と地獄の炎",
+      "隠れ場所の復活"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "グレイ비のパッシブスキルが近くのダックにキルを誘導しなかった問題を修正",
+      "各種バグ修正と最適化"
+     ]
+    },
+    "zh": {
+     "title": "v4.13 - 楼上",
+     "summary": "鹅鸭杀 v4.13 版本推出了全新地图“楼上”，带玩家探索野鸭庄园神秘的上层。更新带来了根据玩家数量调整的动态地图大小、传送镜子、冲锋骑士等全新破坏机制以及多项Bug修复。",
+     "highlights": [
+      "推出全新地图“楼上”",
+      "随玩家人数调整的动态地图大小",
+      "可通过镜子房间进行快速移动及前往虚空之门",
+      "新增骑士与地狱火破坏机制",
+      "藏身处回归"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了呆呆鸟被动技能未能将击杀重定向至附近鸭子的Bug",
+      "各种Bug修复与优化"
+     ]
+    },
+    "pt": {
+     "title": "v4.13 - O Andar Superior",
+     "summary": "A atualização 4.13 do Goose Goose Duck traz o mapa inédito 'O Andar Superior', explorando o misterioso piso superior da Mansão Mallard. Desfrute de um mapa com tamanho dinâmico baseado na contagem de jogadores, espelhos de travessia, novos sabotagens de cavaleiros e fogo do inferno, além de correções de bugs.",
+     "highlights": [
+      "Adicionado o novo mapa 'O Andar Superior'",
+      "Tamanho de mapa dinâmico que se adapta ao número de jogadores",
+      "Espelhos de travessia e portal para O Vazio",
+      "Novas sabotagens: Cavaleiros em Carga e Fogo do Inferno",
+      "Retorno dos esconderijos"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um problema em que a habilidade passiva do Gravy não redirecionava eliminações para os Patos próximos",
+      "Diversas correções de bugs e otimizações"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1851729137130372",
+   "appid": 1601580,
+   "game": "프로스트펑크 2",
+   "date": 1797270922,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137130372",
+   "origTitle": "Patch 1.7.0",
+   "title": "프로스트펑크 2 - 1.7.0 패치 노트",
+   "summary": "신규 확장팩 'The Surge' 출시와 함께 유토피아 건설자 모드를 위한 대규모 무료 콘텐츠가 추가되었습니다. 전력 및 구리 자원, 테슬라 발전기 모드, 신규 건물과 지도가 도입되었으며 다수의 게임플레이 수정과 편의성 개선이 적용되었습니다.",
+   "highlights": [
+    "유토피아 건설자 무료 콘텐츠: 모든 지도 지원 테슬라 발전기 모드, 신규 건물 9종, 신규 전력원 '전기' 및 자원 '구리' 추가",
+    "신규 유토피아 건설자 지도 '변칙 현상(The Anomaly)' 및 프로스트랜드 발굴지 7곳 추가",
+    "'The Surge' DLC 신규 스토리, 건물, 메커니즘 및 돔 건설 기능이 포함된 '움푹한 왕관(Hollow Crown)' 지도 추가",
+    "도시 간 연료 생산이 없어도 연료 이동이 가능하도록 개선",
+    "원로원 컨트롤러 조작 지원 개선 및 커서 크기 설정 추가",
+    "화이트아웃, 연구 속도 변경, 건설 단계 스폰 등에서 발생하던 충돌 현상 수정"
+   ],
+   "buffs": [
+    "훈련된 정찰병(Well-Drilled Scouts) 효과가 탐험 후 사망자 수를 정상적으로 줄여주며 효과가 약간 더 강력해짐"
+   ],
+   "nerfs": [],
+   "fixes": [
+    "특정 화이트아웃 및 연구 속도 변경 시 발생하던 비정상 종료 수정",
+    "두 번째 주춧돌 연구가 즉시 완료되던 버그 수정",
+    "화이트아웃 발생 시 자원 이전 패널이 차단되던 문제 수정",
+    "쿠데타(Coup d'État) 퀘스트가 등장 직후 사라지던 현상 수정",
+    "윈터홈의 탈영병이 더 이상 사망자로 집계되지 않도록 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Frostpunk 2 - Patch 1.7.0 Notes",
+     "summary": "Patch 1.7.0 launches alongside The Surge expansion, delivering major free content updates for Utopia Builder including electricity, copper, and the Tesla Generator Mode. The update also brings extensive crash fixes, gameplay adjustments, and UI improvements across all platforms.",
+     "highlights": [
+      "Free Utopia Builder update: Tesla Generator Mode on all maps, 9 new buildings/variants, Electricity, and Copper",
+      "7 new Frostland Digging Sites and new Utopia Builder map: The Anomaly",
+      "Support for The Surge DLC featuring a new story, mechanics, and the Hollow Crown map with Dome building",
+      "Fuel can now be transferred between cities even when neither city produces it",
+      "Enhanced controller support in the House of Delegates and added custom cursor size settings",
+      "Multiple crash fixes regarding whiteouts, research speed toggling, and construction stage spawns"
+     ],
+     "buffs": [
+      "Well-Drilled Scouts now correctly reduces deaths following exploration, with a slightly stronger effect"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "Fixed rare crashes during research speed changes, background blur, and specific whiteouts",
+      "Fixed the second cornerstone research finishing instantly",
+      "Fixed the resource transfer panel being blocked during whiteouts",
+      "Fixed the Coup d'État quest disappearing immediately after appearing",
+      "Deserters in Winterhome no longer count as deaths"
+     ]
+    },
+    "ja": {
+     "title": "フロストパンク2 - パッチ1.7.0ノート",
+     "summary": "最新拡張コンテンツ「The Surge」のリリースに伴い、ユートピア建設者向けの大型無料アップデートが配信されました。電力や銅の新リソース、テスラジェネレーターモード、新マップが追加されたほか、多数の不具合修正や操作性改善が行われています。",
+     "highlights": [
+      "ユートピア建設者向け無料追加: 全マップ対応テスラジェネレーターモード、新施設・派生型9種、電力および銅",
+      "フロストランドの発掘現場7か所と新マップ「アノマリー（The Anomaly）」を追加",
+      "「The Surge」DLCの新ストーリー、新メカニクス、ドーム建設が可能な新マップ「中空の王冠（Hollow Crown）」のサポート",
+      "生産されていない都市間でも燃料の輸送が可能に",
+      "代議員会でのコントローラー操作性向上およびカーソルサイズ設定の追加",
+      "ホワイトアウト時や研究速度変更時などのクラッシュを修正"
+     ],
+     "buffs": [
+      "「訓練された斥候（Well-Drilled Scouts）」が探索後の死亡者数を正しく減らし、効果がわずかに強化"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "研究速度の変更時や特定のホワイトアウト時に発生していた稀なクラッシュを修正",
+      "2つ目の要石の研究が瞬時に完了してしまう不具合を修正",
+      "ホワイトアウト発生時に資源輸送パネルがブロックされる問題を修正",
+      "クーデター（Coup d'État）クエストが出現直後に消えてしまう不具合を修正",
+      "ウィンターホームの脱走兵が死亡者としてカウントされないよう修正"
+     ]
+    },
+    "zh": {
+     "title": "冰汽时代 2 - 1.7.0 版本更新说明",
+     "summary": "伴随全新扩展包“The Surge”的发售，1.7.0版本为理想国建设者模式带来了大量免费内容，包括电力、铜资源、特斯拉能量塔模式及新地图。此外，更新还修复了诸多崩溃与逻辑错误，并优化了界面与手柄支持。",
+     "highlights": [
+      "理想国建设者免费内容：全地图支持特斯拉能量塔模式、9座新建筑及变体、电力新动力源与铜新资源",
+      "新增7处霜冻之地挖掘点与理想国建设者新地图“异常点（The Anomaly）”",
+      "支持“The Surge”DLC的新剧情、机制以及带有穹顶建造特性的“空心王冠（Hollow Crown）”地图",
+      "即使没有城市生产燃料，也可在城市间进行燃料调配",
+      "代表院增加手柄选派代表支持，并新增光标大小调节设置",
+      "修复了白化期、切换研究速度和建筑施工生成时的多种崩溃问题"
+     ],
+     "buffs": [
+      "精训侦察兵（Well-Drilled Scouts）现可正确减少探索后的死亡人数，且效果略微增强"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "修复了调整研究速度、面板背景模糊及特定白化期时的罕见崩溃",
+      "修复了第二个基石研究会瞬间完成的问题",
+      "修复了白化期来袭时资源调配面板被锁定的问题",
+      "修复了政变（Coup d'État）任务出现后立即隐藏的问题",
+      "冬日之家的逃兵不再被计入死亡人数"
+     ]
+    },
+    "pt": {
+     "title": "Frostpunk 2 - Notas da Atualização 1.7.0",
+     "summary": "A Atualização 1.7.0 chega com a expansão The Surge, trazendo conteúdos gratuitos para o Construtor de Utopia, como eletricidade, cobre e o Modo Gerador de Tesla. O patch também inclui diversas correções de travamentos, melhorias de balanceamento e aprimoramentos de interface.",
+     "highlights": [
+      "Conteúdo gratuito do Construtor de Utopia: Modo Gerador de Tesla em todos os mapas, 9 novos edifícios/variantes, Eletricidade e Cobre",
+      "7 novos Locais de Escavação na Terra Congelada e novo mapa de Utopia: A Anomalia (The Anomaly)",
+      "Suporte à DLC The Surge com nova história, mecânicas e o mapa Coroa Oca (Hollow Crown) com construção de cúpula",
+      "Combustível agora pode ser transferido entre cidades mesmo quando nenhuma delas o produz",
+      "Suporte aprimorado para controles na Câmara de Delegados e opção de ajuste de tamanho do cursor",
+      "Correções de falhas raras durante whiteouts, alteração de velocidade de pesquisa e etapas de construção"
+     ],
+     "buffs": [
+      "Batedores Bem Treinados (Well-Drilled Scouts) agora reduz corretamente as mortes após explorações, com efeito ligeiramente ampliado"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "Correção de falhas raras ao alterar a velocidade de pesquisa, com desfoque de fundo e durante whiteouts específicos",
+      "Correção do problema onde a pesquisa da segunda pedra fundamental era concluída instantaneamente",
+      "O painel de transferência de recursos não é mais bloqueado ao início de um whiteout",
+      "Correção da missão Golpe de Estado (Coup d'État) que desaparecia imediatamente após surgir",
+      "Desertores em Winterhome não são mais contabilizados como mortes"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1851729137129583",
    "appid": 236390,
    "game": "워 썬더",
@@ -376,6 +592,94 @@
      "buffs": [],
      "nerfs": [],
      "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "ow2:2026-12-12",
+   "appid": "ow2",
+   "game": "오버워치",
+   "date": 1797044400,
+   "url": "https://overwatch.blizzard.com/ko-kr/news/patch-notes/",
+   "origTitle": "오버워치 패치 노트 - 2026년 12월 12일",
+   "title": "오버워치 버그 수정 패치 노트",
+   "summary": "오버워치 버그 수정 업데이트가 적용되었습니다. 도미나, 시그마, 오리사 등의 영웅과 관련된 다양한 버그가 수정되었습니다.",
+   "highlights": [
+    "도미나와 시그마가 허드슨의 주먹다짐으로 과도한 피해를 받던 문제 수정",
+    "벽 옆에서 주먹다짐 사용 시 갑자기 종료되던 문제 수정",
+    "주먹다짐과 오리사 방어 강화의 상호작용으로 인한 의도치 않은 둔화 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "도미나와 시그마의 주먹다짐 피해 오류 수정",
+    "주먹다짐의 벽 상호작용 종료 오류 수정",
+    "오리사 방어 강화와 주먹다짐 상호작용 오류 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Overwatch Bug Fix Patch Notes",
+     "summary": "An Overwatch bug fix update has been released. Various bugs related to heroes such as Domina, Sigma, and Orisa have been fixed.",
+     "highlights": [
+      "Fixed Domina and Sigma taking more damage than intended from Hudson's Fisticuffs in certain situations",
+      "Fixed Fisticuffs abruptly ending when used next to a wall",
+      "Fixed Fisticuffs interacting with Orisa's Fortify to apply unintended slow"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed Fisticuffs damage issue for Domina and Sigma",
+      "Fixed Fisticuffs ending near walls",
+      "Fixed Fisticuffs interaction with Orisa's Fortify"
+     ]
+    },
+    "ja": {
+     "title": "オーバーウォッチ バグ修正パッチノート",
+     "summary": "オーバーウォッチのバグ修正アップデートが配信されました。ドミナ、シグマ、オリーサなどの英雄に関連する様々なバグが修正されました。",
+     "highlights": [
+      "ドミナとシグマが特定の状況でハドソンのフィスティカフスから意図以上のダメージを受けていた問題を修正",
+      "壁の横でフィスティカフスを使用すると突然終了していた問題を修正",
+      "フィスティカフスがオリーサのフォーティファイと相互作用して意図しないスローを付与していた問題を修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "ドミナとシグマのフィスティカフスによるダメージ問題を修正",
+      "壁際でのフィスティカフス終了問題を修正",
+      "オリーサのフォーティファイとフィスティカフスの相互作用問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "《守望先锋》错误修复补丁说明",
+     "summary": "《守望先锋》已发布错误修复更新。修复了多米娜、西格玛和奥丽莎等英雄相关的各种错误。",
+     "highlights": [
+      "修复了多米娜和西格玛在特定情况下受到哈德逊的拳击伤害超出预期的问题",
+      "修复了在墙壁旁边使用拳击时拳击突然结束的问题",
+      "修复了拳击与奥丽莎的“强固防御”交互时施加非预期减速效果的问题"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了多米娜和西格玛的拳击伤害错误",
+      "修复了在墙壁附近使用拳击中断的问题",
+      "修复了拳击与奥丽莎强固防御的交互错误"
+     ]
+    },
+    "pt": {
+     "title": "Notas de Atualização de Correção de Bugs de Overwatch",
+     "summary": "Uma atualização de correção de bugs de Overwatch foi lançada. Vários bugs relacionados a heróis como Domina, Sigma e Orisa foram corrigidos.",
+     "highlights": [
+      "Corrigido um problema em que Domina e Sigma recebiam mais dano do que o pretendido com a Briga de Hudson em certas situações",
+      "Corrigido um problema em que a Briga terminava abruptamente ao ser usada ao lado de uma parede",
+      "Corrigido um problema em que a Briga interagia com a Fortificação de Orisa para aplicar lentidão não intencional"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido o problema de dano da Briga para Domina e Sigma",
+      "Corrigido o término da Briga perto de paredes",
+      "Corrigido o problema de interação da Briga com a Fortificação de Orisa"
+     ]
     }
    }
   },
@@ -15660,13 +15964,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotating out. A limited-time 2v2 Tavern Brawl will also open. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins on December 1 with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also open. (Based on the official preview; final content is subject to change)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' launches December 1st; Battlegrounds Ratings reset",
-      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Genesis (Tavern Spells that synergize with Elementals)",
-      "New Heroes: Eternus, Boss Vancleef (Hero Power: 'Sharpened Strategy')",
-      "Return of the Timewarp Tavern: Purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword removed from the bonus pool",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1, Battlegrounds Rating reset",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Genesis (tavern spells that synergize with Elementals)",
+      "New heroes: Eternus, Boss Vaneesa (Hero Power 'Sharpened Strategy')",
+      "Return of Timewarp Tavern: use Chronum to purchase special cards on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword excluded from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -24912,19 +25216,19 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Uma Musume October 30 Update",
-     "summary": "In an unmaintained update, the new 3-star playable Uma Musume Aines Fugue and new support card banners were released, and the \"Agnes Tachyon's Factor Research\" event began.",
+     "title": "Umamusume October 30 Update",
+     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Ines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "[3-Star] Aines Fugue",
-      "[SSR] Mejiro Ryan",
-      "[SR] Kawakami Princess",
-      "Event: \"Agnes Tachyon's Factor Research\" (10/30 ~ 11/10)"
+      "★3 Ines Fujin",
+      "SSR Mejiro Ryan",
+      "SR Kawakami Princess",
+      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in Home screen voice lines and training events",
-      "Fixed line breaks in Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing errors in home voice lines and training events",
+      "Fixed line breaks in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -32655,20 +32959,20 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Regulation M-C Pokémon and items have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include viewing battle logs and battle data on the selection screen.",
      "highlights": [
       "Added Regulation M-C Pokémon and held items",
-      "New Feature: Battle Log (records all actions in the current battle)",
-      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "New feature: Battle Log (records all actions of the current battle)",
+      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Slash can now be learned/used"
+      "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Scratch",
-      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP reduced from 12 to 8",
-      "Strength Sap PP reduced from 12 to 8"
+      "Politoed: Pound can no longer be used",
+      "Archaludon: Mirror Coat and Metal Burst can no longer be used",
+      "Wish PP 12 -> 8",
+      "Strength Sap PP 12 -> 8"
      ],
      "fixes": [
       "Fixed several bugs"
@@ -42872,7 +43176,7 @@
    }
   }
  ],
- "updated": 1797263084919,
+ "updated": 1797298960065,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -43905,6 +44209,11 @@
   "1844751498224099",
   "1842212951303612",
   "1833968530898025",
-  "1825727806709759"
+  "1825727806709759",
+  "1851729137130705",
+  "1851729137130681",
+  "1851729137130385",
+  "1851729137130380",
+  "1851729137129838"
  ]
 }
