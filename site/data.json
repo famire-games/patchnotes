@@ -1,6 +1,751 @@
 {
  "items": [
   {
+   "gid": "tft:/ko-kr/news/game-updates/teamfight-tactics-patch-19-2",
+   "appid": "tft",
+   "game": "전략적 팀 전투",
+   "date": 1797361200,
+   "url": "https://teamfighttactics.leagueoflegends.com/ko-kr/news/game-updates/teamfight-tactics-patch-19-2",
+   "origTitle": "전략적 팀 전투 19.2 패치",
+   "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/9abc1ff08c69a5de6dd789db0d5cda2a42ffe1c4-1920x1083.jpg?accountingTag=TFT?w=1200&h=630&fm=webp&fit=crop&crop=center",
+   "title": "전략적 팀 전투 19.2 패치",
+   "summary": "전략적 팀 전투 19.2 패치에서는 다양한 조합이 무대를 빛낼 수 있도록 메타의 폭을 넓히고 특성과 챔피언 밸런스를 조정했습니다. 또한, 더블 업 모드의 자원 양을 조정하고 편의성을 개선했습니다.",
+   "highlights": [
+    "특성 및 챔피언 대규모 밸런스 조정",
+    "더블 업 모드의 전리품 양 및 선물 무기고 조정",
+    "시작 조우자 및 골드 구독 체계 버그 수정 및 일관성 강화",
+    "신규 증강 추가 및 일부 증강 재구성",
+    "음전자 망토 하위 완성 아이템 및 유물 아이템 조정",
+    "신화급 결투장 이전 완료 목록 추가"
+   ],
+   "buffs": [
+    "비전 마법사 (6) 아군 주문력 및 주문력 증가",
+    "True Damage 블링 획득량 증가 및 페널티 완화",
+    "트리스타나, 레나타 글라스크, 크산테 등 일부 챔피언 상향",
+    "적응형 투구, 용의 발톱, 내셔의 이빨 등 아이템 상향"
+   ],
+   "nerfs": [
+    "클래식 (4) 체력 회복량 감소 (피해 증폭은 상향)",
+    "세라핀, 애쉬, 잭스 등 일부 챔피언 하향",
+    "아칼리(K/DA) 스킬 취약 해로운 효과 계수 감소",
+    "역병의 보석 마법 저항력 감소"
+   ],
+   "fixes": [
+    "진형 유지에 추가 여백이 나타나지 않도록 수정",
+    "시작 조우자 및 골드 구독 관련 버그 수정",
+    "동료 지원 시 챔피언들이 정상적으로 합류하지 않던 버그 수정",
+    "찬란한 크라운가드 이름 오류 수정",
+    "탈리야의 파도 시각 효과 잔존 현상 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Teamfight Tactics Patch 19.2",
+     "summary": "Patch 19.2 for Teamfight Tactics brings major balance changes to traits and champions to widen the meta variety. It also adjusts Double Up mode resources and fixes various bugs.",
+     "highlights": [
+      "Major trait and champion balance adjustments",
+      "Double Up mode loot adjustments and armory changes",
+      "Consistency fixes for starting encounters and gold subscriptions",
+      "New augments added and existing ones adjusted",
+      "Item buffs focusing on Negatron Cloak components and artifacts",
+      "Mythic arenas migration update"
+     ],
+     "buffs": [
+      "Arcanist (6) AP and ally AP increased",
+      "True Damage bling generation increased and penalty reduced",
+      "Buffs to champions such as Tristana, Renata Glasc, and K'Sante",
+      "Item buffs including Adaptive Helm, Dragon's Claw, and Nashor's Tooth"
+     ],
+     "nerfs": [
+      "Country (4) healing decreased (damage amp increased)",
+      "Nerfs to champions such as Seraphine, Ashe, and Jax",
+      "Akali (K/DA) vulnerability debuff ratio decreased",
+      "Jeweled Gauntlet MR reduction"
+     ],
+     "fixes": [
+      "Fixed extra spacing issues in positioning",
+      "Fixed bugs regarding starting encounters and gold subscriptions",
+      "Fixed champion support joining bugs in Double Up",
+      "Corrected Radiant Crownguard name display",
+      "Fixed Taliyah wave visual effect persistence"
+     ]
+    },
+    "ja": {
+     "title": "チームfightタクティクス パッチ19.2",
+     "summary": "チームファイト タクティクス パッチ19.2では、メタの幅を広げるために特性やチャンピオンの大規模なバランス調整が行われました。また、ダブルアップモードのリソース調整や多数のバグ修正が含まれています。",
+     "highlights": [
+      "特性とチャンピオンの大規模なバランス調整",
+      "ダブルアップモードの戦利品量およびギフトアーセナルの調整",
+      "開始時の遭遇およびゴールドサブスクリプションの一貫性向上",
+      "新規オーグメントの追加と既存オーグメントの調整",
+      "ネガトロン クローク系およびアーティファクトアイテムの調整",
+      "神話級ステージの移行アップデート"
+     ],
+     "buffs": [
+      "アルカニスト（6）の味方魔力と魔力増加",
+      "トゥルーダメージのブラリング獲得量増加とペナルティ緩和",
+      "トリスターナ、レナータ・グラスク、K'Santeなどのチャンピオン上方修正",
+      "アダプティブ ヘルム、ドラゴンの爪、ナッショントゥースなどのアイテム上方修正"
+     ],
+     "nerfs": [
+      "カントリー（4）の体力回復量減少（ダメージ増加は上方修正）",
+      "セラフィーン、アッシュ、ジャックスなどのチャンピオン下方修正",
+      "アカリ（K/DA）のスキル脆弱デバフ倍率減少",
+      "ジュエルガントレットの魔法防御力減少"
+     ],
+     "fixes": [
+      "陣形維持の追加余白発生バグの修正",
+      "開始時の遭遇とゴールドサブスクリプションのバグ修正",
+      "ダブルアップでの援軍バグの修正",
+      "ラディアント・クラウンガードの名前表示修正",
+      "タリヤの波の視覚効果残留バグの修正"
+     ]
+    },
+    "zh": {
+     "title": "云顶之弈 19.2 版本更新",
+     "summary": "云顶之弈 19.2 版本带来了首个重大平衡性调整，拓宽了阵容搭配，并调整了羁绊与英雄平衡。同时，本次更新还调整了双人模式的资源获取并修复了多项错误。",
+     "highlights": [
+      "羁绊与英雄的大规模平衡调整",
+      "调整双人模式的战利品数量与赠礼军械库",
+      "提高初始遭遇和金币订阅机制的图标与判定一致性",
+      "新增强化符文并调整部分现有符文",
+      "加强负极斗篷相关散件及神器装备",
+      "神话级棋盘迁移更新"
+     ],
+     "buffs": [
+      "(6) 法师的友军法术强度与自身法术强度提升",
+      "真实伤害的耀眼值获取增加且惩罚减轻",
+      "崔丝塔娜、烈娜塔、奎桑提等英雄获得增强",
+      "适应性头盔、巨龙之爪、纳什之牙等装备加强"
+     ],
+     "nerfs": [
+      "乡村(4)的生命值回复减少（伤害增幅提高）",
+      "萨勒芬妮、艾希、贾克斯等英雄被削弱",
+      "K/DA 阿卡丽的易损减益系数降低",
+      "珠光护手魔抗减少"
+     ],
+     "fixes": [
+      "修复阵容保持出现额外空白的问题",
+      "修复初始遭遇与金币订阅相关错误",
+      "修复双人模式中英雄支援无法正常加入的问题",
+      "修正光明冠冕护卫的名称显示",
+      "修复塔莉垭浪潮视效残留的问题"
+     ]
+    },
+    "pt": {
+     "title": "Teamfight Tactics Atualização 19.2",
+     "summary": "A atualização 19.2 de Teamfight Tactics traz grandes ajustes de balanceamento em características e campeões para ampliar o meta. Ela também ajusta os recursos do modo Dupla Dinâmica e corrige vários bugs.",
+     "highlights": [
+      "Grandes ajustes de balanceamento em características e campeões",
+      "Ajustes de espólios e arsenal de presentes no modo Dupla Dinâmica",
+      "Correções de consistência em encontros iniciais e inscrições de ouro",
+      "Novos aprimoramentos adicionados e ajustes nos existentes",
+      "Buffs em itens baseados em Capa Negatrons e artefatos",
+      "Atualização na migração de arenas míticas"
+     ],
+     "buffs": [
+      "Poder de Habilidade de aliados e geral em Arcanista (6) aumentado",
+      "Geração de Bling de True Damage aumentada e penalidade reduzida",
+      "Buffs em campeões como Tristana, Renata Glasc e K'Sante",
+      "Buffs em itens incluindo Elmo Adaptativo, Garra do Dragão e Dente de Nashor"
+     ],
+     "nerfs": [
+      "Cura de Country (4) reduzida (ampliação de dano aumentada)",
+      "Nerfs em campeões como Seraphine, Ashe e Jax",
+      "Proporção de debuff de vulnerabilidade de Akali (K/DA) reduzida",
+      "Redução de Resistência Mágica da Manopla Joia"
+     ],
+     "fixes": [
+      "Correção de espaço extra no posicionamento",
+      "Correção de bugs em encontros iniciais e inscrições de ouro",
+      "Correção de bugs ao enviar ajudas para parceiros na Dupla Dinâmica",
+      "Correção na exibição do nome da Guardiã Radiante",
+      "Correção na persistência do efeito visual da onda da Taliyah"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1851729137134510",
+   "appid": 526870,
+   "game": "새티스팩토리",
+   "date": 1797355494,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134510",
+   "origTitle": "FICSMAS Hotfix v1.2.5.3",
+   "title": "새티스팩토리 - 픽스마스 핫픽스 v1.2.5.3",
+   "summary": "픽스마스(FICSMAS) 이벤트 진행 중 발생한 눈 분사기 미작동 문제를 해결하는 긴급 핫픽스가 적용되었습니다. 또한 일부 환경에서 윈도우 Smart App Control로 인해 게임 실행이 차단되던 현상의 완화 조치가 포함되었습니다.",
+   "highlights": [
+    "픽스마스 눈 분사기(Snow Dispenser) 오류 수정",
+    "Windows Smart App Control 실행 차단 현상 대응",
+    "픽스마스 이벤트 진행 중 (12월 1일 ~ 1월 18일)"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "눈 분사기가 작동하지 않던 문제 수정",
+    "특정 상황에서 Windows Smart App Control이 게임 실행을 차단하던 문제 완화"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Satisfactory - FICSMAS Hotfix v1.2.5.3",
+     "summary": "A critical hotfix has been released for the FICSMAS event to resolve an issue preventing the Snow Dispenser from functioning. It also includes a potential fix for Windows Smart App Control blocking the game from launching.",
+     "highlights": [
+      "Fixed Snow Dispenser not functioning",
+      "Potential fix for Windows Smart App Control launch blocks",
+      "FICSMAS event running from December 1st to January 18th"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed the Snow Dispenser not working",
+      "Potential fix for Windows Smart App Control blocking Satisfactory from launching in some scenarios"
+     ]
+    },
+    "ja": {
+     "title": "Satisfactory - FICSMASホットフィックス v1.2.5.3",
+     "summary": "FICSMASイベントでスノーディスペンサーが機能しなかった問題を修正する緊急ホットフィックスが配信されました。あわせて一部環境でWindows Smart App Controlにより起動がブロックされる問題への暫定修正も含まれています。",
+     "highlights": [
+      "スノーディスペンサーが動作しない不具合の修正",
+      "Windows Smart App Controlによる起動ブロックへの対策",
+      "FICSMASイベント開催中（12月1日～1月18日）"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "スノーディスペンサーが機能しなかった不具合を修正",
+      "特定の状況でWindows Smart App Controlがゲームの起動をブロックする問題の暫定修正"
+     ]
+    },
+    "zh": {
+     "title": "幸福工厂 - FICSMAS热修复补丁 v1.2.5.3",
+     "summary": "本次更新为针对FICSMAS活动的紧急热修复，修复了出雪机无法正常工作的问题。同时还包含一项潜在修复，用于解决部分环境下Windows智能应用控制阻止游戏启动的问题。",
+     "highlights": [
+      "修复出雪机无法运作的问题",
+      "针对Windows智能应用控制阻止游戏启动的潜在修复",
+      "FICSMAS活动进行中（12月1日至1月18日）"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了出雪机（Snow Dispenser）无法运作的问题",
+      "潜在修复了部分情况下Windows智能应用控制阻止游戏启动的问题"
+     ]
+    },
+    "pt": {
+     "title": "Satisfactory - Hotfix v1.2.5.3 do FICSMAS",
+     "summary": "Um hotfix crítico foi lançado para o evento FICSMAS para corrigir o problema que impedia o funcionamento do Distribuidor de Neve. A atualização também inclui uma correção potencial para o Smart App Control do Windows que impedia a inicialização do jogo.",
+     "highlights": [
+      "Correção no funcionamento do Distribuidor de Neve",
+      "Correção potencial para bloqueios de inicialização pelo Windows Smart App Control",
+      "Evento FICSMAS ativo de 1º de dezembro a 18 de janeiro"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Correção do Distribuidor de Neve (Snow Dispenser) que não estava funcionando",
+      "Correção potencial para o Windows Smart App Control impedindo a inicialização do jogo em alguns cenários"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1851729137134443",
+   "appid": 1599340,
+   "game": "로스트아크 (스팀 글로벌판)",
+   "date": 1797354470,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134443",
+   "origTitle": "Crit the Halls - December Update",
+   "title": "크리트 더 홀즈 - 12월 업데이트",
+   "summary": "아크세시아의 영웅들을 위한 12월 업데이트가 적용되었습니다. 100%를 초과하는 치명타 적중률도 적용되는 새로운 '누적 치명타 적중률' 시스템이 도입되었으며, 카제로스 레이드 데누오망스 익스트림 모드가 추가되었습니다.",
+   "highlights": [
+    "누적 치명타 적중률 시스템 도입",
+    "카제로스 레이드 데누오망스 익스트림 추가"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Crit the Halls - December Update",
+     "summary": "The December update for Lost Ark has arrived. A new Stacked Crit Hit system has been introduced so Crit Rate continues to pay off past 100%, alongside the new Extreme mode in Kazeros Raid: Denouement Extreme.",
+     "highlights": [
+      "Introduced Stacked Crit Hit system",
+      "Added Kazeros Raid: Denouement Extreme mode"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "Crit the Halls - 12月アップデート",
+     "summary": "ロストアークの12月アップデートが配信されました。100%を超えたクリティカル率も有効になる新しい「スタッククリティカルヒット」システムが導入され、「カゼロ스レイド デヌオマンズ エクストリーム」が追加されました。",
+     "highlights": [
+      "スタッククリティカルヒットシステムの導入",
+      "カゼロスレイド デヌオマンズ エクストリームの追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "Crit the Halls - 12月更新",
+     "summary": "《命运方舟》12月更新已上线。推出了全新的“叠加暴击”系统，使超过100%的暴击率也能继续生效，并加入了卡泽罗斯军团长raid：结局（极难模式）。",
+     "highlights": [
+      "推出叠加暴击系统",
+      "新增卡泽罗斯军团长raid：结局（极难模式）"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Crit the Halls - Atualização de Dezembro",
+     "summary": "A atualização de dezembro de Lost Ark chegou. Um novo sistema de Acordo Crítico Acumulado foi introduzido para que a taxa de crítico continue compensando após passar de 100%, junto com o novo modo Extremo no Kazeros Raid: Denouement Extreme.",
+     "highlights": [
+      "Introduzido o sistema de Acordo Crítico Acumulado",
+      "Adicionado o modo Extremo em Kazeros Raid: Denouement Extreme"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1851729137134359",
+   "appid": 252950,
+   "game": "로켓 리그",
+   "date": 1797353796,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134359",
+   "origTitle": "Rocket League S25 Patch Notes v2.80",
+   "ev": {
+    "s": 1797267600,
+    "e": null
+   },
+   "title": "로켓 리그 v2.80 패치 노트",
+   "summary": "로켓 리그 v2.80 업데이트가 적용되어 새로운 공중 타겟 자유 연습 모드, 경쟁전 MMR 환급 시스템, 그리고 다양한 마우스 및 키보드 조작 개선이 추가되었습니다. 또한 맥라렌 765 차량의 히트박스가 수정되고 플레이어 편의성 개선 및 여러 플랫폼의 안정성 문제가 해결되었습니다.",
+   "highlights": [
+    "공중 타겟 자유 연습 모드 추가",
+    "부정한 플레이어 적발 시 경쟁전 MMR 환급 시스템 도입",
+    "자동 토너먼트 보상 풀 확장",
+    "마우스 및 키보드 자유 시점(Free Look) 조작 및 설정 추가",
+    "맥라렌 765 차량 히트박스 및 물리 프리셋 업데이트",
+    "온라인 롭숏 매치에서 기본 팀 컬러 고정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "일부 경기장의 완충 부스트 패드 픽업 반경 오류 수정",
+    "자유 시점이 정면을 향하지 않을 때 착지 시 카메라 떨림 현상 수정",
+    "파티 플레이어가 연속 경기 후 솔로 플레이어로 집계되던 문제 수정",
+    "철거된 플레이어의 엔진 레드라인 사운드가 리스폰 지점에 남던 버그 수정",
+    "PC, PlayStation, Xbox, Nintendo Switch의 다양한 충돌 및 안정성 문제 해결"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Rocket League v2.80 Patch Notes",
+     "summary": "The Rocket League v2.80 update brings a new Aerial Targets Free Play mode, Competitive MMR refunds for facing cheaters, and various mouse and keyboard control upgrades. It also updates the McLaren 765 hitbox, expands tournament rewards, and fixes numerous bugs and crashes across platforms.",
+     "highlights": [
+      "Added Aerial Targets Free Play mode",
+      "Added Competitive MMR refund when facing confirmed cheaters",
+      "Expanded Auto-Tournament rewards pool",
+      "Added Free Look controls and settings for mouse and keyboard",
+      "Updated McLaren 765 hitbox and physics preset",
+      "Dropshot matches now always use default team colors"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed full boost pad pickup radius inconsistencies across arenas",
+      "Fixed camera jitter on landing when Free Look was not facing forward",
+      "Fixed party players incorrectly counted as solo players after back-to-back matches",
+      "Fixed demolished player's engine redline sound staying at the respawn point",
+      "Fixed various crashes and stability issues on PC, PlayStation, Xbox, and Nintendo Switch"
+     ]
+    },
+    "ja": {
+     "title": "ロケットリーグ v2.80 パッチノート",
+     "summary": "ロケットリーグのv2.80アップデートでは、新モード「エリアルターゲット」フリープレイ、チートプレイヤーに対するランクマッチMMR払戻し機能、マウス・キーボード操作の改善が実装されました。さらに、マクラーレン 765のヒットボックス調整や、多数のバグおよびクラッシュの修正が行われています。",
+     "highlights": [
+      "エリアルターゲット・フリープレイモードの追加",
+      "チート行為者が確認された場合の競技マッチMMR払戻し機能の追加",
+      "オートトーナメント報酬プールの拡大",
+      "マウスおよびキーボード用のフリー視点(Free Look)操作と設定の追加",
+      "マクラーレン 765のヒットボックスと物理学プリセットの更新",
+      "オンラインのドロップショットマッチでのデフォルトチームカラーの固定"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "一部アリーナでのフルブーストパッドの取得半径の不一致を修正",
+      "フリー視点が前方を向いていない場合の着地時カメラの微小な揺れを修正",
+      "連続試合後にパーティメンバーがソロプレイヤーとしてカウントされる不具合を修正",
+      "破壊されたプレイヤーのエンジン音の残響がリスポーン地点に残る不具合を修正",
+      "PC、PlayStation、Xbox、Nintendo Switchにおける多数のクラッシュと安定性の問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "《火箭联盟》v2.80 更新说明",
+     "summary": "《火箭联盟》v2.80 更新推出了全新的“空中目标”自由练习模式、针对作坊玩家的竞技比赛 MMR 退还机制，以及多项键鼠操作优化。此外，本次更新还调整了迈凯伦 765 的碰撞体积，扩展了自动锦标赛奖励池，并修复了各平台的大量漏洞与崩溃问题。",
+     "highlights": [
+      "新增空中目标自由练习模式",
+      "引入对抗作坊玩家时的竞技模式 MMR 退还机制",
+      "扩展自动锦标赛奖励池",
+      "为鼠标和键盘添加自由视角绑定与设置",
+      "更新迈凯伦 765 碰撞体积与物理预设",
+      "线上热击球比赛现在固定使用默认队伍颜色"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复部分竞技场满能量补给包拾取半径不一致的问题",
+      "修复自由视角未朝前时着陆相机的抖动问题",
+      "修复组队玩家在连续比赛后被计算为单人玩家的问题",
+      "修复被摧毁玩家的引擎红线声音留在重生点的问题",
+      "修复 PC、PlayStation、Xbox 和 Nintendo Switch 上的多项崩溃与稳定性问题"
+     ]
+    },
+    "pt": {
+     "title": "Notas do Atualizador v2.80 de Rocket League",
+     "summary": "A atualização v2.80 de Rocket League traz um novo modo de Jogo Livre de Alvos Aéreos, reembolso de MMR competitivo ao enfrentar trapaceiros e melhorias nos controles de teclado e mouse. Ela também atualiza a hitbox do McLaren 765, amplia as recompensas de torneio e corrige vários erros e travamentos em todas as plataformas.",
+     "highlights": [
+      "Adicionado o modo de Jogo Livre de Alvos Aéreos",
+      "Adicionado reembolso de MMR Competitivo ao enfrentar trapaceiros confirmados",
+      "Expandido o conjunto de itens de Torneios Automáticos",
+      "Adicionados controles e configurações de Olhar Livre para mouse e teclado",
+      "Atualizada a hitbox e predefinição de física do McLaren 765",
+      "Partidas de Dropshot online agora sempre usam as cores de equipe padrão"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido raio de coleta inconsistente em pads de turbo cheio em algumas arenas",
+      "Corrigido tremor de câmera ao pousar quando o Olhar Livre não estava virado para frente",
+      "Corrigido erro em que jogadores em grupo eram contados como solo após partidas consecutivas",
+      "Corrigido som de aceleração de jogador demolido que ficava preso no ponto de renascimento",
+      "Corrigido diversos travamentos e problemas de estabilidade no PC, PlayStation, Xbox e Nintendo Switch"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1851729137134348",
+   "appid": 252950,
+   "game": "로켓 리그",
+   "date": 1797353603,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134348",
+   "origTitle": "Rocket League Season 25 Celebrates the Legends",
+   "ev": {
+    "s": null,
+    "e": 1767484800
+   },
+   "title": "로켓 리그 시즌 25 업데이트",
+   "summary": "로켓 리그가 새로운 시즌 25 '레전드'를 맞아 로켓 패스, 명예의 전당, 커뮤니티 영감의 '에어리얼 타겟' 모드 등을 선보입니다. 또한 프로스트 페스트 이벤트와 전술 스노우 데이 모드가 진행되며, 다양한 토너먼트 보상 개편이 이루어집니다.",
+   "highlights": [
+    "시즌 25 로켓 패스 출시 (3월 18일까지)",
+    "새로운 명예의 전당 추가 및 팬 투표 진행",
+    "커뮤니티 영감 '에어리얼 타겟' 모드 추가",
+    "토너먼트 크레딧 비용 인하 및 보상 갱신",
+    "프로스트 페스트 이벤트 및 전술 스노우 데이 모드 진행",
+    "RLCS 팀 데칼 및 배너 상점 입점"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Rocket League Season 25 Update",
+     "summary": "Rocket League Season 25 'Legends' brings a new Rocket Pass, the Hall of Fame, the community-inspired Aerial Targets mode, and more. Frosty Fest and Tactical Snow Day are also live, alongside tournament reward updates and RLCS team items.",
+     "highlights": [
+      "Season 25 Rocket Pass available until March 18",
+      "New Hall of Fame introduced with voting live",
+      "New community-inspired Aerial Targets mode",
+      "Tournament reward refresh and reduced credit costs",
+      "Frosty Fest event and Tactical Snow Day mode",
+      "RLCS team decals and banners in the Shop"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "ロケットリーグ シーズン25アップデート",
+     "summary": "ロケットリーグ シーズン25「レジェンド」が開幕し、新しいロケットパス、名誉の殿堂、コミュニティ着想のエアーリアル・ターゲットモードなどが登場します。また、フロスト・フェストイベントやタクティカル・スノーデイモード、トーナメント報酬の刷新も実施されます。",
+     "highlights": [
+      "シーズン25ロケットパスが登場（3月18日まで）",
+      "新設された殿堂とファン投票の実施",
+      "コミュニティ着想の新モード「エアーリアル・ターゲット」",
+      "トーナメントクレジットの必要数引き下げと報酬刷新",
+      "フロスト・フェストイベントおよびタクティカル・スノーデイ",
+      "RLCSチームデカールとバナーがショップに登場"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "火箭联盟第 25 赛季更新",
+     "summary": "火箭联盟第 25 赛季“传奇”带来了全新的火箭通行证、名人堂、社区灵感的空中目标模式等内容。冰霜节活动与战术冰球模式现已上线，同时还有锦标赛奖励刷新和 RLCS 战队道具。",
+     "highlights": [
+      "第 25 赛季火箭通行证上线（至 3 月 18 日）",
+      "推出全新名人堂并开启投票",
+      "新增社区灵感的“空中目标”模式",
+      "锦标赛奖励刷新并降低兑换所需积分",
+      "冰霜节活动与战术冰球模式",
+      "RLCS 战队贴花和横幅上架商店"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização da Temporada 25 de Rocket League",
+     "summary": "A Temporada 25 de Rocket League, 'Legends', traz um novo Rocket Pass, o Hall da Fama, o modo 'Aerial Targets' inspirado na comunidade e muito mais. O evento Frosty Fest e o modo Tactical Snow Day também estão disponíveis, junto com atualizações nas recompensas de torneio.",
+     "highlights": [
+      "Rocket Pass da Temporada 25 disponível até 18 de março",
+      "Novo Hall da Fama com votação ao vivo",
+      "Novo modo 'Aerial Targets' inspirado na comunidade",
+      "Atualização das recompensas de torneio e redução de custos de créditos",
+      "Evento Frosty Fest e modo Tactical Snow Day",
+      "Adesivos e banners de equipes da RLCS na Loja"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1851729137133845",
+   "appid": 1363080,
+   "game": "매너 로드",
+   "date": 1797347372,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133845",
+   "origTitle": "Update Preview",
+   "title": "매너 로드 업데이트 미리보기",
+   "summary": "외교 시스템 개편, 새로운 작물 및 정착지 유형 추가 등 주요 변경 사항을 담은 업데이트 미리보기가 공개되었습니다. 이번 패치에는 영지(Demesnes) 시스템, 무역 개편, 성벽 도구 및 공성 메커니즘의 초기 도입 등이 포함되어 있습니다.",
+   "highlights": [
+    "AI와의 조약 및 동맹 체결이 가능한 외교 엔진 개편",
+    "고급 의류 생산에 사용되는 신규 작물 '염료' 추가",
+    "가족 주거 요건이 없는 영지(Demesne) 정착지 유형 추가",
+    "외부 무역과 지역 무역을 분리한 무역 시스템 개편",
+    "공식 성벽 도구 지원 및 폴암 유닛의 성문 파괴 공성 메커니즘 도입",
+    "연료를 가정용(장작)과 산업용(숯)으로 분리"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Manor Lords Update Preview",
+     "summary": "An update preview has been released detailing upcoming changes including a reworked diplomacy system, new crops, and new settlement types. Key additions include Demesnes, trade separations, official town walls, and early siege mechanics.",
+     "highlights": [
+      "Reworked diplomacy engine allowing treaties and alliances with AI",
+      "New crop 'Dyes' added for the Fine Clothing production chain",
+      "New Demesne settlement type without residential requirements or approval",
+      "Separation of foreign and local trade with updated Trading Posts and Pack Stations",
+      "Official Town Wall tool support and polearm units attacking castle gates",
+      "Fuels split into Home Fuel (Firewood) and Industry Fuel (Charcoal)"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "マナー・ロード アップデートプレビュー",
+     "summary": "外交システムの刷新、新しい作物、新しい集落タイプなど、次回のアップデートに向けた変更点が発表されました。今回のプレビューでは、直轄地（Demesnes）の追加、交易の分離、公式の城壁ツール、初期の攻城戦メカニクスなどが紹介されています。",
+     "highlights": [
+      "AIとの条約や同盟を可能にする外交エンジンの刷新",
+      "高級衣料品の生産に必要な新作物「染料」の追加",
+      "居住要件や承認度がない直轄地（Demesne）集落の追加",
+      "外部交易と地域交易を分離した交易システムの改修",
+      "公式の城壁ツール対応と長柄武器ユニットによる城門攻撃の実装",
+      "燃料を家庭用（薪）と産業用（木炭）に分離"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "庄园领主 更新预览",
+     "summary": "开发团队发布了即将到来的更新预览，介绍了外交系统重做、新作物以及新聚落类型等主要内容。本次更新包括直辖地（Demesnes）系统、贸易拆分、官方城墙工具以及攻城机制的初步引入。",
+     "highlights": [
+      "重做外交引擎，允许与AI签署条约和结盟",
+      "引入用于高级服装生产链的新作物“染料”",
+      "新增无需居民需求或支持度的直辖地（Demesne）聚落类型",
+      "将外部贸易与本地贸易分离，更新贸易站与驮兽站",
+      "官方支持城墙工具，且长柄武器单位可攻击城门",
+      "燃料拆分为家庭燃料（柴火）和工业燃料（木炭）"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Prévia de Atualização de Manor Lords",
+     "summary": "Uma prévia da atualização foi divulgada detalhando as próximas mudanças, incluindo um sistema de diplomacia reformulado, novas colheitas e novos tipos de assentamento. As principais adições incluem Domínios, separação de comércio, muralhas oficiais e mecânicas iniciais de cerco.",
+     "highlights": [
+      "Motor de diplomacia reformulado permitindo tratados e alianças com a IA",
+      "Nova colheita 'Corantes' adicionada para a cadeia de produção de Roupas Finas",
+      "Novo tipo de assentamento 'Domínio' sem requisitos residenciais ou aprovação",
+      "Separação entre comércio externo e local com Postos de Comércio atualizados",
+      "Suporte oficial à ferramenta de Muralhas da Cidade e unidades de haste atacando portões",
+      "Combustíveis divididos em Combustível Doméstico (Lenha) e Industrial (Carvão)"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1851729137133473",
+   "appid": 2437170,
+   "game": "스마이트 2",
+   "date": 1797341221,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133473",
+   "origTitle": "Protector of the Dead Update",
+   "title": "프로텍터 오브 더 데드 업데이트",
+   "summary": "신규 클래식 신인 마망 브리짓이 참전하며, Ymir의 신규 어스펙트와 다양한 랭크 파티 규칙 개정이 적용되었습니다. 아울러 다수의 신들 밸런스 조정과 버그 수정이 이루어졌습니다.",
+   "highlights": [
+    "신규 클래식 신 '마망 브리짓' 추가",
+    "Ymir 신규 어스펙트 '사트레링' 추가",
+    "랭크 파티 허용 SR 격차 및 트리오 큐 조건 대폭 강화",
+    "다양한 신들의 밸런스 상/하향 조정"
+   ],
+   "buffs": [
+    "Ganesha 어스펙트 (Ohm 데미지 및 계수 상향)",
+    "Gilgamesh (드롭 킥 데미지 상향)",
+    "Ix Chel (레인보우 크래시 상향)",
+    "Kuzenbo (피해 감소량 및 쉘 스파이크 상향)",
+    "Mercury (메이드 유 룩 상향)"
+   ],
+   "nerfs": [
+    "Bastet (캣 콜 쿨다운 증가 및 고양이 대시 계수 하향)",
+    "Hel (클렌즈 쿨다운 증가 및 자힐량 하향)",
+    "Izanami (기본 공격력 및 성장 공격력 하향)",
+    "Loki (베니시 계수 하향 및 쿨다운 증가)"
+   ],
+   "fixes": [
+    "Aladdin의 램프 관련 버그 수정",
+    "Chiron의 마스터ful 샷 중복 타격 버그 수정",
+    "Hachiman의 이글 아이 및 아이아이주츠 관련 버그 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Protector of the Dead Update",
+     "summary": "The Protector of the Dead update introduces the classic god Maman Brigitte, a new aspect for Ymir, and major ranked matchmaking and party rule adjustments. Numerous god balance changes and bug fixes are also included.",
+     "highlights": [
+      "New classic god Maman Brigitte added",
+      "New Ymir Aspect of Shattering added",
+      "Strict adjustments to Ranked party SR gaps and Trio queue limits",
+      "Various god balance adjustments and quality of life updates"
+     ],
+     "buffs": [
+      "Ganesha Aspect (Ohm damage and scaling increased)",
+      "Gilgamesh (Drop Kick damage increased)",
+      "Ix Chel (Rainbow Crash damage and scaling increased)",
+      "Kuzenbo (Damage Mitigation and Shell Spikes buffed)",
+      "Mercury (Made You Look damage and scaling increased)"
+     ],
+     "nerfs": [
+      "Bastet (Cat Call cooldown increased, Cat Dash scaling reduced)",
+      "Hel (Cleanse cooldown increased, Inspire self heal reduced)",
+      "Izanami (Base Attack Damage and scaling reduced)",
+      "Loki (Vanish damage scaling reduced and cooldown increased)"
+     ],
+     "fixes": [
+      "Fixed Aladdin lamp immunity interaction bugs",
+      "Fixed Chiron Masterful Shot double-hit issue",
+      "Fixed Hachiman Eagle Eye and Iaijutsu responsiveness/hit issues"
+     ]
+    },
+    "ja": {
+     "title": "Protector of the Dead アップデート",
+     "summary": "「Protector of the Dead」アップデートでは、クラシック神「ママン・ブリジット」が参戦し、Ymirの新しいアスペクトやランクマッチのパーティルールの重大な調整が行われました。多数の神のバランス調整やバグ修正も含まれています。",
+     "highlights": [
+      "新クラシック神「ママン・ブリジット」の追加",
+      "Ymirの新アスペクト「Shattering」の追加",
+      "ランクマッチのパーティSR制限およびトリオキュー条件の厳格化",
+      "多数の神のバランス調整とQoLの改善"
+     ],
+     "buffs": [
+      "Ganeshaアスペクト (Ohmのダメージとスケーリング上昇)",
+      "Gilgamesh (ドロップキックのダメージ上昇)",
+      "Ix Chel (レインボークラッシュのダメージ上昇)",
+      "Kuzenbo (ダメージ軽減とシェルスパイクの強化)",
+      "Mercury (メ이드 유 룩のダメージ上昇)"
+     ],
+     "nerfs": [
+      "Bastet (Cat Callのクールダウン増加、Cat Dashのスケーリング減少)",
+      "Hel (Cleanseのクールダウン増加、セルフヒール減少)",
+      "Izanami (基礎攻撃力と成長攻撃力の減少)",
+      "Loki (Vanishのスケーリング減少とクールダウン増加)"
+     ],
+     "fixes": [
+      "Aladdinのランプに関するバグの修正",
+      "ChironのMasterful Shotの二重ヒット問題の修正",
+      "HachimanのEagle EyeおよびIaijutsuの不具合修正"
+     ]
+    },
+    "zh": {
+     "title": "“死者守护者”更新",
+     "summary": "“死者守护者”更新推出了经典神明玛曼·布里吉特、尤弥尔的新英姿，并对排位赛组队规则进行了重大调整。同时包含大量神明平衡性调整与错误修复。",
+     "highlights": [
+      "加入全新经典神明“玛曼·布里吉特”",
+      "加入尤弥尔新英姿“破碎英姿”",
+      "大幅收紧排位赛组队SR分差及三人排队限制",
+      "多位神明的平衡性调整及游戏体验优化"
+     ],
+     "buffs": [
+      "象头神英姿（Ohm伤害与加成提升）",
+      "吉尔伽美什（掉落踢伤害提升）",
+      "伊什切尔（彩虹崩溃伤害与加成提升）",
+      "库森博（伤害减免与贝壳尖刺增强）",
+      "墨丘利（重拳出击伤害与加成提升）"
+     ],
+     "nerfs": [
+      "芭斯特（猫之召唤冷却时间增加，猫之冲刺加成降低）",
+      "赫尔（净化冷却时间增加，自我治疗降低）",
+      "伊邪那美（基础攻击力及成长攻击力降低）",
+      "洛基（隐身伤害加成降低且冷却时间增加）"
+     ],
+     "fixes": [
+      "修复阿拉丁神灯相关机制与冷却错误",
+      "修复喀戎精湛射击双重命中问题",
+      "修复八幡神鹰眼与居合术相关判定与相应问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização Protector of the Dead",
+     "summary": "A atualização Protector of the Dead traz a deusa clássica Maman Brigitte, um novo aspecto para Ymir e grandes ajustes nas regras de partidas ranqueadas e grupos. Diversos ajustes de balanceamento de deuses e correções de bugs também foram incluídos.",
+     "highlights": [
+      "Nova deusa clássica Maman Brigitte adicionada",
+      "Novo aspecto de Ymir (Aspect of Shattering) adicionado",
+      "Ajustes rigorosos nos limites de SR para grupos ranqueados e fila de trio",
+      "Vários ajustes de balanceamento de deuses e melhorias de qualidade de vida"
+     ],
+     "buffs": [
+      "Aspecto de Ganesha (Dano de Ohm e escalonamento aumentados)",
+      "Gilgamesh (Dano de Drop Kick aumentado)",
+      "Ix Chel (Dano e escalonamento de Rainbow Crash aumentados)",
+      "Kuzenbo (Mitigação de dano e Shell Spikes melhorados)",
+      "Mercury (Dano e escalonamento de Made You Look aumentados)"
+     ],
+     "nerfs": [
+      "Bastet (Tempo de recarga de Cat Call aumentado, escalonamento de Cat Dash reduzido)",
+      "Hel (Tempo de recarga de Cleanse aumentado, autocura reduzida)",
+      "Izanami (Dano de ataque básico e escalonamento por nível reduzidos)",
+      "Loki (Escalonamento de dano de Vanish reduzido e recarga aumentada)"
+     ],
+     "fixes": [
+      "Corrigido bug de imunidade na lâmpada de Aladdin",
+      "Corrigido problema de acerto duplo em Masterful Shot de Chiron",
+      "Corrigidos problemas de resposta e acerto em Eagle Eye e Iaijutsu de Hachiman"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1851729137132373",
    "appid": 1056640,
    "game": "판타시 스타 온라인 2 뉴 제네시스",
@@ -16205,14 +16950,14 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotating out this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change.)",
+     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15 'Twisted Empire'",
+     "summary": "Battlegrounds Season 15 begins on December 1 with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' launches on December 1st, Battlegrounds Ratings reset",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1, Battlegrounds Rating reset",
       "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
-      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword removed from the bonus pool",
+      "New heroes: Eternus, Boss Misha (Hero Power 'Sharpened Strategy')",
+      "Return of the Timewarp Tavern: purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -25458,19 +26203,19 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Uma Musume October 30 Update",
-     "summary": "In a maintenance-free update, the new playable ★3 Uma Musume Aines Fujin and new support card banners were released, and the \"Agnes Tachyon's Factor Research\" event began.",
+     "title": "Umamusume October 30 Update",
+     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Ines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fujin",
+      "★3 Ines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event: \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
+      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing issues in home screen voices and training events",
-      "Fixed line break issues in Tamamo Cross SSR episodes"
+      "Fixed mistranslations and spacing in home screen voices and training events",
+      "Fixed line break issue in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -29991,7 +30736,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -33201,23 +33946,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the team selection screen.",
+     "summary": "Pokémon and held items for Regulation M-C have been added, and battle balance has been adjusted. New features such as Battle Log viewing and Battle Data on the selection screen have been added.",
      "highlights": [
-      "Added Pokémon and held items for Regulation M-C",
+      "Added Regulation M-C Pokémon and held items",
       "New feature: Battle Log (records all actions in the current battle)",
       "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Can now use Slash"
+      "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Pound",
-      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP changed from 12 to 8",
-      "Strength Sap PP changed from 12 to 8"
+      "Politoed: Cannot use Pound",
+      "Duraludon: Cannot use Mirror Coat and Metal Burst",
+      "Wish PP 12 → 8",
+      "Strength Sap PP 12 → 8"
      ],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -43418,7 +44163,7 @@
    }
   }
  ],
- "updated": 1797340939663,
+ "updated": 1797371019732,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -43458,7 +44203,8 @@
   "1851729137117786",
   "1851729137118772",
   "1851095567568744",
-  "1851729137132740"
+  "1851729137132740",
+  "1851729137133641"
  ],
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
@@ -44458,6 +45204,8 @@
   "1851729137130385",
   "1851729137130380",
   "1851729137129838",
-  "1851729137131989"
+  "1851729137131989",
+  "1851729137134699",
+  "1851729137134655"
  ]
 }
