@@ -2,7 +2,7 @@ name: daily-update
 # 2시간마다: 패치노트 수집·요약 + 게임 정보 갱신 → 커밋 → GitHub Pages 배포
 on:
   schedule:
-    - cron: '17 */2 * * *'
+    - cron: '17 */8 * * *'
   workflow_dispatch:
   push:
     branches: [main]
