@@ -1,6 +1,248 @@
 {
  "items": [
   {
+   "gid": "1851729137132373",
+   "appid": 1056640,
+   "game": "판타시 스타 온라인 2 뉴 제네시스",
+   "date": 1797323592,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137132373",
+   "origTitle": "12/15 Server maintenance announcement",
+   "maint": {
+    "s": 1797386400,
+    "e": 1797408000
+   },
+   "title": "12월 15일 서버 점검 및 업데이트 안내",
+   "summary": "판타시 스타 온라인 2 뉴 제네시스(PSO2 NGS)의 서버 점검이 진행되며, 교환소에 신규 아이템이 추가되었습니다. 점검 시간 동안 게임에 접속할 수 없으며 일부 기간제 유효기간이 연장됩니다.",
+   "highlights": [
+    "교환소 상품 목록에 ARKS 기록 배지 교환 아이템 추가",
+    "Hextra Almati 및 Twaalv 시리즈 알마티 아이템 추가",
+    "프리미엄 세트 및 각종 창고 이용 기간 연장"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "12/15 Server Maintenance and Update Announcement",
+     "summary": "Server maintenance is scheduled for Phantasy Star Online 2 New Genesis, along with the addition of new items to the Exchange Shop. Players will be unable to log in during this downtime, and durations for various premium features and storages will be extended.",
+     "highlights": [
+      "Added new items to the ARKS Record Badge Exchange shop",
+      "Added Hextra Almati and Twaalv series Almati items",
+      "Extended expiration times for Premium Sets and various storages"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "12月15日 サーバーメンテナンスおよびアップデートのお知らせ",
+     "summary": "『ファンタシースターオンライン2 ニュージェネシス』のサーバーメンテナンスが実施され、交換所のラインナップに新アイテムが追加されました。メンテナンス中はゲームにログインできず、一部の有効期限が延長されます。",
+     "highlights": [
+      "アークスレコードバッジ交換のショップ商品リストに新アイテムを追加",
+      "ヘキストラ・アルマティおよびツヴァルヴシリーズのアルマティを追加",
+      "プレミアムセットや各種倉庫の利用期限をメンテナンス時間分延長"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "12月15日服务器维护及更新公告",
+     "summary": "《梦幻之星Online2 新世界》将进行服务器维护，兑换商店中已追加新道具。维护期间将无法登录游戏，部分付费服务的有效期限也将延长。",
+     "highlights": [
+      "兑换商店的ARCS记录徽章商品列表中追加新道具",
+      "追加 Hextra Almati 以及 Twaalv 系列 Almati 道具",
+      "延长高级套装及各类仓库的使用期限"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Manutenção de Servidor e Atualização de 15/12",
+     "summary": "Manutenção do servidor agendada para Phantasy Star Online 2 New Genesis, trazendo novos itens para a Loja de Trocas. Os jogadores não poderão fazer login durante este período e a validade de itens de serviços premium será estendida.",
+     "highlights": [
+      "Adicionados novos itens à lista de produtos de troca de Insígnias de Registro ARKS",
+      "Adicionados Hextra Almati e itens Almati da série Twaalv",
+      "Prorrogado o prazo de validade de Pacotes Premium e vários armazéns"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1851729137132168",
+   "appid": 2074920,
+   "game": "퍼스트 디센던트",
+   "date": 1797318137,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137132168",
+   "origTitle": "Patch 1.4.12 Schedule for December 16 (Wed)",
+   "maint": {
+    "s": 1797462000,
+    "e": null
+   },
+   "title": "퍼스트 디센던트 1.4.12 패치 안내",
+   "summary": "퍼스트 디센던트 패치 1.4.12가 PST 기준 2026년 12월 16일 수요일 23:00에 진행될 예정입니다. 이번 패치에서는 새로운 이벤트 패스 및 상품, 콘텐츠 개선, 그리고 버그 수정이 적용됩니다.",
+   "highlights": [
+    "패치 일정: PST 2026.12.16(수) 23:00",
+    "지원 플랫폼: Steam, XBOX, PS5",
+    "신규 이벤트 패스 및 상품 추가",
+    "콘텐츠 개선 및 버그 수정 예정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "상세 버그 수정 내역은 추후 패치 노트를 통해 공개될 예정입니다."
+   ],
+   "i18n": {
+    "en": {
+     "title": "The First Descendant Patch 1.4.12 Schedule",
+     "summary": "Patch 1.4.12 for The First Descendant is scheduled for PST 2026.12.16 (Wed) 23:00. This update will include a new Event Pass and products, content improvements, and bug fixes.",
+     "highlights": [
+      "Patch Schedule: PST 2026.12.16 (Wed) 23:00",
+      "Platforms: Steam, XBOX, PS5",
+      "New Event Pass & Products",
+      "Content Improvements and Bug Fixes"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Detailed bug fixes will be provided in a separate Patch Note."
+     ]
+    },
+    "ja": {
+     "title": "ザ・ファースト・ディセンダント パッチ1.4.12スケジュール",
+     "summary": "『ザ・ファースト・ディセンダント』のパッチ1.4.12がPST 2026年12月16日(水) 23:00に予定されています。今回のアップデートでは、新規イベントパスおよび商品、コンテンツの改善、不具合の修正が行われます。",
+     "highlights": [
+      "パッチ日時: PST 2026.12.16(水) 23:00",
+      "対応プラットフォーム: Steam、XBOX、PS5",
+      "新規イベントパス＆商品の追加",
+      "コンテンツ改善および不具合修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "詳細な不具合修正内容は後日パッチノートにてご案内いたします。"
+     ]
+    },
+    "zh": {
+     "title": "第一后裔 1.4.12 版本更新公告",
+     "summary": "《第一后裔》1.4.12 版本更新预计于 PST 2026年12月16日（周三）23:00 进行。本次更新将包含全新活动通行证与商品、内容改进以及错误修复。",
+     "highlights": [
+      "更新时间：PST 2026.12.16（周三）23:00",
+      "支持平台：Steam、XBOX、PS5",
+      "新增活动通行证与商品",
+      "内容改进与错误修复"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "详细的错误修复内容将在后续的更新说明中公布。"
+     ]
+    },
+    "pt": {
+     "title": "Cronograma do Patche 1.4.12 de The First Descendant",
+     "summary": "O Patch 1.4.12 de The First Descendant está agendado para o dia 16/12/2026 (qua) às 23:00 PST. Esta atualização trará um novo Passe de Evento e produtos, melhorias de conteúdo e correções de bugs.",
+     "highlights": [
+      "Cronograma do Patch: 16/12/2026 (qua) 23:00 PST",
+      "Plataformas: Steam, XBOX, PS5",
+      "Novo Passe de Evento e Produtos",
+      "Melhorias de Conteúdo e Correções de Bugs"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Correções de bugs detalhadas serão fornecidas em notas de patch separadas."
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1851729137131696",
+   "appid": 1623730,
+   "game": "팰월드",
+   "date": 1797303864,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137131696",
+   "origTitle": "Palworld: Side by Side Is Out Now",
+   "title": "팰월드 v1.1 업데이트: SIDE BY SIDE 출시",
+   "summary": "팰월드의 첫 대규모 업데이트인 v1.1 'SIDE BY SIDE'가 출시되었습니다. 이번 업데이트를 통해 타워 보스 동료 영입, 극난이도 전투, 신규 팰 스킨, 그리고 거점 관리 및 탐험 편의성 개선 기능들이 추가되었습니다.",
+   "highlights": [
+    "모든 타워 보스를 동료로 영입 가능",
+    "팬탈루스와 세계수의 나무 보스에 '극' 난이도 추가",
+    "재료가 부족해도 생산을 예약할 수 있는 생산 대기열 추가",
+    "팰박스에서 직접 팰을 육성하고 팰 그룹을 일괄 변경하는 기능 추가",
+    "보관함 개별 아이템 필터 및 신규 가구 추가",
+    "날개 팩 및 수영 시 스태미나 소모 방식 개선"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Palworld v1.1 Update: SIDE BY SIDE Released",
+     "summary": "Palworld v1.1 'SIDE BY SIDE', the game's first major update, is now live. This update introduces the ability to recruit Tower Bosses as companions, Extreme difficulty for bosses, new Pal skins, and numerous quality-of-life improvements for base management and exploration.",
+     "highlights": [
+      "Recruit every Tower Boss as a companion through new missions",
+      "Added Extreme difficulty for Panthalus and the World Tree Boss",
+      "Added Production Queue to queue items without full materials",
+      "Batch Change Base Pals and train Pals directly from the Palbox",
+      "Added individual item filters for storage chests and new furniture",
+      "Improved Wing Pack energy consumption and removed stamina cost for normal swimming"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "パルワールド v1.1アップデート「SIDE BY SIDE」配信開始",
+     "summary": "パルワールド初の大型アップデートv1.1「SIDE BY SIDE」が配信開始されました。タワーボスを仲間にする機能、高難易度「極」、新しいパルのスキン、そして拠点管理や探索の利便性を向上させる様々な機能が追加されました。",
+     "highlights": [
+      "すべてのタワーボスを仲間として迎えるミッションを追加",
+      "パンタラスと世界樹のボスに「極」難易度を追加",
+      "素材が不足していてもアイテムの生産予約が可能な生産キューを追加",
+      "パルボックスからの直接育成や拠点パルの一括切り替え機能を追加",
+      "収納チェストの個別アイテムフィルターや新しい家具を追加",
+      "ウィングパックのエネルギー消費量調整や通常遊泳時のスタミナ消費廃止"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "幻兽帕鲁 v1.1 更新：SIDE BY SIDE 现已上线",
+     "summary": "《幻兽帕鲁》首个大型更新 v1.1 “SIDE BY SIDE”现已正式发布。本次更新带来了招募高塔首领作为同伴、全新极难模式、帕鲁外观皮肤，以及多项基地管理和探索的便利性优化。",
+     "highlights": [
+      "通过新任务招募所有高塔首领作为同伴",
+      "为潘塔鲁斯和世界树首领添加“极”难易度",
+      "新增生产队列功能，即使材料不足也可预约生产",
+      "支持在帕鲁终端中直接培养帕鲁及批量切换基地帕鲁",
+      "新增储物箱单独物品筛选功能以及多种全新家具",
+      "优化滑翔翼能量消耗，普通游泳不再消耗耐力"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização v1.1 de Palworld: SIDE BY SIDE Disponível",
+     "summary": "A primeira grande atualização de Palworld, v1.1 'SIDE BY SIDE', já está disponível. Esta atualização traz a capacidade de recrutar Chefes de Torre como companheiros, uma nova dificuldade Extrema, visuais de Pal e diversas melhorias de qualidade de vida para o gerenciamento de bases e exploração.",
+     "highlights": [
+      "Recrute todos os Chefes de Torre como companheiros através de novas missões",
+      "Adicionada a dificuldade Extrema para Panthalus e o Chefe da Árvore do Mundo",
+      "Adicionada Fila de Produção para enfileirar itens mesmo sem todos os materiais",
+      "Troca em lote de Pals da base e treinamento direto pelo Palbox",
+      "Adicionados filtros de itens individuais para baús de armazenamento e novos móveis",
+      "Melhorias no consumo de energia do Pacote de Asas e natação sem custo de estamina"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1851729137130707",
    "appid": 1568590,
    "game": "구스구스덕",
@@ -15964,13 +16206,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1 with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also open. (Based on the official preview; final content is subject to change)",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotating out this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1, Battlegrounds Rating reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Genesis (tavern spells that synergize with Elementals)",
-      "New heroes: Eternus, Boss Vaneesa (Hero Power 'Sharpened Strategy')",
-      "Return of Timewarp Tavern: use Chronum to purchase special cards on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword excluded from the bonus pool",
+      "Battlegrounds Season 15 'Twisted Empire' launches on December 1st, Battlegrounds Ratings reset",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
+      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -25216,19 +25458,19 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Umamusume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Ines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Uma Musume October 30 Update",
+     "summary": "In a maintenance-free update, the new playable ★3 Uma Musume Aines Fujin and new support card banners were released, and the \"Agnes Tachyon's Factor Research\" event began.",
      "highlights": [
-      "★3 Ines Fujin",
+      "★3 Aines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
+      "Event: \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home voice lines and training events",
-      "Fixed line breaks in Tamamo Cross SSR episodes"
+      "Fixed mistranslations and spacing issues in home screen voices and training events",
+      "Fixed line break issues in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -29749,7 +29991,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -32959,23 +33201,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include viewing battle logs and battle data on the selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the team selection screen.",
      "highlights": [
-      "Added Regulation M-C Pokémon and held items",
-      "New feature: Battle Log (records all actions of the current battle)",
+      "Added Pokémon and held items for Regulation M-C",
+      "New feature: Battle Log (records all actions in the current battle)",
       "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Slash can now be used"
+      "Can now use Slash"
      ],
      "nerfs": [
-      "Politoed: Pound can no longer be used",
-      "Archaludon: Mirror Coat and Metal Burst can no longer be used",
-      "Wish PP 12 -> 8",
-      "Strength Sap PP 12 -> 8"
+      "Politoed: Can no longer use Pound",
+      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
+      "Wish PP changed from 12 to 8",
+      "Strength Sap PP changed from 12 to 8"
      ],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -43176,7 +43418,7 @@
    }
   }
  ],
- "updated": 1797298960065,
+ "updated": 1797340939663,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -43215,7 +43457,8 @@
   "1851729137113913",
   "1851729137117786",
   "1851729137118772",
-  "1851095567568744"
+  "1851095567568744",
+  "1851729137132740"
  ],
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
@@ -44214,6 +44457,7 @@
   "1851729137130681",
   "1851729137130385",
   "1851729137130380",
-  "1851729137129838"
+  "1851729137129838",
+  "1851729137131989"
  ]
 }
