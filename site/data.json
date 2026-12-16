@@ -1,6 +1,803 @@
 {
  "items": [
   {
+   "gid": "1852363463723805",
+   "appid": 236390,
+   "game": "워 썬더",
+   "date": 1797412960,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723805",
+   "origTitle": "Meet the “Spectre 35” Major Update! ",
+   "title": "워 썬더 'Spectre 35' 대형 업데이트 출시",
+   "summary": "워 썬더에 F-35, Su-35S, J-35 등의 현대식 전투기와 미국 및 독일 해전을 위한 잠수함이 새롭게 추가되었습니다. 또한 신규 전차, 크리스마스 쾰른 및 북방 제도 맵, 개선된 탄약 적재 메커니즘과 격납고 내 전시 센터가 도입되었습니다.",
+   "highlights": [
+    "모든 주요 국가에 F-35, Su-35S, J-35 등 현대식 전투기 추가",
+    "미국과 독일 해전 전용 잠수함 최초 도입",
+    "신규 지상 장비 및 해군 함정 대거 추가",
+    "크리스마스 쾰른 및 북방 제도 신규 맵 추가",
+    "전투 전 최적의 탄약 적재를 추천하는 기능 도입",
+    "차량 크기를 직접 확인할 수 있는 격납고 전시 센터 추가"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "튀니지 맵 지상전 구역 경계선 과다 노출 버그 수정",
+    "아프가니스탄 맵 일부 지상 장비 위치 공중 부양 버그 수정",
+    "동남부 도시 맵 풍경 및 식생 색상 조정으로 채도 향상"
+   ],
+   "i18n": {
+    "en": {
+     "title": "War Thunder 'Spectre 35' Major Update Released",
+     "summary": "The 'Spectre 35' major update brings modern jets like the F-35, Su-35S, and J-35, alongside submarines for US and German naval battles. It also introduces new ground vehicles, two new maps (Christmas Cologne and Northern Islands), ammo loadout recommendations, and an exhibition center in the hangar.",
+     "highlights": [
+      "Added modern jets including F-35, Su-35S, and J-35 for various nations",
+      "Submarines introduced for US and Germany in Naval Battles",
+      "New tanks, aircraft, and naval vessels added",
+      "New locations: Christmas Cologne (Ground) and Northern Islands (Nuclear Escalation)",
+      "New ammunition loadout recommendation and hangar X-ray stowage inspection features",
+      "New Exhibition Center in the hangar to inspect vehicle scale"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed a bug where Tunisia ground battle area edges were too visible",
+      "Fixed an Afghanistan bug causing some ground vehicle positions to float in mid-air",
+      "Adjusted landscape and vegetation colors on Southeastern City for a brighter image"
+     ]
+    },
+    "ja": {
+     "title": "『War Thunder』大型アップデート「Spectre 35」リリース",
+     "summary": "『War Thunder』にF-35、Su-35S、J-35などの最新鋭ジェット機や、アメリカ・ドイツ海戦向けの潜水艦が実装されました。さらに、新規車両、クリスマス仕様のケルンや北方諸島マップ、改良された弾薬搭載メカニズム、格納庫の展示センターが追加されました。",
+     "highlights": [
+      "各国にF-35、Su-35S、J-35などの最新ジェット機を追加",
+      "海戦にアメリカ・ドイツの潜水艦を新規実装",
+      "多数の新しい地上車両、航空機、艦艇を追加",
+      "新マップ「クリスマス・ケルン」「北方諸島」を追加",
+      "出撃前の最適な弾薬搭載を提案する機能を追加",
+      "車両の大きさを実感できる格納庫の展示センターを追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "チュニジアマップの地上戦エリアの境界が目立ちすぎたバグを修正",
+      "アフガニスタンの一部地上車両の位置が空中に浮いていたバグを修正",
+      "サウスイースタン・シティの風景と植生の色彩を調整し明るく鮮やかに改善"
+     ]
+    },
+    "zh": {
+     "title": "《战争雷霆》“Spectre 35”大型更新发布",
+     "summary": "《战争雷霆》推出“Spectre 35”大型更新，带来了 F-35、Su-35S 和 J-35 等现代喷气式战机，以及美德海军的潜水舰。同时还加入了全新地面载具、圣诞科隆与北方群岛地图、优化的弹药装载机制以及机库展厅。",
+     "highlights": [
+      "为各阵营添加 F-35、Su-35S 和 J-35 等现代战机",
+      "海军历史中首次引入美德阵营潜水舰",
+      "加入多款全新的地面、空中及海上载具",
+      "全新地图：圣诞科隆（陆战）与北方群岛",
+      "引入战斗前最佳弹药配置推荐与机库X光弹药架查看功能",
+      "机库新增展厅功能，可步行环绕查看载具比例尺寸"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复突尼斯地图陆战区域边缘过于明显的问题",
+      "修复阿富汗地图部分地面载具位置悬空的问题",
+      "调整东南城市地图的风景与植被色彩，使画面更明亮饱和"
+     ]
+    },
+    "pt": {
+     "title": "War Thunder lança a grande atualização 'Spectre 35'",
+     "summary": "A atualização 'Spectre 35' traz jatos modernos como o F-35, Su-35S e J-35, além de submarinos para as batalhas navais dos EUA e Alemanha. O patch também introduz novos veículos, os mapas Colônia Natalina e Ilhas do Norte, recomendações de munição e um centro de exibição no hangar.",
+     "highlights": [
+      "Adicionados jatos modernos incluindo F-35, Su-35S e J-35",
+      "Submarinos introduzidos para EUA e Alemanha nas Batalhas Navais",
+      "Novos tanques, aviões e navios de guerra adicionados",
+      "Novos mapas: Colônia Natalina e Ilhas do Norte",
+      "Novas recomendações automáticas de carregamento de munição antes das batalhas",
+      "Novo Centro de Exibição no hangar para verificar o tamanho dos veículos"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um bug onde as bordas da área de batalhas terrestres em Tunes ficavam muito visíveis",
+      "Corrigido um bug no Afeganistão onde posições de veículos terrestres flutuavam no ar",
+      "Ajustadas as cores da paisagem e vegetação em Southeastern City para uma imagem mais brilhante"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1852363463723788",
+   "appid": 3446920,
+   "game": "메카라시",
+   "date": 1797412585,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723788",
+   "origTitle": "[Beneath the Rainbow] Major Update Announcement",
+   "ev": {
+    "s": 1797465600,
+    "e": 1801094400
+   },
+   "title": "[무지개 아래서] 대규모 업데이트 안내",
+   "summary": "메카라시의 [무지개 아래서] 대규모 업데이트를 통해 신규 파일럿 와타루 및 ST 광륜룡을 포함한 다양한 신규 콘텐츠가 추가됩니다. 또한 신규 무기, 백팩, 메달 교환 기능 및 아레나 밴 모드 등이 도입됩니다.",
+   "highlights": [
+    "신규 파일럿 와타루 및 ST 광륜룡 등 기간 한정 SP 출시",
+    "S+ 및 SS 등급의 신규 무기 4종 및 신규 SS 백팩 2종 추가",
+    "남은 현상금 메달을 정복 코인으로 교환하는 메달 교환 기능 추가",
+    "아레나(The Ring) 에이스 I 등급 이상 랭크 매치에 밴 모드 도입",
+    "신규 협동 및 탐사 콘텐츠 및 '아웃포스트 No.9' 스테이지 그룹 추가",
+    "다양한 기간 한정 이벤트 및 크로스오버 보상 지급"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "[Beneath the Rainbow] Major Update Announcement",
+     "summary": "A major update for Mecharashi introduces new limited-time pilots and STs, including Wataru Ikusabe and Radiant Dragon, alongside new weapons, backpacks, and gameplay features like Ban Mode in The Ring.",
+     "highlights": [
+      "Limited-time SP release of pilot Wataru Ikusabe and ST Radiant Dragon",
+      "Added 2 new S+ weapons, 2 new SS weapons, and 2 new SS backpacks",
+      "New Medal Redemption feature to recycle surplus Bounty Medals",
+      "New Ban Mode added to Ranked Matches in The Ring for Ace I and above",
+      "Covert Phantom update featuring the new SP Exploration mode",
+      "Crossover event and login rewards including Recruit Vouchers and Emblems"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "「虹の麓で」大型アップデートのお知らせ",
+     "summary": "『メカアラスシ』の「虹の麓で」大型アップデートでは、新パイロット「戦部ワタル」やST「龍王丸」などの期間限定登場をはじめ、新武器、バックパック、メダル交換機能、闘技場のBANモードなどが実装されます。",
+     "highlights": [
+      "新パイロット「戦部ワタル」および新ST「龍王丸」などが期間限定SPで登場",
+      "S+武器2種、SS武器2種、SSバックパック2種が新たに追加",
+      "余剰のバウンティメダルを征服コインに交換するメダル交換機能を追加",
+      "闘技場のランクマッチ（エースI以上）にBANモードを導入",
+      "「潜入ファントム」のアップデートと新モード「SP探索」の実装",
+      "クロスオーバー記念の報酬や多数の期間限定イベントを開催"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "【彩虹之下】大型更新公告",
+     "summary": "《机动战队：铁之少女》（或《메카라시》）推出【彩虹之下】大型更新，带来全新限定机师渡部瓦塔诺与机兵龙王丸，并新增武器、背包、奖牌兑换功能及竞技场禁用模式等内容。",
+     "highlights": [
+      "限时SP推出新机师渡部瓦塔诺及新机兵龙王丸",
+      "新增2把S+武器、2把SS武器以及2个SS背包",
+      "新增奖牌兑换功能，可将多余的悬赏奖牌兑换为征服币",
+      "竞技场段位达到王牌I及以上时开启排位赛禁用模式（Ban Mode）",
+      "“潜伏幻影”更新基础内容并加入全新“SP探索”模式",
+      "推出联动活动及包含招募凭证与专属徽章的联动礼包"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Anúncio de Grande Atualização [Sob o Arco-Íris]",
+     "summary": "Uma grande atualização para Mecharashi traz novos pilotos e STs por tempo limitado, incluindo Wataru Ikusabe e Radiant Dragon, além de novas armas, mochilas e recursos de jogabilidade como o modo de banimento em The Ring.",
+     "highlights": [
+      "Lançamento SP por tempo limitado do piloto Wataru Ikusabe e do ST Radiant Dragon",
+      "Adicionadas 2 novas armas S+, 2 novas armas SS e 2 novas mochilas SS",
+      "Novo recurso de Resgate de Medalhas para reciclar Medalhas de Recompensa excedentes",
+      "Adicionado o Modo Ban em Partidas Ranqueadas em The Ring para Patente Ás I ou superior",
+      "Atualização de Covert Phantom incluindo o novo modo SP Exploration",
+      "Evento de crossover e recompensas de login incluindo Vales de Recrutamento e Emblemas"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1852363463723731",
+   "appid": 2139460,
+   "game": "원스 휴먼",
+   "date": 1797411648,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723731",
+   "origTitle": "Version 3.2.3 Update Announcement (December 16 PT)",
+   "maint": {
+    "s": 1797462000,
+    "e": 1798765200
+   },
+   "ev": {
+    "s": 1797465600,
+    "e": 1799301600
+   },
+   "title": "원스 휴먼 버전 3.2.3 업데이트 안내",
+   "summary": "원스 휴먼이 크리스마스 이벤트, 신규 변이 개체, 모드 획득처 확장 등을 포함한 버전 3.2.3 업데이트를 진행합니다. 업데이트 완료 시 점검 보상이 지급되며, 일부 지역 지형 조정으로 인해 해당 구역의 영지가 자동 회수됩니다.",
+   "highlights": [
+    "크리스마스 테마 신규 변이 개체 3종 및 크리스마스 영혼 사슴 추가",
+    "모드 상점에 일반 모드 상자 추가 및 패션 아이템 커스텀 염색 지원 확대",
+    "이벤트 섬에서 진행되는 크리스마스 소원의 나무 및 별빛 소포국 이벤트 개최",
+    "불꽃놀이 축제 및 미니게임 '위시 스트라이크' 진행",
+    "베나 피오르드, 안개 늪지, 아이언 리버 지역 지형 소폭 조정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Once Human Version 3.2.3 Update Announcement",
+     "summary": "Once Human is releasing the Version 3.2.3 update featuring Christmas events, new Morphed Deviations, expanded ways to obtain Mods, and more. Maintenance rewards will be distributed after the update, and territories in specific adjusted terrain areas will be automatically packed up.",
+     "highlights": [
+      "Added three Christmas Spirit Morphed Deviations and the limited Christmas Spirit Deer",
+      "Expanded Mod acquisition methods with new Mod Crates in the Mod Shop",
+      "Added Custom Dye support for numerous fashion and headwear items",
+      "Launched Christmas events including the Wish Tree, Starlight Parcel Station, and Wish Strike minigame",
+      "Terrain adjustments in Vena Fjord, Misty Marsh, and Iron River"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "Once Human（원스 휴먼）バージョン3.2.3アップデートのお知らせ",
+     "summary": "Once Humanは、クリスマスイベント、新しい変異仲間、MOD獲得方法の拡充などを実装するバージョン3.2.3アップデートを実施します。アップデート完了後にはメンテナンス報酬が配布され、一部地域の地形調整に伴い該当エリアの拠点が自動収納されます。",
+     "highlights": [
+      "「クリスマススピリット」の変異仲間3種と期間限定のクリスマススピリットディアを追加",
+      "MODショップに一般MODボックスが追加され、MODの入手方法が拡充",
+      "多数のファッションアイテムのカスタム染色に対応",
+      "「願いのツリー」やミニゲーム「ウィッシュストライク」などのクリスマスイベントを開催",
+      "ヴェナ・フィヨルド、ミスティ・マーシュ、アイアン・リバーでの地形調整を実施"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "《Once Human》3.2.3 版本更新公告",
+     "summary": "《Once Human》将进行 3.2.3 版本更新，带来圣诞主题活动、全新异常物、更多获取模块的途径以及外观自定义染色支持。更新完成后将发放维护补偿，部分地形调整区域内的领地将会被自动收起。",
+     "highlights": [
+      "新增 3 只“圣诞节日”主题异常物及限时出现的圣诞灵鹿",
+      "模块商店新增通用模块箱，扩宽获取模块的途径",
+      "大量时装与头饰新增自定义染色支持",
+      "开启许愿树、星光包裹站及“击打心愿”小游戏等圣诞活动",
+      "对维纳峡湾、迷雾荒野、钢铁之河三处地点进行地形调整"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Anúncio de Atualização da Versão 3.2.3 de Once Human",
+     "summary": "Once Human está lançando a atualização da Versão 3.2.3, trazendo eventos de Natal, novas Deviations Morfadas, novas formas de obter Mods e suporte a tingimento personalizado. Recompensas de manutenção serão distribuídas após a atualização, e territórios em áreas de terreno ajustadas serão guardados automaticamente.",
+     "highlights": [
+      "Adicionadas três Deviations Morfadas do Espírito Natalino e o Cervo do Espírito Natalino",
+      "Novas caixas de Mod adicionadas à Loja de Mods para facilitar a obtenção",
+      "Suporte a tingimento personalizado adicionado a diversos itens de moda e chapéus",
+      "Eventos de Natal incluindo a Árvore de Desejos, Estação de Encomendas Estelares e o minijogo Wish Strike",
+      "Ajustes de terreno em Vena Fjord, Misty Marsh e Iron River"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1852363463723721",
+   "appid": 2073850,
+   "game": "더 파이널스",
+   "date": 1797411561,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723721",
+   "origTitle": "Hotfix 12.7.1",
+   "title": "더 파이널스 핫픽스 12.7.1",
+   "summary": "업데이트 12.7에서 발생한 문제들을 해결하기 위한 핫픽스가 배포되었습니다. 클라이언트 충돌, 끊김 현상, 불화상 지속 데미지 및 UI 오류가 수정되었습니다.",
+   "highlights": [
+    "클라이언트 크래시 및 끊김 현상 수정",
+    "AMD RX 7000 GPU 크래시 임시 해결책 적용",
+    "불 화상 지속 데미지 버그 수정",
+    "상점 누락 번들 복구 및 시즌 종료일 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "매치 종료 연출 중 발생하는 크래시 포함 클라이언트 충돌 수정",
+    "매치 중 끊김 및 프레임 드랍 수정",
+    "불 영역을 벗어나도 화상 지속 데미지가 들어가던 문제 수정",
+    "상점의 누락된 번들 복구",
+    "메인 메뉴의 잘못된 시즌 종료일 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "THE FINALS Hotfix 12.7.1",
+     "summary": "A hotfix has been deployed to fix issues introduced in Update 12.7. It addresses client crashes, stutters, infinite fire damage, and UI errors.",
+     "highlights": [
+      "Fixed client crashes and stuttering",
+      "Implemented temporary fix for AMD RX 7000 GPU crashes",
+      "Fixed infinite fire damage bug",
+      "Restored missing store bundles and fixed season end date"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed client crashes including end-of-match outro crash",
+      "Fixed stuttering and frame drops during matches",
+      "Fixed issue where contestants took fire damage indefinitely",
+      "Restored missing store bundles",
+      "Fixed incorrect end-of-season date in Main Menu"
+     ]
+    },
+    "ja": {
+     "title": "THE FINALS ホットフィックス 12.7.1",
+     "summary": "アップデート12.7で発生した問題に対処するためのホットフィックスが配信されました。クライアントのクラッシュ、カクつき、火炎ダメージの不具合、およびUIのエラーが修正されました。",
+     "highlights": [
+      "クライアントのクラッシュおよびカクつきの修正",
+      "AMD RX 7000 GPUクラッシュへの一時的な対策実装",
+      "火炎ダメージが継続する不具合の修正",
+      "ストアのバンドル復元とシーズン終了日の修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "試合終了演出時のクラッシュを含むクライアントのクラッシュを修正",
+      "試合中のカクつきやフレームドロップを修正",
+      "火元を離れても炎ダメージを受け続けた不具合を修正",
+      "ストアで欠落していたバンドルを復元",
+      "メインメニューの誤ったシーズン終了日を修正"
+     ]
+    },
+    "zh": {
+     "title": "《THE FINALS》热修 12.7.1",
+     "summary": "官方已发布热修以修复 12.7 更新中出现的问题。本次更新解决了客户端崩溃、卡顿、无限持续燃烧伤害以及 UI 错误。",
+     "highlights": [
+      "修复客户端崩溃和卡顿问题",
+      "为 AMD RX 7000 GPU 崩溃实施了临时解决方案",
+      "修复无限火伤害漏洞",
+      "恢复丢失的商店捆绑包并修复赛季结束日期"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了导致客户端崩溃的问题，包括局末结算动画期间的崩溃",
+      "修复了比赛期间的卡顿和掉帧问题",
+      "修复了选手离开火源后仍会无限期受到火焰伤害的问题",
+      "恢复了一些缺失的商店捆绑包",
+      "修复了主菜单中错误的赛季结束日期"
+     ]
+    },
+    "pt": {
+     "title": "THE FINALS Hotfix 12.7.1",
+     "summary": "Um hotfix foi lançado para corrigir problemas introduzidos na Atualização 12.7. Ele aborda travamentos do cliente, engasgos, dano de fogo infinito e erros de interface.",
+     "highlights": [
+      "Correção de travamentos do cliente e engasgos",
+      "Implementada solução temporária para travamentos de GPU AMD RX 7000",
+      "Correção de bug de dano de fogo infinito",
+      "Restauração de pacotes da loja ausentes e correção da data de término da temporada"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigidos travamentos do cliente, incluindo no final da partida",
+      "Corrigidos engasgos e quedas de quadros durante as partidas",
+      "Corrigido problema em que competidores continuavam sofrendo dano de fogo indefinidamente",
+      "Restaurados alguns pacotes da loja que estavam faltando",
+      "Corrigida a data incorreta de fim de temporada no Menu Principal"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1852363463723667",
+   "appid": 2170050,
+   "game": "울프팀: 리부트",
+   "date": 1797410564,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723667",
+   "origTitle": "Update Announcement: 2026 December 16th",
+   "maint": {
+    "s": 1765947600,
+    "e": 1765954800
+   },
+   "title": "12월 17일 업데이트 및 점검 안내",
+   "summary": "울프팀: 리부트가 12월 17일에 정기 점검과 함께 업데이트를 진행합니다. 신규 맵 '이즈미르'와 '캡틴 모드'가 추가되며, 진저브레드 무기 및 아드리아나 빌런 등 다양한 신규 아이템이 출시됩니다.",
+   "highlights": [
+    "신규 맵 '이즈미르 - 파괴 모드' 추가",
+    "신규 모드 '캡틴 모드' 추가 (팀 데스매치 기반, 캡틴 처치 시 5점 획득)",
+    "신규 무기: EM4A1 GINGERBREAD, M-500 GINGERBREAD, MK-6G GINGERBREAD",
+    "신규 캐릭터 및 커스텀: Adriana Villain, Marien Villain 타투, Snowman Backpack",
+    "신규 세트 및 상자 아이템 추가"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "December 17 Update & Maintenance Notice",
+     "summary": "WolfTeam: Reboot will undergo maintenance and an update on December 17. The update introduces a new Izmir map, Captain Mode, and various holiday-themed gingerbread weapons and villain items.",
+     "highlights": [
+      "Added new Map: Izmir - Destruction Mode",
+      "Added new Mode: Captain Mode (Team Deathmatch based, Captains grant 5 points upon death)",
+      "Added new Weapons: EM4A1 GINGERBREAD, M-500 GINGERBREAD, MK-6G GINGERBREAD",
+      "Added new Character/Customization: Adriana Villain, Marien Villain Tattoo, Snowman Backpack",
+      "Added Character Pack (Active Villain), Monthly Box_27_1 Humans and Wolves"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "12月17日アップデートおよびメンテナンスのお知らせ",
+     "summary": "ウルフトゥーム：リブートは12月17日にメンテナンスとアップデートを実施します。新マップ「イズミール」や新モード「キャプテンモード」に加え、ジンジャーブレッド武器などの新アイテムが多数追加されます。",
+     "highlights": [
+      "新マップ「イズミール - 破壊モード」の追加",
+      "新モード「キャプテンモード」の追加（チームデスマッチベース、キャプテン撃破で5ポイント獲得）",
+      "新武器：EM4A1 GINGERBREAD、M-500 GINGERBREAD、MK-6G GINGERBREAD",
+      "新キャラクターおよびカスタム：Adriana Villain、Marien Villainタトゥー、Snowman Backpack",
+      "新セットアイテムおよびボックスの追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "12月17日更新及维护公告",
+     "summary": "《狼队：重启》将于12月17日进行维护与更新。本次更新带来了全新地图“伊兹密尔”、全新模式“队长模式”以及姜饼武器、恶棍系列角色等丰富的新道具。",
+     "highlights": [
+      "添加新地图：伊兹密尔 - 破坏模式",
+      "添加新模式：队长模式（基于团队死斗，击杀敌方队长可获得5分）",
+      "添加新武器：EM4A1 GINGERBREAD、M-500 GINGERBREAD、MK-6G GINGERBREAD",
+      "添加新角色与外观：Adriana Villain、Marien Villain纹身、Snowman Backpack",
+      "添加角色包（主动恶棍）及月度宝箱等道具"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização e Aviso de Manutenção de 17 de Dezembro",
+     "summary": "WolfTeam: Reboot realizará uma manutenção e atualização em 17 de dezembro. A atualização traz o novo mapa Izmir, o Modo Capitão e vários novos itens, incluindo armas de pão de mel e o personagem vilão.",
+     "highlights": [
+      "Adicionado novo Mapa: Izmir - Modo Destruição",
+      "Adicionado novo Modo: Modo Capitão (baseado em Mata-Mata em Equipe, capitães derrotados concedem 5 pontos)",
+      "Novas Armas: EM4A1 GINGERBREAD, M-500 GINGERBREAD, MK-6G GINGERBREAD",
+      "Novos Personagens e Customizações: Adriana Villain, Tatuagem Marien Villain, Snowman Backpack",
+      "Adicionados novos Pacotes de Personagem e Caixas Mensais"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "trickcal:8591007",
+   "appid": "trickcal",
+   "game": "트릭컬 리바이브",
+   "date": 1797408092,
+   "url": "https://game.naver.com/lounge/Trickcal/board/detail/8591007",
+   "origTitle": "[업데이트] 주말 콘텐츠 「놀이터」 정규 시즌 오픈 안내",
+   "ev": {
+    "s": 1766059200,
+    "e": 1766289599
+   },
+   "img": "https://nng-phinf.pstatic.net/MjAyNjEyMTZfMjE4/MDAxNzk3NDA1MTI1MDk3._yqAtUL1sGY2YO7zhThEq6PG8u23y1xECYTeyx3xjFog.eq-bvPM6nlOHdo7oMrommkx9eo8AzCNk1FmOx7FSU94g.PNG/2_2.png",
+   "title": "트릭컬 리바이브 놀이터 정규 시즌 오픈",
+   "summary": "트릭컬 리바이브의 주말 콘텐츠 「놀이터」 정규 시즌이 시작됩니다. 이번 시즌부터는 기존 승리 횟수 보상이 놀이 점수 보상으로 변경되며, 다양한 규칙과 보상이 적용됩니다.",
+   "highlights": [
+    "놀이터 정규 시즌 기간: 12월 18일 12:00 ~ 12월 21일 03:59 (보상 수령은 12월 24일 10:59까지)",
+    "사도 등급 고정(★5, 100레벨, 스킬 7레벨, 장비 12랭크 및 +5 강화)",
+    "태생 ★1 사도 스테이터스 125% 증가, 태생 ★2 사도 스테이터스 75% 증가",
+    "성격 시너지 및 상성 미적용, 최대 6명 덱 편성 및 4학년 시작",
+    "보상 획득 방식이 누적 승리 횟수에서 놀이 점수(승리 +3점, 패배 +1점) 보상으로 변경"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Trickcal Revive Playground Regular Season Open",
+     "summary": "The regular season for the weekend content 'Playground' is opening in Trickcal Revive. Starting this season, the reward acquisition method has been changed from victory counts to play points, alongside various rules and fixes.",
+     "highlights": [
+      "Playground Regular Season: Dec 18, 12:00 ~ Dec 21, 03:59 UTC (Reward claim until Dec 24, 10:59 UTC)",
+      "Apostles fixed to ★5, level 100, skill level 7, gear rank 12 and +5 enhancement",
+      "Base ★1 Apostles get +125% stats, Base ★2 Apostles get +75% stats",
+      "Personality synergy/counter not applied, max 6-member deck starting at grade 4",
+      "Reward system changed from win counts to play points (Win +3 pts, Defeat +1 pt)"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "트릭컬 리바이브 놀이터 정규 시즌 오픈",
+     "summary": "트릭컬 리바이브의 주말 콘텐츠 '놀이터' 정규 시즌이 개최됩니다. 이번 시즌부터는 승리 횟수 보상이 놀이 점수 보상으로 변경되며, 다양한 규칙이 적용됩니다.",
+     "highlights": [
+      "놀이터 정규 시즌 기간: 12월 18일 12:00 ~ 12월 21일 03:59 (보상 수령은 12월 24일 10:59까지)",
+      "사도 등급 고정 (★5, 100레벨, 스킬 7레벨, 장비 랭크 12, 강화 +5)",
+      "태생 ★1 사도 스테이터스 125% 증가, 태생 ★2 사도 스테이터스 75% 증가",
+      "성격 시너지 및 상성 미적용, 최대 6명 편성 및 4학년 시작",
+      "보상 획득 방식이 승리 횟수에서 놀이 점수(승리 +3점, 패배 +1점) 누적으로 변경"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "Trickcal Revive 游乐场常规赛季开启",
+     "summary": "《Trickcal Revive》周末内容“游乐场”常规赛季即将开启。从本赛季开始，奖励获取方式由胜利次数变更为游乐积分，并应用了多项规则调整。",
+     "highlights": [
+      "游乐场常规赛季时间：12月18日 12:00 ~ 12月21日 03:59（领奖至12月24日 10:59）",
+      "使徒属性固定（★5、100级、技能7级、装备12阶及+5强化）",
+      "初始 ★1 使徒属性增加 125%，初始 ★2 使徒属性增加 75%",
+      "不适用性格羁绊与克制，最多可编入6名使徒且以4年级开始",
+      "奖励获取方式由累计胜场变更为游乐积分（胜场+3分，败场+1分）"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Abertura da Temporada Regular do Parquinho em Trickcal Revive",
+     "summary": "A temporada regular do conteúdo de fim de semana 'Parquinho' começou em Trickcal Revive. A partir desta temporada, o método de obtenção de recompensas foi alterado de contagem de vitórias para pontos de jogo, junto com várias regras.",
+     "highlights": [
+      "Período da Temporada Regular do Parquinho: 18/12 12:00 ~ 21/12 03:59 (Resgate de recompensas até 24/12 10:59)",
+      "Apóstolos fixados em ★5, nível 100, habilidades nível 7, ranque de equipamento 12 e +5 de refinamento",
+      "Apóstolos de raridade base ★1 ganham +125% de status, base ★2 ganham +75% de status",
+      "Sinergia e vantagem de personalidade não se aplicam, deck de até 6 membros começando no 4º ano",
+      "Sistema de recompensas alterado de vitórias acumuladas para pontos de jogo (Vitória +3 pts, Derrota +1 pt)"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "trickcal:8591002",
+   "appid": "trickcal",
+   "game": "트릭컬 리바이브",
+   "date": 1797408032,
+   "url": "https://game.naver.com/lounge/Trickcal/board/detail/8591002",
+   "origTitle": "[업데이트] 12월 17일(목) 업데이트 예정 내역 안내",
+   "ev": {
+    "s": 1765929600,
+    "e": 1767178740
+   },
+   "img": "https://nng-phinf.pstatic.net/MjAyNjEyMTZfMzgg/MDAxNzk3NDA0OTkyMDM5.vM9K38uo73c_-EGB9aOWLEnbLWsSFAt970lDwpYBwyUg.kLJFI9-V3wS2b7v7A85OTjGp7pZBWGNh5h-nhRb5kYUg.PNG/2_2.png",
+   "title": "12월 17일 업데이트 안내",
+   "summary": "트릭컬 리바이브 12월 17일 업데이트에서는 신규 테마극장과 크레페(맛들림) 픽업, 신규 어사이드 및 평일 농장 펫 심부름 지역 변경 등이 적용됩니다. 또한 이드 꼬까옷 이펙트 개선과 함께 다양한 오류가 수정되었습니다.",
+   "highlights": [
+    "평일 농장 펫 심부름 지역 '수인 마을'로 변경",
+    "신규 음반 8종 및 신규 어사이드 추가",
+    "크레페(맛들림) 및 신규 테마극장 등 이벤트 시작",
+    "이드 꼬까옷 [꿈속에서 다시 만난] 이펙트 개선",
+    "부띠끄 샵 신규 꼬까옷 및 사복 상품 추가"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "특정 화면 비율에서 빵주 UI 위치 오류 수정",
+    "리코타 사도 사복 착용 시 일부 모션 비정상 노출 수정",
+    "빵주 로비 및 일부 연출 화면 비정상 노출 수정",
+    "특정 상황에서 일부 애착 전용 효과 비정상 적용 수정",
+    "보석 반지 아티팩트 착용 시 효과 오작동 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "December 17 Update Notice",
+     "summary": "The December 17 update for Trickcal Reive features a new theme theater, Crepe (Enchanted) pickup, new side stories, and a pet errand location change to 'Beast Village'. Various bug fixes and improvements like Eid's costume effect enhancements have also been applied.",
+     "highlights": [
+      "Pet errand location changed to 'Beast Village' in Weekday Farm",
+      "Added 8 new albums and new asides",
+      "New theme theater and Crepe (Enchanted) pickup events",
+      "Improved visual effects for Eid's costume [Reunited in a Dream]",
+      "New boutique costumes and casual clothes added"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed awkward UI positioning for Pangju on certain screen ratios",
+      "Fixed abnormal motions when Ricotta wears her gourmet vanguard uniform",
+      "Fixed abnormal screen display in Pangju lobby and some연출",
+      "Fixed abnormal application of certain affection-exclusive effects",
+      "Fixed artifact malfunction when equipping the Gem Ring artifact"
+     ]
+    },
+    "ja": {
+     "title": "12月17日アップデートのご案内",
+     "summary": "트릭컬 리바이브の12月17日のアップデートでは、新規テーマ劇場やクレペ（魅惑）のピックアップ、新規アサイド、平日農場のペットお使いエリアの変更などが実装されます。また、イドの着せ替えエフェクトの改善や、様々な不具合の修正が行われました。",
+     "highlights": [
+      "平日農場のペットお使いエリアが「獣人村」に変更",
+      "新規アルバム8種および新規アサイドの追加",
+      "新規テーマ劇場やクレペ（魅惑）ピックアップなどの開催",
+      "イドの着せ替え衣装のエフェクト改善",
+      "ブティックショップに新規衣装や私服を追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "特定のアスペクト比におけるパンジュのUI位置の不具合を修正",
+      "リコ타が私服着用時のモーション異常を修正",
+      "パンジュロビー等の画面表示異常を修正",
+      "特定状況下での愛着専用効果の適用異常を修正",
+      "宝石の指輪アーティファクト装備時の不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "12月17日更新公告",
+     "summary": "《Trickcal Re:Dive》12月17日更新推出了全新主题剧场、可丽饼（入迷）PICKUP、全新副星以及平日农场宠物差遣地区的更改。同时优化了伊德的时装特效，并修复了多项游戏内Bug。",
+     "highlights": [
+      "平日农场宠物差遣地区变更为“兽人村”",
+      "新增8种唱片及全新副星",
+      "开启全新主题剧场与可丽饼PICKUP等活动",
+      "优化伊德时装特效",
+      "精品店新增时装与便服商品"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复特定屏幕比例下面包主UI位置异常的问题",
+      "修复莉可塔穿戴便服时部分动作异常的问题",
+      "修复面包主大厅及部分演出画面异常的问题",
+      "修复特定情况下专属好感效果应用异常的问题",
+      "修复佩戴宝石戒指遗物时效果异常的问题"
+     ]
+    },
+    "pt": {
+     "title": "Aviso de Atualização de 17 de Dezembro",
+     "summary": "A atualização de 17 de dezembro de Trickcal Re:Dive traz um novo teatro temático, o banner de Crepe (Encantada), novas histórias paralelas e a mudança da área de recados de pets para a 'Vila das Feras'. Várias correções de bugs e melhorias visuais também foram aplicadas.",
+     "highlights": [
+      "Área de recados de pets alterada para a 'Vila das Feras'",
+      "Adicionados 8 novos álbuns e novos conteúdos",
+      "Início de novo teatro temático e evento de recrutamento da Crepe",
+      "Melhoria nos efeitos do traje de Eid",
+      "Adicionados novos trajes e roupas casuais na loja"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido posicionamento da UI de Pangju em certas proporções de tela",
+      "Corrigido movimento anormal ao usar a roupa casual da Ricotta",
+      "Corrigido exibição anormal de tela no lobby de Pangju",
+      "Corrigido aplicação anormal de efeitos de afeição em certas situações",
+      "Corrigido mau funcionamento do artefato Anel de Gema"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1852363463723487",
+   "appid": 2139460,
+   "game": "원스 휴먼",
+   "date": 1797406837,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723487",
+   "origTitle": "Battle Pass Redeem Shop - Lost & Returned Pack (December 16 PT Update)",
+   "title": "배틀패스 상점 '돌아온 팩' 업데이트",
+   "summary": "원스 휴먼 12월 16일 업데이트를 통해 배틀패스 교환 상점에 '돌아온 팩'이 추가되었습니다. 실버 열쇠를 사용해 개봉할 수 있으며, 계정 내 모든 캐릭터와 진행도가 공유됩니다.",
+   "highlights": [
+    "실버 열쇠를 소모하여 '돌아온 팩' 구매 가능",
+    "고급 배틀패스 해제 후 현재 팩 교환 가능",
+    "팩 개봉 시 무작위 보상 1종 획득 (외형 중복 없음)",
+    "이미 보유한 외형 보상은 실버 열쇠로 환급"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Battle Pass Redeem Shop - Lost & Returned Pack Update",
+     "summary": "The Lost & Returned Pack has been added to the Battle Pass Redeem Shop in One Human's December 16 update. You can use Silver Keys to purchase it, and progress is shared across account characters.",
+     "highlights": [
+      "Use Silver Keys to purchase the Lost & Returned Pack",
+      "Requires unlocking the advanced Battle Pass to redeem",
+      "Receive 1 random reward per opening with no duplicate cosmetics",
+      "Previously owned cosmetics convert to Silver Keys"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "バトルパス交換ショップ「ロスト＆リターンパック」アップデート",
+     "summary": "『원스 휴먼』（Once Human）の12月16日アップデートにより、バトルパス交換ショップに「ロスト＆リターンパック」が追加されました。シルバーキーを使用して購入でき、進行状況はアカウント内のすべてのキャラクターで共有されます。",
+     "highlights": [
+      "シルバーキーを消費してロスト＆リターンパックを購入可能",
+      "上級バトルパスをアンロックした後に現在のパックを交換可能",
+      "開封するたびにランダムな報酬を1つ獲得（外見の重複なし）",
+      "すでに所持している外見報酬はシルバーキーに変換"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "战令兑换商店“失而复得”礼包更新",
+     "summary": "在《Once Human》（元神）12月16日更新中，战令兑换商店新增了“失而复得”礼包。玩家可以使用银钥匙进行购买，账号下所有角色的进度互通。",
+     "highlights": [
+      "消耗银钥匙购买“失而复得”礼包",
+      "解锁高级战令后方可兑换当前礼包",
+      "每次开启随机获得1个奖励（外观不重复）",
+      "已获得的外观重复时将转化为一定数量的银钥匙"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização da Loja de Resgate do Passe de Batalha - Pacote Perdido e Retornado",
+     "summary": "Na atualização de 16 de dezembro de Once Human, o Pacote Perdido e Retornado foi adicionado à Loja de Resgate do Passe de Batalha. Você pode usar Chaves de Prata para comprá-lo, e o progresso é compartilhado entre os personagens da conta.",
+     "highlights": [
+      "Use Chaves de Prata para adquirir o Pacote Perdido e Retornado",
+      "Requer o desbloqueio do Passe de Batalha avançado para resgatar",
+      "Receba 1 recompensa aleatória por abertura sem cosméticos repetidos",
+      "Cosméticos já coletados são convertidos em Chaves de Prata"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1852363463723338",
+   "appid": 389430,
+   "game": "나이트 온라인",
+   "date": 1797403516,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723338",
+   "origTitle": "[Server Maintenance] December 16th 2026, 21:00 EST",
+   "maint": {
+    "s": 1797469200,
+    "e": null
+   },
+   "title": "서버 점검 안내",
+   "summary": "나이트 온라인 서버의 일반적인 점검 작업이 진행됩니다. 점검 시간 동안 게임 접속이 일시 중단되며, 완료 시간은 미정입니다.",
+   "highlights": [
+    "서버 연결성 개선을 위한 정기 점검",
+    "점검 완료 시간 미정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Server Maintenance Notice",
+     "summary": "Routine maintenance work will be performed on Knight Online servers. The game will be temporarily unavailable, and the completion time is uncertain.",
+     "highlights": [
+      "Routine maintenance to improve connectivity",
+      "Uncertain completion time"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "サーバーメンテナンスのお知らせ",
+     "summary": "ナイトオンラインのサーバーメンテナンスが実施されます。作業期間中、ゲームへの接続が一時的に利用できなくなり、終了時間は未定です。",
+     "highlights": [
+      "接続改善のための定例メンテナンス",
+      "終了時間未定"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "服务器维护通知",
+     "summary": "Knight Online 服务器将进行常规维护工作。维护期间游戏服务将暂时不可用，完成时间尚未确定。",
+     "highlights": [
+      "旨在改善连接性的例行服务器维护",
+      "完成时间不确定"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Aviso de Manutenção do Servidor",
+     "summary": "Trabalhos de manutenção rotineira serão realizados nos servidores do Knight Online. O serviço ficará temporariamente indisponível e o horário de término é incerto.",
+     "highlights": [
+      "Manutenção rotineira para melhorar a conectividade",
+      "Horário de término incerto"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "mabinogimobile:3605161",
    "appid": "mabinogimobile",
    "game": "마비노기 모바일",
@@ -17414,13 +18211,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out this season. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on official preview, final content may vary)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1st; Battlegrounds ratings reset",
-      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
-      "Return of the Timewarp Tavern: Purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword removed from the bonus pool",
+      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds Rating reset",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Genesis (tavern spells that synergize well with Elementals)",
+      "New heroes: Eternus, Boss Misha (Hero Power 'Sharpened Strategy')",
+      "Timewarp Tavern returns: use Chronum to buy special cards on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword excluded from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -26666,19 +27463,19 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Uma Musume October 30 Update",
-     "summary": "In this maintenance-free update, the new playable ★3 Uma Musume Aines Fujin and new support card pickup banners were released, along with the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Umamusume October 30 Update",
+     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Ines Fujin, new Support Card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fujin",
+      "★3 Ines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
+      "Event \"Agnes Tachyon's Factor Research\" (10/30 ~ 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home screen voice lines and training events",
-      "Fixed line break issues in Tamamo Cross's SSR episode"
+      "Fixed mistranslations and spacing issues in Home voices and training events",
+      "Fixed line breaks in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -34409,20 +35206,20 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Regulation M-C Pokémon and items have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the team selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
      "highlights": [
       "Added Regulation M-C Pokémon and held items",
-      "New Feature: Battle Log (records all actions in the current battle)",
-      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "New feature: Battle Log (records all actions of the current battle)",
+      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Can now use Slash"
+      "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Pound",
-      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP changed from 12 to 8",
-      "Strength Sap PP changed from 12 to 8"
+      "Politoed: Cannot use Scratch",
+      "Archaludon: Cannot use Mirror Coat and Metal Burst",
+      "Wish PP 12 → 8",
+      "Strength Sap PP 12 → 8"
      ],
      "fixes": [
       "Fixed some bugs"
@@ -44626,7 +45423,7 @@
    }
   }
  ],
- "updated": 1797402907569,
+ "updated": 1797414771407,
  "merged": [
   "1849827110445079",
   "1849827110428767",
