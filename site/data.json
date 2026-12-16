@@ -1,6 +1,417 @@
 {
  "items": [
   {
+   "gid": "1852363463725892",
+   "appid": 1172470,
+   "game": "에이펙스 레전드",
+   "date": 1797444511,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463725892",
+   "origTitle": "Anti-Cheat Enforcement Update - 12/16/2026",
+   "title": "에이펙스 레전드 안티치트 단싱 업데이트",
+   "summary": "에이펙스 레전드가 부정 커트롤러 하드웨어 볏 소프트웨어 대응을 포함한 강력한 안티치트 단싱 조치림을 밒회소다. 최근 방어 동맥으로 마스터 및 플레더터를 포함한 수만명의 고랭킹 유저가 하드웨어 차단(ban)되었다. 제조사는 공정한 경쟁 환경을 위해 안티치 감지 기능을 지속적으로 강화하고 있다.",
+   "highlights": [
+    "Xbox와 PlayStation의 마스터/플레더터를 포함한 부정 커트롤러 유저 366,504명 하드웨어 차단",
+    "ub2e8싱된 계정들에섖 총 6,065,437 랭킹 포인트(RP) 회수",
+    "Javelin 안티치트만의 동선 능력과 별결로 지난 30일 동안 타겟팅 감지로 7,539걼의 고유 차단 적용",
+    "개졵된 PS4 하드웨어 사용자 1,353명 하드웨어 차단",
+    "PC 플랫폼 최근 30일 동안 총 50,703걼의 차단 및 11,849걼의 하드웨어 차단 적용"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Apex Legends Anti-Cheat Enforcement Update",
+     "summary": "Respawn has detailed its ongoing anti-cheat enforcement efforts, heavily targeting unauthorized controller hardware and software providing unfair advantages. A recent enforcement wave hit 366,504 high-ranking players on Xbox and PlayStation, alongside widespread PC bans and targeted detection updates. The team emphasizes its continued commitment to protecting competitive integrity.",
+     "highlights": [
+      "366,504 high-ranking players on Xbox and PlayStation (including Masters and Predator) hardware banned for unauthorized controller cheats",
+      "6,065,437 Ranked Points removed from targeted accounts",
+      "7,539 unique bans over the past 30 days from internal targeted anti-cheat detections",
+      "1,353 hardware bans issued for modified PlayStation 4 hardware",
+      "PC overall enforcement over the past 30 days reached 50,703 total bans and 11,849 hardware-based bans"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "Apex Legends アンチチート処罰アップデート",
+     "summary": "Respawnは、不当な優位性をもたらす不正なコントローラーハードウェアおよびソフトウェアに焦点を当てた、全プラットフォームでのアンチチート対策の強化を継続して発表しました。直近の摘発により、XboxとPlayStationのマスターやプレデターを含む366,504人の高ランクプレイヤーがハードウェアBAN処分を受けました。開発チームは競技の公平性を守るための取り組みを続けています。",
+     "highlights": [
+      "XboxとPlayStationのマスター/プレデターを含む不正コントローラー使用プレイヤー366,504人をハードウェアBAN",
+      "対象アカウントから合計6,065,437ランクポイントを没収",
+      "過去30日間で独自の標的型検出により7,539件の固有のBANを実施",
+      "改造されたPlayStation 4ハードウェアに対して1,353件のハードウェアBANを発行",
+      "PCプラットフォームでの過去30日間の総BAN数は50,703件、ハードウェアBANは11,849件"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "Apex 英雄反作弊封禁更新",
+     "summary": "Respawn 持续扩大全平台的反作弊力度，重点打击提供不公平游戏优势的未经授权的手柄硬件和软件。最近的一次封禁行动针对 Xbox 和 PlayStation 平台上的 366,504 名高段位玩家（包括大师和猎杀者），官方同时重申了对维护竞技公平性的长期承诺。",
+     "highlights": [
+      "对 Xbox 和 PlayStation 平台上使用违规手柄的 366,504 名高段位玩家（含大师和猎杀者）实施硬件封禁",
+      "从涉事账号中扣除共计 6,065,437 点排位赛积分",
+      "过去 30 天内，内部定向检测机制带来了 7,539 次独立封禁",
+      "针对被篡改的 PlayStation 4 硬件发出了 1,353 次硬件封禁",
+      "过去 30 天内 PC 端总计封禁 50,703 个账号，其中 11,849 个为硬件封禁"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização de Punições contra Cheaters no Apex Legends",
+     "summary": "A Respawn detalhou seus esforços contínuos de combate a trapaças em todas as plataformas, focando em hardware e software de controle não autorizados que concedem vantagens injustas. Uma onda recente de punições baniu 366.504 jogadores de alto escalão no Xbox e PlayStation, e a equipe reitera seu compromisso com a integridade competitiva.",
+     "highlights": [
+      "366.504 jogadores de alto escalão no Xbox e PlayStation (incluindo Mestres e Predadores) banidos por hardware devido a trapaças com controle",
+      "6.065.437 Pontos de Ranqueada removidos das contas envolvidas",
+      "7.539 bans únicos nos últimos 30 dias por detecções internas direcionadas",
+      "1.353 bans de hardware emitidos por uso de hardware modificado de PlayStation 4",
+      "Punições gerais no PC nos últimos 30 dias alcançaram 50.703 bans totais e 11.849 bans de hardware"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1852363463725444",
+   "appid": 230410,
+   "game": "워프레임",
+   "date": 1797439961,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463725444",
+   "origTitle": "TennoGen Tau Available Now",
+   "title": "텐노젠 타우 출시",
+   "summary": "모든 플랫폼에 새로운 커뮤니티 제작 커스텀 아이템 컬렉션인 텐노젠 타우가 출시되었습니다. 워프레임과 무기를 위한 다양한 신규 스킨, 얀다나, 헬멧 및 시그나가 포함되어 있습니다.",
+   "highlights": [
+    "보루나 니우 스킨 및 니우 얀다나 추가",
+    "노코 미코세크 헬멧 추가",
+    "헤비 블레이드 이그낙 스킨 추가",
+    "사이크로녹스 시그나 추가",
+    "콘솔 유저를 위한 두 가지 신규 번들 추가"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "TennoGen Tau Available Now",
+     "summary": "TennoGen Tau, a brand new collection of community-made customizations, is now available across all platforms. This release features striking new designs for Warframes and weapons, including new skins, syandanas, helmets, and a signa.",
+     "highlights": [
+      "Added Voruna Niou Skin and Niou Syandana",
+      "Added Nokko Mycosec Helmet",
+      "Added Heavy Blade Ignakk Skin",
+      "Added Cykronox Signa",
+      "Two new bundles available for console players"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "TennoGen Tau 登場",
+     "summary": "コミュニティ制作の新しいカスタマイズコレクション「TennoGen Tau」がすべてのプラットフォームで利用可能になりました。ウォーフレームや武器用の新しいスキン、シャンダナ、ヘルメット、シグナが含まれています。",
+     "highlights": [
+      "ヴォルナ Niou スキンと Niou シャンダナを追加",
+      "ノッコ Mycosec ヘルメットを追加",
+      "ヘビーブレード Ignakk スキンを追加",
+      "サイクロノックス シグナを追加",
+      "コンソールプレイヤー向けに2つの新バンドルを追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "TennoGen Tau 现已推出",
+     "summary": "全新社区定制外观合集 TennoGen Tau 现已登陆所有平台。本次更新为战甲和武器带来了令人惊艳的全新外观，包括皮肤、披饰、头盔和饰挂。",
+     "highlights": [
+      "推出 Voruna Niou 皮肤及 Niou 披饰",
+      "推出 Nokko Mycosec 头盔",
+      "推出重剑 Ignakk 皮肤",
+      "推出 Cykronox 饰挂",
+      "为主机玩家推出两个全新礼包"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "TennoGen Tau Disponível Agora",
+     "summary": "O TennoGen Tau, uma nova coleção de personalizações criadas pela comunidade, já está disponível em todas as plataformas. Esta atualização traz novos visuais impressionantes para Warframes e armas, incluindo skins, syandanas, capacetes e uma signa.",
+     "highlights": [
+      "Adicionada a Skin Voruna Niou e a Syandana Niou",
+      "Adicionado o Capacete Nokko Mycosec",
+      "Adicionada a Skin Heavy Blade Ignakk",
+      "Adicionada a Signa Cykronox",
+      "Dois novos pacotes disponíveis para jogadores de console"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1852363463724764",
+   "appid": 394360,
+   "game": "하츠 오브 아이언 IV",
+   "date": 1797429959,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463724764",
+   "origTitle": "HOI IV Patch 1.20.2.1",
+   "title": "하츠 오브 아이언 IV 1.20.2.1 패치 안내",
+   "summary": "휴가 전 멀티플레이어 이슈를 해결하기 위한 하츠 오브 아이언 IV 1.20.2.1 패치가 배포되었습니다. 이번 패치에서는 멀티플레이어 강퇴 및 자치도 관련 버그와 시설물 파괴 시 발생하는 크래시가 수정되었습니다.",
+   "highlights": [
+    "멀티플레이어 강퇴 및 자치도 관련 버그 수정",
+    "특수 프로젝트 연구 중 시설물 파괴 시 발생하는 크래시 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "정상적인 클라이언트가 멀티플레이어 게임에서 실수로 강퇴되던 버그 수정",
+    "호스트가 아닌 클라이언트가 종속국의 자치도를 낮추거나 망명 정부를 복원할 수 없던 버그 수정",
+    "시설 건물 파괴 시 특수 프로젝트 연구 중 발생하던 크래시 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Hearts of Iron IV Patch 1.20.2.1",
+     "summary": "A new patch 1.20.2.1 for Hearts of Iron IV has been released to address multiplayer issues before the holidays. This update fixes accidental client kicks in multiplayer, subject autonomy issues, and a crash related to facility destruction.",
+     "highlights": [
+      "Fixed multiplayer disconnection and subject autonomy bugs",
+      "Fixed a crash during facility destruction while researching special projects"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed a bug where legit clients would get kicked from MP games on accident",
+      "Fixed a bug where non-host clients can't lower subject autonomy or reinstate a government in exile",
+      "Fixed a crash when a facility building get destroyed and a special project was being researched"
+     ]
+    },
+    "ja": {
+     "title": "ハーツ オブ アイアン IV パッチ 1.20.2.1",
+     "summary": "ホリデーシーズンを前に、マルチ플레이ヤーの問題に対処するための『ハーツ オブ アイアン IV』パッチ 1.20.2.1が配信されました。このアップデートでは、マルチプレイでの誤ったキックや自治度に関するバグ、および施設の破壊に伴うクラッシュが修正されています。",
+     "highlights": [
+      "マルチプレイでの誤ったキックや自治度に関するバグの修正",
+      "特殊プロジェクト研究中の施設破壊によるクラッシュの修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "正当なクライアントがマルチプレイヤーゲームから誤ってキックされるバグを修正",
+      "ホスト以外のクライアントが従属国の自治度を下げたり亡命政府を復活させたりできないバグを修正",
+      "施設建物が破壊され特殊プロジェクトが研究されている際のクラッシュを修正"
+     ]
+    },
+    "zh": {
+     "title": "钢铁雄心4 1.20.2.1 补丁公告",
+     "summary": "《钢铁雄心4》现已发布 1.20.2.1 补丁，旨在假期前修复一些多人游戏问题。本次更新主要修复了多人模式中玩家被误踢、从属国自治度以及设施摧毁导致的游戏崩溃问题。",
+     "highlights": [
+      "修复多人模式玩家误踢及从属国自治度相关Bug",
+      "修复设施建筑被毁且正在进行特殊项目研究时的崩溃问题"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了正常客户端在多人游戏中被意外踢出的Bug",
+      "修复了非房主客户端无法降低从属国自治度或恢复流亡政府的Bug",
+      "修复了设施建筑被毁且正在研究特殊项目时发生崩溃的Bug"
+     ]
+    },
+    "pt": {
+     "title": "Atualização 1.20.2.1 de Hearts of Iron IV",
+     "summary": "Uma nova atualização 1.20.2.1 para Hearts of Iron IV foi lançada para corrigir problemas de multiplayer antes das festas de fim de ano. A atualização corrige bugs de exclusão indevida no multiplayer, autonomia de súditos e uma falha relacionada à destruição de instalações.",
+     "highlights": [
+      "Correção de bugs de exclusão no multiplayer e autonomia de súditos",
+      "Correção de travamento ao destruir uma instalação durante a pesquisa de projeto especial"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Correção de um bug em que clientes legítimos eram expulsos de jogos MP por acidente",
+      "Correção de um bug em que clientes não-host não conseguiam reduzir a autonomia de súditos ou reinstaurar um governo no exílio",
+      "Correção de um travamento quando um edifício de instalação era destruído e um projeto especial estava sendo pesquisado"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1852363463724396",
+   "appid": 3889960,
+   "game": "워페이스",
+   "date": 1797423528,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463724396",
+   "origTitle": "The Cyber Wizard Event Is Now Live!",
+   "title": "사이버 위저드 이벤트 업데이트",
+   "summary": "새로운 '사이버 위저드' 이벤트가 시작되어 굿윈 및 골든 무기 등 다양한 보상을 획득할 수 있습니다. 또한 특수한 조건과 무작위 파워업을 사용하는 새로운 PvP 모드 '난투(Brawl)'가 추가되었습니다. PvE 특수 작전을 완료하여 블랙 마켓 코인을 무제한으로 획득할 수 있습니다.",
+   "highlights": [
+    "새로운 '사이버 위저드' 이벤트 시작",
+    "신규 PvP 모드 '난투(Brawl)' 추가 (Bridges Modern, Trailer Park, Xmas Factory 맵)",
+    "맵에서 무작위로 생성되는 상호작용 가능한 파워업 시스템 도입",
+    "PvE 특수 작전 완료 시 블랙 마켓 코인 획득 가능",
+    "굿윈 시리즈 무기 및 골든 무기를 포함한 쇼케이스 및 진척도 바 시스템 추가",
+    "중복 아이템을 부품으로 대체하는 시스템 적용"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Cyber Wizard Event Update",
+     "summary": "The new Cyber Wizard event is now live, allowing players to earn Black Market Coins for Goodwin series and Golden weapons. A new PvP Brawl mode has been added, featuring equal conditions, experimental power-ups, and maps like Bridges Modern, Trailer Park, and Xmas Factory. Additionally, players can earn Black Market Coins by completing PvE Special Operations.",
+     "highlights": [
+      "New 'Cyber Wizard' event is now live",
+      "New PvP mode 'Brawl' added on Bridges Modern, Trailer Park, and Xmas Factory maps",
+      "Experimental power-ups that spawn randomly and require key E to activate",
+      "Earn Black Market Coins without limits by completing PvE Special Operations",
+      "Showcase and progress bar featuring Goodwin series weapons and Golden weapons",
+      "Duplicate replacement system converts duplicate items into Parts"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "サイバーウィザードイベントアップデート",
+     "summary": "新しい「サイバーウィザード」イベントが開催され、ブラックマーケットコインを集めてグッドウィンシリーズやゴールデン武器を入手できるようになりました。実験的なパワーアップが登場する新PvPモード「乱闘(Brawl)」や、PvE特殊作戦での報酬獲得機能が追加されました。",
+     "highlights": [
+      "新イベント「サイバーウィザード」を開催",
+      "新PvPモード「乱闘(Brawl)」を追加 (Bridges Modern、Trailer Park、Xmas Factoryマップ)",
+      "Eキーで有効化するランダムスポーンの実験的パワーアップシステム",
+      "PvE特殊作戦をクリアしてブラックマーケットコインを獲得可能",
+      "グッドウィンシリーズやゴールデン武器が手に入るショーケースと進行度バー",
+      "インベントリ内の重複アイテムをパーツに変換するシステム"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "赛博巫师活动更新",
+     "summary": "全新的“赛博巫师”活动现已上线，玩家可通过参与活动获取黑市币来兑换古德温系列武器和黄金武器。新增了带有特殊强化道具的PvP“乱战”模式，玩家还可以在PvE特殊行动中无限次赚取黑市币。",
+     "highlights": [
+      "全新“赛博巫师”活动上线",
+      "新增PvP“乱战”模式，地图包含 Bridges Modern、Trailer Park 和 Xmas Factory",
+      "地图中随机刷新的实验性强化道具，需按 E 键激活",
+      "通关 PvE 特殊行动可无限次获得黑市币",
+      "包含古德温系列武器和黄金武器的展示柜与进度条系统",
+      "重复物品自动转化为零件的替代系统"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização do Evento Mago Cibernético",
+     "summary": "O novo evento Mago Cibernético já está disponível, permitindo que os jogadores conquistem Moedas do Mercado Negro para obter armas da série Goodwin e Armas Douradas. Um novo modo PvP 'Confronto' foi adicionado com condições iguais e melhorias experimentais, além de recompensas em Operações Especiais de PvE.",
+     "highlights": [
+      "Novo evento 'Mago Cibernético' lançado",
+      "Novo modo PvP 'Confronto' nos mapas Bridges Modern, Trailer Park e Xmas Factory",
+      "Melhorias experimentais que surgem aleatoriamente e são ativadas com a tecla E",
+      "Obtenha Moedas do Mercado Negro sem limite ao concluir Operações Especiais de PvE",
+      "Vitrine e barra de progresso com armas da série Goodwin e Armas Douradas",
+      "Sistema de substituição que converte itens duplicados em Peças"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "kartrush:3605752",
+   "appid": "kartrush",
+   "game": "카트라이더 러쉬플러스",
+   "date": 1797422880,
+   "url": "https://forum.nexon.com/kartrush/board_view?board=839&thread=3605752",
+   "origTitle": "12/16(수) 무중단 패치 안내 (오후 9시 8분 이후 재접속 시 적용)",
+   "img": "https://dszw1qtcnsa5e.cloudfront.net/community/20261015/8a3a9b4f-7945-4ded-b4b8-b8eb6d703ed4/%EC%83%81%EB%8B%A8%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD.jpg",
+   "title": "12월 16일(수) 무중단 패치 안내",
+   "summary": "카트라이더 러쉬플러스가 12월 16일 오후 9시 8분 이후 재접속 시 적용되는 무중단 패치를 진행했습니다. 이번 패치를 통해 붐힐 어드벤처 및 시즌 교환소, 다크 켈베로스와 관련된 오류들이 수정되었습니다.",
+   "highlights": [
+    "붐힐 어드벤처 최종 보상 교환 시 중국어 메시지 출력 현상 수정",
+    "시즌 교환소에서 미획득 아이템이 획득 완료로 표시되는 문제 수정",
+    "다크 켈베로스 슈퍼 벼락 피격 시 배찌 스쿨 카트 캠퍼스 코인 미소멸 현상 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "붐힐 어드벤처 최종 보상 교환 시 중국어 메시지가 출력되는 현상 수정",
+    "시즌 교환소에서 획득하지 않은 아이템이 획득 완료 상태로 표시되는 문제 수정",
+    "다크 켈베로스의 슈퍼 벼락 피격 시 배찌 스쿨 카트의 캠퍼스 코인이 소멸되지 않는 현상 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Dec 16 (Wed) Seamless Patch Notice",
+     "summary": "KartRider Rush+ has released a seamless patch applied upon reconnecting after 21:08 on Wednesday, Dec 16. This patch resolves several issues related to BoomHill Adventure, the Season Exchange, and Dark Cerberus.",
+     "highlights": [
+      "Fixed Chinese message displaying when exchanging BoomHill Adventure final rewards",
+      "Fixed unobtained items showing as acquired in the Season Exchange",
+      "Fixed Campus Coins of Bazzi School Kart not disappearing when hit by Dark Cerberus's Super Thunderbolt"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed Chinese message displaying when exchanging BoomHill Adventure final rewards",
+      "Fixed unobtained items showing as acquired in the Season Exchange",
+      "Fixed Campus Coins of Bazzi School Kart not disappearing when hit by Dark Cerberus's Super Thunderbolt"
+     ]
+    },
+    "ja": {
+     "title": "12/16(水)無停止パッチのご案内",
+     "summary": "カ트라이더 러쉬플러스（カートライダーラッシュプラス）は、12月16日(水)午後9時8分以降の再接続時に適用される無停止パッチを実施しました。今回のパッチにより、ブームヒルアドベンチャーやシーズン交換所、ダークケルベロスに関連する不具合が修正されました。",
+     "highlights": [
+      "ブームヒルアドベンチャー最終報酬交換時に中国語のメッセージが表示される現象を修正",
+      "シーズン交換所で未獲得のアイテムが獲得済みと表示される問題を修正",
+      "ダークケルベロスのスーパー雷撃被弾時、バッジスクールカートのキャンパスコインが消滅しない現象を修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "ブームヒルアドベンチャー最終報酬交換時に中国語のメッセージが表示される現象を修正",
+      "シーズン交換所で未獲得のアイテムが獲得済みと表示される問題を修正",
+      "ダークケルベロスのスーパー雷撃被弾時、バッジスクールカートのキャンパスコインが消滅しない現象を修正"
+     ]
+    },
+    "zh": {
+     "title": "12月16日（周三）不停机更新公告",
+     "summary": "跑跑卡丁车官方竞速版进行了不停机更新，于12月16日（周三）晚上9点8分后重新登录即可生效。本次更新修复了繁盛村庄探险、赛季兑换所以及黑暗刻耳柏洛斯相关的问题。",
+     "highlights": [
+      "修复了兑换繁盛村庄探险最终奖励时显示中文消息的现象",
+      "修复了赛季兑换所中未获得的道具显示为已获得状态的问题",
+      "修复了黑暗刻耳柏洛斯受到超级闪电攻击时，宝宝学校赛车的校园币未消失的现象"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了兑换繁盛村庄探险最终奖励时显示中文消息的现象",
+      "修复了赛季兑换所中未获得的道具显示为已获得状态的问题",
+      "修复了黑暗刻耳柏洛斯受到超级闪电攻击时，宝宝学校赛车的校园币未消失的现象"
+     ]
+    },
+    "pt": {
+     "title": "Aviso de Atualização sem Interrupção (16/12)",
+     "summary": "O KartRider Rush+ realizou uma atualização sem interrupção aplicada ao reconectar após as 21:08 (qua), 16/12. Esta atualização corrige erros relacionados à Aventura na Vila BoomHill, Troca de Temporada e Cérbero Sombrio.",
+     "highlights": [
+      "Corrigido o erro em que uma mensagem em chinês aparecia ao trocar a recompensa final da Aventura na Vila BoomHill",
+      "Corrigido o problema em que itens não obtidos apareciam como adquiridos na Loja de Troca da Temporada",
+      "Corrigido o erro em que as Moedas do Campus do Kart Escola do Bazzi não desapareciam ao ser atingido pelo Super Raio do Cérbero Sombrio"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido o erro em que uma mensagem em chinês aparecia ao trocar a recompensa final da Aventura na Vila BoomHill",
+      "Corrigido o problema em que itens não obtidos apareciam como adquiridos na Loja de Troca da Temporada",
+      "Corrigido o erro em que as Moedas do Campus do Kart Escola do Bazzi não desapareciam ao ser atingido pelo Super Raio do Cérbero Sombrio"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463723805",
    "appid": 236390,
    "game": "워 썬더",
@@ -18210,14 +18621,14 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on official preview, final content may vary)",
+     "title": "Hearthstone 37.2 Patch Preview — Battlegrounds Season 15: Twisted Empire",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change.)",
      "highlights": [
       "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds Rating reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Genesis (tavern spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Misha (Hero Power 'Sharpened Strategy')",
-      "Timewarp Tavern returns: use Chronum to buy special cards on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword excluded from bonus pool",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New heroes: Eternus, Boss Misha (Hero Power 'Sharp Strategy')",
+      "Return of the Timewarp Tavern: purchase special cards with Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword excluded from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -27463,19 +27874,19 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Umamusume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Ines Fujin, new Support Card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Umamusume October 30th Update",
+     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Ines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
       "★3 Ines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event \"Agnes Tachyon's Factor Research\" (10/30 ~ 11/10)"
+      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing issues in Home voices and training events",
-      "Fixed line breaks in Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing errors in home voice lines and training events",
+      "Fixed line break errors in Tamamo Cross's SSR episode"
      ]
     }
    }
@@ -31996,7 +32407,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed various bugs"
      ]
     }
    }
@@ -35206,23 +35617,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include battle log viewing and battle data display on the selection screen.",
      "highlights": [
-      "Added Regulation M-C Pokémon and held items",
-      "New feature: Battle Log (records all actions of the current battle)",
+      "Added Pokémon and held items for Regulation M-C",
+      "New feature: Battle Log (records all actions in the current battle)",
       "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Slash can now be used"
+      "Now able to use Slash"
      ],
      "nerfs": [
-      "Politoed: Cannot use Scratch",
+      "Politoed: Cannot use Pound",
       "Archaludon: Cannot use Mirror Coat and Metal Burst",
-      "Wish PP 12 → 8",
-      "Strength Sap PP 12 → 8"
+      "Wish PP reduced from 12 to 8",
+      "Strength Sap PP reduced from 12 to 8"
      ],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed various bugs"
      ]
     }
    }
@@ -45423,7 +45834,7 @@
    }
   }
  ],
- "updated": 1797414771407,
+ "updated": 1797451053243,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -46467,6 +46878,10 @@
   "1851729137131989",
   "1851729137134699",
   "1851729137134655",
-  "genshin:167688"
+  "genshin:167688",
+  "genshin:168399",
+  "1852363463725195",
+  "1852363463724759",
+  "1852363463724326"
  ]
 }
