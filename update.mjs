@@ -439,3 +439,47 @@ console.log('추가', added, '총', db.items.length);
   }
   if (news.length && (WP || WE)) console.log('디스코드 알림', news.length);
 }
+
+// ===== 해외 알림: Telegram 채널 · Bluesky 계정에 새 글을 영어로 (키는 GitHub Secrets) =====
+// TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID(@채널이름), BSKY_HANDLE + BSKY_APP_PASSWORD
+{
+  const TG = process.env.TELEGRAM_BOT_TOKEN, TGC = process.env.TELEGRAM_CHAT_ID;
+  const BH = process.env.BSKY_HANDLE, BP = process.env.BSKY_APP_PASSWORD;
+  const news = fresh.map(g => db.items.find(i => i.gid === g)).filter(Boolean).slice(0, 15);
+  if (news.length && ((TG && TGC) || (BH && BP))) {
+    const FILEo = i => String(i.gid || i.url).replace(/[\/.#$\[\]]/g, '_').slice(0, 500).replace(/[^A-Za-z0-9_-]/g, '_').slice(0, 120);
+    const en = i => i.i18n?.en?.title ? i.i18n.en : null;
+    const one = i => {
+      const t = en(i) || i, L = en(i) ? '' : '/ko';
+      const g = (en(i) && db.names?.[i.game]?.en) || i.game;
+      return { g, title: t.title, summary: t.summary || '', url: `https://patchworkgg.pages.dev${L}/p/${FILEo(i)}` };
+    };
+    let bsky = null;
+    if (BH && BP) try {
+      const r = await fetch('https://bsky.social/xrpc/com.atproto.server.createSession', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ identifier: BH, password: BP }) });
+      bsky = r.ok ? await r.json() : (console.error('Bluesky 로그인 실패', r.status), null);
+    } catch (e) { console.error('Bluesky 로그인 실패', e.message); }
+    const cut = (s, n) => { const a = [...s]; return a.length > n ? a.slice(0, n - 1).join('') + '…' : s; };
+    for (const i of news) {
+      const m = one(i), tag = '#' + m.g.replace(/[^\p{L}\p{N}]/gu, '');
+      if (TG && TGC) try {
+        const h = s => String(s).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+        const r = await fetch(`https://api.telegram.org/bot${TG}/sendMessage`, { method: 'POST', headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ chat_id: TGC, parse_mode: 'HTML', text: `<b>${h(m.g)}</b> · ${h(m.title)}\n\n${h(cut(m.summary, 600))}\n\n<a href="${m.url}">Read the summary on Patchwork</a>` }) });
+        if (!r.ok) console.error('Telegram 실패', r.status, (await r.text()).slice(0, 200));
+      } catch (e) { console.error('Telegram 실패', e.message); }
+      if (bsky) try {
+        const text = cut(`${m.g}: ${m.title}`, 250) + `\n\n${tag} #patchnotes`;
+        const enc = new TextEncoder(), facets = [];
+        for (const t of [tag, '#patchnotes']) { const at = text.lastIndexOf(t), s = enc.encode(text.slice(0, at)).length;
+          if (at >= 0 && t.length > 1) facets.push({ index: { byteStart: s, byteEnd: s + enc.encode(t).length }, features: [{ $type: 'app.bsky.richtext.facet#tag', tag: t.slice(1) }] }); }
+        const r = await fetch('https://bsky.social/xrpc/com.atproto.repo.createRecord', { method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + bsky.accessJwt },
+          body: JSON.stringify({ repo: bsky.did, collection: 'app.bsky.feed.post', record: { $type: 'app.bsky.feed.post', text, facets, langs: [en(i) ? 'en' : 'ko'], createdAt: new Date().toISOString(),
+            embed: { $type: 'app.bsky.embed.external', external: { uri: m.url, title: cut(`${m.g} – ${m.title}`, 200), description: cut(m.summary, 280) } } } }) });
+        if (!r.ok) console.error('Bluesky 실패', r.status, (await r.text()).slice(0, 200));
+      } catch (e) { console.error('Bluesky 실패', e.message); }
+      await sleep(1500);
+    }
+    console.log('해외 알림', news.length, TG ? 'telegram' : '', bsky ? 'bluesky' : '');
+  }
+}
