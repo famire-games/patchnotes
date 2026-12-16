@@ -101,6 +101,18 @@ for (const [slug, list] of byGame) {
   }
   urls.push([path, alts, iso(list[0].date)]);
 }
+// 언어별 게임 모음(/games, /ko/games …): 첫 화면(JS)에서 못 찾는 게임 목록을 검색엔진이 따라가게
+{
+  const games = [...byGame].map(([slug, list]) => [slug, list]);
+  const alts = LANGS.filter(L => games.some(([, l]) => l.some(i => TX(i, L)?.title))), path = '/games';
+  for (const L of alts) {
+    const U = UI[L], mine = games.filter(([, l]) => l.some(i => TX(i, L)?.title)).sort((a, b) => b[1][0].date - a[1][0].date);
+    const body = `<h1>${U.all}</h1><p class="meta">${esc(U.latest.replace('{g}', '').trim())}</p><div class="list">${mine.map(([slug, l]) => `<a href="${pre(L)}/g/${slug}">${esc(GN(l[0].game, L))} ${U.pn}<small>${day(l[0].date, L)}</small></a>`).join('')}</div>`;
+    outP(pre(L) + path, page({ L, path, alts, title: `${U.all} | Patchwork`, desc: U.latest.replace('{g}', '').trim(), body,
+      ld: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: `Patchwork – ${U.all}` } }));
+  }
+  urls.push([path, alts, iso(items[0].date)]);
+}
 // RSS (언어별 최신 50개)
 for (const L of LANGS) {
   const its = items.filter(i => TX(i, L)?.title).slice(0, 50);
@@ -117,14 +129,14 @@ const now = new Date().toISOString();
 const ent = (path, alts, mod, q = L => `${BASE}${pre(L)}${path}`) => alts.map(L => `  <url><loc>${q(L)}</loc><lastmod>${mod}</lastmod>
 ${alts.map(a => `    <xhtml:link rel="alternate" hreflang="${HL[a]}" href="${q(a)}"/>`).join('\n')}
   </url>`).join('\n');
-const qs = path => L => `${BASE}${path}?lang=${L}`;
+// 고정 페이지(JS로 언어 바꿈)는 주소 하나만: ?lang= 꼴은 canonical 이 같아 hreflang 이 무시되고 중복으로 잡힘
 fs.writeFileSync(new URL('sitemap.xml', DIR), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${fixed.map(p => ent(p, LANGS, now, qs(p))).join('\n')}
+${fixed.map(p => `  <url><loc>${BASE}${p}</loc><lastmod>${now}</lastmod></url>`).join('\n')}
 ${urls.map(([p, a, m]) => ent(p, a, m)).join('\n')}
 </urlset>
 `);
-console.log('정적 페이지', n, '게임 목록', byGame.size, 'sitemap URL', urls.reduce((s, u) => s + u[1].length, 0) + fixed.length * LANGS.length);
+console.log('정적 페이지', n, '게임 목록', byGame.size, 'sitemap URL', urls.reduce((s, u) => s + u[1].length, 0) + fixed.length);
 // 새 페이지(2일 안)는 IndexNow 로 Bing·네이버에 바로 알림 (Actions 에서만: INDEXNOW=1)
 if (process.env.INDEXNOW) {
   const KEY = 'c873a8ede0ab23209b77dc951359c790', cut = Date.now() - 2 * 864e5;
