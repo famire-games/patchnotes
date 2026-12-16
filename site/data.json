@@ -1,6 +1,469 @@
 {
  "items": [
   {
+   "gid": "mabinogimobile:3605161",
+   "appid": "mabinogimobile",
+   "game": "마비노기 모바일",
+   "date": 1797397200,
+   "url": "https://forum.nexon.com/mabinogimobile/board_view?board=4559&thread=3605161",
+   "origTitle": "12/17(목) 업데이트 노트",
+   "ev": {
+    "s": 1797465600,
+    "e": 1799906399
+   },
+   "img": "https://dszw1qtcnsa5e.cloudfront.net/community/20260623/1198e421-8b5a-4772-a5b2-410f8e0d39eb/%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8.png",
+   "title": "12월 17일(목) 마비노기 모바일 업데이트 안내",
+   "summary": "마비노기 모바일 신규 지역 '글란'과 '서리 계곡' 던전, 사냥터, 레이드 '크라테야' 및 룬다 어비스 신규 구역 등 대규모 콘텐츠가 추가되었습니다. 겨울 이벤트와 다양한 신규 퀘스트도 함께 진행됩니다.",
+   "highlights": [
+    "신규 지역 '글란' 및 신규 던전 '서리 계곡' 추가",
+    "신규 레이드 '크라테야' 추가",
+    "룬다 어비스 신규 구역 3종 추가 및 기존 지옥 난이도 개편",
+    "신규 사냥터 '거인의 무덤' 및 필드 보스 '아에라칸' 추가",
+    "겨울의 시드스넷타 이벤트 퀘스트 추가"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Dec 17 (Thu) Mabinogi Mobile Update Note",
+     "summary": "A massive update has arrived in Mabinogi Mobile, featuring the new region Glant, the Frost Valley dungeon, the new raid Krateya, and new Lunda Abyss zones. Winter events and various new quests are also now available.",
+     "highlights": [
+      "Added new region Glant and dungeon Frost Valley",
+      "Added new raid Krateya",
+      "Added 3 new Lunda Abyss zones and updated Hell difficulty",
+      "Added new hunting ground Giant's Tomb and field boss Aerakan",
+      "Added Winter's Sidhe Sneachta event quests"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "12月17日(木)マビノギモバイルアップデート案内",
+     "summary": "マビノギモバイルに新地域「グラン」や「霜の谷」ダンジョン、新レイド「クラテヤ」、ルンダアビスの新エリアなどの大型コンテンツが追加されました。冬イベントや様々な新クエストも同時に開始されます。",
+     "highlights": [
+      "新地域「グラン」及び新ダンジョン「霜の谷」を追加",
+      "新レイド「クラテヤ」を追加",
+      "ルンダアビスの新エリア3種を追加し、既存の地獄難易度を改편",
+      "新狩り場「巨人の墓」及びフィールドボス「アエラカン」を追加",
+      "冬のシドスネッタイベントクエストを追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "12月17日(周四)洛奇手游更新公告",
+     "summary": "《洛奇手游》迎来了大规模更新，追加了新地区“格兰”、新副本“霜之谷”、新团队副本“克拉特亚”以及伦达深渊新区域。同时开启了冬季活动与各种全新任务。",
+     "highlights": [
+      "追加新地区“格兰”及新副本“霜之谷”",
+      "追加新团队副本“克拉特亚”",
+      "追加3个伦达深渊新区域并调整原有地狱难度",
+      "追加新狩猎区“巨人之墓”及野外首领“阿埃拉坎”",
+      "追加冬季席德斯捏塔活动任务"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização de Mabinogi Mobile (17/12)",
+     "summary": "Uma grande atualização chegou em Mabinogi Mobile, trazendo a nova região Glant, a masmorra Vale Gelado, o novo raide Krateya e novas zonas do Abismo de Lunda. Eventos de inverno e novas missões também foram adicionados.",
+     "highlights": [
+      "Adicionada a nova região Glant e a masmorra Vale Gelado",
+      "Adicionado o novo raide Krateya",
+      "Adicionadas 3 novas zonas do Abismo de Lunda e reformulação da dificuldade Inferno",
+      "Adicionado o novo local de caça Tumba do Gigante e o chefe de campo Aerakan",
+      "Adicionadas missões de evento de Inverno em Sidhe Sneachta"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1852363463723110",
+   "appid": 1172470,
+   "game": "에이펙스 레전드",
+   "date": 1797396166,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723110",
+   "origTitle": "Apex Legends: Latest Update 12/15/2026",
+   "title": "에이펙스 레전드 최신 업데이트",
+   "summary": "에이펙스 레전드의 최신 업데이트가 적용되었습니다. 등급 매치 및 겨울 특급 매치메이킹 관련 오류와 신규 유저 매치 진입 오류 등이 수정되었습니다.",
+   "highlights": [
+    "등급 매치 일시적 이용 불가 문제 수정",
+    "신규 유저 매치 진입 차단 문제 해결",
+    "겨울 특급 경기 종료 시 이탈 페널티 오류 수정",
+    "상점 탭이 비어 보이던 문제 수정",
+    "겨울 특급 매치메이킹 조정으로 대기 시간 단축"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "등급 매치 일시적 이용 불가 문제 수정",
+    "신규 유저 매치 진입 차단 문제 해결",
+    "겨울 특급 경기 종료 시 이탈 페널티 오류 수정",
+    "상점 탭이 비어 보이던 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Apex Legends Latest Update",
+     "summary": "The latest update for Apex Legends has been released. This update resolves issues with Ranked matchmaking, the New User flow, and Winter Express abandonment penalties.",
+     "highlights": [
+      "Fixed Ranked matchmaking temporarily unavailable issue",
+      "Fixed New User flow match entry blockage",
+      "Resolved Winter Express abandonment penalty bug",
+      "Fixed empty shop tabs issue",
+      "Adjusted Winter Express matchmaking for shorter queue times"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed Ranked matchmaking temporarily unavailable issue",
+      "Fixed New User flow match entry blockage",
+      "Resolved Winter Express abandonment penalty bug",
+      "Fixed empty shop tabs issue"
+     ]
+    },
+    "ja": {
+     "title": "エーペックスレジェンズ 最新アップデート",
+     "summary": "エーペックスレジェンズの最新アップデートが配信されました。ランクマッチの matchmaking の不具合や、新規ユーザーの試合参加に関する問題が修正されています。",
+     "highlights": [
+      "ランクマッチの一時利用不可問題を修正",
+      "新規ユーザーの試合進入ブロックを修正",
+      "ウィンターエクスプレス終了時の切断ペナルティ不具合を修正",
+      "ショップタブが空っぽに見える問題を修正",
+      "ウィンターエクスプレスのマッチメイキング調整で待機時間を短縮"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "ランクマッチの一時利用不可問題を修正",
+      "新規ユーザーの試合進入ブロックを修正",
+      "ウィンターエクスプレス終了時の切断ペナルティ不具合を修正",
+      "ショップタブが空っぽに見える問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "Apex 英雄最新更新",
+     "summary": "Apex 英雄推出了最新更新。本次更新修复了排位赛匹配、新手流程以及冬日快车模式的相关错误。",
+     "highlights": [
+      "修复了排位赛匹配暂时不可用的问题",
+      "修复了新手玩家无法进入比赛的问题",
+      "解决了冬日快车比赛结束时出现逃跑惩罚的问题",
+      "修复了商店标签页显示为空的问题",
+      "调整了冬日快车匹配机制以缩短排队时间"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了排位赛匹配暂时不可用的问题",
+      "修复了新手玩家无法进入比赛的问题",
+      "解决了冬日快车比赛结束时出现逃跑惩罚的问题",
+      "修复了商店标签页显示为空的问题"
+     ]
+    },
+    "pt": {
+     "title": "Última Atualização de Apex Legends",
+     "summary": "A atualização mais recente de Apex Legends foi lançada. Ela corrige problemas com o matchmaking ranqueado, o fluxo de novos usuários e penalidades de abandono no Expresso de Inverno.",
+     "highlights": [
+      "Corrigido problema de indisponibilidade temporária nas Ranqueadas",
+      "Corrigido bloqueio de entrada em partidas para novos usuários",
+      "Resolvido bug de penalidade de abandono no Expresso de Inverno",
+      "Corrigido problema de abas da loja vazias",
+      "Ajustado o matchmaking do Expresso de Inverno para reduzir filas"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido problema de indisponibilidade temporária nas Ranqueadas",
+      "Corrigido bloqueio de entrada em partidas para novos usuários",
+      "Resolvido bug de penalidade de abandono no Expresso de Inverno",
+      "Corrigido problema de abas da loja vazias"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "genshin:168361",
+   "appid": "genshin",
+   "game": "원신",
+   "date": 1797393600,
+   "url": "https://genshin.hoyoverse.com/ko/news/detail/168361",
+   "origTitle": "웹이벤트 「겨울이 끝나간다」가 기간 한정으로 오픈됩니다",
+   "ev": {
+    "s": 1797350400,
+    "e": 1798559999
+   },
+   "title": "웹이벤트 「겨울이 끝나간다」 오픈",
+   "summary": "원신 웹이벤트 「겨울이 끝나간다」가 기간 한정으로 열립니다. 임무를 완료하여 원석과 보급 티켓을 획득하고 추첨을 통해 다양한 보상을 받아보세요.",
+   "highlights": [
+    "이벤트 기간: 2026년 12월 16일 ~ 2026년 12월 29일 (UTC+8)",
+    "참여 조건: 모험 등급 Lv.1 이상",
+    "전투 준비, 병력 동원, 전용 임무를 통해 원석 및 보급 티켓 획득 가능",
+    "보급 티켓을 사용하여 추첨 진행 및 보상 수령"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Web Event \"Winter is Ending\" Open",
+     "summary": "The Genshin Impact web event \"Winter is Ending\" is open for a limited time. Complete missions to obtain Primogems and Supply Tickets, and use them to draw various rewards.",
+     "highlights": [
+      "Event Period: December 16, 2026 – December 29, 2026 (UTC+8)",
+      "Requirement: Adventure Rank ≥ Lv. 1",
+      "Complete Combat Preparation, Troop Mobilization, and Exclusive Missions for Primogems and Supply Tickets",
+      "Use Supply Tickets for lucky draws and rewards"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "Webイベント「冬が終わりゆく」開催",
+     "summary": "原神のWebイベント「冬が終わりゆく」が期間限定でオープンします。任務をクリアして原石や補給チケットを獲得し、抽選で様々な報酬を受け取りましょう。",
+     "highlights": [
+      "イベント期間：2026年12月16日 ～ 2026年12月29日23:59:59 (UTC+8)",
+      "参加条件：冒険ランク≧Lv.1",
+      "戦闘準備、兵力動員、専用任務を完了して原石と補給チケットを獲得",
+      "補給チケットを使って抽選に参加し報酬をゲット"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "网页活动“冬将结束”限时开启",
+     "summary": "《原神》网页活动“冬将结束”限时开放。完成网页活动任务即可获取原石与“补给券”，参与抽奖赢取丰富奖励。",
+     "highlights": [
+      "活动时间：2026年12月16日至2026年12月29日 23:59:59 (UTC+8)",
+      "参与条件：冒险等级≥1级",
+      "通过战斗准备、兵力动员、专属任务获取原石与补给券",
+      "使用补给券进行抽奖以获取各种奖励"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Abertura do Evento Web \"O Inverno Está Acabando\"",
+     "summary": "O evento web de Genshin Impact \"O Inverno Está Acabando\" está aberto por tempo limitado. Conclua missões para obter Gemas Essenciais e Tickets de Suprimento, e participe de sorteios para ganhar recompensas.",
+     "highlights": [
+      "Período do evento: 16 de dezembro de 2026 a 29 de dezembro de 2026 23:59:59 (UTC+8)",
+      "Requisito de participação: Rank de Aventura ≥ Nv. 1",
+      "Complete Preparação de Combate, Mobilização de Tropas e Missões Exclusivas para obter Gemas Essenciais e Tickets de Suprimento",
+      "Use os Tickets de Suprimento para realizar sorteios e obter recompensas"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1852363463722683",
+   "appid": 440,
+   "game": "팀 포트리스 2",
+   "date": 1797385215,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463722683",
+   "origTitle": "Team Fortress 2 Update Released",
+   "title": "팀 포트리스 2 업데이트",
+   "summary": "팀 포트리스 2에 보안 및 안정성 향상, 다양한 버그 수정, 맵 개선 사항이 적용되었습니다. 게임을 재시작하면 자동으로 업데이트가 적용됩니다.",
+   "highlights": [
+    "보안 및 안정성 향상",
+    "커뮤니티 기여 버그 및 시각적 수정 적용",
+    "cp_outpost, cp_metalworks, pl_redwood 맵 업데이트"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "무적 대상에게 폭발 헤드샷이 들어가던 문제 수정",
+    "아이템 테스트에서 장식 아이템 추가 시 게임이 멈추던 현상 수정",
+    "변장 도구/엔지니어 PDA 메뉴 닫힘 문제 수정",
+    "지형지물 뚫림 및 장비 장착 문제 수정",
+    "맵 투표 시 잘못된 이미지가 표시되던 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Team Fortress 2 Update",
+     "summary": "An update has been released for Team Fortress 2 featuring security and stability improvements, numerous bug fixes, and map updates. The update applies automatically upon restarting the game.",
+     "highlights": [
+      "Security and stability improvements",
+      "Community-contributed bug and visual fixes",
+      "Map updates for cp_outpost, cp_metalworks, and pl_redwood"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed Explosive Headshot working on invulnerable targets",
+      "Fixed itemtest freezing the game when adding a cosmetic",
+      "Fixed Disguise Kit/Engineer PDA menu closing issue",
+      "Fixed rigging, clipping, and texture issues",
+      "Fixed wrong map images showing during map votes"
+     ]
+    },
+    "ja": {
+     "title": "チームフォートレス 2 アップデート",
+     "summary": "チームフォートレス 2のアップデートがリリースされ、セキュリティと安定性の向上、多数のバグ修正、マップの調整が行われました。ゲームを再起動すると自動的に適用されます。",
+     "highlights": [
+      "セキュリティと安定性の向上",
+      "コミュニティ提供のバグ修正および視覚的修正の適用",
+      "cp_outpost、cp_metalworks、pl_redwood マップのアップデート"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "無敵状態のターゲットに対して爆発ヘッドショットが機能する不具合を修正",
+      "コスメティック追加時にitemtestがフリーズする不具合を修正",
+      "変装キット / エンジニアPDAメニューが閉じる不具合を修正",
+      "リギング、クリッピング、テクスチャの問題を修正",
+      "マップ投票時に間違った画像が表示される不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "军团要塞 2 更新",
+     "summary": "军团要塞 2 推出了新更新，包含安全性与稳定性改进、多项错误修复以及地图更新。重启游戏后将自动应用此更新。",
+     "highlights": [
+      "安全性和稳定性改进",
+      "应用社区贡献的错误与视觉修复",
+      "更新 cp_outpost、cp_metalworks 和 pl_redwood 地图"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了“爆炸爆头”对无敌目标生效的问题",
+      "修复了添加饰品时 itemtest 会导致游戏卡死的问题",
+      "修复了伪装盒/工程师 PDA 菜单关闭的问题",
+      "修复了骨骼绑定、模型穿模和纹理问题",
+      "修复了地图投票时显示错误图片的问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização do Team Fortress 2",
+     "summary": "Uma atualização foi lançada para o Team Fortress 2, trazendo melhorias de segurança e estabilidade, diversas correções de bugs e atualizações de mapas. A atualização é aplicada automaticamente ao reiniciar o jogo.",
+     "highlights": [
+      "Melhorias de segurança e estabilidade",
+      "Correções visuais e de bugs feitas pela comunidade",
+      "Atualizações para os mapas cp_outpost, cp_metalworks e pl_redwood"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido o Tiro Cabeça Explosivo funcionando em alvos invulneráveis",
+      "Corrigido o itemtest travando o jogo ao adicionar um item cosmético",
+      "Corrigido o fechamento do menu do Kit de Disfarce / PDA do Engenheiro",
+      "Corrigido problemas de rigging, sobreposição e texturas",
+      "Corrigido imagens erradas exibidas na votação de mapas"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "genshin:168359",
+   "appid": "genshin",
+   "game": "원신",
+   "date": 1797375600,
+   "url": "https://genshin.hoyoverse.com/ko/news/detail/168359",
+   "origTitle": "「그녀가 사랑한 세상」 7.3 버전 업데이트 안내",
+   "maint": {
+    "s": 1797458400,
+    "e": 1797476400
+   },
+   "title": "7.3 버전 「그녀가 사랑한 세상」 업데이트 안내",
+   "summary": "원신 7.3 버전 「그녀가 사랑한 세상」이 업데이트되어 신규 캐릭터 아나스타샤와 다니카, 새로운 지역 및 마신 임무가 추가되었습니다. 서버 점검 및 문제 수정 보상으로 원석 총 600개가 지급됩니다.",
+   "highlights": [
+    "신규 ★5 캐릭터: 부활한 얼음 왕관·아나스타샤(얼음), 여왕의 그림자·다니카(번개)",
+    "신규 마신 임무 제7장 제7막 및 제8막 영구 개방",
+    "신규 강적 메타트론 및 불가사리 키메라 추가",
+    "신규 무기 및 성유물 추가",
+    "일곱 성인의 소환 카드 및 수련의 방 묘수풀이 업데이트"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "일부 마신 임무 및 월드 임무 진행 불가 문제 수정",
+    "일부 캐릭터의 전투 스킬 이펙트 및 모델링 오류 수정",
+    "다인 모드 및 별바다 세계 관련 시각적 오류 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Version 7.3 \"The World She Loved\" Update Notice",
+     "summary": "Genshin Impact Version 7.3 \"The World She Loved\" brings new characters Anastasia and Danica, new Archon Quests, and new areas to explore. A total of 300 Primogems for maintenance and 300 Primogems for bug fixes will be distributed as compensation.",
+     "highlights": [
+      "New 5-star characters: Anastasia (Cryo) and Danica (Electro)",
+      "New Archon Quest Chapter VII Acts VII and VIII",
+      "New boss enemies: Metatron and Starfish Chimera",
+      "New weapons and Artifact sets",
+      "Genius Invokation TCG updates including new cards and Training Room"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed issues preventing the completion of certain Archon and World Quests",
+      "Fixed character skill effect and modeling errors",
+      "Fixed visual bugs related to Co-Op Mode and Starry Seas"
+     ]
+    },
+    "ja": {
+     "title": "Ver.7.3「彼女が愛した世界」アップデートのご案内",
+     "summary": "原神のVer.7.3「彼女が愛した世界」がアップデートされ、新キャラクターのアナスタシアとダニカ、新たな魔神任務やエリアが追加されました。アップデートおよび不具合修正のお詫びとして、合計600個の原石が配布されます。",
+     "highlights": [
+      "新限定星5キャラクター：アナスタシア（氷）、ダニカ（雷）",
+      "新・魔神任務第七章の第7幕および第8幕が常時開放",
+      "新強敵「メタトロン」および「ヒトデキメラ」の追加",
+      "新武器および新聖遺物の追加",
+      "「七聖召喚」のカード追加と「修練の部屋」の開催"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "一部の魔神任務およびワールド任務進行不可の不具合を修正",
+      "一部キャラクターのスキルエフェクトやモデリングの不具合を修正",
+      "マルチプレイおよびスターリー・シーに関する視覚的エラーの修正"
+     ]
+    },
+    "zh": {
+     "title": "7.3版本「她所深爱的事物」更新说明",
+     "summary": "原神7.3版本「她所深爱的事物」现已推出，带来了全新角色阿娜丝塔西亚与达妮卡、全新的魔神任务及区域。官方将发放总计600原石作为版本更新及问题修复补偿。",
+     "highlights": [
+      "全新限定五星角色：阿娜丝塔西亚（冰）、达妮卡（雷）",
+      "全新魔神任务第七章第七幕与第八幕永久开放",
+      "新增强敌「梅塔特隆」与「海星奇美拉」",
+      "新增武器与圣遗物套装",
+      "七圣召唤玩法更新及「修行间·妙局巧解」上线"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了部分魔神任务与世界任务无法推进的问题",
+      "修复了部分角色的技能特效与模型表现异常",
+      "修复了联机模式及群星海相关的视觉错误"
+     ]
+    },
+    "pt": {
+     "title": "Atualização da Versão 7.3 \"O Mundo que Ela Amava\"",
+     "summary": "A Versão 7.3 de Genshin Impact \"O Mundo que Ela Amava\" chegou com novos personagens, Anastasia e Danica, novas Missões do Arconte e novas áreas. Um total de 600 Gemas Essenciais será distribuído como compensação de manutenção e correção de bugs.",
+     "highlights": [
+      "Novos personagens de 5 estrelas: Anastasia (Cryo) e Danica (Electro)",
+      "Novas Missões do Arconte (Capítulo VII, Atos VII e VIII)",
+      "Novos chefes: Metatron e Quimera Estrela-do-Mar",
+      "Novas armas e conjuntos de artefatos",
+      "Atualizações no Chamado Sagrado dos Sete, incluindo novas cartas"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigidos problemas que impediam a conclusão de certas Missões do Arconte e do Mundo",
+      "Corrigidos erros em efeitos de habilidades e modelagem de personagens",
+      "Corrigidos bugs visuais relacionados ao Modo Cooperativo e ao Mar Estelar"
+     ]
+    }
+   }
+  },
+  {
    "gid": "tft:/ko-kr/news/game-updates/teamfight-tactics-patch-19-2",
    "appid": "tft",
    "game": "전략적 팀 전투",
@@ -16950,13 +17413,13 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15 'Twisted Empire'",
-     "summary": "Battlegrounds Season 15 begins on December 1 with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change)",
+     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1, Battlegrounds Rating reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Misha (Hero Power 'Sharpened Strategy')",
-      "Return of the Timewarp Tavern: purchase special cards using Chronum on turns 6 and 9",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds ratings reset",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Origin of Elements (Tavern Spells that synergize well with Elementals)",
+      "New heroes: Eternus, Boss Vancleef (Hero Power: 'Sharp Strategy')",
+      "Timewarp Tavern returns: Purchase special cards with Chronum on turns 6 and 9",
       "Trinkets rotated out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
@@ -26203,19 +26666,19 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Umamusume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Ines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Uma Musume October 30 Update",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fuzin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Ines Fujin",
+      "★3 Aines Fuzin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
+      "Event: \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing in home screen voices and training events",
-      "Fixed line break issue in Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing issues in home screen voices and training events",
+      "Fixed line breaks in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -30736,7 +31199,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -33946,9 +34409,9 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and held items for Regulation M-C have been added, and battle balance has been adjusted. New features such as Battle Log viewing and Battle Data on the selection screen have been added.",
+     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include battle log viewing and battle data display on the selection screen.",
      "highlights": [
-      "Added Regulation M-C Pokémon and held items",
+      "Added Pokémon and held items for Regulation M-C",
       "New feature: Battle Log (records all actions in the current battle)",
       "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
@@ -33956,13 +34419,13 @@
       "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Cannot use Pound",
-      "Duraludon: Cannot use Mirror Coat and Metal Burst",
-      "Wish PP 12 → 8",
-      "Strength Sap PP 12 → 8"
+      "Politoed: Can no longer use Pound",
+      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
+      "Wish PP reduced from 12 to 8",
+      "Strength Sap PP reduced from 12 to 8"
      ],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -44163,7 +44626,7 @@
    }
   }
  ],
- "updated": 1797371019732,
+ "updated": 1797401672619,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -45206,6 +45669,7 @@
   "1851729137129838",
   "1851729137131989",
   "1851729137134699",
-  "1851729137134655"
+  "1851729137134655",
+  "genshin:167688"
  ]
 }
