@@ -416,6 +416,7 @@ console.log('추가', added, '총', db.items.length);
 // DISCORD_WEBHOOK_PATCH = 모든 새 글(패치·점검), DISCORD_WEBHOOK_EVENT = 쿠폰·이벤트 글만
 {
   const WP = process.env.DISCORD_WEBHOOK_PATCH, WE = process.env.DISCORD_WEBHOOK_EVENT;
+  const BOT = process.env.DISCORD_BOT_TOKEN;
   const news = fresh.map(g => db.items.find(i => i.gid === g)).filter(Boolean).slice(0, 25);
   const PIDd = i => String(i.gid || i.url).replace(/[\/.#$\[\]]/g, '_').slice(0, 500);
   const day = t => t ? new Date(t * 1000).toISOString().slice(0, 10) : '?';
@@ -429,8 +430,13 @@ console.log('추가', added, '총', db.items.length);
     ...(i.img && { thumbnail: { url: i.img } }),
     footer: { text: 'Patchwork' }, timestamp: new Date(i.date * 1000).toISOString() });
   const post = async (hook, i) => {
-    try { const r = await fetch(hook, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ embeds: [embed(i)] }) });
-      if (!r.ok) console.error('디스코드 실패', r.status, (await r.text()).slice(0, 200)); } catch (e) { console.error('디스코드 실패', e.message); }
+    try { const r = await fetch(hook + (hook.includes('?') ? '&' : '?') + 'wait=true', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ embeds: [embed(i)] }) });
+      if (!r.ok) console.error('디스코드 실패', r.status, (await r.text()).slice(0, 200));
+      // 공지 채널이면 봇이 "발행" → 팔로우한 다른 서버로 전달 (웹훅은 스스로 발행 못 함, 채널당 시간당 10개 제한)
+      else if (BOT) { const m = await r.json();
+        const c = await fetch(`https://discord.com/api/v10/channels/${m.channel_id}/messages/${m.id}/crosspost`, { method: 'POST', headers: { authorization: 'Bot ' + BOT } });
+        if (!c.ok) console.error('디스코드 발행 실패', c.status, (await c.text()).slice(0, 200)); }
+    } catch (e) { console.error('디스코드 실패', e.message); }
     await sleep(1200);
   };
   for (const i of news) {
