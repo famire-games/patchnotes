@@ -1,6 +1,665 @@
 {
  "items": [
   {
+   "gid": "1852363463730017",
+   "appid": 381210,
+   "game": "데드 바이 데이라이트",
+   "date": 1797519766,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463730017",
+   "origTitle": "Live Balance Update | December 17, 2026",
+   "title": "12월 17일 실시간 밸런스 업데이트",
+   "summary": "데드 바이 데이라이트의 살인마인 군단, 처형자, 웨스커, 해골 상대를 대상으로 한 실시간 밸런스 업데이트가 적용되었습니다.",
+   "highlights": [
+    "군단: 광기 폭주 게이지 충전 시간 증가 및 이동 속도 감소",
+    "처형자: 신성한 빛 재사용 대기시간 감소 및 열정 상태 지속 시간 증가",
+    "웨스커: 감염당 재사용 대기시간 조정",
+    "해골 상인: 이 속도 감소 상태 효과 지속 시간, 살인마 본능 지속 시간, 드론 조사 각도 증가"
+   ],
+   "buffs": [
+    "처형자: 신성한 빛 재사용 대기시간 단축 및 열정 상태 지속 시간 증가",
+    "웨스커: 감염당 재사용 대기시간 감소",
+    "해골 상인: 이 속도 감소 상태 효과 지속 시간, 살인마 본능 지속 시간, 드론 조사 각도 증가"
+   ],
+   "nerfs": [
+    "군단: 광기 폭주 게이지 충전 시간 증가 및 이동 속도 감소"
+   ],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Live Balance Update | December 17",
+     "summary": "A live balance update for Dead by Daylight brings adjustments to The Legion, The Judgment, The Mastermind, and The Skull Merchant based on data and player feedback.",
+     "highlights": [
+      "The Legion: Increased Feral Frenzy recharge time and decreased movement speed",
+      "The Judgment: Decreased Divine Light cooldown and increased Zealous state duration",
+      "The Mastermind: Adjusted per-infection cooldown",
+      "The Skull Merchant: Increased Hindered duration, Killer Instinct duration, and Drone Inspection angle"
+     ],
+     "buffs": [
+      "The Judgment: Decreased Divine Light cooldown and increased Zealous state duration",
+      "The Mastermind: Decreased per-infection cooldown",
+      "The Skull Merchant: Increased Hindered duration, Killer Instinct duration, and Drone Inspection angle"
+     ],
+     "nerfs": [
+      "The Legion: Increased Feral Frenzy recharge time and decreased movement speed"
+     ],
+     "fixes": []
+    },
+    "ja": {
+     "title": "ライブバランスアップデート（12月17日）",
+     "summary": "『Dead by Daylight』にて、キラーであるリージョン、処刑人、ウェ스커（マスターマインド）、スカルマーチャントの調整を行うライブバランスアップデートが実施されました。",
+     "highlights": [
+      "リージョン：狂気発動のゲージチャージ時間を増加し、移動速度を低下",
+      "処刑人：神聖な光のクールダウンを短縮し、熱情状態の持続時間を延長",
+      "マスターマインド：感染ごとのクールダウンを調整",
+      "スカルマーチャント：移動速度低下の持続時間、キラー本能の持続時間、ドローン調査角度を増加"
+     ],
+     "buffs": [
+      "処刑人：神聖な光のクールダウン短縮、熱情状態の持続時間延長",
+      "マスターマインド：感染ごとのクールダウン短縮",
+      "スカルマーチャント：移動速度低下の持続時間、キラー本能の持続時間、ドローン調査角度の増加"
+     ],
+     "nerfs": [
+      "リージョン：狂気発動のゲージチャージ時間増加、移動速度低下"
+     ],
+     "fixes": []
+    },
+    "zh": {
+     "title": "实时平衡性更新 | 12月17日",
+     "summary": "《黎明杀机》发布了实时平衡性更新，根据内部数据和玩家反馈对军团、处刑者、威斯克和骷髅商贩进行了调整。",
+     "highlights": [
+      "军团：增加狂怒充能时间并减少移动速度",
+      "处刑者：减少神圣之光冷却时间并增加狂热状态持续时间",
+      "威斯克：调整每次感染的冷却时间",
+      "骷髅商贩：增加迟缓状态效果持续时间、杀人鬼本能持续时间以及无人机检查角度"
+     ],
+     "buffs": [
+      "处刑者：减少神圣之光冷却时间，增加狂热状态持续时间",
+      "威斯克：减少每次感染的冷却时间",
+      "骷髅商贩：增加迟缓状态持续时间、杀人鬼本能持续时间、无人机检查角度"
+     ],
+     "nerfs": [
+      "军团：增加狂怒充能时间，减少移动速度"
+     ],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização de Balanceamento | 17 de dezembro",
+     "summary": "Uma atualização de balanceamento ao vivo em Dead by Daylight traz ajustes para A Legião, O Carrasco, O Mestre da Mente e A Comerciante de Caveiras com base em dados e feedback dos jogadores.",
+     "highlights": [
+      "A Legião: Aumento no tempo de recarga do Frenesi Feral e redução na velocidade de movimento",
+      "O Carrasco: Redução no tempo de recarga da Luz Divina e aumento na duração do estado Zeloso",
+      "O Mestre da Mente: Ajuste no tempo de recarga por infecção",
+      "A Comerciante de Caveiras: Aumento na duração do efeito Lentidão, duração do Instinto de Assassino e ângulo de inspeção do Drone"
+     ],
+     "buffs": [
+      "O Carrasco: Redução do tempo de recarga da Luz Divina e aumento da duração do estado Zeloso",
+      "O Mestre da Mente: Redução do tempo de recarga por infecção",
+      "A Comerciante de Caveiras: Aumento na duração de Lentidão, Instinto de Assassino e ângulo de inspeção"
+     ],
+     "nerfs": [
+      "A Legião: Aumento do tempo de recarga do Frenesi Feral e redução da velocidade de movimento"
+     ],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1852363463729669",
+   "appid": 236390,
+   "game": "워 썬더",
+   "date": 1797516148,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463729669",
+   "origTitle": "Update 2.63.0.15",
+   "title": "워 썬더 업데이트 2.63.0.15",
+   "summary": "워 썬더 2.63.0.15 업데이트가 적용되어 항공기, 지상 장비, 해군 함정, 임무 및 인터페이스 관련 여러 버그가 수정되고 기능이 개선되었습니다. Fokker D.VII와 SPAD S.XIII의 연구 트리 오류가 해결되었으며, 일부 미사일 및 유도 폭탄의 시인성과 기능이 개선되었습니다.",
+   "highlights": [
+    "항공기 및 미사일 관련 버그 수정 및 신규 기능 추가",
+    "지상 장비 VBCI/T40 정찰 드론 열화상 추가",
+    "해군 함정 잠수함 파괴 전투 보상 집계 수정",
+    "철조망(Iron Range) 지상 타격 임무 순환 제외",
+    "J-35 전용 사전 양산형 위장색 추가"
+   ],
+   "buffs": [],
+   "nerfs": [
+    "철조망(Iron Range) 임무가 항공 아케이드 전투 로테이션에서 임시 제외됨"
+   ],
+   "fixes": [
+    "Fokker D.VII 및 SPAD S.XIII 연구 트리 및 이용 불가 오류 수정",
+    "J-35 레이더 미사일 유도 끊김 현상 수정",
+    "MiG-29M2 및 MiG-35 드래그 슈트 미표시 오류 수정",
+    "GB6A, Kh-69, Kh-59MK2 미사일 발사 직후 소실 버그 수정",
+    "전투 중 화면에 귓속말이 표시되던 버그 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "War Thunder Update 2.63.0.15",
+     "summary": "War Thunder Update 2.63.0.15 brings various bug fixes and improvements for aircraft, ground vehicles, naval vessels, missions, and the interface. Notable changes include fixing research tree errors for certain aircraft, adding thermals to the VBCI/T40 scout UAV, and resolving missile launching issues.",
+     "highlights": [
+      "Bug fixes and improvements for aircraft and missiles",
+      "Added thermals to the VBCI/T40 scout UAV scout drone",
+      "Fixed submarine destruction not counting toward battle rewards",
+      "Removed [Ground Strike] Iron Range from Air Arcade rotation",
+      "Added a Pre-production camouflage for the J-35"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "[Ground Strike] Iron Range mission temporarily removed from Air Arcade rotation"
+     ],
+     "fixes": [
+      "Fixed research tree and availability bugs for Fokker D.VII and SPAD S.XIII",
+      "Fixed J-35 radar losing missile target cueing after scan mode switch",
+      "Fixed missing drag chute on MiG-29M2 and MiG-35",
+      "Fixed GB6A, Kh-69, and Kh-59MK2 missiles disappearing after launch",
+      "Fixed private messages displaying on screen during battle"
+     ]
+    },
+    "ja": {
+     "title": "War Thunder アップデート 2.63.0.15",
+     "summary": "War Thunderのアップデート2.63.0.15が配信され、航空機、地上車両、艦艇、ミッション、インターフェースに関する多数のバグ修正と改善が行われました。Fokker D.VIIやSPAD S.XIIIの研究ツリーの不具合修正、VBCI/T40の偵察ドローンへの熱線映像追加などが実施されています。",
+     "highlights": [
+      "航空機およびミサイル関連の不具合修正と機能追加",
+      "VBCI/T40の偵察ドローンに熱線映像を追加",
+      "潜水艦の撃破が戦闘報酬にカウントされない不具合を修正",
+      "[地上攻撃] アイアン・レンジを空戦アーケードのローテーションから一時除外",
+      "J-35に「試作迷彩」を追加"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "[地上攻撃] アイアン・レンジミッションを空戦アーケードのローテーションから除外"
+     ],
+     "fixes": [
+      "Fokker D.VIIとSPAD S.XIIIの研究ツリーと利用不可の不具合を修正",
+      "J-35のレーダーがミサイル誘導を失う不具合を修正",
+      "MiG-29M2およびMiG-35のドラッグシュート未表示を修正",
+      "GB6A、Kh-69、Kh-59MK2ミサイルが発射直後に消える不具合を修正",
+      "戦闘中にプライベートメッセージが画面に表示される不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "战争雷霆 2.63.0.15 更新",
+     "summary": "战争雷霆发布了 2.63.0.15 更新，对航空载具、地面载具、海军舰艇、任务以及界面进行了多项修复与改进。主要内容包括修复了部分飞机的科技树错误、为 VBCI/T40 的侦察无人机添加了热成像，以及解决了多种导弹和制导炸弹的相关Bug。",
+     "highlights": [
+      "航空载具与导弹相关Bug修复及功能添加",
+      "为 VBCI/T40 的侦察无人机添加热成像",
+      "修复潜水舰被摧毁不计入战斗奖励的问题",
+      "将[对地攻击]铁岭地图从空战街机轮换中移除",
+      "为 J-35 添加“生产前涂装”迷彩"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "[对地攻击]铁岭任务暂时从空战街机模式轮换中移除"
+     ],
+     "fixes": [
+      "修复 Fokker D.VII 与 SPAD S.XIII 科技树及无法使用错误",
+      "修复 J-35 切换扫描模式后雷达停止引导导弹的目标的问题",
+      "修复 MiG-29M2 与 MiG-35 减速伞不显示的问题",
+      "修复 GB6A、Kh-69、Kh-59MK2 导弹发射后立即消失的问题",
+      "修复战斗中私聊信息显示在屏幕上的问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização 2.63.0.15 do War Thunder",
+     "summary": "A atualização 2.63.0.15 do War Thunder traz diversas correções de bugs e melhorias para aeronaves, veículos terrestres, navios, missões e interface. As principais mudanças incluem a correção de árvores de pesquisa para certas aeronaves, adição de termais no drone de reconhecimento do VBCI/T40 e correções de mísseis.",
+     "highlights": [
+      "Correções de bugs e melhorias em aeronaves e mísseis",
+      "Adicionados visores termais ao drone de reconhecimento do VBCI/T40",
+      "Corrigida a destruição de submarino não contar como ação ativa para recompensas",
+      "Removida a missão [Ataque Terrestre] Iron Range da rotação de Batalhas Arcade Aéreas",
+      "Adicionada camuflagem de pré-produção para o J-35"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "Missão [Ataque Terrestre] Iron Range removida temporariamente da rotação Arcade Aérea"
+     ],
+     "fixes": [
+      "Corrigido bug na árvore de pesquisa e indisponibilidade do Fokker D.VII e SPAD S.XIII",
+      "Corrigido radar do J-35 parando de guiar mísseis após mudar o modo de varredura",
+      "Corrigido paraquedas de frenagem não exibido no MiG-29M2 e MiG-35",
+      "Corrigido sumiço dos mísseis GB6A, Kh-69 e Kh-59MK2 logo após o lançamento",
+      "Corrigido erro que exibia mensagens privadas na tela durante a batalha"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1852363463729453",
+   "appid": 1172620,
+   "game": "씨 오브 시브즈",
+   "date": 1797513828,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463729453",
+   "origTitle": "Sea of Thieves Release Notes – Hotfix 3.10.0.1",
+   "title": "씨 오브 시브즈 핫픽스 3.10.0.1 업데이트",
+   "summary": "씨 오브 시브즈 핫픽스 3.10.0.1이 배포되어 핵심 오디오 우선순위 개선, 팩션 전투 제한 적용, 그리고 다양한 버그가 수정되었습니다. 북유럽 지역 플레이어의 매칭 시간도 단축되었습니다.",
+   "highlights": [
+    "핵심 오디오 효과 우선순위 상향",
+    "팩션 전투 제한 서버 전체 일관 적용",
+    "북유럽 지역 매칭 시간 개선"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "킬 홀 요새 보물 금고 보상 수정",
+    "화염 소리로 인한 오디오 음영 현상 수정",
+    "갈고리 총 및 수영 오디오 누락 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Sea of Thieves Hotfix 3.10.0.1 Update",
+     "summary": "The Sea of Thieves Hotfix 3.10.0.1 is now live, bringing audio priority improvements, consistent Faction Battle limits, and various bug fixes. Nordic players will also experience improved matchmaking times.",
+     "highlights": [
+      "Increased priority for key audio effects",
+      "Consistent Faction Battle limits enforced",
+      "Improved matchmaking times for Nordic players"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Keel Haul Fort vault treasure fixed",
+      "Muffled audio bug when nearby pirates are on fire fixed",
+      "Fixed audio for swimming and Grapple Gun"
+     ]
+    },
+    "ja": {
+     "title": "シー・オブ・シーヴス ホットフィックス 3.10.0.1 アップデート",
+     "summary": "「シー・オブ・シーヴス」ホットフィックス 3.10.0.1が配信され、主要オーディオの優先度向上、陣営戦制限の適用、および各種バグ修正が行われました。北部欧州地域でのマッチング時間も改善されました。",
+     "highlights": [
+      "主要なオーディオ効果の優先度向上",
+      "陣営戦の制限がサーバー全体で一貫して適用",
+      "北部欧州地域でのマッチング時間改善"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "キール・ホール要塞の金庫にある宝物の修正",
+      "近くの海賊の炎上によるこもった音声の修正",
+      "泳ぎやグラップルガンの音声修正"
+     ]
+    },
+    "zh": {
+     "title": "盗贼之海 3.10.0.1 热修更新",
+     "summary": "《盗贼之海》现已推出 3.10.0.1 热修补丁，提升了关键音效的优先级，强制执行了阵营战限制，并修复了多项错误。同时，北欧地区的玩家匹配时间也得到了改善。",
+     "highlights": [
+      "提升关键音效的播放优先级",
+      "服务器间一致执行阵营战限制",
+      "改善北欧地区玩家的匹配时间"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复Keel Haul堡垒金库宝藏问题",
+      "修复附近海盗着火导致的音频沉闷问题",
+      "修复游泳和爪钩枪的音效问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização do Hotfix 3.10.0.1 de Sea of Thieves",
+     "summary": "O Hotfix 3.10.0.1 de Sea of Thieves já está disponível, trazendo melhorias de prioridade de áudio, limites consistentes de Batalhas de Facção e várias correções de bugs. Os jogadores da região Nórdica também notarão melhorias no tempo de matchmaking.",
+     "highlights": [
+      "Aumento da prioridade de efeitos sonoros principais",
+      "Limites de Batalha de Facção aplicados consistentemente",
+      "Melhoria nos tempos de matchmaking para jogadores nórdicos"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Tesouro do cofre de Keel Haul Fort corrigido",
+      "Correção de áudio abafado ao ver piratas pegando fogo",
+      "Correção de áudio para natação e Arma de Gancho"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1852363463728820",
+   "appid": 2507950,
+   "game": "델타 포스",
+   "date": 1797505208,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463728820",
+   "origTitle": "Winter rewards keep coming! AZ3 - Supercritical opens for a limited time.",
+   "ev": {
+    "s": 1797552000,
+    "e": 1801007999
+   },
+   "title": "델타 포스 겨울 이벤트 및 AZ3 - 슈퍼크리티컬 오픈",
+   "summary": "델타 포스가 무점검 업데이트를 통해 신규 작전 모드 'AZ3 - 슈퍼크리티컬'과 다양한 겨울 이벤트, 상점 럭키 드로우를 시작했습니다. 또한 12 Gauge 슬러그 AP-20 탄환이 전면전에서 적용되지 않던 문제가 수정되었습니다.",
+   "highlights": [
+    "신규 작전 모드 'AZ3 - 슈퍼크리티컬' 추가 (작전 레벨 30 이상, 진입 비용 60만 테크닉 알로이)",
+    "‘겨울 나무 아래서’, ‘메리 루트마스’, ‘타즈의 보급품’ 등 다양한 겨울 이벤트 개최",
+    "전면전 신규 제한 모드 '버팀목(Stand Your Ground)' 및 아케이드 모드 로테이션 오픈",
+    "'프로즌 버스(Frozen Verse)' 외형 럭키 드로우 및 7일 출석 보상 이벤트 진행",
+    "12 Gauge 슬러그 AP-20 탄환 오류 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "전면전에서 12 Gauge 슬러그 AP-20 탄환이 효과가 없던 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Delta Force Winter Events and AZ3 - Supercritical Open",
+     "summary": "Delta Force has released a zero-downtime update introducing the new Operations mode 'AZ3 - Supercritical', various winter events, and a new store lucky draw. Additionally, a bug where the 12 Gauge Slug AP-20 ammo had no effect in Warfare has been fixed.",
+     "highlights": [
+      "New Operations mode 'AZ3 - Supercritical' added (Requires Operations Level 30, Entry Value 600,000 Tekniq Alloys)",
+      "Various winter events including 'Under the Winter Tree', 'Merry Lootmas', and 'Taj's Supplies' launched",
+      "New limited-time Warfare mode 'Stand Your Ground' and Holiday Arcade rotation open",
+      "'Frozen Verse' appearance lucky draw and 7-Day Login Rewards event available",
+      "Fixed an issue with 12 Gauge Slug AP-20 ammo in Warfare"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed an issue where 12 Gauge Slug AP-20 ammo had no effect in Warfare."
+     ]
+    },
+    "ja": {
+     "title": "デルタフォース 冬季イベントおよびAZ3 - スーパークリティカル実装",
+     "summary": "デルタフォースはメンテナンスなしのアップデートを実施し、新オペレーションモード「AZ3 - スーパークリティカル」、様々な冬季イベント、ストアのラッキードローを開始しました。また、ウォーフェアで12ゲージスラッグAP-20弾が機能していなかった不具合が修正されました。",
+     "highlights": [
+      "新オペレーションモード「AZ3 - スーパークリティカル」追加（オペレーションレベル30以上、入場コスト60万テクニックアロイ）",
+      "「冬の木の下で」「メリー・ルートマス」「タズの補給品」などの冬季イベントを開催",
+      "ウォーフェアの新期間限定モード「スタンド・ユア・గ్రౌンド」およびホリデーアーケードがオープン",
+      "「フロゾン・バース」外観ラッキードローおよび7日間ログイン報酬イベントを実施",
+      "ウォーフェアにおける12ゲージスラッグAP-20弾の不具合を修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "ウォーフェアで12ゲージスラッグAP-20弾が効果を持たない問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "三角洲行动冬季活动开启及AZ3 - 超临界上线",
+     "summary": "《三角洲行动》现已进行不停机更新，推出了全新突袭模式“AZ3 - 超临界”、丰富的冬季活动以及外观抽奖。同时，修复了战术打法中12号口径슬러그 AP-20子弹无效的问题。",
+     "highlights": [
+      "新增突袭模式“AZ3 - 超临界”（突袭等级达到30级解锁，入场门槛60万泰克尼克合金）",
+      "开启“冬树之下”、“快乐摸金”、“塔兹的补给”等冬季系列活动",
+      "上线全面战场限时新模式“坚守阵地”及节日轮换街机模式",
+      "推出“寒霜诗篇”外观抽奖及7日登录奖励活动",
+      "修复了全面战场中12号口径霰弹枪AP-20弹药无效的问题"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了全面战场中12号口径슬러그 AP-20弹药没有效果的问题"
+     ]
+    },
+    "pt": {
+     "title": "Eventos de Inverno e AZ3 - Supercrítico no Delta Force",
+     "summary": "O Delta Force lançou uma atualização sem interrupção de servidores trazendo o novo modo de Operações 'AZ3 - Supercrítico', vários eventos de inverno e um sorteio na loja. Além disso, foi corrigido um problema em que a munição Slug AP-20 de Calibre 12 não surtia efeito no modo Guerra.",
+     "highlights": [
+      "Adicionado o novo modo de Operações 'AZ3 - Supercrítico' (Requer Nível de Operações 30, Valor de Entrada de 600.000 Ligas Tekniq)",
+      "Lançamento de diversos eventos de inverno, incluindo 'Sob a Árvore de Inverno', 'Natal de Lúten' e 'Suprimentos do Taj'",
+      "Abertura do novo modo por tempo limitado no modo Guerra 'Mantenha sua Posição' e rotação de Fliper Tático",
+      "Disponíveis o sorteio de aparências 'Verso Congelado' e o evento de Recompensas de Login de 7 Dias",
+      "Corrigido um problema com a munição Slug AP-20 de Calibre 12 no modo Guerra"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um problema em que a munição Slug AP-20 de Calibre 12 não tinha efeito no modo Guerra."
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1852363463728632",
+   "appid": 2074920,
+   "game": "퍼스트 디센던트",
+   "date": 1797502289,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463728632",
+   "origTitle": "The First Descendant Hotfix 1.4.12b",
+   "maint": {
+    "s": 1797501600,
+    "e": null
+   },
+   "title": "퍼스트 디센던트 핫픽스 1.4.12b 안내",
+   "summary": "퍼스트 디센던트 핫픽스 1.4.12b가 적용되었습니다. 본 패치는 별도의 클라이언트 다운로드 없이 게임 접속 시 자동으로 반영됩니다.",
+   "highlights": [
+    "클라이언트 업데이트 없는 무중단 패치 적용",
+    "윈터 패스 관련 오류 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "윈터 패스 도전 과제가 표시되지 않던 현상 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "The First Descendant Hotfix 1.4.12b",
+     "summary": "Hotfix 1.4.12b for The First Descendant has been released. This patch is applied without a client update, allowing immediate access upon reconnecting.",
+     "highlights": [
+      "Patch applied without client download",
+      "Winter Pass issue resolved"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed an issue where Winter Pass challenges were not displayed"
+     ]
+    },
+    "ja": {
+     "title": "The First Descendant ホットフィックス 1.4.12bのお知らせ",
+     "summary": "『ザ・ファースト・ディセンダン-ト』ホットフィックス 1.4.12bが適用されました。本パッチはクライアントのダウンロードなしで適用されます。",
+     "highlights": [
+      "クライアント更新なしのパッチ適用",
+      "ウィンターパスの不具合修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "ウィンターパスの挑戦課題が表示されなかった現象を修正"
+     ]
+    },
+    "zh": {
+     "title": "第一后裔热修 1.4.12b 公告",
+     "summary": "《第一后裔》热修 1.4.12b 现已上线。本次更新无需客户端下载，重新连接游戏即可应用。",
+     "highlights": [
+      "无需客户端下载的无缝热修",
+      "修复冬季通行证相关问题"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了冬季通行证挑战任务不显示的问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização 1.4.12b de The First Descendant",
+     "summary": "A atualização 1.4.12b de The First Descendant foi lançada. Este patch é aplicado sem a necessidade de baixar novos arquivos de cliente.",
+     "highlights": [
+      "Patch aplicado sem atualização de cliente",
+      "Correção de problema do Passe de Inverno"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um problema em que os desafios do Passe de Inverno não eram exibidos"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1852363463728594",
+   "appid": 2073850,
+   "game": "더 파이널스",
+   "date": 1797501673,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463728594",
+   "origTitle": "Update 12.8.0",
+   "title": "업데이트 12.8.0 출시",
+   "summary": "더 파이널스 12.8.0 업데이트가 적용되어 93R과 SR-84 무기 밸런스가 조정되었습니다. 또한 상점에 새로운 명절 테마 상품이 추가되었으며, 무료 번들인 '언더 랩 세트'를 게임 내 상점에서 받을 수 있습니다.",
+   "highlights": [
+    "93R 탄창 크기 및 유효 사거리 감소",
+    "SR-84 데미지 감소 및 헤드샷 배율 증가",
+    "무료 번들 '언더 랩 세트' 지급",
+    "일부 안경 외형이 공중에 뜨던 문제 수정"
+   ],
+   "buffs": [
+    "SR-84 (헤드샷 배율 x1.75에서 x2로 증가)"
+   ],
+   "nerfs": [
+    "93R (탄창 크기 27에서 24로 감소, 유효 사거리 감소)",
+    "SR-84 (데미지 130에서 122로 감소)"
+   ],
+   "fixes": [
+    "특정 안경 외형이 캐릭터 얼굴에 공중에 뜨던 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Update 12.8.0 Release",
+     "summary": "The 12.8.0 update for THE FINALS is now live, featuring balance adjustments for the 93R and SR-84 weapons. Additionally, new holiday items have arrived in the store along with a free 'Under Wrap Set' bundle available to claim.",
+     "highlights": [
+      "Reduced 93R magazine size and effective range",
+      "Adjusted SR-84 damage and headshot multiplier",
+      "Claimable free 'Under Wrap Set' bundle in-game",
+      "Fixed eyewear cosmetic floating issue"
+     ],
+     "buffs": [
+      "SR-84 (Increased headshot multiplier from x1.75 to x2)"
+     ],
+     "nerfs": [
+      "93R (Decreased magazine size from 27 to 24, decreased effective range)",
+      "SR-84 (Decreased damage from 130 to 122)"
+     ],
+     "fixes": [
+      "Fixed an issue which caused certain eyewear cosmetics to float on characters' faces"
+     ]
+    },
+    "ja": {
+     "title": "アップデート 12.8.0配信",
+     "summary": "『THE FINALS』にアップデート12.8.0が配信され、93RとSR-84の武器バランス調整が行われました。また、ストアに新しいホリデーアイテムが登場し、ゲーム内ストアで無料バンドル「アンダー・ラップ・セット」を受け取ることができます。",
+     "highlights": [
+      "93Rのマガジンサイズと有効射程の減少",
+      "SR-84のダメージ減少とヘッドショット倍率の増加",
+      "無料バンドル「アンダー・ラップ・セット」の配布",
+      "アイウェアの外見が浮いてしまう不具合の修正"
+     ],
+     "buffs": [
+      "SR-84 (ヘッドショット倍率をx1.75からx2に増加)"
+     ],
+     "nerfs": [
+      "93R (マガジンサイズを27から24に減少、有効射程の減少)",
+      "SR-84 (ダメージを130から122に減少)"
+     ],
+     "fixes": [
+      "特定のアイウェアコスメティックがキャラクターの顔に浮いてしまう不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "12.8.0 版本更新",
+     "summary": "《THE FINALS》现已推出 12.8.0 版本更新，对 93R 和 SR-84 武器进行了平衡性调整。此外，商店上架了全新的节日主题物品，玩家还可以在游戏内商店领取免费的“限时包装”套装。",
+     "highlights": [
+      "减少 93R 弹匣容量和有效射程",
+      "调整 SR-84 伤害并提高爆头倍率",
+      "可在游戏内商店领取免费“限时包装”套装",
+      "修复部分眼镜外观浮空的问题"
+     ],
+     "buffs": [
+      "SR-84 (爆头倍率从 x1.75 提高至 x2)"
+     ],
+     "nerfs": [
+      "93R (弹匣容量从 27 降至 24，减少有效射程)",
+      "SR-84 (伤害从 130 降至 122)"
+     ],
+     "fixes": [
+      "修复了导致某些眼镜外观在角色脸部浮空的问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização 12.8.0",
+     "summary": "A atualização 12.8.0 de THE FINALS já está no ar, trazendo ajustes de balanceamento para as armas 93R e SR-84. Além disso, novos itens festivos chegaram à loja junto com um pacote gratuito 'Conjunto Sob Encomenda' disponível para resgate.",
+     "highlights": [
+      "Reduzido o tamanho do pente e o alcance efetivo da 93R",
+      "Ajustados o dano e o multiplicador de tiro na cabeça da SR-84",
+      "Pacote gratuito 'Conjunto Sob Encomenda' resgatável no jogo",
+      "Corrigido problema de óculos flutuando no rosto"
+     ],
+     "buffs": [
+      "SR-84 (Aumentado o multiplicador de tiro na cabeça de x1.75 para x2)"
+     ],
+     "nerfs": [
+      "93R (Diminuído o tamanho do pente de 27 para 24, menor alcance efetivo)",
+      "SR-84 (Diminuído o dano de 130 para 122)"
+     ],
+     "fixes": [
+      "Corrigido um problema que fazia com que certos cosméticos de óculos flutuassem no rosto dos personagens"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1852363463728347",
+   "appid": 1973530,
+   "game": "림버스 컴퍼니",
+   "date": 1797497269,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463728347",
+   "origTitle": "Notice: Known Issues Following the Dec. 17th, 2026 Scheduled Update",
+   "title": "12월 17일 업데이트 알려진 오류 안내",
+   "summary": "12월 17일 정기 업데이트 이후 확인된 오류에 대한 안내입니다. 해당 오류는 핫픽스로 해결이 불가능하여 오는 12월 24일 목요일 정기 업데이트를 통해 수정될 예정입니다. 이용에 불편을 드려 죄송합니다.",
+   "highlights": [
+    "'Reflectrial][lairtcelfeR - Spring Cultivation' 보스 유닛 페이즈 전환 후 아군 '원호 방어' 효과 미적용 현상 안내",
+    "핫픽스로 해결이 불가하여 12월 24일(목) 정기 업데이트 시 수정 예정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "'Reflectrial][lairtcelfeR - Spring Cultivation' 보스 유닛 페이즈 전환 후 아군 '원호 방어' 효과가 작동하지 않는 현상"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Notice: Known Issues Following the Dec. 17th Update",
+     "summary": "This is a notice regarding a known issue identified after the Dec. 17th scheduled update. As this issue cannot be resolved via a hotfix, it is scheduled to be fixed with the Dec. 24th (Thu) scheduled update. We sincerely apologize for the inconvenience.",
+     "highlights": [
+      "Issue where allied units' 'Assist Defense' stops working after the boss unit in 'Reflectrial][lairtcelfeR - Spring Cultivation' transitions to the next phase",
+      "Scheduled to be fixed during the Dec. 24th (Thu) update as it cannot be resolved via hotfix"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "An issue where allied units' 'Assist Defense' effect stops functioning after the boss unit in 'Reflectrial][lairtcelfeR - Spring Cultivation' transitions to the next phase"
+     ]
+    },
+    "ja": {
+     "title": "12月17일アップデート後の既知の不具合に関するご案内",
+     "summary": "12月17日の定期アップデート以降に確認された不具合についてのご案内です。本不具合はホットフィックスでの修正が困難なため、12月24日(木)の定期アップデートにて修正される予定です。ご不便をおかけし誠に申し訳ございません。",
+     "highlights": [
+      "「Reflectrial][lairtcelfeR - Spring Cultivation」のボスユニットのフェーズ移行後、味方の「支援防御」効果が機能しなくなる現象",
+      "ホットフィックスで修正できないため、12月24日(木)の定期アップデートにて修正予定"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "「Reflectrial][lairtcelfeR - Spring Cultivation」のボスユニットフェーズ移行後、味方の「支援防御」効果が機能しなくなる現象"
+     ]
+    },
+    "zh": {
+     "title": "12月17日更新已知问题说明",
+     "summary": "以下是关于12月17日定期更新后确认的已知问题的说明。由于该问题无法通过热修复解决，因此计划在12月24日（周四）的定期更新中进行修复。对于给您带来的不便，我们深表歉意。",
+     "highlights": [
+      "在“Reflectrial][lairtcelfeR - Spring Cultivation”首领单位转换阶段后，友方单位的“支援防御”效果停止运作的问题",
+      "无法通过热修复解决，计划于12月24日（周四）定期更新时修复"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "在“Reflectrial][lairtcelfeR - Spring Cultivation”首领单位转换阶段后，友方单位的“支援防御”效果停止运作的问题"
+     ]
+    },
+    "pt": {
+     "title": "Aviso: Problemas Conhecidos Após a Atualização de 17 de Dezembro",
+     "summary": "Este é um aviso sobre um problema conhecido identificado após a atualização agendada de 17 de dezembro. Como este problema não pode ser resolvido por meio de hotfix, ele está programado para ser corrigido na atualização de 24 de dezembro (qui). Pedimos sinceras desculpas pelo inconveniente.",
+     "highlights": [
+      "Problema em que o efeito de 'Defesa de Assistência' das unidades aliadas para de funcionar após a unidade chefe em 'Reflectrial][lairtcelfeR - Spring Cultivation' fazer a transição de fase",
+      "Programado para ser corrigido na atualização de 24 de dezembro (qui) pois não pode ser resolvido via hotfix"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Problema em que o efeito de 'Defesa de Assistência' das unidades aliadas para de funcionar após a unidade chefe em 'Reflectrial][lairtcelfeR - Spring Cultivation' transicionar para a próxima fase"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463728279",
    "appid": 2139460,
    "game": "원스 휴먼",
@@ -20118,14 +20777,14 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Hearthstone 37.2 Patch Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins with the 37.2 patch on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also open. (Based on the official preview; final content is subject to change)",
+     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
+     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out this season. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds Rating reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Misha (Hero Power 'Sharp Strategy')",
-      "Return of the Timewarp Tavern: purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotated out of the season, Stealth keyword excluded from the bonus pool",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1st; Battlegrounds ratings reset",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Origin of Elements (Tavern Spells that synergize well with Elementals)",
+      "New heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
+      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -29371,19 +30030,19 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Umamusume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Ines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Uma Musume October 30 Update",
+     "summary": "In an unmaintained update, the new playable ★3 Uma Musume Aines Fujin and new support card banners were released, and the \"Agnes Tachyon's Factor Research\" event began.",
      "highlights": [
-      "★3 Ines Fujin",
+      "★3 Aines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
+      "Event: \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in Home voices and training events",
-      "Fixed line break issue in Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing errors in home screen voices and training events",
+      "Fixed line breaks in the Tamamo Cross SSR episode"
      ]
     }
    }
@@ -33904,7 +34563,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -37114,23 +37773,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the team selection screen.",
+     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the team preview screen.",
      "highlights": [
       "Added Pokémon and held items for Regulation M-C",
-      "New feature: Log View (records all actions of the current battle)",
-      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "New feature: Battle Log (records all actions taken in the current battle)",
+      "New feature: Team Preview Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Slash can now be used"
+      "Can now use Slash"
      ],
      "nerfs": [
-      "Politoed: Cannot use Scratch",
-      "Archaludon: Cannot use Mirror Coat and Metal Burst",
-      "Wish PP 12 → 8",
-      "Strength Sap PP 12 → 8"
+      "Politoed: Can no longer use Pound",
+      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
+      "Wish PP changed from 12 to 8",
+      "Strength Sap PP changed from 12 to 8"
      ],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -47331,7 +47990,7 @@
    }
   }
  ],
- "updated": 1797496158390,
+ "updated": 1797525327867,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -48386,6 +49045,8 @@
   "1852363463724326",
   "maplestory-ev:1446",
   "maplestory-ev:1444",
-  "1852363463728198"
+  "1852363463728198",
+  "1852363463728866",
+  "1852363463728721"
  ]
 }
