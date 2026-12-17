@@ -1,6 +1,344 @@
 {
  "items": [
   {
+   "gid": "ow2:2026-12-18",
+   "appid": "ow2",
+   "game": "오버워치",
+   "date": 1797562800,
+   "url": "https://overwatch.blizzard.com/ko-kr/news/patch-notes/",
+   "origTitle": "오버워치 패치 노트 - 2026년 12월 18일",
+   "ev": {
+    "s": 1797984000,
+    "e": 1799193599
+   },
+   "title": "오버워치 패치 노트 - 2026년 12월 18일",
+   "summary": "오버워치 버그 수정 업데이트가 적용되었으며, 모든 리플레이 코드가 초기화되었습니다. 또한 12월 23일부터 즐거운 연말 이벤트가 시작되어 매일 도전 과제를 통해 전리품 상자를 획득할 수 있습니다. 6v6 모드의 밸런스 패치도 추후 공개될 예정입니다.",
+   "highlights": [
+    "버그 수정 업데이트 적용 및 리플레이 코드 초기화",
+    "'즐거운 연말' 이벤트 일정 공개 (12월 23일~2027년 1월 5일)",
+    "추후 6v6 밸런스 패치 예고"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "'기다리는 동안' 활동 누락 이미지 수정",
+    "드라이브 보상 이미지 및 시그니처 꾸미기 요소 표시 수정",
+    "소전 및 허드슨의 사격 지형 걸림 현상 수정",
+    "허드슨의 과도한 피해 완화 현상 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Overwatch Patch Notes - December 18, 2026",
+     "summary": "A bug fix update has been released for Overwatch, clearing all replay codes. The Winter Wonderland event runs from December 23 to January 5, 2027, offering daily challenges and loot boxes. A 6v6 balance patch is also planned for the near future.",
+     "highlights": [
+      "Bug fix update released and replay codes cleared",
+      "Winter Wonderland event announced (Dec 23 - Jan 5, 2027)",
+      "Upcoming 6v6 balance patch teased"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed missing images in 'While You Wait' activities",
+      "Fixed Drive reward images and signature cosmetic display",
+      "Fixed Sojourn and Hudson weapon shots catching on terrain",
+      "Fixed Hudson mitigating excessive damage"
+     ]
+    },
+    "ja": {
+     "title": "オーバーウォッチ パッチノート - 2026年12月18日",
+     "summary": "オーバーウォッチのバグ修正アップデートが配信され、すべてのリプレイコードがリセットされました。また、12月23日から「楽しさいっぱいの年末」イベントが開催され、デイリーチャレンジで報酬を獲得できます。6v6のバランス調整パッチも近日中に予定されています。",
+     "highlights": [
+      "バグ修正アップデート配信とリプレイコードの削除",
+      "「楽しさいっぱいの年末」イベント開催 (12月23日～2027年1月5日)",
+      "今後の6v6バランスパッチの予告"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "「待機中」アクティビティの画像抜けを修正",
+      "ドライブ報酬の画像とシグネチャー装飾の表示を修正",
+      "ソジョーンとハドソンの射撃が地形に引っかかる不具合を修正",
+      "ハドソンの過剰なダメージ軽減を修正"
+     ]
+    },
+    "zh": {
+     "title": "《守望先锋》更新说明 - 2026年12月18日",
+     "summary": "《守望先锋》推出了错误修复更新，所有回放代码已被清除。节日活动将于12月23日至2027年1月5日开启，玩家可通过每日挑战获取补给箱。官方还预告了即将到来的6v6平衡性补丁。",
+     "highlights": [
+      "发布错误修复更新并清除所有回放代码",
+      "公布节日活动时间（12月23日至2027年1月5日）",
+      "预告即将推出的6v6平衡性补丁"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复“排队等待时”活动中缺失的图片",
+      "修复了驱动奖励图片和标志性外观的显示",
+      "修复了索杰恩和哈德森的射击容易卡在周围地形上的问题",
+      "修复了哈德森能够减免过量伤害的问题"
+     ]
+    },
+    "pt": {
+     "title": "Notas do Patch de Overwatch - 18 de dezembro de 2026",
+     "summary": "Uma atualização de correção de bugs foi lançada para Overwatch, limpando todos os códigos de replay. O evento de fim de ano acontecerá de 23 de dezembro a 5 de janeiro de 2027, oferecendo caixas de espólio através de desafios diários. Um patch de balanceamento para o modo 6v6 também foi anunciado para breve.",
+     "highlights": [
+      "Atualização de correção de bugs lançada e códigos de replay apagados",
+      "Anúncio do evento de fim de ano (23 de dez. a 5 de jan. de 2027)",
+      "Prévia de um futuro patch de balanceamento para o 6v6"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigidas imagens ausentes nas atividades 'Enquanto Espera'",
+      "Corrigidas imagens de recompensa de Corrida e exibição de cosméticos",
+      "Corrigidos tiros de Sojourn e Hudson presos no terreno",
+      "Corrigido problema em que Hudson mitigava dano excessivo"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1852363463733708",
+   "appid": 2694490,
+   "game": "패스 오브 엑자일 2",
+   "date": 1797540532,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463733708",
+   "origTitle": "Path of Exile 2 Full Release - What We Are Working On",
+   "title": "패스 오브 엑자일 2 1.0 정식 출시 이후 개발 및 밸런스 개선 예정 사항",
+   "summary": "1.0 출시 이후 유저 피드백을 반영하여 정복자 리그 엔드게임 콘텐츠와 섀도우, 듀얼리스트의 밸런스 개선 작업이 진행 중입니다. 비활성화되었던 고유 아이템 복구와 신규 엔드게임 지도 및 은신처가 추가되며, 다가오는 며칠에 걸쳐 순차적으로 패치가 적용될 예정입니다.",
+   "highlights": [
+    "정복자 리그 엔드게임 부대 고용/업그레이드 골드 비용 50% 감소 및 골드 보상 상자 추가",
+    "아틀라스 영입 전초기지에 베테랑(+50%) 및 엘리트(+100%) 유닛 추가",
+    "일시 비활성화되었던 신규 고유 아이템 5종 활성화 및 9종의 신규 엔드게임 지도 추가",
+    "섀도우의 맵 클리어 능력 강화를 위한 덫, 중독, 칼날 소용돌이 스킬 및 보조 젬 개선",
+    "듀얼리스트 회오리바람(Cyclone) 기본 피해량 약 28% 증가 및 조작 편의성 대폭 개선",
+    "PS5 2인 로컬 협동(Couch-coop) 재활성화 및 연사형 석궁 스킬 마나 소모량 감소"
+   ],
+   "buffs": [
+    "엔드게임 부대 고용 및 업그레이드 골드 비용 50% 감소",
+    "회오리바람(Cyclone) 기본 피해량 약 28% 증가, 최소 집중 시간 및 후딜레이 대폭 단축",
+    "칼날 소용돌이 집중 유지 시 이동 속도 페널티 50% 완화 및 일반/마법 몬스터 상대 유지 시간 증가",
+    "역병의 전령 전파 대상 수 증가 및 코브라 채찍 메커니즘 개편으로 클리어 능력 강화",
+    "그림자 추출 망령의 백스탭 피해량 대폭 증가",
+    "연사 속도가 빠른 석궁 스킬들의 마나 소모량 감소"
+   ],
+   "nerfs": [],
+   "fixes": [
+    "세비라 처치 시 'The Reaper' 도전과제가 완료되지 않던 버그 수정 (/recheck_achievements 명령어로 소급 적용 가능)",
+    "악마 마도사가 격노의 유령 소환과 정상적으로 작동하지 않던 문제 수정",
+    "일부 엔드게임 지도가 기존 지도로 이동되던 문제 수정 및 액트 5 보스 지도 9종 재활성화",
+    "PS5 플랫폼에서 2인 로컬 협동(Couch-coop)이 비활성화되었던 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Path of Exile 2 Full Release - Upcoming Improvements & Balance Updates",
+     "summary": "Following feedback from the 1.0 launch, major improvements are being rolled out for the Conquerors League, Endgame progression, and Shadow/Duelist clear speeds. Several disabled unique items and endgame maps are being reintroduced alongside key bug fixes over the coming days.",
+     "highlights": [
+      "Conqueror's League unit recruitment and upgrade gold costs halved in Endgame, plus map owner gold caches added",
+      "Added Veteran (+50% Army Power) and Elite (+100% Army Power) troops to recruitment outposts",
+      "Re-enabled 5 previously disabled unique items and added 9 new Act 5 boss Endgame maps",
+      "Shadow clear speed improvements targeting Traps, Poison builds, and Blade Vortex",
+      "Cyclone buffed with ~28% increased base damage and significantly reduced channel/recovery delay",
+      "PS5 dual-account couch co-op re-enabled and high fire-rate Crossbow mana costs reduced"
+     ],
+     "buffs": [
+      "Halved gold cost for purchasing and upgrading Endgame army units",
+      "Cyclone base damage increased by ~28%; minimum channel time and post-channel action lock significantly shortened",
+      "Blade Vortex channeling movement speed penalty halved; blade duration extended against Normal/Magic monsters",
+      "Herald of Plague spreads to more targets; Cobra Lash reworked to spread non-necrotic poisons without consuming them",
+      "Shadow Extraction Shade Backstab damage significantly increased",
+      "Mana costs reduced for high fire-rate Crossbow skills"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "Fixed a bug where killing Sevira did not grant credit for 'The Reaper' challenge (can retroactive check via /recheck_achievements)",
+      "Fixed Demon Magus not working with Summon Raging Spirits",
+      "Fixed and re-enabled 9 Endgame maps containing Act 5 bosses that previously routed to existing maps",
+      "Re-enabled PS5 dual-account couch co-op in the upcoming patch"
+     ]
+    },
+    "ja": {
+     "title": "『Path of Exile 2』正式リリース後の改善・バランス調整予定について",
+     "summary": "1.0ローンチ後のフィードバックに基づき、コンカラーズリーグのバランス、シャドウやデュエリストのクリア性能向上などを順次展開します。一時無効化されていたユニークアイテムやエンドゲームマップの再開、各種バグ修正が近日中に適用されます。",
+     "highlights": [
+      "コンカラーズリーグのエンドゲーム部隊購入・強化ゴールド費用を半減し、マップ所有者専用のゴールド報酬を追加",
+      "アトラスの募兵前哨地にベテラン（+50%）およびエリート（+100%）部隊を追加",
+      "無効化されていたユニークアイテム5種を再開放＆第5章ボスが登場する新エンドゲームマップ9種を実装",
+      "シャドウのクリア速度改善に向けたトラップ、毒スキル、ブレードヴォルテックスの強化",
+      "サイクロンの基礎ダメージが約28%増加し、最小チャネリング時間や硬直を大幅短縮",
+      "PS5の画面分割協力プレイ（Couch-coop）の再開および速射クロスボウスキルのマナコスト緩和"
+     ],
+     "buffs": [
+      "エンドゲーム部隊の購入およびアップグレードにかかるゴールド費用を半減",
+      "サイクロンの基礎ダメージが約28%増加、最小チャネリング時間および使用後の行動不能時間を大幅短縮",
+      "ブレードヴォルテックスのチャネリング中移動速度ペナルティを半減、ノーマル・マジック敵への持続時間を延長",
+      "ヘラルド・オブ・プレイグの拡散対象数増加、コブララッシュの拡散性能を強化",
+      "シャドウ・エクストラクションの亡霊によるバックスタブのダメージを大幅増加",
+      "連射速度の高いクロスボウスキルのマナコストを減少"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "セヴィラ討伐時に「The Reaper」チャレンジが達成扱いにならない不具合を修正（/recheck_achievementsで遡及適用可能）",
+      "デーモン・メイガスがサモン・レイジング・スピリットと連携しなかった不具合を修正",
+      "既存マップへ転送されていた第5章ボス関連のエンドゲームマップ9種を修正・再開放",
+      "PS5での2アカウント画面分割協力プレイ（Couch-coop）を再有効化"
+     ]
+    },
+    "zh": {
+     "title": "《流放之路 2》正式上线后续更新与平衡性调整预告",
+     "summary": "针对1.0正式上线后的玩家反馈，官方公布了针对征服者赛季、终局地图以及暗影与决斗者职业的一系列优化改动。此前临时禁用的部分暗金装备与终局地图将重新开放，补丁将在未来几天陆续实装。",
+     "highlights": [
+      "征服者赛季终局部队招募与升级的金币消耗减半，通关额外奖励专属金币箱",
+      "异界招募哨站新增老练（+50%军力）与精英（+100%军力）部队",
+      "重新启用5件此前禁用的暗金装备，并开放9张包含第5幕Boss的终局新地图",
+      "针对暗影职业清图效率，优化陷阱联动、中毒机制与飞刃风暴技能",
+      "决斗者旋风斩基础伤害提升约28%，并大幅缩短最小引导时间与后摇硬直",
+      "恢复PS5双账号本地同屏合作功能，并下调速射弩技能的魔力消耗"
+     ],
+     "buffs": [
+      "终局部队招募与升级的金币消耗减少50%",
+      "旋风斩基础伤害提升约28%，显著缩短最小引导时间及结束后拾取物品的动作硬直",
+      "飞刃风暴引导时的移速惩罚减半，对普通/魔法怪物的刀刃损耗速度变慢",
+      "瘟疫之捷扩散目标数增加，虚空毒蛇强化为优秀的清图技能",
+      "暗影提取幽魂的背刺伤害显著提升",
+      "降低高射速弩箭技能的魔力消耗"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "修复击杀塞维拉无法完成“The Reaper”挑战的漏洞（可通过输入 /recheck_achievements 补领）",
+      "修复恶魔魔导师无法对召唤愤怒狂灵生效的问题",
+      "修复并重新启用导致传送至旧地图的9张第5幕Boss终局地图",
+      "在后续补丁中重新启用PS5双账号本地同屏合作功能"
+     ]
+    },
+    "pt": {
+     "title": "Path of Exile 2: O Que Estamos Desenvolvendo Após o Lançamento 1.0",
+     "summary": "Com base no feedback inicial do lançamento da versão 1.0, diversas melhorias estão a caminho para a Liga dos Conquistadores e o balanceamento do Sombra e Duelista. Itens únicos desativados e mapas de fim de jogo serão reativados por meio de atualizações ao longo dos próximos dias.",
+     "highlights": [
+      "Custo em ouro para recrutar e aprimorar tropas no endgame reduzido pela metade, com baú de ouro extra ao fim da missão",
+      "Adicionadas tropas Veteranas (+50% de Poder) e de Elite (+100% de Poder) nos postos do Atlas",
+      "Reativação de 5 itens únicos e adição de 9 novos mapas de fim de jogo com chefes do Ato 5",
+      "Melhorias na velocidade de limpeza do Sombra com buffs em Armadilhas, Veneno e Vórtice de Lâminas",
+      "Ciclone recebeu aumento de ~28% no dano base e redução drástica no tempo de canalização/recuperação",
+      "Co-op local de duas contas no PS5 reativado e custo de mana reduzido para habilidades de Balestra rápida"
+     ],
+     "buffs": [
+      "Custo em ouro reduzido pela metade para compra e aprimoramento de tropas no endgame",
+      "Dano base do Ciclone aumentado em ~28%; tempo mínimo de canalização e travamento de ações reduzidos consideravelmente",
+      "Penalidade de velocidade ao canalizar Vórtice de Lâminas reduzida pela metade; lâminas duram mais contra monstros Normais/Mágicos",
+      "Arauto da Praga agora se espalha para mais alvos; Golpe da Cobra reformulado para espalhar venenos não-necróticos",
+      "Dano de Ataque Furtivo (Backstab) dos espectros de Extração de Sombra aumentado consideravelmente",
+      "Custo de mana reduzido para habilidades de Balestra de disparo rápido"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido o erro em que derrotar Sevira não concedia progresso no desafio 'The Reaper' (use /recheck_achievements para recuperar)",
+      "Corrigido o Mago Demônio que não funcionava com Invocar Espíritos Enfurecidos",
+      "Corrigidos e reativados 9 mapas de fim de jogo do Ato 5 que estavam redirecionando para mapas existentes",
+      "Reativado o modo co-op local (couch co-op) com duas contas no PlayStation 5"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1852363463733619",
+   "appid": 739630,
+   "game": "페스모포비아",
+   "date": 1797539681,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463733619",
+   "origTitle": "Phasmophobia v0.21.1.0 - Patch Notes",
+   "title": "페스모포비아 v0.21.1.0 패치 노트",
+   "summary": "페스모포비아가 v0.21.1.0 패치를 통해 PC 실행 오류 수정, 맵 내 의도치 않은 숨기기 장소 및 사운드/그래픽 버그들을 대거 수정했습니다. 또한 엑스박스(XBOX) 버전의 성능 최적화와 크래시 문제 등이 해결되었습니다.",
+   "highlights": [
+    "크리스마스 이벤트 보상인 '크람푸스 와치 ID 카드 & 배지' 지급",
+    "엑스박스 버전 성능 최적화 및 프레임 레이트 향상",
+    "사망 후 완벽한 조사 보너스를 받던 문제 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "PC에서 'Failed to Load il2cpp' 오류 수정",
+    "오디오 설정 변경 시 소리가 끊기거나 작아지는 문제 수정",
+    "사망 후에도 완벽한 조사 보너스를 획득하던 문제 수정",
+    "엣지필드 로드(Edgefield Road)의 여러 의도치 않은 숨기기 장소 수정",
+    "엑스박스에서 CCTV 확인 시 크래시가 발생하던 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Phasmophobia v0.21.1.0 Patch Notes",
+     "summary": "Phasmophobia v0.21.1.0 is now live, delivering general bug fixes, location adjustments, equipment corrections, and specific performance improvements for Xbox players. The update also rolls out the Krampus Watch ID Card & Badge set for event participants.",
+     "highlights": [
+      "Krampus Watch ID Card & Badge now available for event participants",
+      "Major performance and FPS improvements on Xbox",
+      "Fixed an issue allowing players to get a Perfect Investigation Bonus after dying"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed PC 'Failed to Load il2cpp' launch error",
+      "Fixed audio issues when changing settings",
+      "Fixed getting a Perfect Investigation Bonus after dying",
+      "Fixed various unintentional hiding spots on Edgefield Road and other maps",
+      "Fixed Xbox crash when opening CCTV during multiplayer"
+     ]
+    },
+    "ja": {
+     "title": "Phasmophobia v0.21.1.0 パッチノート",
+     "summary": "Phasmophobiaのv0.21.1.0パッチが配信され、PCでの起動エラー修正、マップや装備の不具合修正、Xbox版のパフォーマンス向上などが行われました。また、イベント参加者向けにクランプスのIDカードとバッジが配布されます。",
+     "highlights": [
+      "イベント参加者にクランプスのIDカードとバッジセットを配布",
+      "Xbox版のパフォーマンスとフレームレートが大幅向上",
+      "死亡後もパーフェクト調査ボーナスを獲得できた不具合を修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "PCでの「Failed to Load il2cpp」起動エラーを修正",
+      "オーディオ設定変更時に音が出なくなる・小さくなる不具合を修正",
+      "死亡後もパーフェクト調査ボーナスを獲得できる不具合を修正",
+      "エッジフィールドロード等の意図しない隠し場所を修正",
+      "マルチプレイ中CCTVを開くとXbox版がクラッシュする不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "恐鬼症 v0.21.1.0 更新说明",
+     "summary": "《恐鬼症》发布了 v0.21.1.0 版本，修复了 PC 启动错误、地图隐蔽点、音效及道具Bug，并显著优化了 Xbox 平台的性能与表现。同时，参与活动的玩家现在可以领取坎卜斯手表 ID 卡和徽章套装。",
+     "highlights": [
+      "为活动参与者发放坎卜斯手表 ID 卡和徽章套装",
+      "显著提升 Xbox 版本的性能与帧率表现",
+      "修复了玩家死亡后仍能获得完美调查奖励的问题"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复 PC 端启动时的 'Failed to Load il2cpp' 错误",
+      "修复更改音频设置导致声音停止或变小的问题",
+      "修复玩家死亡后仍可获得完美调查奖励的问题",
+      "修复Edgefield Road等地图上的多处意外藏身点",
+      "修复 Xbox 玩家在多人模式下打开监控时崩溃的问题"
+     ]
+    },
+    "pt": {
+     "title": "Notas de Atualização v0.21.1.0 de Phasmophobia",
+     "summary": "A atualização v0.21.1.0 de Phasmophobia traz correções gerais de bugs, ajustes em mapas, melhorias de equipamentos e otimizações de desempenho específicas para o Xbox. O conjunto de Cartão de Identidade e Distintivo do Krampus também foi disponibilizado para quem participou do evento.",
+     "highlights": [
+      "Cartão de Identidade e Distintivo do Krampus disponíveis para participantes do evento",
+      "Melhorias significativas de desempenho e FPS no Xbox",
+      "Correção do bug que permitia obter bônus de investigação perfeita após morrer"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido erro de inicialização 'Failed to Load il2cpp' no PC",
+      "Corrigido problema em que alterar configurações de áudio silenciava o som",
+      "Corrigido bug de bônus de investigação perfeita após a morte",
+      "Corrigidos vários esconderijos não intencionais em Edgefield Road e outros locais",
+      "Corrigido travamento no Xbox ao abrir o CFTV no modo multijogador"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463730017",
    "appid": 381210,
    "game": "데드 바이 데이라이트",
@@ -5363,84 +5701,6 @@
      "fixes": [
       "Correção de um erro onde o dano acumulado subsequente não é aplicado corretamente se todos os ataques da EX Skill da Iroha (Roupa de Banho) errarem."
      ]
-    }
-   }
-  },
-  {
-   "gid": "1851729137124912",
-   "appid": 2694490,
-   "game": "패스 오브 엑자일 2",
-   "date": 1797132418,
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137124912",
-   "origTitle": "Path of Exile 2 1.0 Full Release is Here!",
-   "title": "패스 오브 엑자일 2 정식 출시",
-   "summary": "패스 오브 엑자일 2가 정식 출시되었습니다. 캠페인 대단원, 신규 클래스 2개, 어센던시 클래스 4개, 신규 리그 및 다양한 게임 개선 사항이 추가되었습니다.",
-   "highlights": [
-    "캠페인의 에픽 결말 추가",
-    "신규 플레이 가능 클래스 2개 추가",
-    "신규 어센던시 클래스 4개 추가",
-    "야심 찬 신규 리그 시작",
-    "게임 전반의 다양한 개선 사항 적용"
-   ],
-   "buffs": [],
-   "nerfs": [],
-   "fixes": [],
-   "i18n": {
-    "en": {
-     "title": "Path of Exile 2 Full Release",
-     "summary": "Path of Exile 2 is now fully released with the epic conclusion to the campaign, two new playable classes, four new Ascendancy classes, and an ambitious new league.",
-     "highlights": [
-      "Epic conclusion to the campaign",
-      "Two new playable classes",
-      "Four new Ascendancy classes",
-      "An ambitious new league",
-      "A wealth of improvements across the game"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": []
-    },
-    "ja": {
-     "title": "「パス・オブ・엑자일 2」正式リリース",
-     "summary": "『パス・オブ・엑자일 2』が正式リリースされました。キャンペーンの壮大な結末、2つの新しいプレイアブルクラス、4つの新しいアセンダンシークラス、そして野心的な新しいリーグが追加されています。",
-     "highlights": [
-      "キャンペーンの壮大な結末を追加",
-      "2つの新しいプレイアブルクラスを追加",
-      "4つの新しいアセンダンシークラスを追加",
-      "野心的な新しいリーグの開始",
-      "ゲーム全体にわたる豊富な改善"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": []
-    },
-    "zh": {
-     "title": "流放之路 2 正式上线",
-     "summary": "《流放之路 2》现已正式上线！带来了史诗般的剧情终章、两个全新可玩职业、四个全新升华职业、一个宏大的全新联赛以及全方位的游戏优化。",
-     "highlights": [
-      "剧情战役的史诗级终章",
-      "两个全新可玩职业",
-      "四个全新升华职业",
-      "宏大的全新联赛",
-      "全方位的游戏改进与优化"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": []
-    },
-    "pt": {
-     "title": "Lançamento Oficial de Path of Exile 2",
-     "summary": "Path of Exile 2 já está totalmente lançado! Apresentando a conclusão épica da campanha, duas novas classes jogáveis, quatro novas classes de Ascendência, uma nova liga ambiciosa e várias melhorias.",
-     "highlights": [
-      "Conclusão épica da campanha",
-      "Duas novas classes jogáveis",
-      "Quatro novas classes de Ascendência",
-      "Uma nova liga ambiciosa",
-      "Diversas melhorias em todo o jogo"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": []
     }
    }
   },
@@ -20778,11 +21038,11 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out this season. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time Duos Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1st; Battlegrounds ratings reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Origin of Elements (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
+      "Battlegrounds Season 15 'Twisted Empire' launches on December 1st, Battlegrounds Ratings reset",
+      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New Heroes: Eternus, Boss Varian (Hero Power 'Sharpened Strategy')",
       "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
       "Trinkets rotated out, Stealth keyword removed from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
@@ -30030,19 +30290,19 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Uma Musume October 30 Update",
-     "summary": "In an unmaintained update, the new playable ★3 Uma Musume Aines Fujin and new support card banners were released, and the \"Agnes Tachyon's Factor Research\" event began.",
+     "title": "Umamusume October 30 Update",
+     "summary": "In a maintenance-free update, new playable ★3 Umamusume Aines Fujin and new support card pickups were released, along with the 'Agnes Tachyon's Factor Research' event.",
      "highlights": [
       "★3 Aines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event: \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
+      "Event 'Agnes Tachyon's Factor Research' (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home screen voices and training events",
-      "Fixed line breaks in the Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing errors in Home voices and training events",
+      "Fixed line breaks in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -37773,11 +38033,11 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the team preview screen.",
+     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the team selection screen.",
      "highlights": [
-      "Added Pokémon and held items for Regulation M-C",
-      "New feature: Battle Log (records all actions taken in the current battle)",
-      "New feature: Team Preview Support (displays battle data on the Pokémon selection screen)"
+      "Added Regulation M-C Pokémon and held items",
+      "New Feature: Battle Log (records all actions from the current battle)",
+      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Can now use Slash"
@@ -37785,8 +38045,8 @@
      "nerfs": [
       "Politoed: Can no longer use Pound",
       "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP changed from 12 to 8",
-      "Strength Sap PP changed from 12 to 8"
+      "Wish PP reduced from 12 to 8",
+      "Strength Sap PP reduced from 12 to 8"
      ],
      "fixes": [
       "Fixed some bugs"
@@ -47990,7 +48250,7 @@
    }
   }
  ],
- "updated": 1797525327867,
+ "updated": 1797545226021,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -48035,7 +48295,9 @@
   "1852363463723731",
   "1851729137132168",
   "1850460852987922",
-  "1852363463727321"
+  "1852363463727321",
+  "1851729137124912",
+  "1852363463732475"
  ],
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
@@ -49047,6 +49309,16 @@
   "maplestory-ev:1444",
   "1852363463728198",
   "1852363463728866",
-  "1852363463728721"
+  "1852363463728721",
+  "1852363463732958",
+  "1852363463732818",
+  "1852363463732544",
+  "1852363463731976",
+  "1852363463731964",
+  "1852363463731871",
+  "1852363463731420",
+  "1852363463731411",
+  "1852363463731347",
+  "1852363463731316"
  ]
 }
