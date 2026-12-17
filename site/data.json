@@ -1,6 +1,827 @@
 {
  "items": [
   {
+   "gid": "maplestory:817",
+   "appid": "maplestory",
+   "game": "메이플스토리",
+   "date": 1797470785.736,
+   "url": "https://maplestory.nexon.com/news/update/817",
+   "origTitle": "클라이언트 1.2.422 업데이트 안내 (메카닉 리마스터)",
+   "img": "https://lwi.nexon.com/maplestory/common/meta.png",
+   "title": "클라이언트 1.2.422 업데이트 안내 (메카닉 리마스터)",
+   "summary": "메이플스토리 클라이언트 1.2.422 업데이트를 통해 레지스탕스 직업군인 메카닉의 리마스터가 진행되었습니다. 캐릭터 생성 UI, 스킬 전반, 퀘스트 및 연출 등이 대대적으로 개편되었습니다.",
+   "highlights": [
+    "메카닉 직업 리마스터 진행 및 스킬 대거 개편",
+    "초보자 및 1~4차, 하이퍼 스킬 재구성",
+    "메카닉 리마스터 기념 선물 및 HEXA 매트릭스 초기화 스크롤 지원",
+    "연무장 컨텐츠 추가"
+   ],
+   "buffs": [
+    "메탈아머 탑승 중 기본 공격 사거리 증가 및 크리티컬 확률 증가 기능 추가",
+    "개틀링 샷 및 어드밴스드 개틀링 샷 데미지 상향",
+    "매시브 파이어 : IRON-B 데미지 상향 및 공격 횟수 조정"
+   ],
+   "nerfs": [
+    "메카닉 디펜스 시스템의 최대 HP/MP 및 방어력 증가량 감소",
+    "오버 튜닝의 최종 데미지 증가량 감소",
+    "전투 최적화 시스템의 최종 데미지 증가량 감소"
+   ],
+   "fixes": [
+    "메탈아머 탑승 중 약초 채집 시 채광 동작이 출력되는 현상 수정",
+    "제트 부스터 게이지 관련 오류 수정",
+    "로켓 부스터 관련 오작동 현상 수정",
+    "오픈게이트 : GX-9 소멸 및 버그 수정",
+    "멀티플 옵션 관련 시각적 어색함 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Client 1.2.422 Update (Mechanic Remaster)",
+     "summary": "The MapleStory client 1.2.422 update introduces a full remaster for the Mechanic job. Character creation UI, overall skills, quests, and animations have been extensively revamped.",
+     "highlights": [
+      "Mechanic job remaster and comprehensive skill overhaul",
+      "Redesigned beginner, 1st through 4th job, and hyper skills",
+      "Mechanic remaster commemorative gifts and HEXA Matrix reset scroll support",
+      "Yeonmujang added"
+     ],
+     "buffs": [
+      "Increased basic attack range and added critical rate while riding Metal Armor",
+      "Increased damage for Gatling Shot and Advanced Gatling Shot",
+      "Increased damage and adjusted hit counts for Massive Fire: IRON-B"
+     ],
+     "nerfs": [
+      "Decreased max HP/MP and defense boosts in Mechanic Defense System",
+      "Decreased final damage boost in Over Tuning",
+      "Decreased final damage boost in Combat Optimization System"
+     ],
+     "fixes": [
+      "Fixed issue where mining animation played while gathering herbs in Metal Armor",
+      "Fixed Jet Booster gauge-related bugs",
+      "Fixed Rocket Booster malfunction issues",
+      "Fixed Open Gate: GX-9 disappearance and related bugs",
+      "Fixed visual awkwardness with Multiple Options"
+     ]
+    },
+    "ja": {
+     "title": "クライアント 1.2.422アップデート案内（メカニックリマスター）",
+     "summary": "メイプルストーリーのクライアント1.2.422アップデートにより、レジスタンス職のメカニックがリマスターされました。キャラクター作成UI、スキル全般、クエストや演出などが大規模に改편されました。",
+     "highlights": [
+      "メカニック職のリマスター実施およびスキルの大幅リニューアル",
+      "初心者、1次～4次、ハイパースキルの再構成",
+      "メカニックリマスター記念プレゼントおよびHEXAマトリックス初期化スクロールのサポート",
+      "演武場の追加"
+     ],
+     "buffs": [
+      "メタルアーマー搭乗中の通常攻撃射程距離およびクリティ컬確率増加機能を追加",
+      "ガトリングショットおよびアドバンスドガトリングショットのダメージ上方修正",
+      "マッシブファイアー：IRON-Bのダメージ上方修正および攻撃回数調整"
+     ],
+     "nerfs": [
+      "メカニックディフェンスシステムの最大HP/MPおよび防御力増加量を減少",
+      "オーバーチューニングの最終ダメージ増加量を減少",
+      "戦闘最適化システムの最終ダメージ増加量を減少"
+     ],
+     "fixes": [
+      "メタルアーマー搭乗中に薬草採取時、採鉱モーションが出力される現象を修正",
+      "ジェットブースターゲージに関する不具合を修正",
+      "ロケットブースターの誤作動現象を修正",
+      "オープンゲート：GX-9の消滅およびバグを修正",
+      "マルチプルオプションに関する視覚的不自然さを修正"
+     ]
+    },
+    "zh": {
+     "title": "客户端 1.2.422 更新说明（机械师重制）",
+     "summary": "通过冒险岛客户端 1.2.422 更新，抵抗者职业机械师进行了重制。角色创建界面、整体技能、任务及演出等进行了大幅改版。",
+     "highlights": [
+      "机械师职业重制及技能全面改版",
+      "重构新手、1至4转及超级技能",
+      "提供机械师重制纪念礼物及 HEXA 矩阵初始化卷轴支持",
+      "添加演武场内容"
+     ],
+     "buffs": [
+      "增加机甲搭乘中的普通攻击射程并新增暴击率增加功能",
+      "提升加特林射击与进阶加特林射击的伤害",
+      "提升重型火炮：IRON-B 的伤害并调整攻击次数"
+     ],
+     "nerfs": [
+      "降低机械师防御系统的最大 HP/MP 及防御力增加量",
+      "降低超频调校的最终伤害增加量",
+      "降低战斗优化系统的最终伤害增加量"
+     ],
+     "fixes": [
+      "修复搭乘机甲时采集草药会播放采矿动作的现象",
+      "修复喷气推进器能量条相关错误",
+      "修复火箭推进器异常运作现象",
+      "修复开放式传送门：GX-9 消失及相关漏洞",
+      "修复多重选择相关的视觉生硬现象"
+     ]
+    },
+    "pt": {
+     "title": "Atualização do Cliente 1.2.422 (Remasterização do Mecânico)",
+     "summary": "A atualização 1.2.422 do cliente de MapleStory traz a remasterização da classe Mecânico da Resistência. A interface de criação de personagens, habilidades em geral, missões e animações foram amplamente reformuladas.",
+     "highlights": [
+      "Remasterização da classe Mecânico e reformulação abrangente de habilidades",
+      "Reestruturação de habilidades de iniciante, 1ª a 4ª classe e hyper skills",
+      "Presentes comemorativos da remasterização do Mecânico e suporte ao pergaminho de reinicialização da Matriz HEXA",
+      "Adicionado o conteúdo de Yeonmujang"
+     ],
+     "buffs": [
+      "Aumento do alcance do ataque básico e adição de taxa crítica ao pilotar a Armadura de Metal",
+      "Aumento de dano para Tiro de Gatling e Tiro de Gatling Avançado",
+      "Aumento de dano e ajuste no número de acertos para Fogo Massivo: IRON-B"
+     ],
+     "nerfs": [
+      "Redução dos bônus de HP/MP máximo e defesa no Sistema de Defesa do Mecânico",
+      "Redução do bônus de dano final em Sintonia Fina (Over Tuning)",
+      "Redução do bônus de dano final no Sistema de Otimização de Combate"
+     ],
+     "fixes": [
+      "Corrigido o problema em que a animação de mineração era exibida ao coletar ervas na Armadura de Metal",
+      "Corrigidos bugs relacionados à barra do Propulsor a Jato",
+      "Corrigidos problemas de mau funcionamento do Propulsor de Foguete",
+      "Corrigido o desaparecimento e bugs do Portão Aberto: GX-9",
+      "Corrigida a estranheza visual com Opções Múltiplas"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "maplestory:818",
+   "appid": "maplestory",
+   "game": "메이플스토리",
+   "date": 1797470784.903,
+   "url": "https://maplestory.nexon.com/news/update/818",
+   "origTitle": "클라이언트 1.2.422 업데이트 안내 (컨텐츠, 개선사항 및 오류 수정)",
+   "ev": {
+    "s": 1797465600,
+    "e": 1805342400
+   },
+   "img": "https://lwi.nexon.com/maplestory/common/meta.png",
+   "title": "클라이언트 1.2.422 업데이트",
+   "summary": "메이플스토리 클라이언트 1.2.422 업데이트가 적용되었습니다. 최고 레벨 확장, 신규 지역 '울티마 폴리스', 한계 수련 및 챔피언 럼블 개편 등 다양한 컨텐츠와 개선사항이 추가되었습니다.",
+   "highlights": [
+    "캐릭터 최고 레벨 350으로 확장",
+    "신규 지역 '울티마 폴리스' 및 프라임 어센틱심볼 추가",
+    "사냥 경험치 획득을 위한 '한계 수련' 시스템 추가",
+    "챔피언 레이드가 '챔피언 럼블'로 개편",
+    "원하는 직업을 미리 체험할 수 있는 '직업 체험 시스템' 추가",
+    "메이플스토리 X 블루 아카이브 콜라보 등 캐시 아이템 추가"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Client 1.2.422 Update",
+     "summary": "The MapleStory Client 1.2.422 update is now live. Key additions include a level cap extension to 350, the new region 'Ultima Polis', the 'Limit Training' system, and the reworked 'Champion Rumble'.",
+     "highlights": [
+      "Maximum character level expanded to 350",
+      "Added new region 'Ultima Polis' and Prime Authentic Symbol",
+      "Added 'Limit Training' system for increased hunting EXP",
+      "Champion Raid revamped into 'Champion Rumble'",
+      "Added Job Trial System to preview classes",
+      "Added MapleStory x Blue Archive collaboration items"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "クライアント 1.2.422アップデート",
+     "summary": "メイプルストーリーのクライアント1.2.422アップデートが適用されました。キャラクター最高レベルの350への拡張、新地域「ウルティマポリス」、限界修練、チャンピオンランブルへの改編などが追加されました。",
+     "highlights": [
+      "キャラクターの最高レベルが350に拡張",
+      "新地域「ウルティマポリス」およびプライムオーセンティックシンボルを追加",
+      "狩り経験値増加のための「限界修練」システムを追加",
+      "チャンピオンレイドを「チャンピオンランブル」に改編",
+      "希望する職業をあらかじめ体験できる「職業体験システム」を追加",
+      "メイプルストーリー×ブルーアーカイブコラボなどのキャッシュアイテムを追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "客户端 1.2.422 更新",
+     "summary": "《冒险岛》客户端 1.2.422 更新已上线。本次更新扩展了角色最高等级，推出了全新地区“乌尔蒂马波利斯”、极限修炼系统，并将冠军远征队改版为冠军乱斗等内容。",
+     "highlights": [
+      "角色最高等级扩展至 350 级",
+      "添加全新地区“乌尔蒂马波利斯”及至尊原初之徽",
+      "添加可增加狩猎经验值的“极限修炼”系统",
+      "冠军远征队改版为“冠军乱斗”",
+      "添加可提前体验心仪职业的“职业体验系统”",
+      "添加冒险岛 x 蔚蓝档案联动等点券道具"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização do Cliente 1.2.422",
+     "summary": "A atualização 1.2.422 do MapleStory já está no ar. As principais adições incluem a expansão do nível máximo para 350, a nova região 'Ultima Polis', o sistema de 'Treinamento Limite' e a reformulação do 'Rumble dos Campeões'.",
+     "highlights": [
+      "Nível máximo do personagem expandido para 350",
+      "Adicionada a nova região 'Ultima Polis' e o Símbolo Autêntico Prime",
+      "Adicionado o sistema de 'Treinamento Limite' para mais EXP de caça",
+      "A Raide de Campeões foi reformulada para 'Rumble dos Campeões'",
+      "Adicionado o Sistema de Teste de Classe para pré-visualizar classes",
+      "Adicionados itens de cash da colaboração MapleStory x Blue Archive"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "maplestory:819",
+   "appid": "maplestory",
+   "game": "메이플스토리",
+   "date": 1797470783.858,
+   "url": "https://maplestory.nexon.com/news/update/819",
+   "origTitle": "클라이언트 1.2.422 업데이트 안내 (이벤트)",
+   "ev": {
+    "s": 1797465600,
+    "e": 1805342399
+   },
+   "img": "https://lwi.nexon.com/maplestory/common/meta.png",
+   "title": "클라이언트 1.2.422 업데이트 (챌린저스 월드 및 겨울 이벤트)",
+   "summary": "메이플스토리에 챌린저스 월드 시즌 5, 신규 시즌 보스 힐데, 그리고 다양한 겨울 이벤트가 추가되었습니다. 빠른 성장을 지원하는 챌린저스 월드와 함께 힐데 격파 이벤트, 아르크스 지역을 배경으로 한 사막에 눈이 내리면 이벤트 등이 진행됩니다.",
+   "highlights": [
+    "챌린저스 월드 시즌 5 오픈",
+    "신규 시즌 보스 '힐데' 추가",
+    "겨울 이벤트 [사막에 눈이 내리면] 개최",
+    "하이퍼 버닝 MAX 및 버닝 BEYOND MAX 적용",
+    "테라 버닝 캐릭터 생성 및 전용 혜택 제공",
+    "솔 야누스 스킬 지원 및 직업 변경권 추가"
+   ],
+   "buffs": [
+    "챌린저스 월드 전용 버프 '챌린저스 비기너' 상시 활성화 (경험치 1.5배, 공격력/마력 +50 등)"
+   ],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Client Ver. 1.2.422 Update (Challengers World & Winter Events)",
+     "summary": "MapleStory has been updated with Challengers World Season 5, the new season boss Hilde, and various winter events. Enjoy rapid growth in Challengers World along with the Hilde defeat event and the 'Snow Falls in the Desert' winter events.",
+     "highlights": [
+      "Challengers World Season 5 Open",
+      "New Season Boss 'Hilde' Added",
+      "Winter Event 'Snow Falls in the Desert' Held",
+      "Hyper Burning MAX & Burning BEYOND MAX Applied",
+      "Terra Burning Characters and Exclusive Benefits",
+      "Sol Janus Skill Support and Job Change Ticket Added"
+     ],
+     "buffs": [
+      "Challengers World exclusive buff 'Challengers Beginner' always active (1.5x EXP, +50 ATT/M.ATT, etc.)"
+     ],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "クライアントVer.1.2.422アップデート（挑戦者ワールド＆冬イベント）",
+     "summary": "メイプルストーリーにチャレンジャーワールドシーズン5、新シーズンボス「ヒルデ」、そして様々な冬イベントが追加されました。スピーディな育成が可能なチャレンジャーワールドと、ヒルデ討伐イベントや「砂漠に雪が降れば」イベントをお楽しみください。",
+     "highlights": [
+      "チャレンジャーワールドシーズン5オープン",
+      "新シーズンボス「ヒルデ」追加",
+      "冬イベント「砂漠に雪が降れば」開催",
+      "ハイパーバーニングMAX＆バーニングBEYOND MAX適用",
+      "テラバーニングキャラクター作成および専用特典支給",
+      "ソル・ヤヌススキルサポートおよび転職官追加"
+     ],
+     "buffs": [
+      "チャレンジャーワールド専用バフ「チャレンジャービギナー」常時有効（経験値1.5倍、攻撃力/魔力+50など）"
+     ],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "客户端 1.2.422 更新（挑战者世界与冬季活动）",
+     "summary": "《冒险岛》现已更新挑战者世界第5季、全新赛季Boss希尔德以及多项冬季活动。玩家可在支持快速成长的挑战者世界中体验希尔德击破活动及“沙漠下雪时”等丰富内容。",
+     "highlights": [
+      "挑战者世界第5季开启",
+      "新增赛季Boss“希尔德”",
+      "举办冬季活动“沙漠下雪时”",
+      "应用超级燃动 MAX 与燃动 BEYOND MAX",
+      "创建极速燃动角色并获得专属福利",
+      "支持索尔亚努斯技能及新增转职券"
+     ],
+     "buffs": [
+      "挑战者世界专属Buff“挑战者初学者”常时生效（经验值1.5倍、攻击力/魔力+50等）"
+     ],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização do Cliente Ver. 1.2.422 (Mundo Challengers e Eventos de Inverno)",
+     "summary": "O MapleStory foi atualizado com a Temporada 5 do Mundo Challengers, o novo chefe de temporada Hilde e vários eventos de inverno. Aproveite o crescimento acelerado no Mundo Challengers junto com o evento de derrota de Hilde e os eventos de inverno 'Neve no Deserto'.",
+     "highlights": [
+      "Abertura da Temporada 5 do Mundo Challengers",
+      "Novo Chefe de Temporada 'Hilde' Adicionado",
+      "Realização do Evento de Inverno 'Neve no Deserto'",
+      "Hyper Burning MAX e Burning BEYOND MAX Aplicados",
+      "Criação de Personagens Terra Burning e Benefícios Exclusivos",
+      "Suporte à Habilidade Sol Janus e Adição de Ticket de Mudança de Classe"
+     ],
+     "buffs": [
+      "Buff exclusivo do Mundo Challengers 'Challengers Beginner' sempre ativo (1.5x EXP, +50 ATQ/ATQ.M, etc.)"
+     ],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "maplestory-ev:1449",
+   "appid": "maplestory",
+   "game": "메이플스토리",
+   "date": 1797469200,
+   "url": "https://maplestory.nexon.com/News/Event/1449",
+   "origTitle": "[챌린저스 월드] - 챌린저스 월드 시즌 5",
+   "ev": {
+    "s": 1797433200,
+    "e": 1805310000
+   },
+   "img": "https://file.nexon.com/NxFile/download/FileDownloader.aspx?oidFile=5125188872363312598",
+   "title": "챌린저스 월드 시즌 5 오픈",
+   "summary": "메이플스토리에서 챌린저스 월드 시즌 5가 시작됩니다. 이벤트 기간 동안 챌린저스 월드에 참여하여 다양한 혜택을 누려보세요.",
+   "highlights": [
+    "챌린저스 월드 시즌 5 진행"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Challengers World Season 5 Opens",
+     "summary": "Challengers World Season 5 has begun in MapleStory. Participate in Challengers World during the event period to enjoy various benefits.",
+     "highlights": [
+      "Challengers World Season 5 ongoing"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "チャレンジャーズワールドシーズン5オープン",
+     "summary": "メイプルストーリーにてチャレンジャーズワールドシーズン5が開催されます。イベント期間中、チャレンジャーズワールドに参加して様々な特典をお楽しみください。",
+     "highlights": [
+      "チャレンジャーズワールドシーズン5開催"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "挑战者世界 第5季开放",
+     "summary": "冒险岛中开启了挑战者世界第5季。在活动期间参与挑战者世界，体验各种精彩内容。",
+     "highlights": [
+      "进行挑战者世界 第5季"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Abertura da Temporada 5 do Mundo dos Desbravadores",
+     "summary": "A Temporada 5 do Mundo dos Desbravadores começou no MapleStory. Participe do Mundo dos Desbravadores durante o período do evento para aproveitar vários benefícios.",
+     "highlights": [
+      "Temporada 5 do Mundo dos Desbravadores em andamento"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "maplestory-ev:1448",
+   "appid": "maplestory",
+   "game": "메이플스토리",
+   "date": 1797469200,
+   "url": "https://maplestory.nexon.com/News/Event/1448",
+   "origTitle": "[챌린저스 월드] - 챌린저스 길드 아레나",
+   "ev": {
+    "s": 1797433200,
+    "e": 1802617140
+   },
+   "img": "https://file.nexon.com/NxFile/download/FileDownloader.aspx?oidFile=5629592069283513696",
+   "title": "챌린저스 월드 - 챌린저스 길드 아레나 이벤트",
+   "summary": "메이플스토리에서 챌린저스 월드 챌린저스 길드 아레나 이벤트가 진행됩니다. 이벤트 기간은 2026년 12월 16일 15:00부터 2027년 2월 14일 14:59(UTC)까지입니다.",
+   "highlights": [
+    "챌린저스 월드 - 챌린저스 길드 아레나 이벤트 개최"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Challengers World - Challengers Guild Arena",
+     "summary": "The Challengers Guild Arena event has begun in Challengers World for MapleStory. The event runs from December 16, 2026, at 15:00 UTC to February 14, 2027, at 14:59 UTC.",
+     "highlights": [
+      "Challengers World - Challengers Guild Arena event held"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "チャレンジャーズワールド - チャレンジャーズギルドアリーナ",
+     "summary": "メイプルストーリーでチャレンジャーズワールドのチャレンジャーズギルドアリーナイベントが開催されます。イベント期間は2026年12月16日15:00から2027年2月14日14:59(UTC)までです。",
+     "highlights": [
+      "チャレンジャーズワールド - チャレンジャーズギルドアリーナイベント開催"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "挑战者世界 - 挑战者公会竞技场",
+     "summary": "冒险岛（MapleStory）推出了挑战者世界挑战者公会竞技场活动。活动时间为2026年12月16日 15:00 至 2027年2月14日 14:59（UTC）。",
+     "highlights": [
+      "举办挑战者世界 - 挑战者公会竞技场活动"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Mundo Challengers - Arena da Guilda Challengers",
+     "summary": "O evento Arena da Guilda Challengers foi iniciado no Mundo Challengers do MapleStory. O evento ocorre de 16 de dezembro de 2026, às 15:00 UTC, até 14 de fevereiro de 2027, às 14:59 UTC.",
+     "highlights": [
+      "Realização do evento Mundo Challengers - Arena da Guilda Challengers"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "maplestory-ev:1447",
+   "appid": "maplestory",
+   "game": "메이플스토리",
+   "date": 1797469200,
+   "url": "https://maplestory.nexon.com/News/Event/1447",
+   "origTitle": "[시즌 보스] - 시즌 보스 힐데 격파 이벤트",
+   "ev": {
+    "s": 1797465600,
+    "e": 1805295599
+   },
+   "img": "https://file.nexon.com/NxFile/download/FileDownloader.aspx?oidFile=5197246586660324129",
+   "title": "시즌 보스 힐데 격파 이벤트",
+   "summary": "메이플스토리에서 시즌 보스 힐데 격파 이벤트가 진행됩니다. 이벤트 기간 동안 시즌 보스 힐데를 격파하고 다양한 보상을 획득해 보세요.",
+   "highlights": [
+    "시즌 보스 힐데 격파 이벤트 개최",
+    "이벤트 기간: 2026년 12월 17일(목) ~ 2027년 3월 17일(수) 오후 11시 59분"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Season Boss Hilde Defeat Event",
+     "summary": "A season boss Hilde defeat event is now live in MapleStory. Defeat the season boss Hilde during the event period to earn various rewards.",
+     "highlights": [
+      "Season Boss Hilde Defeat Event started",
+      "Event Period: Dec 17, 2026 (Thu) - Mar 17, 2027 (Wed) 11:59 PM KST"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "シーズンボスヒル데討伐イベント",
+     "summary": "メイプルストーリーでシーズンボス「ヒル데」討伐イベントが開催されます。イベント期間中にシーズンボス・ヒル데を討伐し、様々な報酬を獲得しましょう。",
+     "highlights": [
+      "シーズンボスヒル데討伐イベント開催",
+      "イベント期間: 2026年12月17日(木) ～ 2027年3月17日(水) 23:59"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "赛季BOSS希尔德击破活动",
+     "summary": "冒险岛（MapleStory）将开启赛季BOSS希尔德击破活动。在活动期间击破赛季BOSS希尔德，赢取各种丰厚奖励吧。",
+     "highlights": [
+      "开启赛季BOSS希尔德击破活动",
+      "活动时间：2026年12月17日(周四) ~ 2027年3月17日(周三) 晚上11点59分"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Evento de Derrota do Chefe de Temporada Hilde",
+     "summary": "O evento de derrota do chefe de temporada Hilde está disponível no MapleStory. Derrote o chefe de temporada Hilde durante o período do evento para obter várias recompensas.",
+     "highlights": [
+      "Início do Evento de Derrota do Chefe de Temporada Hilde",
+      "Período do evento: 17/12/2026 (Qui) - 17/03/2027 (Qua) às 23:59"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "maplestory-ev:1445",
+   "appid": "maplestory",
+   "game": "메이플스토리",
+   "date": 1797469200,
+   "url": "https://maplestory.nexon.com/News/Event/1445",
+   "origTitle": "[챌린저스 월드] - HEXA 버닝",
+   "ev": {
+    "s": 1797433200,
+    "e": 1805295599
+   },
+   "img": "https://file.nexon.com/NxFile/download/FileDownloader.aspx?oidFile=4836958547751208263",
+   "title": "챌린저스 월드 HEXA 버닝 이벤트 안내",
+   "summary": "챌린저스 월드에서 HEXA 버닝 이벤트가 진행됩니다. 이벤트 기간 동안 다양한 혜택과 성장을 지원받을 수 있습니다.",
+   "highlights": [
+    "챌린저스 월드 HEXA 버닝 이벤트 개최",
+    "이벤트 기간: 2026년 12월 17일 ~ 2027년 3월 17일 오후 11시 59분"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Challengers World HEXA Burning Event",
+     "summary": "The HEXA Burning event is underway in Challengers World. Enjoy various growth supports and benefits during the event period.",
+     "highlights": [
+      "Challengers World HEXA Burning event begins",
+      "Event Period: December 17, 2026 – March 17, 2027, 11:59 PM"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "チャレンジャーズワールド HEXAバーニングイベント",
+     "summary": "チャレンジャーズワールドにてHEXAバーニングイベントが開催されます。イベント期間中、様々な成長支援や特典を受け取ることができます。",
+     "highlights": [
+      "チャレンジャーズワールド HEXAバーニングイベント開催",
+      "イベント期間：2026年12月17日 ～ 2027年3月17日 23:59"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "挑战者世界 HEXA Burning 活动说明",
+     "summary": "挑战者世界开放 HEXA Burning 活动。活动期间内可获得各种成长支援与福利。",
+     "highlights": [
+      "开启挑战者世界 HEXA Burning 活动",
+      "活动时间：2026年12月17日至2027年3月17日晚上11点59分"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Evento HEXA Burning no Mundo Challengers",
+     "summary": "O evento HEXA Burning está disponível no Mundo Challengers. Aproveite diversos benefícios e suporte de crescimento durante o período do evento.",
+     "highlights": [
+      "Início do evento HEXA Burning no Mundo Challengers",
+      "Período do evento: 17 de dezembro de 2026 a 17 de março de 2027, às 23:59"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "maplestory-ev:1443",
+   "appid": "maplestory",
+   "game": "메이플스토리",
+   "date": 1797469200,
+   "url": "https://maplestory.nexon.com/News/Event/1443",
+   "origTitle": "하이퍼 버닝 MAX & 하이퍼 블링크",
+   "ev": {
+    "s": 1797433200,
+    "e": 1805295599
+   },
+   "img": "https://file.nexon.com/NxFile/download/FileDownloader.aspx?oidFile=4620785709802849487",
+   "title": "하이퍼 버닝 MAX & 하이퍼 블링크 이벤트",
+   "summary": "메이플스토리에서 하이퍼 버닝 MAX & 하이퍼 블링크 이벤트가 진행됩니다. 2026년 12월 17일부터 2027년 3월 17일 오후 11시 59분까지 참여할 수 있습니다.",
+   "highlights": [
+    "하이퍼 버닝 MAX 이벤트 진행",
+    "하이퍼 블링크 이벤트 진행"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Hyper Burning MAX & Hyper Blink Event",
+     "summary": "The Hyper Burning MAX & Hyper Blink event is taking place in MapleStory. It runs from December 17, 2026, until March 17, 2027, at 11:59 PM.",
+     "highlights": [
+      "Hyper Burning MAX event held",
+      "Hyper Blink event held"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "ハイパーバーニングMAX＆ハイパーブリンクイベント",
+     "summary": "メイプルストーリーでハイパーバーニングMAX＆ハイパーブリンクイベントが開催されます。期間は2026年12月17日から2027年3月17日午後11時59分までです。",
+     "highlights": [
+      "ハイパーバーニングMAXイベント開催",
+      "ハイパーブリンクイベント開催"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "极限燃烧 MAX & 极限瞬移活动",
+     "summary": "冒险岛（MapleStory）推出了极限燃烧 MAX & 极限瞬移活动。活动时间为2026年12月17日至2027年3月17日下午11时59分。",
+     "highlights": [
+      "进行极限燃烧 MAX 活动",
+      "进行极限瞬移活动"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Evento Hyper Burning MAX & Hyper Blink",
+     "summary": "O evento Hyper Burning MAX & Hyper Blink está ocorrendo no MapleStory. Ele acontece de 17 de dezembro de 2026 até 17 de março de 2027, às 23:59.",
+     "highlights": [
+      "Realização do evento Hyper Burning MAX",
+      "Realização do evento Hyper Blink"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "maplestory-ev:1442",
+   "appid": "maplestory",
+   "game": "메이플스토리",
+   "date": 1797469200,
+   "url": "https://maplestory.nexon.com/News/Event/1442",
+   "origTitle": "버닝 BEYOND MAX",
+   "ev": {
+    "s": 1797433200,
+    "e": 1805295540
+   },
+   "img": "https://file.nexon.com/NxFile/download/FileDownloader.aspx?oidFile=4909016176148874156",
+   "title": "버닝 BEYOND MAX 이벤트 안내",
+   "summary": "메이플스토리에서 '버닝 BEYOND MAX' 이벤트가 시작됩니다. 2026년 12월 17일부터 2027년 3월 17일까지 진행됩니다.",
+   "highlights": [
+    "버닝 BEYOND MAX 이벤트 진행"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Burning BEYOND MAX Event",
+     "summary": "The 'Burning BEYOND MAX' event has begun in MapleStory. It runs from December 17, 2026, until March 17, 2027.",
+     "highlights": [
+      "Burning BEYOND MAX event held"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "バーニングBEYOND MAXイベント案内",
+     "summary": "メイプルストーリーで「バーニング BEYOND MAX」イベントが開催されます。期間は2026年12月17日から2027年3月17日までです。",
+     "highlights": [
+      "バーニングBEYOND MAXイベントの開催"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "Burning BEYOND MAX活动指南",
+     "summary": "冒险岛（MapleStory）开启了“Burning BEYOND MAX”活动。活动时间为2026年12月17日至2027年3月17日。",
+     "highlights": [
+      "开启Burning BEYOND MAX活动"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Evento Burning BEYOND MAX",
+     "summary": "O evento 'Burning BEYOND MAX' começou no MapleStory. Ele ocorre de 17 de dezembro de 2026 até 17 de março de 2027.",
+     "highlights": [
+      "Realização do evento Burning BEYOND MAX"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1852363463726828",
+   "appid": 730,
+   "game": "카운터 스트라이크 2",
+   "date": 1797462593,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726828",
+   "origTitle": "Counter-Strike 2 Update",
+   "title": "카운터 스트라이크 2 업데이트",
+   "summary": "싱가포르 2026 메이저 우승팀인 FURIA를 기념하는 챔피언 오토그래프 스티커가 출시되었으며 메이저 숍의 모든 스티커가 할인 판매됩니다. 캐시, 미라지, 인페르노 맵의 버그가 수정되었고, 2027년 1월 1일부터 획득 가능한 새로운 서비스 메달 컬렉션이 추가되었습니다.",
+   "highlights": [
+    "싱가포르 2026 메이저 챔피언 FURIA 오토그래프 스티커 출시",
+    "메이저 숍 모든 스티커 할인 판매",
+    "2027년 서비스 메달 컬렉션 추가",
+    "캐시, 미라지, 인페르노 맵 수정",
+    "안정성 개선"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "캐시 폭탄 구역 A 탄약 상자의 픽셀 틈새 수정",
+    "미라지 폭탄 구역 A 픽셀 틈새 및 총알 관통 수정",
+    "인페르노 맵 가시성 조정 및 맨홀 아래 수류탄 클립 추가"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Counter-Strike 2 Update",
+     "summary": "Champions Autograph Stickers for Singapore 2026 Major champions FURIA are now available, and all stickers in the Major Shop are on sale. Map fixes have been applied to Cache, Mirage, and Inferno, alongside general stability improvements and future service medals.",
+     "highlights": [
+      "Singapore 2026 Major FURIA Champions Autograph Stickers released",
+      "All stickers in Major Shop on sale",
+      "Added 2027 service medals collection",
+      "Map fixes for Cache, Mirage, and Inferno",
+      "Stability improvements"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed pixel gap on ammo crates in Bombsite A on Cache",
+      "Fixed pixel gap and bullet penetration in Bombsite A on Mirage",
+      "Adjusted map visibility and added grenade clips underneath manhole cover on Inferno"
+     ]
+    },
+    "ja": {
+     "title": "カウンターストライク 2 アップデート",
+     "summary": "シンガポール 2026 メジャーのチャンピオンであるFURIAのチャンピオンサインステッカーが発売され、メジャーショップの全ステッカーがセール中となります。キャッシュ、ミラージュ、インフェルノのマップ修正が行われ、2027年から利用可能になる新しいサービスメダルコレクションが追加されました。",
+     "highlights": [
+      "シンガポール 2026 メジャー FURIA サインステッカー発売",
+      "メジャーショップの全ステッカーがセール対象",
+      "2027年サービスメダルコレクションの追加",
+      "キャッシュ、ミラージュ、インフェルノのマップ修正",
+      "安定性の向上"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "キャッシュの爆破ゾーンAの弾薬箱にあるピクセル抜けを修正",
+      "ミラージュの爆破ゾーンAのピクセル抜けと弾丸貫通を修正",
+      "インフェルノのマップ視認性を調整し、マンホールの下にグレネードクリップを追加"
+     ]
+    },
+    "zh": {
+     "title": "反恐精英 2 更新",
+     "summary": "新加坡 2026 Major 冠军 FURIA 的冠军签名贴纸现已上架，Major 商店中的所有贴纸均正在打折销售。Cache、Mirage 和 Inferno 地图进行了错误修复，并添加了将于 2027 年推出的全新服役勋章。",
+     "highlights": [
+      "推出新加坡 2026 Major 冠军 FURIA 签名贴纸",
+      "Major 商店所有贴纸打折促销",
+      "添加 2027 年服役勋章系列",
+      "修复 Cache、Mirage 和 Inferno 地图",
+      "稳定性改进"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复 Cache A 点弹药箱上的像素缝隙",
+      "修复 Mirage A 点像素缝隙和子弹穿透问题",
+      "调整 Inferno 地图能见度并在井盖下方添加手雷碰撞箱"
+     ]
+    },
+    "pt": {
+     "title": "Atualização do Counter-Strike 2",
+     "summary": "Os adesivos de autógrafo dos campeões do Major de Singapura de 2026 da FURIA já estão disponíveis, e todos os adesivos na Loja do Major estão em promoção. Correções de mapas foram aplicadas ao Cache, Mirage e Inferno, junto com melhorias de estabilidade e novas medalhas de serviço.",
+     "highlights": [
+      "Adesivos de autógrafo da FURIA campeã do Major de Singapura 2026 lançados",
+      "Todos os adesivos na Loja do Major em promoção",
+      "Adicionada coleção de medalhas de serviço de 2027",
+      "Correções nos mapas Cache, Mirage e Inferno",
+      "Melhorias de estabilidade"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigida fresta de pixel em caixas de munição no Bombsite A do Cache",
+      "Corrigida fresta de pixel e penetração de bala no Bombsite A do Mirage",
+      "Ajustada a visibilidade do mapa e adicionados clipes de granada sob a tampa do bueiro no Inferno"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463725892",
    "appid": 1172470,
    "game": "에이펙스 레전드",
@@ -18621,13 +19442,13 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Hearthstone 37.2 Patch Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change.)",
+     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final details are subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds Rating reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Misha (Hero Power 'Sharp Strategy')",
-      "Return of the Timewarp Tavern: purchase special cards with Chronum on turns 6 and 9",
+      "Battlegrounds Season 15 'Twisted Empire' launches on December 1st, Battlegrounds Ratings reset",
+      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Genesis (Tavern Spells that synergize well with Elementals)",
+      "New Heroes: Eternus, Boss Varian (Hero Power: 'Sharp Strategy')",
+      "Return of the Timewarp Tavern: Use Chronum to purchase special cards on turns 6 and 9",
       "Trinkets rotated out, Stealth keyword excluded from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
@@ -27874,10 +28695,10 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Umamusume October 30th Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Ines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Uma Musume October 30 Update",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fujin and new support card banners, along with the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Ines Fujin",
+      "★3 Aines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
       "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
@@ -27885,8 +28706,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home voice lines and training events",
-      "Fixed line break errors in Tamamo Cross's SSR episode"
+      "Fixed mistranslations and spacing issues in home screen voices and training events",
+      "Fixed line break issues in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -32407,7 +33228,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed various bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -35617,23 +36438,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include battle log viewing and battle data display on the selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the team preview screen.",
      "highlights": [
-      "Added Pokémon and held items for Regulation M-C",
-      "New feature: Battle Log (records all actions in the current battle)",
-      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "Added Regulation M-C Pokémon and held items",
+      "New Feature: Battle Log (records all actions in the current battle)",
+      "New Feature: Team Preview Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Now able to use Slash"
+      "Can now use Slash"
      ],
      "nerfs": [
-      "Politoed: Cannot use Pound",
-      "Archaludon: Cannot use Mirror Coat and Metal Burst",
+      "Politoed: Can no longer use Pound",
+      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
       "Wish PP reduced from 12 to 8",
       "Strength Sap PP reduced from 12 to 8"
      ],
      "fixes": [
-      "Fixed various bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -45834,7 +46655,7 @@
    }
   }
  ],
- "updated": 1797451053243,
+ "updated": 1797470839849,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -46882,6 +47703,8 @@
   "genshin:168399",
   "1852363463725195",
   "1852363463724759",
-  "1852363463724326"
+  "1852363463724326",
+  "maplestory-ev:1446",
+  "maplestory-ev:1444"
  ]
 }
