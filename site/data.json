@@ -1,6 +1,953 @@
 {
  "items": [
   {
+   "gid": "1852363463728279",
+   "appid": 2139460,
+   "game": "원스 휴먼",
+   "date": 1797495941,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463728279",
+   "origTitle": "3.2.3 Bug Fixes (December 17)",
+   "title": "12월 17일 3.2.3 버그 수정 안내",
+   "summary": "원스 휴먼(Once Human)의 3.2.3 버그 수정 패치 내용입니다. 장비 오디오 출력 문제, 휴일 폭죽 제작 오류 및 영지 보호 기간 관련 문제 등이 해결되었습니다.",
+   "highlights": [
+    "[번데기의 꿈] 세트 착용 시 액션 오디오 출력 오류 수정",
+    "보급 작업대에서 휴일 폭죽 제작 불가 현상 수정",
+    "캐주얼 모드에서 영지 보호 기간 중 공격받던 문제 수정",
+    "수납고 복귀 보상 수집 진척도 표시 오류 수정",
+    "일부 지역 채팅 전송 불가 현상 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "[번데기의 꿈] 세트 착용 시 액션 오디오 출력 오류 수정",
+    "보급 작업대에서 휴일 폭죽 제작 불가 현상 수정",
+    "캐주얼 모드에서 영지 보호 기간 중 공격받던 문제 수정",
+    "수납고 복귀 보상 수집 진척도 표시 오류 수정",
+    "일부 지역 채팅 전송 불가 현상 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "December 17 3.2.3 Bug Fixes",
+     "summary": "This is the 3.2.3 bug fix patch for Once Human. Issues including audio playback errors for the [Chrysalis Dream] set, holiday fireworks crafting failures, and territory protection problems in Casual Mode have been resolved.",
+     "highlights": [
+      "Fixed audio for Actions while wearing the [Chrysalis Dream] Set",
+      "Fixed holiday fireworks crafting at Supplies Workbench",
+      "Fixed Territories attacked during protection in Casual Mode",
+      "Fixed incorrect reward collection progress for Vault Returns",
+      "Fixed chat message sending issues in some regions"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed audio for Actions while wearing the [Chrysalis Dream] Set",
+      "Fixed holiday fireworks crafting at Supplies Workbench",
+      "Fixed Territories attacked during protection in Casual Mode",
+      "Fixed incorrect reward collection progress for Vault Returns",
+      "Fixed chat message sending issues in some regions"
+     ]
+    },
+    "ja": {
+     "title": "12月17日 3.2.3 バグ修正のお知らせ",
+     "summary": "『원스 휴먼(Once Human)』の3.2.3バグ修正パッチのお知らせです。「サナギの夢」セットの音声再生不具合や、ホリデー花火の製作エラー、カジュアルモードの領地保護期間に関する問題などが修正されました。",
+     "highlights": [
+      "「サナギの夢」セット着用時のアクション音声再生不具合を修正",
+      "サプライ作業台でホリデー花火が製作できない不具合を修正",
+      "カジュアルモードで領地保護期間中に攻撃を受ける不具合を修正",
+      "金庫リターンの報酬受取進捗の表示不具合を修正",
+      "一部地域でのチャット送信不可の不具合を修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "「サナギの夢」セット着用時のアクション音声再生不具合を修正",
+      "サプライ作業台でホリデー花火が製作できない不具合を修正",
+      "カジュアルモードで領地保護期間中に攻撃を受ける不具合を修正",
+      "金庫リターンの報酬受取進捗の表示不具合を修正",
+      "一部地域でのチャット送信不可の不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "12月17日 3.2.3 版本Bug修复公告",
+     "summary": "这是《Once Human》（원스 휴먼）的3.2.3版本Bug修复公告。本次更新修复了“蛹化之梦”套装音频异常、假日烟花无法制作以及休闲模式领地保护期异常等问题。",
+     "highlights": [
+      "修复穿着[蛹化之梦]套装时动作音频播放异常的问题",
+      "修复补给工作台无法制作假日烟花的问题",
+      "修复休闲模式下领地在保护期内被攻击的问题",
+      "修复收容仓储归还奖励收集进度显示错误的问题",
+      "修复部分地区玩家无法发送聊天信息的问题"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复穿着[蛹化之梦]套装时动作音频播放异常的问题",
+      "修复补给工作台无法制作假日烟花的问题",
+      "修复休闲模式下领地在保护期内被攻击的问题",
+      "修复收容仓储归还奖励收集进度显示错误的问题",
+      "修复部分地区玩家无法发送聊天信息的问题"
+     ]
+    },
+    "pt": {
+     "title": "Correções de Erros da Versão 3.2.3 (17 de dezembro)",
+     "summary": "Esta é a atualização de correção de bugs 3.2.3 para o Once Human. Foram corrigidos problemas como o áudio do conjunto [Sonho da Crisálida], falhas na criação de fogos de artifício festivos e problemas no período de proteção de Território no Modo Casual.",
+     "highlights": [
+      "Corrigido o áudio de Ações ao usar o conjunto [Sonho da Crisálida]",
+      "Corrigida a criação de fogos de artifício festivos na Bancada de Suprimentos",
+      "Corrigido o ataque a Territórios durante o período de proteção no Modo Casual",
+      "Corrigida a exibição incorreta do progresso de coleta de recompensas do Retorno do Cofre",
+      "Corrigido problema em que jogadores de algumas regiões não conseguiam enviar mensagens no chat"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido o áudio de Ações ao usar o conjunto [Sonho da Crisálida]",
+      "Corrigida a criação de fogos de artifício festivos na Bancada de Suprimentos",
+      "Corrigido o ataque a Territórios durante o período de proteção no Modo Casual",
+      "Corrigida a exibição incorreta do progresso de coleta de recompensas do Retorno do Cofre",
+      "Corrigido problema em que jogadores de algumas regiões não conseguiam enviar mensagens no chat"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1852363463728212",
+   "appid": 2074920,
+   "game": "퍼스트 디센던트",
+   "date": 1797494573,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463728212",
+   "origTitle": "The First Descendant Patch 1.4.12",
+   "ev": {
+    "s": 1798066800,
+    "e": 1799276399
+   },
+   "title": "퍼스트 디센던트 패치 1.4.12 안내",
+   "summary": "퍼스트 디센던트 패치 1.4.12가 적용되어 신규 '윈터 패스' 이벤트 패스와 상점 상품이 추가되었습니다. 또한 '홀리데이 주사위 달리기' 및 '연말 휴일 혜택 부스트' 등 다양한 이벤트가 진행되며, 콜로세움-A 및 시련 콘텐츠 개선과 버그 수정이 이루어졌습니다.",
+   "highlights": [
+    "신규 이벤트 패스 '윈터 패스' 추가 (기간: 2026-12-16 23:00 ~ 2027-01-20 22:59 PST)",
+    "'홀리데이 주사위 달리기' 및 '스파클링 홀리데이 상점' 이벤트 진행",
+    "콜로세움-A 부활 시 무적 효과 추가 및 페이즈 환경 시각 효과 개선",
+    "시련 콘텐츠 내 일부 계승자 회전 빌드 및 장비 프리셋 상향 조정",
+    "400% 침투 작전 '미스터리의 엔드' 및 '씨드 볼트' 몬스터 스폰 방식 개선"
+   ],
+   "buffs": [
+    "2주일간 초월급 무기 획득 부스트 20%로 증가"
+   ],
+   "nerfs": [
+    "넬의 초월 모듈 '흩어진 마음'의 '공간 족쇄'에 의해 몬스터가 공중으로 떠오르는 높이 감소 (750 → 500)"
+   ],
+   "fixes": [
+    "디아의 초월 모듈 '냉기 낙인' 장착 시 적에게 피해를 주지 못하던 현상 수정",
+    "얼티밋 루나 초월 모듈 '전장의 예술가' 장착 시 '리믹스' 효과가 스킬 종료 후에도 유지되던 현상 수정",
+    "해리스의 '현장 침입', '위험 구역 지정' 툴팁에 스탯 기반 피해량 증가 문구가 누락된 현상 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "The First Descendant Patch 1.4.12 Details",
+     "summary": "The First Descendant Patch 1.4.12 introduces the new Winter Pass event pass, various holiday events like the Holiday Dice Run, and new shop items. It also includes improvements to Colosseum-A, Trials builds, and numerous bug fixes.",
+     "highlights": [
+      "Added the new 'Winter Pass' Event Pass (Period: 12.16.2026 23:00 – 01.20.2027 22:59 PST)",
+      "New 'Holiday Dice Run' and 'Sparkling Holiday Shop' events added",
+      "Added invincibility upon respawn and visual environment updates in Colosseum-A",
+      "Improved Rotational Builds and preset equipment for several Descendants in Trials",
+      "Enhanced monster spawn pacing and grouping in 400% Infiltration Operation dungeons 'Mystery's End' and 'Seed Vault'"
+     ],
+     "buffs": [
+      "Transcendent Weapon Acquisition Boost increased to 20% for 2 weeks"
+     ],
+     "nerfs": [
+      "Reduced the height to which monsters are lifted by Void Shackles from Nell's Transcendent Module 'Scattered Mind' (750 → 500)"
+     ],
+     "fixes": [
+      "Fixed an issue where 'Glacial Wedge' failed to deal damage to enemies near Dia when equipped with 'Chill Brand'",
+      "Fixed an issue where Ultimate Luna's 'Remix' effect intermittently persisted after skill end with 'Battlefield Artist'",
+      "Fixed missing text in tooltips for Harris's 'Site Intrusion' and 'Designate Danger Zone'"
+     ]
+    },
+    "ja": {
+     "title": "The First Descendant パッチ1.4.12アップデート案内",
+     "summary": "『ザ・ファースト・デセンダンツ』パッチ1.4.12が適用され、新しい「ウィンターパス」イベントパスやショップ商品が追加されました。また、「ホリデーダイスラン」などのイベント開催に加え、コロシアム-Aや試練の改善、バグ修正が行われています。",
+     "highlights": [
+      "新イベントパス「ウィンターパス」を追加（期間：2026-12-16 23:00 ～ 2027-01-20 22:59 PST）",
+      "新イベント「ホリデーダイスラン」および「スパークリングホリデーショップ」を追加",
+      "コロシアム-Aでの復活時無敵効果の追加およびフェーズごとの環境ビジュアルを改善",
+      "「試練」における一部継承者のローテーションビルドおよびプリセット装備を上方修正",
+      "400%浸투作戦ダンジョン「ミステリーズ・エンド」「シード・ボルト」のモンスター出現位置とスポーン速度を改善"
+     ],
+     "buffs": [
+      "2週間限定で超凡武器獲得ブーストが20%に増加"
+     ],
+     "nerfs": [
+      "ネルの超凡モジュール「散らばった心」の「ヴォイド足枷」によってモンスターが持ち上げられる高さを縮小（750 → 500）"
+     ],
+     "fixes": [
+      "ディアの超凡モジュール「チルブランド」を装備時、「グラシアルウェッジ」がディアの近くの敵にダメージを与えられない不具合を修正",
+      "アルティメット・ルナの超凡モジュール「戦場のアーティスト」装備時、「リミックス」の効果がスキル終了後も断続的に持続する不具合を修正",
+      "ハリスの「サイト侵入」「危険区域指定」のツールチップにダメージ増加の文言が欠落していた不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "《第一后裔》更新补丁 1.4.12 公告",
+     "summary": "《第一后裔》现已发布 1.4.12 版本补丁，推出了全新的“冬季通行证”活动通行证、商店新品以及“假日掷骰子跑”等限时活动。本次更新还对 Colosseum-A、试炼构筑进行了优化，并修复了多项已知问题。",
+     "highlights": [
+      "新增全新活动通行证“冬季通行证”（时间：2026-12-16 23:00 – 2027-01-20 22:59 PST）",
+      "上线“假日掷骰子跑”与“闪耀假日商店”活动",
+      "Colosseum-A 复活时获得无敌效果并优化阶段环境视觉效果",
+      "优化“试炼”中多位继承者的轮换构筑与配装预设",
+      "优化400%渗透作战“神秘的终点”与“种子金库”中怪物的生成速度与密度"
+     ],
+     "buffs": [
+      "限时2周内，超凡武器获取概率提升增益增加至20%"
+     ],
+     "nerfs": [
+      "降低了内尔的超凡模块“散乱心思”的“虚空镣铐”将怪物浮空的判定高度（750 → 500）"
+     ],
+     "fixes": [
+      "修复了迪娅装备超凡模块“寒冰烙印”时，“冰川楔”无法对迪娅附近的敌人造成伤害的问题",
+      "修复了究极露娜装备超凡模块“战场艺术家”时，“混音”效果在技能结束后续断续存在的问题",
+      "修复了哈里斯的“现场入侵”、“指定危险区”技能说明中缺少基于属性增加伤害的文本问题"
+     ]
+    },
+    "pt": {
+     "title": "Notas da Atualização 1.4.12 de The First Descendant",
+     "summary": "A atualização 1.4.12 de The First Descendant traz o novo Passe de Evento 'Passe de Inverno', novos itens na loja e eventos festivos como a Corrida de Dados Festiva. A atualização também inclui melhorias no Coliseu-A, nas builds de Prova e várias correções de bugs.",
+     "highlights": [
+      "Adicionado o novo Passe de Evento 'Passe de Inverno' (Período: 16/12/2026 23:00 – 20/01/2027 22:59 PST)",
+      "Novos eventos 'Corrida de Dados Festiva' e 'Loja Festiva Brilhante' adicionados",
+      "Adicionada invencibilidade ao renascer e melhorias visuais de ambiente no Coliseu-A",
+      "Melhoria nas Builds Rotacionais e equipamentos predefinidos para vários Descendentes em Provas",
+      "Melhoria no fluxo de surgimento de monstros nas masmorras de Operação de Infiltração 400% 'Fim do Mistério' e 'Cofre de Sementes'"
+     ],
+     "buffs": [
+      "Aumento da Taxa de Aquisição de ArmasTranscendentais para 20% por 2 semanas"
+     ],
+     "nerfs": [
+      "Reduzida a altura com que os monstros são erguidos pelas Algemas do Vazio da Módulo Transcendental de Nell 'Mente Dispersa' (750 → 500)"
+     ],
+     "fixes": [
+      "Corrigido um problema onde 'Cunha Glacial' falhava ao causar dano a inimigos próximos a Dia ao equipar o Módulo Transcendental 'Marca Gélida'",
+      "Corrigido um problema onde o efeito de 'Remix' da Ultimate Luna persistia intermitentemente após o término da habilidade ao usar 'Artista do Campo de Batalha'",
+      "Corrigido texto ausente nas descrições de 'Intrusão no Local' e 'Designar Zona de Perigo' de Harris"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1852363463728191",
+   "appid": 1364780,
+   "game": "스트리트 파이터 6",
+   "date": 1797494432,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463728191",
+   "origTitle": "Battle Balance Update! Plus, new outfits available now!",
+   "title": "배틀 밸런스 조정 및 신규 의상 추가",
+   "summary": "스트리트 파이터 6의 새로운 배틀 밸런스가 적용되었으며, 자세한 내용은 공식 웹사이트에서 확인할 수 있습니다. 또한 에드, 릴리, 혼다의 신규 의상 4가 추가되어 게임내에서 만나볼 수 있습니다.",
+   "highlights": [
+    "신규 배틀 밸런스 조정 적용",
+    "에드, 릴리, E. 폰다 신규 의상 4 추가"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Battle Balance Update and New Outfits",
+     "summary": "New battle balance adjustments have been implemented for Street Fighter 6, with full details available on the official website. Additionally, new Outfit 4 options are now available for Ed, Lily, and E. Honda.",
+     "highlights": [
+      "New battle balance adjustments applied",
+      "New Outfit 4 added for Ed, Lily, and E. Honda"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "バトルバランス調整および新コスチューム追加",
+     "summary": "『ストリートファイター6』の新しいバトルバランス調整が適用され、詳細は公式サイトにてご確認いただけます。さらに、エド、リリー、E.本田の新コスチューム「Outfit 4」が追加されました。",
+     "highlights": [
+      "新しいバトルバランス調整の適用",
+      "エド、リリー、E.本田の新コスチューム4の追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "对战平衡性调整与新外观上线",
+     "summary": "《街头霸王6》现已推出全新的对战平衡性调整，详情可前往官方网站查看。同时，艾德、莉莉和本田现已推出全新的外观4，供玩家在对战中展现个性。",
+     "highlights": [
+      "应用全新的对战平衡性调整",
+      "为艾德、莉莉和本田追加外观4"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização de Balanço de Batalha e Novas Roupas",
+     "summary": "Novos ajustes de balanço de batalha foram implementados em Street Fighter 6, com detalhes completos disponíveis no site oficial. Além disso, a nova Roupa 4 já está disponível para Ed, Lily e E. Honda.",
+     "highlights": [
+      "Novos ajustes de balanço de batalha aplicados",
+      "Nova Roupa 4 adicionada para Ed, Lily e E. Honda"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1852363463728175",
+   "appid": 2767030,
+   "game": "마블 라이벌즈",
+   "date": 1797494014,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463728175",
+   "origTitle": "Marvel Rivals Version 20261217 Patch Notes",
+   "ev": {
+    "s": 1797498000,
+    "e": 1801126800
+   },
+   "title": "마블 라이벌즈 2026년 12월 17일 패치 노트",
+   "summary": "마블 라이벌즈의 새로운 패치가 적용되어 신규 상점 번들,  jeff의 윈터 스플래시 페스티벌, 신규 모드 및 이벤트가 추가되었습니다. 서버 점검 없이 바로 플레이하실 수 있습니다. 영웅 및 맵 관련 버그 수정과 최적화도 함께 진행되었습니다.",
+   "highlights": [
+    "캡틴 아메리카 및 윈터 솔져 어벤져스: 둠스데이 번들 상점 추가",
+    "제프의 윈터 스플래시 페스티벌 및 둠스데이 신규 모드 개막",
+    "이벤트 미션 완료 시 나이트크롤러 어벤져스: 둠스데이 코스튬 무료 획득 가능",
+    "토르 어벤져스: 둠스데이 코스튬 등이 포함된 트위치 드롭스 진행",
+    "주빌리, 헐크, 로그 영웅들의 버그 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "주빌리의 폭죽이 미션 차량에 닿을 때 사라지던 현상 수정",
+    "헐크의 새비지 슬램 팀업 어빌리티 이후 점프 시 비정상적인 이동 수정",
+    "로그가 데빌 디노사우루스에게 물렸을 때 발생하던 능력 사용 불가 오류 수정",
+    "스칼렛 위치의 어벤져스: 에이지 오브 울트론 코스튬 찌그러짐 현상 수정",
+    "블랙 팬서의 '이밤베' 감정 표현 음성 오류 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Marvel Rivals Version 20261217 Patch Notes",
+     "summary": "The latest Marvel Rivals patch brings new store bundles, Jeff's Winter Splash Festival, new game modes, and special events with no server downtime required. Various bug fixes and optimizations for heroes, maps, and UI have also been applied.",
+     "highlights": [
+      "Added Captain America and Winter Soldier Avengers: Doomsday bundles to the store",
+      "Launched Jeff's Winter Splash Festival and Path to Doomsday mode",
+      "Complete event missions to earn the Nightcrawler Avengers: Doomsday costume for free",
+      "Twitch Drops event featuring the Thor Avengers: Doomsday costume and more",
+      "Bug fixes for heroes including Jubilee, Hulk, and Rogue"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed an issue where Jubilee's Blooming Ball vanished upon touching the mission vehicle",
+      "Resolved abnormal movement displacement after Hulk's Savage Slam Team-Up Ability",
+      "Fixed Rogue's ability lockout issue when affected by Devil Dinosaur and Purify",
+      "Fixed clothing clipping issues on Scarlet Witch's Avengers: Age of Ultron costume",
+      "Fixed a voice resource issue with Black Panther's Yibambe Emote"
+     ]
+    },
+    "ja": {
+     "title": "マーベル・ライバルズ 2026年12月17日パッチノート",
+     "summary": "『マーベル・ライバルズ』の新パッチが配信され、ストアの新バンドル、ジェフのウィンタースプラッシュフェスティバル、新モード、各種イベントが追加されました。サーバーのダウンタイムはなく、すぐにプレイ可能です。英雄やマップの不具合修正と最適化も行われました。",
+     "highlights": [
+      "キャプテン・アメリカおよびウィンター・ソルジャーの「アベンジャーズ：ドゥームズデイ」バンドルがストアに登場",
+      "「ジェフのウィンタースプラッシュフェスティバル」および新モード「ドゥームズデイへの道」を開催",
+      "イベントミッションをクリアしてナイトクロウラーの「アベンジャーズ：ドゥームズデイ」コスチュームを無料で獲得",
+      "トールの「アベンジャーズ：ドゥームズデイ」コスチュームなどが手に入るTwitch Dropsを実施",
+      "ジュビリー、ハルク、ローグなどの不具合を修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "ジュビリーの花火がミッション車両に触れた際に消える不具合を修正",
+      "ハルクのサベージ・スラム連携アビリティ後の異常な移動変位を修正",
+      "ローグがデビル・ディノサウルスに噛まれた後のアビリティ使用不可不具合を修正",
+      "スカーレット・ウィッチの「アベンジャーズ／エイジ・オブ・ウルトロン」コスチュームの表示崩れを修正",
+      "ブラックパンサーの「イバンベ」エモートの音声リソースの不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "漫威争锋 2026年12月17日补丁说明",
+     "summary": "《漫威争锋》推出了全新补丁，带来全新的商城礼包、杰夫的冬日泼水节、全新模式以及限时活动，更新期间无需停服。同时还修复和优化了多位英雄、地图及其他内容。",
+     "highlights": [
+      "商城上架美国队长和冬兵“复仇者联盟：末日”主题礼包",
+      "开启杰夫的冬日泼水节与全新模式“通往末日之路”",
+      "完成活动任务即可免费获得夜魔侠（注：此处原文为夜行者Nightcrawler）“复仇者联盟：末日”外观",
+      "开启包含雷神“复仇者联盟：末日”外观等奖励的Twitch掉宝活动",
+      "修复了朱莉碧、浩克、罗格等英雄的相关问题"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了朱莉碧的礼花在接触任务载具时会消失的问题",
+      "解决了浩克使用野蛮猛击连携技能落地后可能导致的异常位移",
+      "修复了罗格被恶魔恐龙吞咬后可能出现的技能无法正常使用的问题",
+      "修复了绯红女巫“复仇者联盟2：奥创纪元”外观的穿模问题",
+      "修复了黑豹“Yibambe”表情的语音资源问题"
+     ]
+    },
+    "pt": {
+     "title": "Notas do Patch de 17 de dezembro de 2026 de Marvel Rivals",
+     "summary": "O novo patch de Marvel Rivals traz novos pacotes na loja, o Festival de Respingos de Inverno do Jeff, novos modos de jogo e eventos especiais, sem necessidade de tempo de inatividade dos servidores. Diversas correções de bugs e otimizações também foram aplicadas.",
+     "highlights": [
+      "Adicionados os pacotes do Capitão América e do Soldado Invernal de Vingadores: Doomsday à loja",
+      "Lançamento do Festival de Respingos de Inverno do Jeff e do novo modo Caminho para o Doomsday",
+      "Complete missões de evento para resgatar o traje do Noturno de Vingadores: Doomsday de graça",
+      "Evento de Twitch Drops incluindo o traje do Thor de Vingadores: Doomsday e mais",
+      "Correções de bugs para heróis incluindo Jubilee, Hulk e Rogue"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um problema em que a bola da Jubilee sumia ao tocar no veículo de missão",
+      "Resolvido um bug de deslocamento anormal após a habilidade combinada de Hulk",
+      "Corrigido um problema em que a Rogue ficava incapaz de usar habilidades após ser mordida pelo Devil Dinosaur",
+      "Corrigidos problemas visuais no traje de Vingadores: Era de Ultron da Feiticeira Escarlate",
+      "Corrigido um problema de áudio no emote Yibambe do Pantera Negra"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1852363463727898",
+   "appid": 3164330,
+   "game": "인피니티 니키",
+   "date": 1797488561,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463727898",
+   "origTitle": "December 15: Patch Notes",
+   "title": "인피니티 니키 버전 3.0 패치노트",
+   "summary": "인피니티 니키 버전 3.0 업데이트를 통해 '시시의 심장' 파편 요구량이 완화되었으며, 댄스 모션 및 아이템 애니메이션이 개선되었습니다. 또한 PS5, 모바일, PC 기기에서의 다양한 그래픽, 퀘스트 진행 및 시스템 오류가 수정되었습니다.",
+   "highlights": [
+    "'시시의 심장: 시시' 노드 요구량 변경 (시시 웬디스타 3개 -> 1개)",
+    "댄스 모션 '꽃잎의 리듬' 및 '피어나는 발걸음' 애니메이션 개선",
+    "5성 유레카 '봄의 행방' 미리보기 이미지 오류 수정",
+    "아츠 프레스티지 핸드북 및 위대한 연금술사의 가이드 평판 뱃지 재발급",
+    "일부 기기에서 발생하던 퀘스트 진행 불가 및 충돌 현상 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "5성 유레카 '봄의 행방' 미리보기 이미지 오류 수정",
+    "PC 버전 튜토리얼 화면 멈춤 현상 수정",
+    "외투 '빛나는 모든 것에' 및 헤어웨어 '꿈의 바다 전설' 텍스처 오류 수정",
+    "PS5 오픈월드 주행 시 자동차가 땅에 빠지는 현상 수정",
+    "코옵 플레이 시 보상 획득 및 상호작용 관련 오류 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Infinity Nikki Version 3.0 Patch Notes",
+     "summary": "Infinity Nikki Version 3.0 introduces optimizations to animations, adjustments to the Heart of Infinity's Shard: Cicia requirements, and numerous bug fixes across platforms. Extra Cicia Whimstars will be refunded during maintenance.",
+     "highlights": [
+      "Adjusted Cicia's Heart of Infinity shard requirements from 3 to 1 Cicia Whimstar",
+      "Improved animations for dance move 'Rhythm in Bloom' and item 'Blooming Steps'",
+      "Fixed preview image issue for 5-star Eureka 'Spring's Whereabouts'",
+      "Reissued ungranted reputation badges from Arts Prestige Handbook and Great Alchemist's Guide",
+      "Resolved various quest progression and crash issues on PS5, PC, and mobile"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed 5-star Eureka 'Spring's Whereabouts' incorrect preview image",
+      "Fixed PC tutorial screens freezing or displaying incorrectly",
+      "Fixed missing pearl textures on Outerwear 'To All That Shines'",
+      "Fixed PS5 cars sinking into the ground in Cicia open world",
+      "Fixed co-op item reward sharing issues when re-interacting with claimed objects"
+     ]
+    },
+    "ja": {
+     "title": "イン피니티 니키 Ver.3.0 パッチノート",
+     "summary": "イン피니티 니키 버전 3.0 업뎃... 아니, 인피니티 니키 버전 3.0 '어제와 내일의 사이' 업데이트를 통해 애니메이션 최적화, 시시의 심장 파편 조건 완화 및 다양한 플랫폼의 버그가 수정되었습니다.",
+     "highlights": [
+      "「シシの心臓：シシ」の一部ノードの必要個数をシシのウィムスター3個から1個に変更",
+      "ダンスモーション「リズム・イン・ブルーム」と「ブルーミング・ステップス」のアニメーション改善",
+      "5つ星ユレカ「春の行方」のプレビュー画像表示バグ修正",
+      "アーツプレステージハンドブック等のレピュテーションレベル報酬バッジの再配布",
+      "PS5、PC、モバイルにおけるクエスト進行不可およびクラッシュの修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "5つ星ユレカ「春の行方」のプレビュー画像エラー修正",
+      "PC版チュートリアル画面のフリーズ・表示バグ修正",
+      "アウター「すべての輝きに」のパールテクスチャ欠落修正",
+      "PS5でのCiciaオープンワールドにおける車の地面沈み込み修正",
+      "協力プレイ時の報酬受け取りに関するバグ修正"
+     ]
+    },
+    "zh": {
+     "title": "无限暖暖 3.0 版本更新说明",
+     "summary": "无限暖暖 3.0 版本“昨日与明日之诗”带来了一系列优化与修复，包括调整心之深渊·茜茜的节点需求、优化舞蹈动作以及修复各平台上的任务和显示异常。",
+     "highlights": [
+      "调整心之深渊·茜茜节点需求，由3个茜茜灵感星降至1个",
+      "优化舞蹈动作“律动绽放”及流光舞蹈道具“绽放足迹”动画表现",
+      "修复5星悠妮卡“春日的行踪”预览图显示错误",
+      "补发艺术声望手册与伟大炼金术士指南中未正确发放的徽章",
+      "修复PS5、PC及移动端的多项任务卡死与崩溃问题"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复5星悠妮卡“春日的行踪”预览图错误",
+      "修复PC端教程及说明界面卡死或显示错误",
+      "修复外套“万物生辉”珍珠质感缺失问题",
+      "修复PS5在茜茜大世界中载具陷入地面的问题",
+      "修复联机时重复交互已领取奖励导致队友无法正常获取的问题"
+     ]
+    },
+    "pt": {
+     "title": "Notas de Atualización de Infinity Nikki Versão 3.0",
+     "summary": "A Versão 3.0 de Infinity Nikki traz otimizações de animação, ajustes nos requisitos de nós do Coração do Infinito de Cicia e diversas correções de bugs em todas as plataformas.",
+     "highlights": [
+      "Ajustados os requisitos do nó em Coração do Infinito: Cicia para 1 Estrela do Desejo de Cicia",
+      "Melhoria nas animações do passo de dança 'Ritmo em Flor' e do item 'Passos Desabrochados'",
+      "Corrigido erro na imagem de prévia da Eureka 5 estrelas 'O Paradeiro da Primavera'",
+      "Reemisão de insígnias de reputação não concedidas no Manual de Prestígio das Artes e Guia do Grande Alquimista",
+      "Resolvidos vários problemas de progresso de missões e travamentos no PS5, PC e dispositivos móveis"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigida imagem de prévia incorreta da Eureka 5 estrelas 'O Paradeiro da Primavera'",
+      "Corrigido travamento de telas de tutorial no PC",
+      "Corrigida textura de pérola ausente no Casaco 'A Tudo Que Brilha'",
+      "Corrigido carros afundando no chão no mundo aberto de Cicia no PS5",
+      "Corrigido bug de recompensa no modo multijogador ao reinteragir com itens já coletados"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1852363463727407",
+   "appid": 389430,
+   "game": "나이트 온라인",
+   "date": 1797477452,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463727407",
+   "origTitle": "[Patch Notes] December 16th 2026",
+   "ev": {
+    "s": 1797379200,
+    "e": 1801094399
+   },
+   "title": "12월 16일 나이트 온라인 패치 노트",
+   "summary": "12월 16일 정기 점검을 통해 코인 이벤트, 나이트 로얄, 크리스마스 및 신년 맞이 이벤트가 시작되었습니다. 또한 [이벤트 매니저] 아셋의 판매 품목 갱신과 아이템 링크 시스템 개선이 이루어졌습니다.",
+   "highlights": [
+    "론나크 랜드 일일킬 퀘스트 및 알카라의 제단 이벤트 시작",
+    "일일 코인 수집을 통한 용기의 부적 및 루나 타투 교환",
+    "아셋 NPC를 통한 전투 영웅의 날개 및 루나 타투 판매 시작",
+    "알 수 없는 깃털(Unknown Feather) 판매 및 다양한 날개 옵션 선택 기능 추가",
+    "아이템 링크 시스템 개선",
+    "퍼즐, 풀문 리프트, 황금 돼지 잡기 등 기존 이벤트 종료"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "December 16th Knight Online Patch Notes",
+     "summary": "The December 16th server maintenance brought new events including the Coin Event, Knight Royale, and Christmas/New Year celebrations. Additionally, [Event Manager] Aset sales have been updated and the item link system was improved.",
+     "highlights": [
+      "Ronark Land Daily Kill Quest and Altar of Akara events started",
+      "Exchange Daily Coins for Talisman of Courage and Lunar Tattoos",
+      "Battlefield Hero's Wing and Lunar Tattoo sales started via Aset NPC",
+      "Unknown Feather sales event started with various wing attribute options",
+      "Improvements made to the item link system",
+      "Previous events such as Puzzle and Full Moon Rift ended"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "12月16日ナイトオンラインパッチノート",
+     "summary": "12月16日のサーバーメンテナンスにより、コインイベント、ナイトロイヤル、クリスマスおよび新年イベントが開始されました。さらに、[Event Manager] Asetの販売アイテム更新やアイテムリンクシステムの改善が行われました。",
+     "highlights": [
+      "ロナークランドのデイリーキルクエストおよびアカラの祭壇イベントを開始",
+      "デイリーコインを集めて勇気の護符やルナタトゥーと交換可能",
+      "Aset NPCを通じた戦場の英雄の翼およびルナタトゥーの販売開始",
+      "未知の羽（Unknown Feather）の販売イベント開始と翼オプションの選択",
+      "アイテムリンクシステムの改善",
+      "パズル、フルムーンリフトなどの従来イベントが終了"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "12月16日Knight Online更新公告",
+     "summary": "通过12月16日的服务器维护，硬币活动、皇家骑士以及圣诞与新年庆祝活动正式开启。此外，[Event Manager] Aset的售卖物品已更新，并改进了物品链接系统。",
+     "highlights": [
+      "开启罗纳克土地每日击杀任务及阿卡拉圣坛活动",
+      "通过收集每日硬币兑换勇气护符和月亮纹身",
+      "通过Aset NPC开启战场英雄之翼与月亮纹 C售卖",
+      "开启未知羽毛售卖活动并可选择不同翅膀属性",
+      "改进了物品链接系统",
+      "结束了拼图、满月裂隙等旧活动"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Notas de Atualização de 16 de Dezembro do Knight Online",
+     "summary": "A manutenção do servidor de 16 de dezembro trouxe novos eventos, incluindo o Evento de Moedas, Knight Royale e comemorações de Natal e Ano Novo. Além disso, as vendas do [Event Manager] Aset foram atualizadas e o sistema de link de itens foi aprimorado.",
+     "highlights": [
+      "Início das Missões Diárias de Kills em Ronark Land e do Altar of Akara",
+      "Troca de Moedas Diárias por Talisman of Courage e Lunar Tattoos",
+      "Início das vendas da Battlefield Hero's Wing e Lunar Tattoo via NPC Aset",
+      "Início do evento de venda de Unknown Feather com opções de atributos de asas",
+      "Melhorias feitas no sistema de link de itens",
+      "Término de eventos anteriores como Puzzle e Full Moon Rift"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1852363463727404",
+   "appid": 389430,
+   "game": "나이트 온라인",
+   "date": 1797477407,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463727404",
+   "origTitle": "Knight Royale Event",
+   "title": "나이트 로얄 이벤트",
+   "summary": "모든 플레이어가 평등한 조건에서 최후의 1인이 될 때까지 전투를 벌이는 '나이트 로얄' 이벤트가 시작됩니다. 플레이어들은 사냥과 상자 파밍을 통해 레벨을 올리고 장비를 강화하며 독성 가스를 피해 살아남아야 합니다.",
+   "highlights": [
+    "하루 두 번 '참가(Join)' 버튼을 통해 선착순 160명 등록",
+    "모든 플레이어가 동일한 장비와 레벨 1로 시작",
+    "시간이 지남에 따라 맵에 확산되는 독성 가스",
+    "몬스터 사냥 및 상자를 통한 아이템 획득과 레벨업",
+    "미스릴 잉곳을 이용한 무기 업그레이드 가능",
+    "순위에 따라 차등 지급되는 소울 젬 보상"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Knight Royale Event",
+     "summary": "The battle of champions 'Knight Royale' is back, where players start with equal strength and fight to be the last survivor. Participants must level up, hunt monsters, open chests, and avoid the spreading toxic gas to win Soul Gems.",
+     "highlights": [
+      "Register twice a day via the 'Join' button for the first 160 players",
+      "All players start at level 1 with equal basic equipment",
+      "Toxic gas spreads across the map as the match progresses",
+      "Level up and obtain items by hunting monsters and opening chests",
+      "Upgrade weapons using Mithril Ingots obtained from chests and bosses",
+      "Earn Soul Gems based on final battle ranking to exchange with NPC Julia"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "ナイトロイヤルイベント",
+     "summary": "最強の戦士を決める「ナイトロイヤル」イベントが復活しました。プレイヤーは平等な条件で戦闘を開始し、モンスターの狩猟や宝箱の回収を行いながら、毒ガスを避けて最後の一人になるまで生き残ります。",
+     "highlights": [
+      "1日2回「参加」ボタンで先着160名がエントリー",
+      "全プレイヤーがレベル1・同等の装備でスタート",
+      "時間の経過とともにマップ全体に広がる毒ガス",
+      "モンスター討伐や宝箱の探索によるレベルアップとアイテム獲得",
+      "ミスリルインゴットを使用した武器のアップグレード",
+      "順位に応じて獲得しNPCジュリアで交換できるソウルジェム"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "皇家骑士活动",
+     "summary": "强者对决的“皇家骑士”活动回归，所有玩家将在同等条件下开局，战斗至最后一人。参与者需要通过击杀怪物、开启宝箱来升级并获取装备，同时躲避不断蔓延的有毒气体。",
+     "highlights": [
+      "每天通过“加入”按钮开放前160名玩家注册",
+      "所有玩家均以1级及相同基础装备开局",
+      "比赛开始一段时间后，有毒气体开始在地图上蔓延",
+      "通过击杀怪物和搜寻宝箱来提升等级并获取物品",
+      "可使用从宝箱或Boss处获得的秘银锭升级武器",
+      "根据最终排名获得可与NPC朱莉娅兑换的灵魂宝石奖励"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Evento Knight Royale",
+     "summary": "A batalha de campeões 'Knight Royale' está de volta, onde os jogadores começam com força igual e lutam para ser o último sobrevivente. Os participantes devem subir de nível, caçar monstros, abrir baús e evitar o gás tóxico para ganhar Soul Gems.",
+     "highlights": [
+      "Registro duas vezes ao dia pelo botão 'Join' para os primeiros 160 jogadores",
+      "Todos os jogadores começam no nível 1 com o mesmo equipamento básico",
+      "O gás tóxico se espalha pelo mapa conforme a partida avança",
+      "Suba de nível e obtenha itens caçando monstros e abrindo baús",
+      "Atualize armas usando Lingotes de Mithril obtidos em baús e chefes",
+      "Ganhe Soul Gems com base no ranking final para trocar com a NPC Julia"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1852363463727402",
+   "appid": 389430,
+   "game": "나이트 온라인",
+   "date": 1797477373,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463727402",
+   "origTitle": "Coin Event",
+   "title": "나이트 온라인 코인 이벤트",
+   "summary": "나이트 온라인에서 일일 임무와 접속 시간을 통해 코인을 수집하고 다양한 보상으로 교환할 수 있는 코인 이벤트가 시작됩니다. 플레이어는 하루 최대 8개의 코인을 모아 스크롤, 몬스터 스톤, 엠블렘, 날개 등의 아이템과 교환할 수 있습니다.",
+   "highlights": [
+    "일일 접속 시간(총 4개)과 지정된 퀘스트(4개)를 통해 하루 최대 8개의 코인 획득 가능",
+    "노아(1,000,000 Noah)를 사용하여 하루 1개의 코인 추가 구매 가능",
+    "레벨 이상 몬스터 30마리 처치, 스파이 찾기, 주라이드 마운틴/BDW, 안빌 강화 임무 수행",
+    "수집한 코인은 이벤트 창을 통해 생명의 스크롤, 몬스터 스톤, 알렌시아 날개 등으로 교환 가능"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Knight Online Coin Event",
+     "summary": "The Coin Event has arrived in Knight Online, allowing players to collect Coins through daily tasks and playtime to exchange for various rewards. Players can gather up to 8 Coins per day to obtain items such as scrolls, Monster Stones, emblems, and wings.",
+     "highlights": [
+      "Collect up to 8 Coins daily via playtime (4) and specific quests (4)",
+      "Option to purchase 1 extra Coin per day for 1,000,000 Noah",
+      "Complete tasks like defeating 30 monsters, Find Spy, Juraid/BDW, and Anvil upgrades",
+      "Exchange collected Coins for items like Scroll of Life, Monster Stone, and Alencia Wings"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "ナイトオンライン コインイベント",
+     "summary": "ナイトオンラインでデイリーミッションやプレイ時間を通じてコインを集め、様々な報酬と交換できるコインイベントが開催されます。プレイヤーは1日最大8個のコインを集めて、スクロールやモンスター石、エンブレム、翼などのアイテムと交換できます。",
+     "highlights": [
+      "プレイ時間(4個)と指定クエスト(4個)を通じて1日最大8個のコインを獲得可能",
+      "1,000,000 Noahを使用して1日1個のコインを追加購入可能",
+      "適正レベルモンスター30匹討伐、スパイ発見、ジュライドマウンテン/BDW、アンビル強化を達成",
+      "集めたコインは生命のスクロール、モンスター石、アレンシアの翼などと交換可能"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "《Knight Online》硬币活动",
+     "summary": "《Knight Online》推出了硬币活动，玩家可以通过完成日常任务和游戏时长来收集硬币，并兑换所需的奖励。玩家每天最多可收集8枚硬币，用于兑换各种道具。",
+     "highlights": [
+      "通过在线时间（4个）和指定任务（4个）每天最多收集8枚硬币",
+      "可使用 1,000,000 Noah 每天额外购买 1 枚硬币",
+      "完成击杀30只怪物、寻找间谍、Juraid/BDW、铁砧强化等任务",
+      "使用收集的硬币兑换生命卷轴、怪物石、阿伦西亚之翼等道具"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Evento de Moedas do Knight Online",
+     "summary": "O Evento de Moedas chegou ao Knight Online, permitindo que os jogadores coletem Moedas através de tarefas diárias e tempo de jogo para trocar por várias recompensas. Os jogadores podem juntar até 8 Moedas por dia para obter itens como pergaminhos, Pedras de Monstros, emblemas e asas.",
+     "highlights": [
+      "Colete até 8 Moedas diariamente jogando (4) e completando missões específicas (4)",
+      "Opção de comprar 1 Moeda extra por dia por 1.000.000 de Noah",
+      "Complete missões como derrotar 30 monstros, Encontrar Espião, Juraid/BDW e melhorias na Bigorna",
+      "Troque as Moedas coletadas por itens como Pergaminho de Vida, Pedra de Monstro e Asas de Alencia"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1852363463727288",
+   "appid": 1973530,
+   "game": "림버스 컴퍼니",
+   "date": 1797474765,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463727288",
+   "origTitle": "Notice: 26/12/17 Addtl. Fixes & Schemacraft Beta Retroactive Achievement Clears",
+   "title": "12월 17일 추가 수정 및 스키마크래프트 베타 업적 소급 적용 안내",
+   "summary": "림버스 컴퍼니의 추가 수정 사항 및 스키마크래프트 베타 업적 소급 적용에 대한 안내입니다. 보호막 소지 시 상태이상 및 고정 피해 상호작용 오류가 수정되었으며, 일부 플랫폼의 거울 던전 EXTREME 테마팩 관련 문제가 해결되었습니다.",
+   "highlights": [
+    "12월 3일 스키마크래프트 베타 업적 소급 적용",
+    "거울 던전 EXTREME 테마팩 '6호선 - 퇴색' 전투 진행 불가 현상 수정 (스팀 우선 적용, 모바일은 12월 24일 예정)",
+    "보호막 소지 시 상태이상 및 고정 피해 관련 효과 오류 수정",
+    "일부 적의 체력 구간(HP gating) 작동 오류 수정",
+    "'부화하지 않은 잿불', '금강단', '출렁이는 연료통' E.G.O 기프트의 사망 방지 효과 오류 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "보호막 소지 유닛이 상태이상 또는 고정 피해를 받을 때 피해 증가/무효화 등 효과 비정상 상호작용 수정",
+    "보호막과 체력 구간 효과를 동시 보유한 적의 체력 구간 임계값 비정상 발동 수정",
+    "보호막 소지 수감자의 치명적 상태이상/고정 피해 시 사망 방지 기프트 효과 덮어쓰기 오류 수정",
+    "사망 방지 기프트 발동 턴에 보호막이 실제 피해량보다 과다 소모되는 현상 수정",
+    "거울 던전 EXTREME 테마팩 '6호선 - 퇴색' 전투 진행 불가 현상 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Dec. 17th Addtl. Fixes & Schemacraft Beta Retroactive Achievement Clears",
+     "summary": "This notice outlines additional fixes and the retroactive clearance of Schemacraft Beta achievements in Limbus Company. Key updates include bug fixes for Shield interactions with status/fixed damage and specific E.G.O Gift death-defying effects.",
+     "highlights": [
+      "Retroactive clearance of Schemacraft Beta achievements",
+      "Fixed Mirror Dungeon EXTREME Theme Pack 'Line 6 - Tarnishing' combat softlock (Steam first, mobile on Dec. 24)",
+      "Fixed status/fixed damage interactions when units have Shield",
+      "Fixed HP gating threshold issues for enemies with Shield",
+      "Fixed death-defying E.G.O Gift malfunction issues with Shield"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed issue where certain effects didn't interact properly with status or fixed damage while having Shield",
+      "Fixed issue where HP gating thresholds activated incorrectly for enemies with Shield taking status/fixed damage",
+      "Fixed issue where lethal status/fixed damage overrode death-defying E.G.O Gifts on Shielded Sinners",
+      "Fixed issue where Shielded Sinners lost extra Shield HP when death-defying E.G.O Gifts triggered",
+      "Fixed Mirror Dungeon EXTREME 'Line 6 - Tarnishing' encounter softlock"
+     ]
+    },
+    "ja": {
+     "title": "12月17일 추가 修正およびスキマークラフト・ベータ実績의 遡급 適用 案内",
+     "summary": "림버스 컴퍼니의 추가 수정 사항 및 스키마크래프트 베타 업적 소급 적용에 대한 안내입니다. 보호막 소지 시 상태이상 및 고정 피해 상호작용 오류가 수정되었으며, 일부 플랫폼의 거울 던전 EXTREME 테마팩 관련 문제가 해결되었습니다.",
+     "highlights": [
+      "스키마크래프트 베타 업적 소급 적용",
+      "거울 던전 EXTREME '6호선 - 퇴색' 전투 진행 불가 현상 수정 (스팀 우선, 모바일 12월 24일 예정)",
+      "보호막 소지 시 상태이상 및 고정 피해 관련 효과 오류 수정",
+      "일부 적의 체력 구간 작동 오류 수정",
+      "E.G.O 기프트의 사망 방지 효과 오류 수정"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "보호막 소지 시 상태이상 및 고정 피해 상호작용 오류 수정",
+      "체력 구간 효과를 가진 적의 임계값 비정상 발동 수정",
+      "보호막 소지 수감자의 사망 방지 E.G.O 기프트 오류 수정",
+      "사망 방지 기프트 발동 턴 보호막 과다 소모 현상 수정",
+      "거울 던전 EXTREME '6호선 - 퇴색' 전투 진행 불가 수정"
+     ]
+    },
+    "zh": {
+     "title": "12月17日追加修复及 Schemacraft 测试版成就补发公告",
+     "summary": "本次公告介绍了《边狱公司》的追加修复内容以及 Schemacraft 测试版成就的补发。主要修复了护盾与状态异常/固定伤害交互的异常、特定敌人血量门槛判定错误，以及相关 E.G.O 饰品的效果。",
+     "highlights": [
+      "补发 Schemacraft 测试版成就",
+      "修复 镜中地狱 EXTREME 主题包“6号线 - 褪色”战斗无法完成的问题（Steam先行，移动端将于12月24日更新）",
+      "修复拥有护盾时状态异常与固定伤害交互异常的问题",
+      "修复拥有护盾的敌人的血量门槛激活点错误的问题",
+      "修复护盾状态下 E.G.O 饰品免死效果异常的问题"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复拥有护盾时受状态异常或固定伤害的交互异常",
+      "修复拥有护盾的特定敌人血量门槛激活点偏移的问题",
+      "修复护盾罪囚受致命状态/固定伤害时免死饰品失效的问题",
+      "修复免死饰品生效回合护盾扣除过多体力的问题",
+      "修复镜中地狱 EXTREME“6号线 - 褪色”战斗卡死问题"
+     ]
+    },
+    "pt": {
+     "title": "Correções Adicionais de 17/12 e Conquistas Retroativas do Beta de Schemacraft",
+     "summary": "Este aviso detalha correções adicionais e a limpeza retroativa de conquistas do Beta de Schemacraft em Limbus Company. As principais atualizações incluem correções de bugs nas interações de Escudo com dano fixo/de status e efeitos de E.G.O Gifts.",
+     "highlights": [
+      "Limpeza retroativa das conquistas do Beta de Schemacraft",
+      "Correção do travamento no Pacote de Tema EXTREME do Mirror Dungeon 'Linha 6 - Desbotamento' (Steam primeiro, mobile em 24/12)",
+      "Correção nas interações de dano de status/fixo com Escudo",
+      "Correção no limite de ativação de HP para inimigos com Escudo",
+      "Correção de mau funcionamento de E.G.O Gifts de prevenção de morte com Escudo"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Correção de interações de efeitos com dano de status ou fixo em unidades com Escudo",
+      "Correção de ativação incorreta do limite de HP em inimigos com Escudo",
+      "Correção de sobreposição de efeitos de prevenção de morte em Pecadores com Escudo",
+      "Correção de perda excessiva de Escudo ao ativar E.G.O Gifts de prevenção de morte",
+      "Correção de travamento no Mirror Dungeon EXTREME 'Linha 6 - Desbotamento'"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1852363463727126",
+   "appid": 4125930,
+   "game": "퍼니싱: 그레이 레이븐",
+   "date": 1797470992,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463727126",
+   "origTitle": "v7.0",
+   "title": "v7.0 패치 안내",
+   "summary": "퍼니싱: 그레이 레이븐 v7.0 패치에서 신규 구조체 카오스와 전용 무기, CUB, 기억 등이 추가되었습니다. 메인 스토리 '내일에 빛을' 및 다양한 신규 이벤트와 코스튬이 진행됩니다.",
+   "highlights": [
+    "신규 구조체: 카오스",
+    "신규 무기: 아트로포스의 심판",
+    "신규 CUB: 티아마트",
+    "신규 기억 세트: 카오스",
+    "신규 스토리 '내일에 빛을' 추가",
+    "주년 기념 이벤트 및 코스튬 추가"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "v7.0 Patch Update",
+     "summary": "The Punishing: Gray Raven v7.0 update introduces the new character Chaos, alongside new weapons, CUBs, and memory sets. Enjoy the new story 'Let There Be Tomorrow,' various events, and new/rerun coatings.",
+     "highlights": [
+      "New Character: Chaos",
+      "New Weapon: Atropos' Verdict",
+      "New CUB: Tyammat",
+      "New Memory Sets: Chaos",
+      "New Story 'Let There Be Tomorrow'",
+      "Anniversary events and coatings added"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "v7.0パッチアップデート",
+     "summary": "パニシング：グレイレイヴンのv7.0アップデートでは、新構造体「カオス」や新武器、CUB、意識が追加されました。新ストーリー「明日に光を」や多彩なイベント、塗装が登場します。",
+     "highlights": [
+      "新構造体：カオス",
+      "新武器：アトロポスの審判",
+      "新CUB：ティアマト",
+      "新意識：カオス",
+      "新ストーリー「明日に光を」追加",
+      "周年記念イベントおよび塗装の追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "v7.0版本更新",
+     "summary": "战双帕弥什v7.0版本更新推出了全新构造体「卡俄斯」及专属武器、CUB、意识。全新剧情「向明日播撒微光」以及多项新活动与涂装同步上线。",
+     "highlights": [
+      "新构造体：卡俄斯",
+      "新武器：阿特洛波斯的裁决",
+      "新CUB：提亚马特",
+      "新意识：卡俄斯",
+      "新剧情「向明日播撒微光」",
+      "周年庆典活动与涂装上线"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização da Versão v7.0",
+     "summary": "A atualização v7.0 de Punishing: Gray Raven traz a nova construta Chaos, junto com novas armas, CUBs e conjuntos de memória. Aproveite a nova história 'Que Haja Amanhã', além de novos eventos e revestimentos.",
+     "highlights": [
+      "Nova Construta: Chaos",
+      "Nova Arma: Veredito de Átropos",
+      "Novo CUB: Tyammat",
+      "Novos Conjuntos de Memória: Chaos",
+      "Nova história 'Que Haja Amanhã'",
+      "Eventos de aniversário e revestimentos adicionados"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "maplestory:817",
    "appid": "maplestory",
    "game": "메이플스토리",
@@ -1415,92 +2362,6 @@
       "Adicionado o Modo Ban em Partidas Ranqueadas em The Ring para Patente Ás I ou superior",
       "Atualização de Covert Phantom incluindo o novo modo SP Exploration",
       "Evento de crossover e recompensas de login incluindo Vales de Recrutamento e Emblemas"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": []
-    }
-   }
-  },
-  {
-   "gid": "1852363463723731",
-   "appid": 2139460,
-   "game": "원스 휴먼",
-   "date": 1797411648,
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723731",
-   "origTitle": "Version 3.2.3 Update Announcement (December 16 PT)",
-   "maint": {
-    "s": 1797462000,
-    "e": 1798765200
-   },
-   "ev": {
-    "s": 1797465600,
-    "e": 1799301600
-   },
-   "title": "원스 휴먼 버전 3.2.3 업데이트 안내",
-   "summary": "원스 휴먼이 크리스마스 이벤트, 신규 변이 개체, 모드 획득처 확장 등을 포함한 버전 3.2.3 업데이트를 진행합니다. 업데이트 완료 시 점검 보상이 지급되며, 일부 지역 지형 조정으로 인해 해당 구역의 영지가 자동 회수됩니다.",
-   "highlights": [
-    "크리스마스 테마 신규 변이 개체 3종 및 크리스마스 영혼 사슴 추가",
-    "모드 상점에 일반 모드 상자 추가 및 패션 아이템 커스텀 염색 지원 확대",
-    "이벤트 섬에서 진행되는 크리스마스 소원의 나무 및 별빛 소포국 이벤트 개최",
-    "불꽃놀이 축제 및 미니게임 '위시 스트라이크' 진행",
-    "베나 피오르드, 안개 늪지, 아이언 리버 지역 지형 소폭 조정"
-   ],
-   "buffs": [],
-   "nerfs": [],
-   "fixes": [],
-   "i18n": {
-    "en": {
-     "title": "Once Human Version 3.2.3 Update Announcement",
-     "summary": "Once Human is releasing the Version 3.2.3 update featuring Christmas events, new Morphed Deviations, expanded ways to obtain Mods, and more. Maintenance rewards will be distributed after the update, and territories in specific adjusted terrain areas will be automatically packed up.",
-     "highlights": [
-      "Added three Christmas Spirit Morphed Deviations and the limited Christmas Spirit Deer",
-      "Expanded Mod acquisition methods with new Mod Crates in the Mod Shop",
-      "Added Custom Dye support for numerous fashion and headwear items",
-      "Launched Christmas events including the Wish Tree, Starlight Parcel Station, and Wish Strike minigame",
-      "Terrain adjustments in Vena Fjord, Misty Marsh, and Iron River"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": []
-    },
-    "ja": {
-     "title": "Once Human（원스 휴먼）バージョン3.2.3アップデートのお知らせ",
-     "summary": "Once Humanは、クリスマスイベント、新しい変異仲間、MOD獲得方法の拡充などを実装するバージョン3.2.3アップデートを実施します。アップデート完了後にはメンテナンス報酬が配布され、一部地域の地形調整に伴い該当エリアの拠点が自動収納されます。",
-     "highlights": [
-      "「クリスマススピリット」の変異仲間3種と期間限定のクリスマススピリットディアを追加",
-      "MODショップに一般MODボックスが追加され、MODの入手方法が拡充",
-      "多数のファッションアイテムのカスタム染色に対応",
-      "「願いのツリー」やミニゲーム「ウィッシュストライク」などのクリスマスイベントを開催",
-      "ヴェナ・フィヨルド、ミスティ・マーシュ、アイアン・リバーでの地形調整を実施"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": []
-    },
-    "zh": {
-     "title": "《Once Human》3.2.3 版本更新公告",
-     "summary": "《Once Human》将进行 3.2.3 版本更新，带来圣诞主题活动、全新异常物、更多获取模块的途径以及外观自定义染色支持。更新完成后将发放维护补偿，部分地形调整区域内的领地将会被自动收起。",
-     "highlights": [
-      "新增 3 只“圣诞节日”主题异常物及限时出现的圣诞灵鹿",
-      "模块商店新增通用模块箱，扩宽获取模块的途径",
-      "大量时装与头饰新增自定义染色支持",
-      "开启许愿树、星光包裹站及“击打心愿”小游戏等圣诞活动",
-      "对维纳峡湾、迷雾荒野、钢铁之河三处地点进行地形调整"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": []
-    },
-    "pt": {
-     "title": "Anúncio de Atualização da Versão 3.2.3 de Once Human",
-     "summary": "Once Human está lançando a atualização da Versão 3.2.3, trazendo eventos de Natal, novas Deviations Morfadas, novas formas de obter Mods e suporte a tingimento personalizado. Recompensas de manutenção serão distribuídas após a atualização, e territórios em áreas de terreno ajustadas serão guardados automaticamente.",
-     "highlights": [
-      "Adicionadas três Deviations Morfadas do Espírito Natalino e o Cervo do Espírito Natalino",
-      "Novas caixas de Mod adicionadas à Loja de Mods para facilitar a obtenção",
-      "Suporte a tingimento personalizado adicionado a diversos itens de moda e chapéus",
-      "Eventos de Natal incluindo a Árvore de Desejos, Estação de Encomendas Estelares e o minijogo Wish Strike",
-      "Ajustes de terreno em Vena Fjord, Misty Marsh e Iron River"
      ],
      "buffs": [],
      "nerfs": [],
@@ -3306,93 +4167,6 @@
      "buffs": [],
      "nerfs": [],
      "fixes": []
-    }
-   }
-  },
-  {
-   "gid": "1851729137132168",
-   "appid": 2074920,
-   "game": "퍼스트 디센던트",
-   "date": 1797318137,
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137132168",
-   "origTitle": "Patch 1.4.12 Schedule for December 16 (Wed)",
-   "maint": {
-    "s": 1797462000,
-    "e": null
-   },
-   "title": "퍼스트 디센던트 1.4.12 패치 안내",
-   "summary": "퍼스트 디센던트 패치 1.4.12가 PST 기준 2026년 12월 16일 수요일 23:00에 진행될 예정입니다. 이번 패치에서는 새로운 이벤트 패스 및 상품, 콘텐츠 개선, 그리고 버그 수정이 적용됩니다.",
-   "highlights": [
-    "패치 일정: PST 2026.12.16(수) 23:00",
-    "지원 플랫폼: Steam, XBOX, PS5",
-    "신규 이벤트 패스 및 상품 추가",
-    "콘텐츠 개선 및 버그 수정 예정"
-   ],
-   "buffs": [],
-   "nerfs": [],
-   "fixes": [
-    "상세 버그 수정 내역은 추후 패치 노트를 통해 공개될 예정입니다."
-   ],
-   "i18n": {
-    "en": {
-     "title": "The First Descendant Patch 1.4.12 Schedule",
-     "summary": "Patch 1.4.12 for The First Descendant is scheduled for PST 2026.12.16 (Wed) 23:00. This update will include a new Event Pass and products, content improvements, and bug fixes.",
-     "highlights": [
-      "Patch Schedule: PST 2026.12.16 (Wed) 23:00",
-      "Platforms: Steam, XBOX, PS5",
-      "New Event Pass & Products",
-      "Content Improvements and Bug Fixes"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": [
-      "Detailed bug fixes will be provided in a separate Patch Note."
-     ]
-    },
-    "ja": {
-     "title": "ザ・ファースト・ディセンダント パッチ1.4.12スケジュール",
-     "summary": "『ザ・ファースト・ディセンダント』のパッチ1.4.12がPST 2026年12月16日(水) 23:00に予定されています。今回のアップデートでは、新規イベントパスおよび商品、コンテンツの改善、不具合の修正が行われます。",
-     "highlights": [
-      "パッチ日時: PST 2026.12.16(水) 23:00",
-      "対応プラットフォーム: Steam、XBOX、PS5",
-      "新規イベントパス＆商品の追加",
-      "コンテンツ改善および不具合修正"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": [
-      "詳細な不具合修正内容は後日パッチノートにてご案内いたします。"
-     ]
-    },
-    "zh": {
-     "title": "第一后裔 1.4.12 版本更新公告",
-     "summary": "《第一后裔》1.4.12 版本更新预计于 PST 2026年12月16日（周三）23:00 进行。本次更新将包含全新活动通行证与商品、内容改进以及错误修复。",
-     "highlights": [
-      "更新时间：PST 2026.12.16（周三）23:00",
-      "支持平台：Steam、XBOX、PS5",
-      "新增活动通行证与商品",
-      "内容改进与错误修复"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": [
-      "详细的错误修复内容将在后续的更新说明中公布。"
-     ]
-    },
-    "pt": {
-     "title": "Cronograma do Patche 1.4.12 de The First Descendant",
-     "summary": "O Patch 1.4.12 de The First Descendant está agendado para o dia 16/12/2026 (qua) às 23:00 PST. Esta atualização trará um novo Passe de Evento e produtos, melhorias de conteúdo e correções de bugs.",
-     "highlights": [
-      "Cronograma do Patch: 16/12/2026 (qua) 23:00 PST",
-      "Plataformas: Steam, XBOX, PS5",
-      "Novo Passe de Evento e Produtos",
-      "Melhorias de Conteúdo e Correções de Bugs"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": [
-      "Correções de bugs detalhadas serão fornecidas em notas de patch separadas."
-     ]
     }
    }
   },
@@ -16302,104 +17076,6 @@
    }
   },
   {
-   "gid": "1850460852987922",
-   "appid": 3164330,
-   "game": "인피니티 니키",
-   "date": 1795748411,
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852987922",
-   "origTitle": "November 26: Patch Notes",
-   "title": "인피니티 니키 버전 3.0 패치 노트",
-   "summary": "인피니티 니키 버전 3.0 '어제와 내일의 이야기' 업데이트에 따른 모바일 기기 퀘스트 및 이벤트 오류, 의상 착용 및 염색 오류 등 다양한 버그가 수정되었습니다.",
-   "highlights": [
-    "모바일 기기 전용 퀘스트 및 이벤트 오류 수정",
-    "아우터 '리스타트 인베스티처' 이동 시 비정상 동작 수정",
-    "의상 '실켄 나이트파이어' 염색 효과 표시 오류 수정"
-   ],
-   "buffs": [],
-   "nerfs": [],
-   "fixes": [
-    "모바일 기기에서 어린 왕자 전용 퀘스트, 이벤트, 워프 스파이어 비정상 동작 수정",
-    "아우터 '리스타트 인베스티처' 이동 시 비정상 동작 수정",
-    "상호작용 알림이 '작업을 찾을 수 없음'으로 잘못 표시되던 문제 수정",
-    "'별빛 대회' 퇴장 시 게임 비정상 동작 수정",
-    "드레스 '실켄 나이트파이어'의 염색 효과 표시 오류 수정"
-   ],
-   "i18n": {
-    "en": {
-     "title": "Infinity Nikki Version 3.0 Patch Notes",
-     "summary": "Infinity Nikki Version 3.0 'Of Yesterday and Tomorrow' brings fixes for mobile device quest and event issues, outerwear movement glitches, and dyeing display errors.",
-     "highlights": [
-      "Fixed mobile quest and event display issues",
-      "Fixed movement glitch for outerwear 'Restarted Investiture'",
-      "Fixed dye effect display issue for dress 'Silken Nightfire'"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": [
-      "Fixed mobile issues with The Little Prince quests, events, and Warp Spires",
-      "Fixed outerwear 'Restarted Investiture' abnormal behavior during movement",
-      "Fixed interaction notifications incorrectly showing 'Work not found'",
-      "Fixed game behaving incorrectly when exiting 'Starlight Contest'",
-      "Fixed dye effects of dress 'Silken Nightfire' displaying incorrectly"
-     ]
-    },
-    "ja": {
-     "title": "インフィニティニキ バージョン3.0パッチノート",
-     "summary": "『インフィニティニキ』バージョン3.0「昨日のことと明日のこと」のアップデートに伴い、モバイル端末でのクエストやイベントの不具合、衣装の挙動および染色表示のエラーなどが修正されました。",
-     "highlights": [
-      "モバイル端末における専用クエストとイベントの不具合修正",
-      "アウター「リスタートインベスティチャー」移動時の異常動作修正",
-      "ドレス「シルケンナイトファイア」の染色効果表示エラー修正"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": [
-      "モバイル端末での星の王子さま専用クエストやイベント、ワープスパイアの不具合修正",
-      "アウター「リスタートインベスティチャー」移動時の異常動作修正",
-      "インタラクション通知が「仕事が見つかりません」と誤表示される問題の修正",
-      "「スターライトコンテスト」終了時のゲーム異常動作修正",
-      "ドレス「シルケンナイトファイア」の染色効果表示エラー修正"
-     ]
-    },
-    "zh": {
-     "title": "无限暖暖 3.0版本更新说明",
-     "summary": "《无限暖暖》3.0版本“昨日与明日之歌”发布，修复了移动端任务与活动异常、外套移动表现异常以及染色效果显示错误等问题。",
-     "highlights": [
-      "修复移动端专属任务及活动异常问题",
-      "修复外套“重启授职”移动时的异常表现",
-      "修复裙子“丝绸夜火”染色效果显示错误"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": [
-      "修复移动端小王子专属任务、活动及传送spire异常问题",
-      "修复外套“重启授职”移动时表现异常的问题",
-      "修复交互提示错误显示“未找到工作”的问题",
-      "修复退出“星光大赛”时游戏异常的问题",
-      "修复裙子“丝绸夜火”染色效果显示错误的问题"
-     ]
-    },
-    "pt": {
-     "title": "Notas do Patch de Infinity Nikki Versão 3.0",
-     "summary": "A Versão 3.0 de Infinity Nikki 'De Ontem e de Amanhã' traz correções para erros de missões e eventos em dispositivos móveis, falhas de movimento de roupas e problemas de exibição de tingimento.",
-     "highlights": [
-      "Corrigidos problemas em missões e eventos mobile",
-      "Corrigida falha de movimento do casaco 'Restarted Investiture'",
-      "Corrigido erro de exibição de tingimento do vestido 'Silken Nightfire'"
-     ],
-     "buffs": [],
-     "nerfs": [],
-     "fixes": [
-      "Corrigidos problemas em missões do Pequeno Príncipe, eventos e Torres de Dobra em dispositivos móveis",
-      "Corrigido comportamento anormal do casaco 'Restarted Investiture' ao se mover",
-      "Corrigido aviso de interação exibindo incorretamente 'Trabalho não encontrado'",
-      "Corrigido comportamento incorreto ao sair do 'Concurso Estelar'",
-      "Corrigidos efeitos de tingimento do vestido 'Silken Nightfire' exibidos incorretamente"
-     ]
-    }
-   }
-  },
-  {
    "gid": "1850460852987287",
    "appid": 1172470,
    "game": "에이펙스 레전드",
@@ -19442,14 +20118,14 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final details are subject to change.)",
+     "title": "Hearthstone 37.2 Patch Preview — Battlegrounds Season 15: Twisted Empire",
+     "summary": "Battlegrounds Season 15 begins with the 37.2 patch on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also open. (Based on the official preview; final content is subject to change)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' launches on December 1st, Battlegrounds Ratings reset",
-      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Genesis (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Varian (Hero Power: 'Sharp Strategy')",
-      "Return of the Timewarp Tavern: Use Chronum to purchase special cards on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword excluded from the bonus pool",
+      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds Rating reset",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New heroes: Eternus, Boss Misha (Hero Power 'Sharp Strategy')",
+      "Return of the Timewarp Tavern: purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotated out of the season, Stealth keyword excluded from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -28695,10 +29371,10 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Uma Musume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fujin and new support card banners, along with the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Umamusume October 30 Update",
+     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Ines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fujin",
+      "★3 Ines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
       "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
@@ -28706,8 +29382,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing issues in home screen voices and training events",
-      "Fixed line break issues in Tamamo Cross SSR episodes"
+      "Fixed mistranslations and spacing errors in Home voices and training events",
+      "Fixed line break issue in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -33228,7 +33904,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -36438,23 +37114,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the team preview screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the team selection screen.",
      "highlights": [
-      "Added Regulation M-C Pokémon and held items",
-      "New Feature: Battle Log (records all actions in the current battle)",
-      "New Feature: Team Preview Support (displays battle data on the Pokémon selection screen)"
+      "Added Pokémon and held items for Regulation M-C",
+      "New feature: Log View (records all actions of the current battle)",
+      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Can now use Slash"
+      "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Pound",
-      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP reduced from 12 to 8",
-      "Strength Sap PP reduced from 12 to 8"
+      "Politoed: Cannot use Scratch",
+      "Archaludon: Cannot use Mirror Coat and Metal Burst",
+      "Wish PP 12 → 8",
+      "Strength Sap PP 12 → 8"
      ],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -46655,7 +47331,7 @@
    }
   }
  ],
- "updated": 1797470839849,
+ "updated": 1797496158390,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -46696,7 +47372,11 @@
   "1851729137118772",
   "1851095567568744",
   "1851729137132740",
-  "1851729137133641"
+  "1851729137133641",
+  "1852363463723731",
+  "1851729137132168",
+  "1850460852987922",
+  "1852363463727321"
  ],
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
@@ -47705,6 +48385,7 @@
   "1852363463724759",
   "1852363463724326",
   "maplestory-ev:1446",
-  "maplestory-ev:1444"
+  "maplestory-ev:1444",
+  "1852363463728198"
  ]
 }
