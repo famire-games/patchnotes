@@ -64,6 +64,88 @@
    }
   },
   {
+   "gid": "1852363463737811",
+   "appid": 2807960,
+   "game": "배틀필드 6",
+   "date": 1797609600,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463737811",
+   "origTitle": "Battlefield 6 - Community Update - Happy Holidays and Happy 2027!",
+   "ev": {
+    "s": 1797897600,
+    "e": 1799107199
+   },
+   "title": "배틀필드 6 커뮤니티 업데이트 및 연말 결산",
+   "summary": "배틀필드 Studios가 연말 휴가를 맞이해 감사의 인사를 전하며, 2026년 한 해 동안의 플레이어 기록과 'Tis the Battle' 시즌 이벤트를 안내합니다. 라이브 오퍼레이션 및 보안 모니터링은 휴가 기간에도 정상 작동하며, 2027년의 다음 단계에 대한 계획은 1월에 공개될 예정입니다.",
+   "highlights": [
+    "2026년 1월 1일 ~ 11월 30일 동안 총 6억 9,100만 시간 이상 플레이됨",
+    "가장 많이 플레이된 모드: 정복(Conquest), 캐주얼 돌파, 배틀로얄 스쿼드, 에스컬레이션",
+    "가장 많이 플레이된 맵: 포트 린돈, 콘타미네이티드, 카이로 공성전, 이스트우드",
+    "엔지니어 클래스가 가장 많이 배치되었으며, KORD 6P67이 가장 많이 사용된 무기로 기록됨",
+    "'Tis the Battle' 시즌 이벤트가 12월 22일부터 1월 4일까지 진행되며 매일 새로운 도전 과제 제공"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Battlefield 6 Community Update - Happy Holidays and Happy 2027!",
+     "summary": "Battlefield Studios shares holiday greetings, a look back at impressive 2026 player stats, and details on the 'Tis the Battle season event running through the holidays. Live operations and game security monitoring will remain active during the break, with a roadmap for 2027 arriving in January.",
+     "highlights": [
+      "Over 691 million hours logged across online multiplayer matches in 2026",
+      "Top played modes included Conquest, Casual Breakthrough, Battle Royale Quads, and Escalation",
+      "Top played maps were Fort Lyndon, Contaminated, Siege of Cairo, and Eastwood",
+      "Engineers were the most-deployed class, and the KORD 6P67 led weapon spawns",
+      "'Tis the Battle' season event runs from December 22 to January 4 with daily challenges"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "バトルフィールド 6 コミュニティアップデート - 良いお年を！",
+     "summary": "Battlefield Studiosがホリデーシーズンの挨拶とともに、2026年のプレイヤー統計の振り返りと「Tis the Battle」シーズンイベントの開催を発表しました。休暇中もライブ運営やセキュリティ監視は継続され、2027年の展開に関する情報は1月に発表されます。",
+     "highlights": [
+      "2026年の総プレイ時間は6億9,100万時間以上を記録",
+      "最もプレイされたモード：コンクエスト、カジュアル・ブレークスルー、バトルロイヤル・クアッド、エスカレーション",
+      "最もプレイされたマップ：フォート・リンドン、コンタミネイテッド、シージ・オブ・カイロ、イーストウッド",
+      "最も出撃回数が多いクラスはエンジニアで、KORD 6P67が最多の出撃数を記録",
+      "「Tis the Battle」シーズンイベントが12月22日から1月4日まで開催され、毎日新しいチャレンジが登場"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "战地风云 6 社区更新 - 假期快乐与 2027 新年快乐！",
+     "summary": "Battlefield Studios 向玩家致以节日问候，回顾了 2026 年的玩家游戏数据，并介绍了将持续到假期的“Tis the Battle”赛季活动。假期期间游戏运营与安全监控将正常运作，2027 年的新计划将在 1 月公布。",
+     "highlights": [
+      "2026 年联机对战总游戏时长超过 6.91 亿小时",
+      "热门模式包括征服、休闲突破、大逃杀四人组和激进升级",
+      "热门地图包括林顿堡、污染区、开罗围攻战和伊斯特伍德",
+      "工程兵成为部署最多的兵种，KORD 6P67 成为部署次数最多的武器",
+      "“Tis the Battle”赛季活动将于 12 月 22 日至 1 月 4 日举行，每日解锁新挑战"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização da Comunidade de Battlefield 6 - Boas Festas e Feliz 2027!",
+     "summary": "O Battlefield Studios compartilha saudações de fim de ano, uma retrospectiva das estatísticas dos jogadores em 2026 e detalhes sobre o evento de temporada 'Tis the Battle'. As operações ao vivo e o monitoramento de segurança continuarão ativos durante o recesso, e novidades para 2027 chegarão em janeiro.",
+     "highlights": [
+      "Mais de 691 milhões de horas registradas em partidas multiplayer online em 2026",
+      "Modos mais jogados: Conquest, Casual Breakthrough, Battle Royale Quads e Escalation",
+      "Mapas mais jogados: Fort Lyndon, Contaminated, Siege of Cairo e Eastwood",
+      "Engenheiros foram a classe mais despregada e o KORD 6P67 liderou os carregamentos",
+      "O evento de temporada 'Tis the Battle' rola de 22 de dezembro a 4 de janeiro com desafios diários"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1852363463737366",
    "appid": 1601580,
    "game": "프로스트펑크 2",
@@ -21492,13 +21574,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out this season. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotating out this season. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final details are subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds Rating reset",
-      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
-      "Timewarp Tavern returns: Purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword excluded from bonus pools",
+      "Battlegrounds Season 15 'Twisted Empire' launches on December 1st; Battlegrounds ratings reset",
+      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Genesis (Tavern Spells that synergize well with Elementals)",
+      "New heroes: Eternus, Boss Vanessa (Hero Power 'Sharp Strategy')",
+      "Return of the Timewarp Tavern: purchase special cards using Chronum on turns 6 and 9",
+      "Trinket season ends; Stealth keyword excluded from bonus pools",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -30745,9 +30827,9 @@
    "i18n": {
     "en": {
      "title": "Uma Musume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fushigin and new Support Card pickup banners, along with the \"Agnes Tachyon's Factor Research\" event.",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fushin alongside new support card pickups, and the \"Agnes Tachyon's Factor Research\" event began.",
      "highlights": [
-      "★3 Aines Fushigin",
+      "★3 Aines Fushin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
       "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
@@ -35277,7 +35359,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -38487,23 +38569,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features such as battle log viewing and battle data on the selection screen have been introduced.",
      "highlights": [
-      "Added Regulation M-C Pokémon and Held Items",
-      "New Feature: Battle Log (records all actions in the current battle)",
-      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "Added Regulation M-C Pokémon and held items",
+      "New feature: Log View (records all actions in the current battle)",
+      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Slash can now be used"
+      "Can now use Slash"
      ],
      "nerfs": [
-      "Politoed: Cannot use Scratch",
-      "Archaludon: Cannot use Mirror Coat and Metal Burst",
+      "Politoed: Can no longer use Pound",
+      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
       "Wish PP changed from 12 to 8",
       "Strength Sap PP changed from 12 to 8"
      ],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -48704,7 +48786,7 @@
    }
   }
  ],
- "updated": 1797606247838,
+ "updated": 1797625964241,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -49776,6 +49858,8 @@
   "1852363463731347",
   "1852363463731316",
   "1852363463734131",
-  "1852363463735758"
+  "1852363463735758",
+  "1852363463737815",
+  "1852363463737593"
  ]
 }
