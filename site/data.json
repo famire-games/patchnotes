@@ -64,6 +64,151 @@
    }
   },
   {
+   "gid": "1852363463735752",
+   "appid": 1049590,
+   "game": "이터널 리턴",
+   "date": 1797580836,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463735752",
+   "origTitle": "Eternal Return X DJMAX RESPECT V Collab Countdown! Login Event",
+   "ev": {
+    "s": 1608278400,
+    "e": 1608494340
+   },
+   "title": "이터널 리턴 X DJMAX RESPECT V 콜라보레이션 카운트다운 접속 이벤트",
+   "summary": "이터널 리턴과 DJMAX RESPECT V의 콜라보레이션을 기념하여 주말 동안 접속 시 보상을 획득할 수 있는 특별 접속 이벤트가 진행됩니다. 이벤트 기간 동안 게임에 접속하여 일일 보상과 EP 및 XP 부스트를 받아보세요.",
+   "highlights": [
+    "주말 동안 진행되는 특별 접속 이벤트",
+    "일일 보상으로 이벤트 NP 및 XP 부스트 획득 가능",
+    "보상은 우편함으로 즉시 지급되며 수령 기간은 1일"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Eternal Return X DJMAX RESPECT V Collab Countdown! Login Event",
+     "summary": "A special login event is being held to celebrate the upcoming Eternal Return X DJMAX RESPECT V collaboration. Log in during the weekend to earn daily rewards including Event NP and XP boosts.",
+     "highlights": [
+      "Special weekend login event",
+      "Earn daily rewards such as Event NP and XP boosts",
+      "Rewards are delivered immediately to the mailbox with a 1-day claim period"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "영원회귀 X DJMAX RESPECT V 콜라보 카운트다운 접속 이벤트",
+     "summary": "이터널 리턴과 DJMAX RESPECT V의 콜라보레이션을 기념하여 주말 동안 접속 시 보상을 획득할 수 있는 특별 접속 이벤트가 진행됩니다. 기간 내에 접속하여 일일 보상과 EP 및 XP 부스트를 획득하세요.",
+     "highlights": [
+      "주말 동안 진행되는 특별 접속 이벤트",
+      "일일 보상으로 이벤트 NP 및 XP 부스트 획득",
+      "보상은 우편함으로 즉시 지급되며 수령 기한은 1일"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "永恒轮回 X DJMAX RESPECT V 联动倒计时登录活动",
+     "summary": "为庆祝永恒轮回与 DJMAX RESPECT V 的联动即将到来，特此举办周末登录活动。活动期间登录游戏即可领取每日奖励以及 EP 和经验值加成。",
+     "highlights": [
+      "周末特别登录活动",
+      "每日登录可获得活动 NP 和经验值加成",
+      "奖励将直接发至邮箱，领取期限为 1 天"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Evento de Login de Contagem Regressiva da Colaboração Eternal Return X DJMAX RESPECT V!",
+     "summary": "Um evento de login especial está sendo realizado para celebrar a colaboração entre Eternal Return e DJMAX RESPECT V. Faça login durante o fim de semana para garantir recompensas diárias e bônus de XP.",
+     "highlights": [
+      "Evento especial de login no fim de semana",
+      "Resgate recompensas diárias como NP de Evento e bônus de XP",
+      "As recompensas são enviadas imediatamente para a caixa de correio com prazo de resgate de 1 dia"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1852363463734930",
+   "appid": 2074920,
+   "game": "퍼스트 디센던트",
+   "date": 1797563022,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463734930",
+   "origTitle": "The First Descendant Hotfix 1.4.12c",
+   "title": "퍼스트 디센던트 핫픽스 1.4.12c 안내",
+   "summary": "퍼스트 디센던트 핫픽스 1.4.12c가 적용되었습니다. 보다 원활한 게임 이용을 위해 패치 후 재접속을 부탁드립니다.",
+   "highlights": [
+    "핫픽스 1.4.12c 배포",
+    "세레나 머리 스킨 관련 오류 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "세레나가 특정 상체 스킨과 함께 착용할 때 '부티크 선택: 천상의 규율' 머리 스킨이 비정상적으로 표시되던 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "The First Descendant Hotfix 1.4.12c Notice",
+     "summary": "The First Descendant Hotfix 1.4.12c has been released. Please reconnect to the game after the patch for smoother gameplay.",
+     "highlights": [
+      "Hotfix 1.4.12c deployment",
+      "Fixed Serena head skin display issue"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed an issue where the \"Boutique Selection: Celestial Discipline\" head skin was displayed abnormally when Serena wore it with certain body skins"
+     ]
+    },
+    "ja": {
+     "title": "「퍼스트 디센던트」 Hotfix 1.4.12cのお知らせ",
+     "summary": "「퍼스트 디센던트」 Hotfix 1.4.12c가 배포되었습니다. 원활한 게임 플레이를 위해 패치 후 게임에 다시 접속해 주시기 바랍니다.",
+     "highlights": [
+      "Hotfix 1.4.12c 적용",
+      "セレナのヘッドスキン表示の不具合修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "セレナが特定のボディスキンと一緒に着用した際、「ブティックセレクション：天上の規律」ヘッドスキンが異常に表示される不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "《퍼스트 디센던트》 핫픽스 1.4.12c 안내",
+     "summary": "《퍼스트 디센던트》 핫픽스 1.4.12c가 적용되었습니다. 원활한 게임 이용을 위해 패치 후 게임에 다시 접속해 주시기 바랍니다.",
+     "highlights": [
+      "핫픽스 1.4.12c 배포",
+      "세레나 머리 스킨 표시 오류 수정"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "수정: 세레나가 특정 상체 스킨과 함께 착용 시 '부티크 선택: 천상의 규율' 머리 스킨이 비정상적으로 표시되던 문제"
+     ]
+    },
+    "pt": {
+     "title": "Aviso do Hotfix 1.4.12c de The First Descendant",
+     "summary": "O Hotfix 1.4.12c de The First Descendant foi lançado. Reconecte-se ao jogo após o patch para garantir uma experiência mais suave.",
+     "highlights": [
+      "Lançamento do Hotfix 1.4.12c",
+      "Correção de bug de skin de cabeça da Serena"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um problema em que o visual de cabeça \"Seleção de Boutique: Disciplina Celestial\" era exibido de forma anormal quando a Serena o usava com certos visuais de corpo"
+     ]
+    }
+   }
+  },
+  {
    "gid": "ow2:2026-12-18",
    "appid": "ow2",
    "game": "오버워치",
@@ -21101,12 +21246,12 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are removed this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change)",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content may vary)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds Rating reset",
-      "New Keywords: Sturdy (takes half damage when attacked), Quest (rewards once upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Vaneasa (Hero Power 'Sharp Strategy')",
-      "Return of Timewarp Tavern: Purchase special cards using Chronum on turns 6 and 9",
+      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds Ratings reset",
+      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize with Elementals)",
+      "New Heroes: Eternus, Boss Vanessa (Hero Power 'Sharp Strategy')",
+      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
       "Trinkets rotated out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
@@ -30354,9 +30499,9 @@
    "i18n": {
     "en": {
      "title": "Uma Musume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fugue and new support card banners, along with the \"Agnes Tachyon's Factor Research\" event.",
+     "summary": "In this maintenance-free update, new playable ★3 Uma Musume Aines Fujin and new support card pickup banners were released, along with the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fugue",
+      "★3 Aines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
       "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
@@ -30364,8 +30509,8 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in Home screen voice lines and training events",
-      "Fixed line break issue in Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing errors in home screen voices and training events",
+      "Fixed line break issues in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -34886,7 +35031,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -38096,23 +38241,23 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the team selection screen.",
+     "summary": "Pokémon and held items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the team selection screen.",
      "highlights": [
       "Added Pokémon and held items for Regulation M-C",
-      "New Feature: Battle Log (records all actions of the current battle)",
-      "New Feature: Team Selection Support (displays battle data on the Pokémon selection screen)"
+      "New Feature: Log View (records all actions from the current battle)",
+      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Can now use Slash"
+      "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Pound",
-      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP 12 → 8",
-      "Strength Sap PP 12 → 8"
+      "Politoed: Cannot use Scratch",
+      "Archaludon: Cannot use Mirror Coat and Metal Burst",
+      "Wish PP reduced from 12 to 8",
+      "Strength Sap PP reduced from 12 to 8"
      ],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -48313,7 +48458,7 @@
    }
   }
  ],
- "updated": 1797557460326,
+ "updated": 1797581749167,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -49383,6 +49528,7 @@
   "1852363463731411",
   "1852363463731347",
   "1852363463731316",
-  "1852363463734131"
+  "1852363463734131",
+  "1852363463735758"
  ]
 }
