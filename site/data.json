@@ -64,6 +64,252 @@
    }
   },
   {
+   "gid": "1852363463737366",
+   "appid": 1601580,
+   "game": "프로스트펑크 2",
+   "date": 1797603480,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463737366",
+   "origTitle": "Hotfix 1.7.1",
+   "title": "프로스트펑크 2 - 핫픽스 1.7.1",
+   "summary": "최근 출시된 DLC와 관련된 주요 성능 저하 및 안정성 문제를 해결하는 핫픽스 1.7.1이 배포되었습니다. 기둥 건설 시 발생하던 프리징과 FPS 저하가 수정되었으며, 드레드노트 및 마차의 기본 온기가 상향되었습니다. 이와 함께 비정상적인 게임 오버 현상 등 여러 게임플레이 버그가 수정되었습니다.",
+   "highlights": [
+    "기둥 건설 후 발생하던 긴 프리징 및 FPS 저하 원인 수정",
+    "드레드노트 및 마차의 기본 온기 상향",
+    "전력 오버레이를 위한 신규 단축키 설정 추가",
+    "돔 지역 특성 갱신 최적화 및 크래시 수정",
+    "퀘스트 완료 후에도 드물게 게임 오버가 발생하던 문제 해결"
+   ],
+   "buffs": [
+    "드레드노트 및 마차의 기본 온기 증가",
+    "'좁은 기동 공간(Crawl Space)' 렌즈에서 서리땅 탐사대 요구조건 제거"
+   ],
+   "nerfs": [],
+   "fixes": [
+    "기둥 건설 후 심각한 프리징 및 프레임 드랍이 발생하던 현상 수정",
+    "목표를 완료했음에도 드물게 게임 오버 엔딩이 트리거되던 문제 수정",
+    "드레드노트 구역의 기본 연료 상태 오류로 잘못된 보너스가 적용되던 문제 수정",
+    "게임 불러오기 패널의 메모리 누수 및 일부 게임플레이/오디오 충돌 수정",
+    "풍력 터빈이 바람 변화에 제대로 반응하지 않던 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Frostpunk 2 - Hotfix 1.7.1",
+     "summary": "Hotfix 1.7.1 has been released to address critical performance and gameplay issues reported following the recent DLC. It resolves major freezing and FPS drops caused by constructing Pillars and increases the default warmth of Dreadnoughts and Wagons. Several critical bugs, including rare unintended Game Over triggers, have also been fixed.",
+     "highlights": [
+      "Fixed major causes behind long freezes and FPS drops after constructing Pillars",
+      "Increased default warmth of Dreadnought and Wagons",
+      "Added a new keybind setting for the Electricity Overlay",
+      "Optimization pass on Dome Area Traits refresh and crash fixes",
+      "Fixed rare cases of Game Over triggers despite completing quests"
+     ],
+     "buffs": [
+      "Increased default warmth of Dreadnought and Wagons",
+      "Removed the Frostland Teams requirement from the 'Crawl Space' lens"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "Fixed long freezes and frequent FPS drops after constructing any Pillars",
+      "Fixed an issue where the Game Over ending triggered despite properly completing objectives",
+      "Fixed Dreadnought Districts using incorrect default fuel types resulting in wrong bonuses",
+      "Fixed memory leaks in the Load Game Panel and resolved several gameplay/audio crashes",
+      "Fixed Wind Turbines not reacting properly to wind changes"
+     ]
+    },
+    "ja": {
+     "title": "フロストパンク2 - ホットフィックス 1.7.1",
+     "summary": "最新DLC配信後に報告されたパフォーマンス低下や安定性の問題を解決するホットフィックス1.7.1が配信されました。柱の建設後に発生していた長時間のフリーズやフレームレート低下が修正され、ドレッドノートおよびワゴンの基本熱量が増加しました。さらに意図しないゲームオーバーなどの不具合も修正されています。",
+     "highlights": [
+      "柱の建設後に発生していたフリーズや大幅なFPS低下の修正",
+      "ドレッドノートおよびワゴンの基本熱量を増加",
+      "電力オーバーレイ用の新しいキーバインド設定を追加",
+      "ドームエリア特性更新の最適化およびクラッシュの修正",
+      "クエスト達成後にも稀にゲームオーバーが発生していた不具合の修正"
+     ],
+     "buffs": [
+      "ドレッドノートおよびワゴンの基本熱量を増加",
+      "「ほふく空間（Crawl Space）」レンズからフロストランド探索隊の必要条件を削除"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "柱の建設後に発生していた長時間のフリーズや頻繁なFPS低下を修正",
+      "目標を正しく達成したにもかかわらず稀にゲームオーバーが発生する問題を修正",
+      "ドレッドノート区域のデフォルト燃料設定ミスによる誤ったボーナス付与を修正",
+      "ゲームロード画面でのメモリリークおよび複数のクラッシュを修正",
+      "風力タービンが風の変化に正常に反応しない問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "冰汽时代2 - 热修复 1.7.1",
+     "summary": "热修复 1.7.1 现已上线，主要解决近期 DLC 发布后出现的性能和稳定性问题。修复了建造支柱后导致的严重卡顿与掉帧现象，并提高了无畏舰与车厢的默认温暖度。同时还修复了包括任务完成后仍异常触发游戏结束等多种漏洞。",
+     "highlights": [
+      "修复建造支柱后出现的长时间卡顿和掉帧问题",
+      "提高无畏舰和车厢的默认温暖度",
+      "新增电力叠加层的快捷键设置",
+      "优化穹顶区域特质刷新机制并修复多项崩溃",
+      "修复完成任务后仍偶发触发游戏结束的严重问题"
+     ],
+     "buffs": [
+      "提高了无畏舰和车厢的默认温暖度",
+      "移除了“匍匐空间”透镜中的霜地小队需求"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "修复建造任意支柱后导致长时间卡死和频繁掉帧的问题",
+      "修复在正确完成任务和目标后仍极少数触发游戏结束结局的问题",
+      "修复无畏舰区域使用错误默认燃料类型导致加成异常的问题",
+      "修复载入游戏面板中的内存泄漏以及部分玩法与音频崩溃",
+      "修复风力涡轮机无法正常响应风力变化的问题"
+     ]
+    },
+    "pt": {
+     "title": "Frostpunk 2 - Hotfix 1.7.1",
+     "summary": "O Hotfix 1.7.1 foi lançado para corrigir problemas críticos de desempenho e jogabilidade relatados após a recente DLC. A atualização resolve os travamentos severos e quedas de FPS causados pela construção de Pilares, além de aumentar o aquecimento padrão do Dreadnought e dos Vagões. Diversos erros, incluindo términos indevidos de Game Over, também foram solucionados.",
+     "highlights": [
+      "Correção de travamentos longos e quedas de FPS após a construção de Pilares",
+      "Aumento do aquecimento padrão do Dreadnought e dos Vagões",
+      "Nova configuração de tecla de atalho para a Sobreposição de Eletricidade",
+      "Otimização na atualização de Características de Áreas de Cúpula e correção de travamentos",
+      "Correção de encerramentos raros de Game Over mesmo após concluir os objetivos"
+     ],
+     "buffs": [
+      "Aumento do aquecimento padrão do Dreadnought e dos Vagões",
+      "Removido o requisito de Equipes das Terras Congeladas da lente 'Crawl Space'"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "Correção de congelamentos longos e quedas de FPS após construir Pilares",
+      "Correção de encerramento indevido de Game Over após a conclusão correta de objetivos",
+      "Correção de Distritos do Dreadnought usando combustíveis padrão incorretos e aplicando bônus errados",
+      "Correção de vazamentos de memória no painel de Carregar Jogo e vários erros de congelamento do jogo",
+      "Correção de Turbinas Eólicas que não reagiam adequadamente às mudanças de vento"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1852363463736931",
+   "appid": 236390,
+   "game": "워 썬더",
+   "date": 1797597140,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463736931",
+   "origTitle": "Update 2.63.0.21",
+   "title": "업데이트 2.63.0.21",
+   "summary": "워 썬더 업데이트 2.63.0.21을 통해 일부 고티어 항공기의 전투 레이팅(BR)이 조정되고 야크트티거의 장갑과 포신이 개선되었습니다. 또한 탄약 소모 후 재구입이 불가능하던 버그를 포함한 여러 버그가 수정되었습니다.",
+   "highlights": [
+    "일부 현대식 항공기의 지상 및 공중 현실 전투 레이팅(BR) 상향 조정",
+    "미그-29 및 F-16V 등 일부 항공기의 '최고' 연구 보너스 대상 제외",
+    "탄막(Bullet Hell) 모드 금지 차량 목록에 J-35 추가",
+    "야크트티거 방패 장갑 강화 및 포신 길이 단축",
+    "U-45 및 주리앵 드 라 가비에르 군함 외형 및 위장 수정"
+   ],
+   "buffs": [
+    "야크트티거의 포 방패 장갑 평균 두께 증가"
+   ],
+   "nerfs": [
+    "F-35, F-15, Su-35, 라팔, JAS39E 등 다수 항공기의 BR 상승",
+    "미그-35 및 F-16V의 최고 연구 보너스 조건 미달로 인한 제외"
+   ],
+   "fixes": [
+    "모든 탄약을 소모한 후 새로운 탄약을 구매할 수 없던 버그 수정",
+    "함선 갑판에 어뢰 시각 모델이 표시되지 않던 버그 수정",
+    "주리앵 드 라 가비에르 선수 갑판의 적색 및 백색 줄무늬 제거"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Update 2.63.0.21",
+     "summary": "Update 2.63.0.21 for War Thunder introduces Battle Rating adjustments for numerous high-tier aircraft, armor and model revisions for the Jagdtiger, and several bug fixes. It also removes top research bonus status from specific aircraft due to new BR ceilings.",
+     "highlights": [
+      "Battle Ratings increased for various advanced aircraft in Ground Realistic and Air battles",
+      "MiG-35 and F-16V no longer qualify for the 'top' vehicle research bonus",
+      "J-35 added to prohibited vehicles in the Bullet Hell mode",
+      "Jagdtiger gun mantlet armor made thicker on average and breech shortened",
+      "Visual updates and corrections for U-45 and Jurien de la Gravière"
+     ],
+     "buffs": [
+      "Jagdtiger gun mantlet armor thickness increased"
+     ],
+     "nerfs": [
+      "BR increased for F-35 variants, F-15 variants, Su-35S, Rafale, JAS39E, and others",
+      "MiG-35 and F-16V lost top research bonus status"
+     ],
+     "fixes": [
+      "Fixed a bug that made it impossible to purchase new ammo after spending all available",
+      "Fixed a bug causing torpedo visual models to not display on ship decks",
+      "Corrected deck appearance on the Jurien de la Gravière by removing red and white stripes"
+     ]
+    },
+    "ja": {
+     "title": "アップデート 2.63.0.21",
+     "summary": "『ウォーサンダー』のアップデート 2.63.0.21では、多数の高性能航空機のバトルレーティング（BR）が調整され、ヤークトティーガーの装甲や艦艇の見た目が改善されました。また、弾薬購入に関するバグなどが修正されています。",
+     "highlights": [
+      "地上リアリスティックおよび空戦モードにおける各種現代ジェット機のBR上昇",
+      "MiG-35およびF-16Vが「トップ」車両研究ボーナスの対象外に変更",
+      "「弾幕（Bullet Hell）」モードの禁止車両リストにJ-35を追加",
+      "ヤークトティーガーの防盾装甲を平均して厚くし、砲尾を短縮",
+      "U-45およびジュリアン・ド・ラ・グラヴィエールのモデルや迷彩を修正"
+     ],
+     "buffs": [
+      "ヤークトティーガーの防盾装甲の厚さが向上"
+     ],
+     "nerfs": [
+      "F-35、F-15、Su-35、ラファール、JAS39EなどのBRが上昇",
+      "MiG-35およびF-16Vが最高研究ボーナス条件を満たさなくなり除外"
+     ],
+     "fixes": [
+      "全弾薬を使い切った後に新しい弾薬を購入できなくなるバグを修正",
+      "艦艇の甲板上で魚雷のビジュアルモデルが表示されないバグを修正",
+      "ジュリアン・ド・ラ・グラヴィエール艦首の赤と白のストライプを削除"
+     ]
+    },
+    "zh": {
+     "title": "更新 2.63.0.21",
+     "summary": "《战争雷霆》2.63.0.21更新调整了多款顶级战机的战斗权重（BR），改进了猎虎坦克的防护与炮闩，并修复了无法补充弹药等数项错误。",
+     "highlights": [
+      "上调多款先进战机在地面现实和空战模式中的战斗权重",
+      "米格-35与F-16V不再享受“顶级”载具研发加成",
+      "将J-35加入弹幕模式的禁用载具列表中",
+      "猎虎防盾装甲平均厚度增加，并缩短了过长的炮闩",
+      "修正U-45与“茹里安·德·拉·格拉维耶尔”号的外观与迷彩"
+     ],
+     "buffs": [
+      "猎虎防盾装甲厚度增加"
+     ],
+     "nerfs": [
+      "F-35、F-15、苏-35S、阵风、JAS39E等飞机的战斗权重上调",
+      "米格-35与F-16V失去顶级研发加成资格"
+     ],
+     "fixes": [
+      "修复了耗尽所有弹药后无法购买新弹药的错误",
+      "修复了军舰甲板上不显示鱼雷视觉模型的错误",
+      "修正“茹里安·德·拉·格拉维耶尔”号舰首甲板并移除了红白条纹"
+     ]
+    },
+    "pt": {
+     "title": "Atualização 2.63.0.21",
+     "summary": "A atualização 2.63.0.21 do War Thunder traz ajustes de Índice de Batalha (BR) para diversas aeronaves de alto escalão, revisões na blindagem do Jagdtiger e correções de bugs, incluindo a impossibilidade de reabastecer munição.",
+     "highlights": [
+      "Aumento do Índice de Batalha de várias aeronaves avançadas em Batalhas Realistas Terrestres e Aéreas",
+      "MiG-35 e F-16V não são mais considerados bônus de pesquisa de veículo 'máximo'",
+      "J-35 adicionado à lista de veículos proibidos no modo Bullet Hell",
+      "Blindagem do mantelete do canhão do Jagdtiger revisada e aprimorada, com culatra encurtada",
+      "Correções visuais e de camuflagem para o U-45 e o Jurien de la Gravière"
+     ],
+     "buffs": [
+      "Aumento da espessura média da blindagem do mantelete do canhão do Jagdtiger"
+     ],
+     "nerfs": [
+      "Aumento de BR para variantes do F-35, F-15, Su-35S, Rafale, JAS39E, entre outros",
+      "Perda do status de bônus de pesquisa máximo para o MiG-35 e F-16V"
+     ],
+     "fixes": [
+      "Corrigido um bug que tornava impossível comprar nova munição após esgotar todas as disponíveis",
+      "Corrigido um bug que fazia com que os modelos visuais dos torpedos não aparecessem nos conveses dos navios",
+      "Corrigida a aparência do convés na proa do Jurien de la Gravière, removendo as listras vermelhas e brancas"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463735752",
    "appid": 1049590,
    "game": "이터널 리턴",
@@ -21246,13 +21492,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content may vary)",
+     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out this season. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds Ratings reset",
-      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize with Elementals)",
-      "New Heroes: Eternus, Boss Vanessa (Hero Power 'Sharp Strategy')",
-      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword removed from bonus pool",
+      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds Rating reset",
+      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New Heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
+      "Timewarp Tavern returns: Purchase special cards with Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword excluded from bonus pools",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -30499,9 +30745,9 @@
    "i18n": {
     "en": {
      "title": "Uma Musume October 30 Update",
-     "summary": "In this maintenance-free update, new playable ★3 Uma Musume Aines Fujin and new support card pickup banners were released, along with the \"Agnes Tachyon's Factor Research\" event.",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fushigin and new Support Card pickup banners, along with the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fujin",
+      "★3 Aines Fushigin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
       "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
@@ -38241,10 +38487,10 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and held items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the team selection screen.",
+     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
      "highlights": [
-      "Added Pokémon and held items for Regulation M-C",
-      "New Feature: Log View (records all actions from the current battle)",
+      "Added Regulation M-C Pokémon and Held Items",
+      "New Feature: Battle Log (records all actions in the current battle)",
       "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
@@ -38253,8 +38499,8 @@
      "nerfs": [
       "Politoed: Cannot use Scratch",
       "Archaludon: Cannot use Mirror Coat and Metal Burst",
-      "Wish PP reduced from 12 to 8",
-      "Strength Sap PP reduced from 12 to 8"
+      "Wish PP changed from 12 to 8",
+      "Strength Sap PP changed from 12 to 8"
      ],
      "fixes": [
       "Fixed some bugs"
@@ -48458,7 +48704,7 @@
    }
   }
  ],
- "updated": 1797581749167,
+ "updated": 1797606247838,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -48505,7 +48751,8 @@
   "1850460852987922",
   "1852363463727321",
   "1851729137124912",
-  "1852363463732475"
+  "1852363463732475",
+  "1852363463736229"
  ],
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
