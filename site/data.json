@@ -1,6 +1,69 @@
 {
  "items": [
   {
+   "gid": "maplestory-ev:1450",
+   "appid": "maplestory",
+   "game": "메이플스토리",
+   "date": 1797728400,
+   "url": "https://maplestory.nexon.com/News/Event/1450",
+   "origTitle": "스페셜 썬데이 메이플",
+   "ev": {
+    "s": 1797692400,
+    "e": 1797778799
+   },
+   "img": "https://file.nexon.com/NxFile/download/FileDownloader.aspx?oidFile=4692843479934435956",
+   "title": "스페셜 썬데이 메이플 이벤트",
+   "summary": "메이플스토리에서 스페셜 썬데이 메이플 이벤트가 진행됩니다. 이벤트 기간 동안 다양한 혜택을 확인해 보세요.",
+   "highlights": [
+    "스페셜 썬데이 메이플 이벤트 진행"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Special Sunday Maple Event",
+     "summary": "The Special Sunday Maple event is taking place in MapleStory. Check out the various benefits available during the event period.",
+     "highlights": [
+      "Special Sunday Maple event takes place"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "スペシャルサンデーメイプルイベント",
+     "summary": "メイプルストーリーでスペシャルサンデーメイプルイベントが開催されます。イベント期間中の様々な特典をご確認ください。",
+     "highlights": [
+      "スペシャルサンデーメイプルイベントの開催"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "特别星期日枫之谷活动",
+     "summary": "枫之谷中正在进行特别星期日枫之谷活动。请查看活动期间的各种福利。",
+     "highlights": [
+      "进行特别星期日枫之谷活动"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Evento Special Sunday Maple",
+     "summary": "O evento Special Sunday Maple está acontecendo no MapleStory. Confira os vários benefícios disponíveis durante o período do evento.",
+     "highlights": [
+      "Realização do evento Special Sunday Maple"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "ow2:2026-12-18",
    "appid": "ow2",
    "game": "오버워치",
@@ -21038,13 +21101,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time Duos Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are removed this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' launches on December 1st, Battlegrounds Ratings reset",
-      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Varian (Hero Power 'Sharpened Strategy')",
-      "Return of the Timewarp Tavern: Purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword removed from the bonus pool",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds Rating reset",
+      "New Keywords: Sturdy (takes half damage when attacked), Quest (rewards once upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New Heroes: Eternus, Boss Vaneasa (Hero Power 'Sharp Strategy')",
+      "Return of Timewarp Tavern: Purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -30290,19 +30353,19 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Umamusume October 30 Update",
-     "summary": "In a maintenance-free update, new playable ★3 Umamusume Aines Fujin and new support card pickups were released, along with the 'Agnes Tachyon's Factor Research' event.",
+     "title": "Uma Musume October 30 Update",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fugue and new support card banners, along with the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Aines Fujin",
+      "★3 Aines Fugue",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event 'Agnes Tachyon's Factor Research' (10/30 - 11/10)"
+      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in Home voices and training events",
-      "Fixed line breaks in Tamamo Cross SSR episodes"
+      "Fixed mistranslations and spacing errors in Home screen voice lines and training events",
+      "Fixed line break issue in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -34823,7 +34886,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -38035,9 +38098,9 @@
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
      "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the team selection screen.",
      "highlights": [
-      "Added Regulation M-C Pokémon and held items",
-      "New Feature: Battle Log (records all actions from the current battle)",
-      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "Added Pokémon and held items for Regulation M-C",
+      "New Feature: Battle Log (records all actions of the current battle)",
+      "New Feature: Team Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
       "Can now use Slash"
@@ -38045,11 +38108,11 @@
      "nerfs": [
       "Politoed: Can no longer use Pound",
       "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP reduced from 12 to 8",
-      "Strength Sap PP reduced from 12 to 8"
+      "Wish PP 12 → 8",
+      "Strength Sap PP 12 → 8"
      ],
      "fixes": [
-      "Fixed some bugs"
+      "Fixed several bugs"
      ]
     }
    }
@@ -48250,7 +48313,7 @@
    }
   }
  ],
- "updated": 1797545226021,
+ "updated": 1797557460326,
  "merged": [
   "1849827110445079",
   "1849827110428767",
@@ -49319,6 +49382,7 @@
   "1852363463731420",
   "1852363463731411",
   "1852363463731347",
-  "1852363463731316"
+  "1852363463731316",
+  "1852363463734131"
  ]
 }
