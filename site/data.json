@@ -21677,13 +21677,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarped Tavern returns, and Trinkets are rotating out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
+     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are removed for this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds Rating reset",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1st; Battlegrounds rating reset",
       "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
-      "Return of the Timewarped Tavern: purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword removed from the bonus pool",
+      "New heroes: Eternus, Boss Murozond (Hero Power 'Sharp Strategy')",
+      "Return of the Timewarp Tavern: purchase special cards with Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword excluded from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -30929,19 +30929,19 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Uma Musume October 30 Update",
-     "summary": "In a maintenance-free update, the new 3-star playable Uma Musume Aines Fujin and new support card pick-ups were released, along with the 'Agnes Tachyon's Factor Research' event.",
+     "title": "Umamusume October 30 Update",
+     "summary": "A maintenance-free update introduced new playable ★3 Uma Musume Ines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "[3-Star] Aines Fujin",
-      "[SSR] Mejiro Ryan",
-      "[SR] Kawakami Princess",
-      "Event: 'Agnes Tachyon's Factor Research' (10/30–11/10)"
+      "★3 Ines Fujin",
+      "SSR Mejiro Ryan",
+      "SR Kawakami Princess",
+      "Event \"Agnes Tachyon's Factor Research\" (10/30 ~ 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing issues in home screen voice lines and training events",
-      "Fixed line break issues in Tamamo Cross SSR episodes"
+      "Fixed mistranslations and spacing in home voice lines and training events",
+      "Fixed line breaks in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -35457,7 +35457,7 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.2 — Bug Fixes",
-     "summary": "Several bugs were fixed. There are no balance changes.",
+     "summary": "Several bugs have been fixed. There are no balance changes.",
      "highlights": [],
      "buffs": [],
      "nerfs": [],
@@ -38672,18 +38672,18 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the team preview screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
      "highlights": [
       "Added Regulation M-C Pokémon and held items",
-      "New feature: Log View (records all actions in the current battle)",
-      "New feature: Team Preview Support (displays battle data on the Pokémon selection screen)"
+      "New feature: Battle Log (records all actions of the current battle)",
+      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Can now use Slash"
+      "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Pound",
-      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
+      "Politoed: cannot use Pound",
+      "Archaludon: cannot use Mirror Coat and Metal Burst",
       "Wish PP reduced from 12 to 8",
       "Strength Sap PP reduced from 12 to 8"
      ],
@@ -48889,7 +48889,7 @@
    }
   }
  ],
- "updated": 1797666903427,
+ "updated": 1797689483409,
  "merged": [
   "1849827110445079",
   "1849827110428767",
