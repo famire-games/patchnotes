@@ -64,6 +64,109 @@
    }
   },
   {
+   "gid": "1852363463739863",
+   "appid": 322330,
+   "game": "돈스타브 투게더",
+   "date": 1797645451,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463739863",
+   "origTitle": "Hotfix 768736",
+   "title": "핫픽스 768736 업데이트",
+   "summary": "돈스타브 투게더 핫픽스 768736이 적용되었습니다. 벨 험 버그의 체력이 증가하고 ickers 생성 빈도가 조정되었으며, 다양한 버그와 충돌 현상이 수정되었습니다.",
+   "highlights": [
+    "벨 험 버그 체력 250으로 증가",
+    "동일 위치의 Ickers 생성 빈도 감소"
+   ],
+   "buffs": [
+    "벨 험 버그의 체력 증가"
+   ],
+   "nerfs": [],
+   "fixes": [
+    "웨스 및 WX-78의 디저트 스킨 초상화 누락 수정",
+    "하운드 바틸리스크 관련 충돌 수정",
+    "웬디의 베리 제인스 및 베리 쇼트케이크 드레스 스킨 관련 오류 수정",
+    "스킨 적용된 장식품이 겨울 피스트 나무에 적용되지 않던 문제 수정",
+    "백업 섀시 해체 시 장비와 회로가 드롭되지 않던 버그 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Hotfix 768736 Update",
+     "summary": "A new hotfix 768736 for Don't Starve Together has been released. This update increases Bell Hum Bug's health, reduces Ickers spawning frequency, and fixes numerous bugs and crashes.",
+     "highlights": [
+      "Increased Bell Hum Bug's health to 250",
+      "Reduced Ickers spawning frequency in the same spot"
+     ],
+     "buffs": [
+      "Increased Bell Hum Bug health"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "Fixed missing portraits for Wes and WX-78 Dessert skins",
+      "Fixed a crash with Hound Batilisk",
+      "Fixed Wendy's Berry Janes and Berry Shortcake Dress skin graphical issues",
+      "Fixed decorations with skins not appearing on Winter's Feast Tree",
+      "Fixed equipment and circuits not dropping when deconstructing a Backup Chassis"
+     ]
+    },
+    "ja": {
+     "title": "ホットフィックス 768736 アップデート",
+     "summary": "『Don't Starve Together』のホットフィックス 768736が配信されました。ベル・ハム・バグの体力増加やイッカーズのスポーン頻度調整が行われ、多数のバグやクラッシュが修正されました。",
+     "highlights": [
+      "ベル・ハム・バグの体力を250に増加",
+      "同じ場所でのイッカーズのスポーン頻度を軽減"
+     ],
+     "buffs": [
+      "ベル・ハム・バグの体力増加"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "ウェスとWX-78のデザートスキンの顔写真がない問題を修正",
+      "ハウンド・バティリスクのクラッシュを修正",
+      "ウェンディのスキンのグラフィック表示不良を修正",
+      "冬の饗宴の木にスキン付きの装飾が表示されない不具合を修正",
+      "バックアップ・シャシー解体時に装備や回路がドロップしないバグを修正"
+     ]
+    },
+    "zh": {
+     "title": "热修 768736 更新",
+     "summary": "《饥荒联机版》发布了 768736 热修更新。本次更新提升了钟声嗡嗡虫的生命值，降低了粘液在同一点生成的频率，并修复了多项游戏崩溃和错误。",
+     "highlights": [
+      "将钟声嗡嗡虫的生命值增加到 250",
+      "减少粘液在同一地点生成的频率"
+     ],
+     "buffs": [
+      "钟声嗡嗡虫生命值增加"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "修复了韦斯和 WX-78 甜点皮肤缺少头像的问题",
+      "修复了猎犬蝙蝠蜥相关的崩溃",
+      "修复了温蒂浆果简·斯和浆果短蛋糕裙皮肤的显示错误",
+      "修复了带皮肤的装饰在冬季盛宴树上不显示的问题",
+      "修复了拆解备份底盘时装备和电路不掉落的bug"
+     ]
+    },
+    "pt": {
+     "title": "Atualização do Hotfix 768736",
+     "summary": "O hotfix 768736 de Don't Starve Together foi lançado. Esta atualização aumenta a vida do Bell Hum Bug, reduz a frequência de surgimento de Ickers e corrige vários bugs e falhas.",
+     "highlights": [
+      "Aumentada a vida do Bell Hum Bug para 250",
+      "Reduzida a frequência de surgimento de Ickers no mesmo local"
+     ],
+     "buffs": [
+      "Aumento da vida do Bell Hum Bug"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "Corrigidos retratos ausentes das skins de Sobremesa do Wes e WX-78",
+      "Corrigido um travamento com o Hound Batilisk",
+      "Corrigidos problemas visuais nas skins de vestido da Wendy",
+      "Corrigido o problema em que decorações com skins não apareciam na Árvore do Festim de Inverno",
+      "Corrigido bug em que equipamentos e circuitos não caíam ao desconstruir um Chassi Reserva"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463737811",
    "appid": 2807960,
    "game": "배틀필드 6",
@@ -21573,14 +21676,14 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Hearthstone 37.2 Patch Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change.)",
+     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
+     "summary": "Battlegrounds Season 15 begins with Patch 37.2 on December 1st. Three new keywords and two new heroes are added, the Timewarped Tavern returns, and Trinkets are rotating out. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change.)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds ratings reset",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1st, Battlegrounds Rating reset",
       "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Misha (Hero Power 'Sharp Strategy')",
-      "Return of the Timewarp Tavern: purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword removed from bonus pool",
+      "New heroes: Eternus, Boss Vancleef (Hero Power 'Sharpened Strategy')",
+      "Return of the Timewarped Tavern: purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from the bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -30826,19 +30929,19 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Umamusume October 30 Update",
-     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Aines Fugue and new support card pickups, along with the \"Agnes Tachyon's Factor Research\" event.",
+     "title": "Uma Musume October 30 Update",
+     "summary": "In a maintenance-free update, the new 3-star playable Uma Musume Aines Fujin and new support card pick-ups were released, along with the 'Agnes Tachyon's Factor Research' event.",
      "highlights": [
-      "★3 Aines Fugue",
-      "SSR Mejiro Ryan",
-      "SR Kawakami Princess",
-      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
+      "[3-Star] Aines Fujin",
+      "[SSR] Mejiro Ryan",
+      "[SR] Kawakami Princess",
+      "Event: 'Agnes Tachyon's Factor Research' (10/30–11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home screen voices and training events",
-      "Fixed line break issue in Tamamo Cross SSR episode"
+      "Fixed mistranslations and spacing issues in home screen voice lines and training events",
+      "Fixed line break issues in Tamamo Cross SSR episodes"
      ]
     }
    }
@@ -35354,7 +35457,7 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.2 — Bug Fixes",
-     "summary": "Several bugs have been fixed. There are no balance changes.",
+     "summary": "Several bugs were fixed. There are no balance changes.",
      "highlights": [],
      "buffs": [],
      "nerfs": [],
@@ -38569,20 +38672,20 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features such as viewing battle logs and battle data on the selection screen have been introduced.",
+     "summary": "New Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the team preview screen.",
      "highlights": [
-      "Added Pokémon and held items for Regulation M-C",
-      "New feature: View Logs (records all actions of the current battle)",
-      "New feature: Selection Support (displays battle data on the Pokémon selection screen)"
+      "Added Regulation M-C Pokémon and held items",
+      "New feature: Log View (records all actions in the current battle)",
+      "New feature: Team Preview Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Slash can now be used"
+      "Can now use Slash"
      ],
      "nerfs": [
-      "Politoed: Pound can no longer be used",
-      "Archaludon: Mirror Coat and Metal Burst can no longer be used",
-      "Wish PP 12 → 8",
-      "Strength Sap PP 12 → 8"
+      "Politoed: Can no longer use Pound",
+      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
+      "Wish PP reduced from 12 to 8",
+      "Strength Sap PP reduced from 12 to 8"
      ],
      "fixes": [
       "Fixed several bugs"
@@ -48786,7 +48889,7 @@
    }
   }
  ],
- "updated": 1797643107097,
+ "updated": 1797666903427,
  "merged": [
   "1849827110445079",
   "1849827110428767",
