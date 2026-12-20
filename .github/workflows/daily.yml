@@ -1,9 +1,21 @@
 name: daily-update
-# 2시간마다: 패치노트 수집·요약 + 게임 정보 갱신 → 커밋 → GitHub Pages 배포
+# 수집 · 요약 → 바뀐 게 있으면 커밋(→ Cloudflare Pages 배포) → 배포 확인 뒤 알림
+# 15분마다 Cloudflare Worker patchnotes-tick 이 workflow_dispatch 로 깨움: 3시간마다 full(전부 + 게임 정보 · 이름표), 나머지 quick(많이 본 게임 + 공식 사이트)
+# 아래 schedule 은 Worker 가 멈췄을 때를 위한 예비(6시간마다 full)
 on:
   schedule:
-    - cron: '17 */2 * * *'
+    - cron: '41 */6 * * *'
   workflow_dispatch:
+    inputs:
+      mode:
+        description: 'quick = 많이 본 게임 + 공식 사이트만 / full = 전부 + 게임 정보 · 이름표'
+        type: choice
+        options: [full, quick]
+        default: full
+      resum:
+        description: '다시 요약할 글 gid (쉼표로 여러 개, 알림 없음)'
+        type: string
+        default: ''
   push:
     branches: [main]
     paths: ['site/**', 'build_pages.mjs', 'manual.json', 'pkc_overrides.json', 'pkc_items.json', 'games.json']
@@ -12,17 +24,23 @@ permissions:
   pages: write
   id-token: write
 concurrency:
-  group: pages
+  group: ${{ github.event_name == 'push' && 'redirect' || 'data' }}
   cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || 'full' }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
       - uses: actions/cache@v4
+        if: github.event_name != 'push' && env.MODE == 'full'
         with:
           path: .cache
           key: pokeapi-${{ github.run_id }}
@@ -33,6 +51,50 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           BLIZZARD_CLIENT_ID: ${{ secrets.BLIZZARD_CLIENT_ID }}
           BLIZZARD_CLIENT_SECRET: ${{ secrets.BLIZZARD_CLIENT_SECRET }}
+          RESUM: ${{ inputs.resum }}
+        run: |
+          node update.mjs || echo "update.mjs failed"
+          if [ "$MODE" = full ]; then
+            node lol_build.mjs || echo "lol failed"
+            node hs_build.mjs || echo "hs failed"
+            node pkc_build.mjs || echo "pkc failed"
+            node glossary_build.mjs || echo "glossary failed"
+          fi
+          # 정적 페이지 · sitemap 은 full 이거나 글이 바뀌었을 때만 다시 만듦
+          if [ "$MODE" = full ] || ! git diff --quiet -- site/data.json; then INDEXNOW=1 node build_pages.mjs || echo "pages failed"; fi
+      - name: commit data
+        id: commit
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          STAMP=$(date -u +%FT%H:%MZ)
+          SKIP='^\[cf-pages-skip\]'
+          # Cloudflare Pages 무료 빌드는 한 달 500번: 이번 달 빌드(건너뛰기 표시 없는 커밋)가 440번을 넘으면 한 시간에 한 번만 배포
+          N=$(git log --since="$(date -u +%Y-%m-01T00:00:00Z)" --format=%s | grep -vic "$SKIP" || true)
+          LAST=$(git log -1 --format=%ct -i --invert-grep --grep="$SKIP")
+          AGE=$(( $(date +%s) - ${LAST:-0} ))
+          git add site glossary; if [ -f state.json ]; then git add state.json; fi
+          if git diff --cached --quiet; then
+            # 미뤄 둔 배포가 있으면(마지막 커밋이 held) 한 시간 지나서 내보냄
+            if git log -1 --format=%s | grep -q '(held)$' && [ "$AGE" -ge 3600 ]; then
+              git commit -q --allow-empty -m "data: deploy held $STAMP"; DEP=1
+            else echo "바뀐 것 없음"; echo "deployed=0" >> "$GITHUB_OUTPUT"; exit 0; fi
+          elif git diff --cached --quiet -- site; then
+            git commit -q -m "[CF-Pages-Skip] data: state $STAMP"; DEP=0      # 사이트 밖 파일만(이름표 · state.json) → 빌드 안 함
+          elif [ "${N:-0}" -ge 440 ] && [ "$AGE" -lt 3600 ]; then
+            git commit -q -m "[CF-Pages-Skip] data: update $STAMP (held)"; DEP=0
+          else
+            git commit -q -m "data: update $STAMP"; DEP=1
+          fi
+          echo "이번 달 배포 $N 번 · 이번 배포 $DEP"
+          # 도는 동안 다른 커밋이 올라왔으면 받아서 위에 얹고 올림 (안 그러면 요약 결과가 버려짐)
+          for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done
+          echo "deployed=$DEP" >> "$GITHUB_OUTPUT"
+      - name: notify
+        if: github.event_name != 'push'
+        env:
+          WAIT_DEPLOY: ${{ steps.commit.outputs.deployed }}
           DISCORD_WEBHOOK_PATCH: ${{ secrets.DISCORD_WEBHOOK_PATCH }}
           DISCORD_WEBHOOK_EVENT: ${{ secrets.DISCORD_WEBHOOK_EVENT }}
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
@@ -40,23 +102,10 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
           BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
-        run: |
-          node update.mjs || echo "update.mjs failed"
-          node lol_build.mjs || echo "lol failed"
-          node hs_build.mjs || echo "hs failed"
-          node pkc_build.mjs || echo "pkc failed"
-          INDEXNOW=1 node build_pages.mjs || echo "pages failed"
-      - name: commit data
-        if: github.event_name != 'push'
-        run: |
-          git config user.name "github-actions"
-          git config user.email "github-actions@users.noreply.github.com"
-          git add site
-          git diff --cached --quiet || git commit -m "data: daily update $(date -u +%F)"
-          # 도는 동안 다른 커밋이 올라왔으면 받아서 위에 얹고 올림 (안 그러면 요약 결과가 버려짐)
-          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
-      # 예전 주소(famire-games.github.io/patchnotes)는 새 주소로 넘기기만 함 (사이트는 Cloudflare Pages: patchworkgg.pages.dev)
+        run: node notify.mjs || echo "notify failed"
+      # 예전 주소(famire-games.github.io/patchnotes)는 새 주소로 넘기기만 함 (사이트는 Cloudflare Pages: patchworkgg.pages.dev) — 코드 push 때만
       - name: redirect pages
+        if: github.event_name == 'push'
         run: |
           mkdir -p _redirect
           for f in site/*.html; do n=$(basename "$f"); cat > "_redirect/$n" <<HTML
@@ -69,10 +118,12 @@ jobs:
           done
           cp _redirect/index.html _redirect/404.html
       - uses: actions/upload-pages-artifact@v3
+        if: github.event_name == 'push'
         with:
           path: _redirect
   deploy:
     needs: build
+    if: github.event_name == 'push'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

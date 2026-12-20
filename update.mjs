@@ -1,48 +1,48 @@
 // 스팀 공지 등에서 패치노트를 모아 Gemini 로 요약(새 글 = 한·영·일·중·포, 예전 글 = 한·영) → site/data.json
 // 사용: node update.mjs   (GEMINI_API_KEY 필요, 이미 요약한 글은 건너뜀)
+//   MODE=quick : 15분마다(Cloudflare Worker patchnotes-tick 이 깨움) — 스팀은 많이 본 게임 · 최근 글 난 게임 · 돌아가며 1/4 만, 공식 사이트는 전부
+//   MODE=full  : 3시간마다 — 스팀 전부 + 게임 이름 · 그림
+//   RESUM=gid,gid : 그 글을 다시 요약(디스코드 알림 없음)
+// 새 글 목록은 .fresh.json 에 남기고, 알림은 사이트 배포 뒤 notify.mjs 가 보냄. 바뀐 게 없으면 data.json 을 고치지 않음.
 import fs from 'node:fs';
+import { gemini, clean, summarize } from './summ.mjs';
 const DIR = new URL('.', import.meta.url);
+const MODE = process.env.MODE === 'quick' ? 'quick' : 'full';
+const RESUM = (process.env.RESUM || '').split(',').map(s => s.trim()).filter(Boolean);
+const TICK = 'https://patchnotes-tick.famire-patchnotes.workers.dev';
 const games = JSON.parse(fs.readFileSync(new URL('games.json', DIR)));
 const OUT = new URL('site/data.json', DIR);
 const db = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT)) : { items: [] };
+const SNAP = () => JSON.stringify({ ...db, updated: 0 });
+const was = SNAP();
+// 사이트에 안 보이는 기록(요약 안 한 글 · 합친 글 · 손글 번역)은 state.json 에 (바뀌어도 사이트를 다시 배포하지 않게)
+const STATE = new URL('state.json', DIR);
+const stRaw = fs.existsSync(STATE) ? fs.readFileSync(STATE, 'utf8') : '', st = stRaw ? JSON.parse(stRaw) : {};
+st.skipped = [...new Set([...(st.skipped || []), ...(db.skipped || [])])]; st.merged = [...new Set([...(st.merged || []), ...(db.merged || [])])]; st.tr = st.tr || {};
+delete db.skipped; delete db.merged;
 db.items = db.items.filter(i => !(i.appid === 'hs' && !i.manual && !i.split));
-const seen = new Set([...db.items.map(i => i.gid), ...(db.merged || []), ...(db.skipped || [])]); // merged = 중복이라 합쳐 버린 글 (다시 요약하지 않음)
-const KEY = process.env.GEMINI_API_KEY;
-const MODELS = (process.env.GEMINI_MODEL || 'gemini-flash-lite-latest,gemini-3.8-flash').split(',');
+const seen = new Set([...db.items.map(i => i.gid), ...st.merged, ...st.skipped]); // merged = 중복이라 합쳐 버린 글 (다시 요약하지 않음)
+for (const g of RESUM) seen.delete(g);
+console.log('모드', MODE, RESUM.length ? '다시 요약 ' + RESUM.join(',') : '');
 const PATCH_RE = /patch|update|hotfix|fix|changelog|release notes|full release|available now|out now|expansion|dlc|version|v\d|season|업데이트|패치/i;
 const EVENT_RE = /event|giveaway|redeem|coupon|promo code|gift code|free weekend|sale|reward|campaign|이벤트|쿠폰|교환 코드|리딤|선물|보상|기념|출석|무료/i;
 const MAINT_RE = /maintenance|downtime|server (?:down|outage)|점검|メンテナンス|维护/i;
 const MAX_NEW = +(process.env.MAX_NEW || 20);
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
-function clean(s) {
-  return s.replace(/\[img[^\]]*\][^\[]*\[\/img\]/gi, '').replace(/\[\/?[a-z0-9*]+(=[^\]]*)?\]/gi, '')
-    .replace(/<[^>]+>/g, '').replace(/\{STEAM_CLAN_IMAGE\}\S*/g, '').replace(/\n{3,}/g, '\n\n').trim();
-}
-
-// 무료 한도(429)가 다 차면 그날은 더 부르지 않음 (헛도는 시간 줄이기)
-let QUOTA_OUT = false;
-async function gemini(prompt) {
-  if (QUOTA_OUT) throw new Error('quota out');
-  let last, q429 = 0;
-  for (const m of MODELS) for (let k = 0; k < 2; k++) {
-    try {
-      const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`, {
-        method: 'POST', signal: AbortSignal.timeout(120000),
-        headers: { 'x-goog-api-key': KEY, 'content-type': 'application/json' },
-        body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: prompt }] }],
-          generationConfig: { responseMimeType: 'application/json', temperature: 0.3 } }) });
-      if (!r.ok) { if (r.status === 429) q429++; throw new Error(m + ' ' + r.status); }
-      const j = await r.json();
-      return JSON.parse(j.candidates[0].content.parts.map(p => p.text || '').join(''));
-    } catch (e) { last = e; await sleep(3000); }
-  }
-  if (q429 >= MODELS.length * 2) { QUOTA_OUT = true; console.error('Gemini 무료 한도 소진 — 나머지는 다음 실행에서'); }
-  throw last;
-}
-
 const candidates = [];
-for (const g of games) {
+// 스팀: quick 이면 많이 본 게임(사이트 조회 수 상위 30) + 최근 3일 안에 글이 난 게임 + 돌아가며 1/4 (모든 게임이 한 시간 안에 한 번은 돌아옴)
+let steamGames = games;
+if (MODE === 'quick') {
+  let top = [];
+  try { top = (await (await fetch(TICK + '/top', { signal: AbortSignal.timeout(8000) })).json()).top || []; } catch (e) { console.error('조회 수 못 받음', e.message); }
+  const hot = new Set(top.slice(0, 30).map(([a]) => String(a)));
+  const recent = new Set(db.items.filter(i => i.date > Date.now() / 1000 - 3 * 86400).map(i => String(i.appid)));
+  const slot = Math.floor(Date.now() / 9e5) % 4;
+  steamGames = games.filter((g, k) => hot.has(String(g.appid)) || recent.has(String(g.appid)) || k % 4 === slot);
+  console.log('스팀', steamGames.length, '/', games.length, '(많이 본 게임', [...hot].filter(a => games.some(g => String(g.appid) === a)).length + ')');
+}
+for (const g of steamGames) {
   try {
     const r = await fetch(`https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=${g.appid}&count=8&maxlength=0&feeds=steam_community_announcements`);
     const j = await r.json();
@@ -295,7 +295,7 @@ console.log('새 패치 후보', candidates.length, '→ 요약', Math.min(MAX_N
 
 let added = 0;
 // 요약할 게 없거나 패치 글이 아닌 것: 기억해 두고 다시 안 봄 (안 그러면 매번 같은 20개가 자리를 막음)
-const skip = gid => { seen.add(gid); db.skipped = [...new Set([...(db.skipped || []), gid])].slice(-3000); };
+const skip = gid => { seen.add(gid); st.skipped = [...new Set([...st.skipped, gid])].slice(-3000); };
 const fresh = []; // 이번에 새로 들어온 글 (디스코드 알림용)
 // 이벤트 기간 → ev:{s,e} (초), 쿠폰 → coupons:[{code,exp,reward:{ko,en,...}}]
 const T0 = x => (x && Date.parse(x) / 1000) || null;
@@ -305,34 +305,27 @@ const cpOf = s => { const a = (s.coupons || []).filter(x => x && typeof x.code =
 for (const { g, n } of candidates.slice(0, MAX_NEW)) {
   const body = clean(n.contents).slice(0, ['lol', 'val', 'tft'].includes(g.appid) ? 30000 : 12000);
   if (body.length < 80) { skip(n.gid); continue; }
-  const F = '{"title":"short title","summary":"2-3 sentence summary","highlights":["key changes, max 6"],"buffs":["buffs, [] if none"],"nerfs":["nerfs, [] if none"],"fixes":["bug fixes, max 5"]}';
-  const prompt = `Below is the official patch announcement for the game "${g.name}". Summarize it for gamers.
-Never invent anything not in the source. If it is neither patch/update content, a server maintenance/downtime notice, an in-game event/sale/giveaway, nor a coupon/redeem-code announcement, isPatch=false.
-If it announces an in-game event, sale, giveaway or limited-time campaign, set "event" to its period in UTC ISO 8601 ({"start":"...","end":"..."}, either null if unknown); otherwise "event":null.
-If it contains coupon / redeem / gift codes, list every code exactly as written in "coupons": [{"code":"EXACTCODE","expires":"UTC ISO 8601 or null","reward":{"ko":"","en":"","ja":"","zh":"","pt":""}}] (reward = short description of what it gives, per language); otherwise "coupons":[]. Never make up codes.
-If it announces server maintenance or downtime, set "maint" to the scheduled window converted to UTC ISO 8601 ({"start":"2026-01-31T02:00:00Z","end":"2026-01-31T06:00:00Z"}, end null if unknown); otherwise "maint":null. For a maintenance notice, the title should say it is maintenance and the summary should say when and what is affected.
-Write the same summary in 5 languages: ko (Korean), en (English), ja (Japanese), zh (Simplified Chinese), pt (Brazilian Portuguese).
-Use each language's official/common names for the game, characters and items.
-Answer with JSON only:
-{"isPatch":bool,"maint":null,"event":null,"coupons":[],"ko":${F},"en":${F},"ja":${F},"zh":${F},"pt":${F}}
-
-Title: ${n.title}
-Source:
-${body}`;
   try {
-    const s = await gemini(prompt);
+    console.log('요약', g.name, '-', n.title);
+    const { s, chk } = await summarize(g, n, body);   // summ.mjs: 공식 이름표 + 원문 대조(문제 있으면 한 번 다시)
     if (!s.isPatch) { skip(n.gid); continue; }
     const pick = o => ({ title: o?.title || '', summary: o?.summary || '', highlights: o?.highlights || [], buffs: o?.buffs || [], nerfs: o?.nerfs || [], fixes: o?.fixes || [] });
     const ko = pick(s.ko || s.en), i18n = {};
     for (const L of ['en', 'ja', 'zh', 'pt']) if (s[L]?.title) i18n[L] = pick(s[L]);
+    db.items = db.items.filter(i => i.gid !== n.gid);   // 다시 요약(RESUM)이면 옛 요약을 바꿈
     db.items.push({ ...(['hs', 'hsbg'].includes(g.appid) && { split: true }), gid: n.gid, appid: g.appid, game: g.name, date: n.date, url: n.url,
-      origTitle: n.title, ...(s.maint?.start && Date.parse(s.maint.start) && { maint: { s: Date.parse(s.maint.start) / 1000, e: Date.parse(s.maint.end) / 1000 || null } }), ...evOf(s), ...cpOf(s), img: (n.img || '').replace(/&amp;/g, '&') || undefined, ...ko, i18n });
-    added++; fresh.push(n.gid); console.log('✓', g.name, '-', ko.title);
+      origTitle: n.title, ...(s.maint?.start && Date.parse(s.maint.start) && { maint: { s: Date.parse(s.maint.start) / 1000, e: Date.parse(s.maint.end) / 1000 || null } }), ...evOf(s), ...cpOf(s), img: (n.img || '').replace(/&amp;/g, '&') || undefined, ...ko, i18n,
+      ...(chk.length && { chk })});
+    added++; if (!RESUM.includes(n.gid)) fresh.push(n.gid); console.log('✓', g.name, '-', ko.title);
   } catch (e) { console.error('요약 실패', g.name, e.message); }
   await sleep(1500);
 }
 // 손으로 정리한 패치(블리자드 등 자동 수집이 약관상 안 되는 게임): manual.json
-try { const man = JSON.parse(fs.readFileSync(new URL('manual.json', DIR))); db.items = db.items.filter(i => !i.manual || man.some(m => m.gid === i.gid)); for (const m of man) { db.items = db.items.filter(i => i.gid !== m.gid); db.items.push(m); } }
+// 손글의 영어 번역은 state.json tr 에 두고, 손글 내용이 그대로면 다시 번역하지 않음 (예전엔 실행마다 다시 번역해서 글이 매번 바뀌었음)
+const SIG = i => JSON.stringify([i.title, i.summary, i.highlights, i.buffs, i.nerfs, i.fixes]);
+try { const man = JSON.parse(fs.readFileSync(new URL('manual.json', DIR))); db.items = db.items.filter(i => !i.manual || man.some(m => m.gid === i.gid));
+  for (const m of man) { db.items = db.items.filter(i => i.gid !== m.gid); const t = st.tr[m.gid];
+    db.items.push(!m.i18n?.en && t?.sig === SIG(m) ? { ...m, i18n: { ...(m.i18n || {}), en: t.en } } : m); } }
 catch (e) { console.error('manual.json', e.message); }
 // 같은 게임·같은 버전 번호 글은 하나로 (언어별·미리보기·본 공지 중복). 내용이 가장 많은 글을 남김
 {
@@ -347,7 +340,7 @@ catch (e) { console.error('manual.json', e.message); }
     if (!b || size(i) > size(b)) best.set(k, i);
   }
   const keep = new Set(best.values()), drop = db.items.filter(i => key(i) && !keep.has(i));
-  db.merged = [...new Set([...(db.merged || []), ...drop.map(i => i.gid)])].slice(-2000);
+  st.merged = [...new Set([...st.merged, ...drop.map(i => i.gid)])].slice(-2000);
   db.items = db.items.filter(i => !drop.includes(i));
   if (drop.length) console.log('중복 합침', drop.length);
 }
@@ -366,6 +359,7 @@ ${JSON.stringify(src)}`);
       for (const t of r.items || []) {
         const i = part[t.n]; if (!i || !t.title) continue;
         i.i18n = { ...(i.i18n || {}), en: { title: t.title, summary: t.summary || '', highlights: t.highlights || [], buffs: t.buffs || [], nerfs: t.nerfs || [], fixes: t.fixes || [] } };
+        if (i.manual) st.tr[i.gid] = { sig: SIG(i), en: i.i18n.en };
       }
     } catch (e) { console.error('영어 번역 실패', e.message); }
     await sleep(1500);
@@ -388,7 +382,7 @@ const NAMES = {
 };
 db.names = db.names || {};
 for (const [k, v] of Object.entries(NAMES)) db.names[k] = { pt: v.en, ja: v.en, zh: v.en, ...v };
-for (const g of games) if (!db.names[g.name]?.en) try {
+for (const g of MODE === 'full' ? games : []) if (!db.names[g.name]?.en) try {
   const o = {};
   for (const [L, sl] of [['en', 'english'], ['ja', 'japanese'], ['zh', 'schinese'], ['pt', 'brazilian']]) {
     const j = await (await fetch(`https://store.steampowered.com/api/appdetails?appids=${g.appid}&filters=basic&l=${sl}&cc=us`)).json();
@@ -400,94 +394,18 @@ for (const g of games) if (!db.names[g.name]?.en) try {
 } catch (e) { console.error('이름 실패', g.name, e.message); }
 // 스팀 공식 헤더 그림 주소 (새 게임은 주소 형식이 달라서 스토어 API 로 확인, 한 번만)
 db.icons = db.icons || {};
-for (const g of games) if (!db.icons[g.appid]) try {
+for (const g of MODE === 'full' ? games : []) if (!db.icons[g.appid]) try {
   const j = await (await fetch(`https://store.steampowered.com/api/appdetails?appids=${g.appid}&filters=basic`)).json();
   const u = j[g.appid]?.data?.header_image; if (u) db.icons[g.appid] = u;
   await sleep(300);
 } catch (e) { console.error('헤더 그림 실패', g.name, e.message); }
 db.items.sort((a, b) => b.date - a.date);
 db.items = db.items.slice(0, 1000);
-db.updated = Date.now();
 fs.mkdirSync(new URL('site/', DIR), { recursive: true });
-fs.writeFileSync(OUT, JSON.stringify(db, null, 1));
-console.log('추가', added, '총', db.items.length);
-
-// ===== 디스코드 알림: 새 글 → 공식 서버 채널 웹훅 (주소는 GitHub Secrets 에만 둠) =====
-// DISCORD_WEBHOOK_PATCH = 모든 새 글(패치·점검), DISCORD_WEBHOOK_EVENT = 쿠폰·이벤트 글만
-{
-  const WP = process.env.DISCORD_WEBHOOK_PATCH, WE = process.env.DISCORD_WEBHOOK_EVENT;
-  const BOT = process.env.DISCORD_BOT_TOKEN;
-  // 게임별 알림 역할 (discord_setup.mjs 가 만든 discord_roles.json) — 그 게임 새 글에 멘션
-  let ROLES = {}; try { ROLES = JSON.parse(fs.readFileSync(new URL('discord_roles.json', DIR), 'utf8')).roles || {}; } catch {}
-  const news = fresh.map(g => db.items.find(i => i.gid === g)).filter(Boolean).slice(0, 25);
-  const PIDd = i => String(i.gid || i.url).replace(/[\/.#$\[\]]/g, '_').slice(0, 500);
-  const day = t => t ? new Date(t * 1000).toISOString().slice(0, 10) : '?';
-  const embed = i => ({
-    title: (`[${i.game}] ${i.title}`).slice(0, 250),
-    url: 'https://patchworkgg.pages.dev/?lang=ko&p=' + encodeURIComponent(PIDd(i)),
-    description: [i.maint && `🛠 점검 ${new Date(i.maint.s * 1000).toISOString().slice(0, 16).replace('T', ' ')} UTC`,
-      i.ev && `📅 이벤트 ${day(i.ev.s)} ~ ${day(i.ev.e)}`, i.summary].filter(Boolean).join('\n').slice(0, 1500),
-    color: i.coupons ? 0x2fbf71 : i.ev ? 0x9b6cff : i.maint ? 0xe0a030 : 0x5aa9ff,
-    ...(i.coupons && { fields: i.coupons.slice(0, 10).map(c => ({ name: '🎁 ' + c.code, value: ((c.reward.ko || c.reward.en || '-') + (c.exp ? ` (~${day(c.exp)})` : '')).slice(0, 200), inline: false })) }),
-    ...(i.img && { thumbnail: { url: i.img } }),
-    footer: { text: 'Patchwork' }, timestamp: new Date(i.date * 1000).toISOString() });
-  const post = async (hook, i, ping) => {
-    try { const r = await fetch(hook + (hook.includes('?') ? '&' : '?') + 'wait=true', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ embeds: [embed(i)], ...(ping && ROLES[i.game] && { content: '<@&' + ROLES[i.game] + '>', allowed_mentions: { roles: [ROLES[i.game]] } }) }) });
-      if (!r.ok) console.error('디스코드 실패', r.status, (await r.text()).slice(0, 200));
-      // 공지 채널이면 봇이 "발행" → 팔로우한 다른 서버로 전달 (웹훅은 스스로 발행 못 함, 채널당 시간당 10개 제한)
-      else if (BOT) { const m = await r.json();
-        const c = await fetch(`https://discord.com/api/v10/channels/${m.channel_id}/messages/${m.id}/crosspost`, { method: 'POST', headers: { authorization: 'Bot ' + BOT } });
-        if (!c.ok) console.error('디스코드 발행 실패', c.status, (await c.text()).slice(0, 200)); }
-    } catch (e) { console.error('디스코드 실패', e.message); }
-    await sleep(1200);
-  };
-  for (const i of news) {
-    if (WP) await post(WP, i, true);   // 멘션은 #패치노트에서만 (두 번 울리지 않게)
-    if (WE && (i.ev || i.coupons)) await post(WE, i, !WP);
-  }
-  if (news.length && (WP || WE)) console.log('디스코드 알림', news.length);
-}
-
-// ===== 해외 알림: Telegram 채널 · Bluesky 계정에 새 글을 영어로 (키는 GitHub Secrets) =====
-// TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID(@채널이름), BSKY_HANDLE + BSKY_APP_PASSWORD
-{
-  const TG = process.env.TELEGRAM_BOT_TOKEN, TGC = process.env.TELEGRAM_CHAT_ID;
-  const BH = process.env.BSKY_HANDLE, BP = process.env.BSKY_APP_PASSWORD;
-  const news = fresh.map(g => db.items.find(i => i.gid === g)).filter(Boolean).slice(0, 15);
-  if (news.length && ((TG && TGC) || (BH && BP))) {
-    const FILEo = i => String(i.gid || i.url).replace(/[\/.#$\[\]]/g, '_').slice(0, 500).replace(/[^A-Za-z0-9_-]/g, '_').slice(0, 120);
-    const en = i => i.i18n?.en?.title ? i.i18n.en : null;
-    const one = i => {
-      const t = en(i) || i, L = en(i) ? '' : '/ko';
-      const g = (en(i) && db.names?.[i.game]?.en) || i.game;
-      return { g, title: t.title, summary: t.summary || '', url: `https://patchworkgg.pages.dev${L}/p/${FILEo(i)}` };
-    };
-    let bsky = null;
-    if (BH && BP) try {
-      const r = await fetch('https://bsky.social/xrpc/com.atproto.server.createSession', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ identifier: BH, password: BP }) });
-      bsky = r.ok ? await r.json() : (console.error('Bluesky 로그인 실패', r.status), null);
-    } catch (e) { console.error('Bluesky 로그인 실패', e.message); }
-    const cut = (s, n) => { const a = [...s]; return a.length > n ? a.slice(0, n - 1).join('') + '…' : s; };
-    for (const i of news) {
-      const m = one(i), tag = '#' + m.g.replace(/[^\p{L}\p{N}]/gu, '');
-      if (TG && TGC) try {
-        const h = s => String(s).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
-        const r = await fetch(`https://api.telegram.org/bot${TG}/sendMessage`, { method: 'POST', headers: { 'content-type': 'application/json' },
-          body: JSON.stringify({ chat_id: TGC, parse_mode: 'HTML', text: `<b>${h(m.g)}</b> · ${h(m.title)}\n\n${h(cut(m.summary, 600))}\n\n<a href="${m.url}">Read the summary on Patchwork</a>` }) });
-        if (!r.ok) console.error('Telegram 실패', r.status, (await r.text()).slice(0, 200));
-      } catch (e) { console.error('Telegram 실패', e.message); }
-      if (bsky) try {
-        const text = cut(`${m.g}: ${m.title}`, 250) + `\n\n${tag} #patchnotes`;
-        const enc = new TextEncoder(), facets = [];
-        for (const t of [tag, '#patchnotes']) { const at = text.lastIndexOf(t), s = enc.encode(text.slice(0, at)).length;
-          if (at >= 0 && t.length > 1) facets.push({ index: { byteStart: s, byteEnd: s + enc.encode(t).length }, features: [{ $type: 'app.bsky.richtext.facet#tag', tag: t.slice(1) }] }); }
-        const r = await fetch('https://bsky.social/xrpc/com.atproto.repo.createRecord', { method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + bsky.accessJwt },
-          body: JSON.stringify({ repo: bsky.did, collection: 'app.bsky.feed.post', record: { $type: 'app.bsky.feed.post', text, facets, langs: [en(i) ? 'en' : 'ko'], createdAt: new Date().toISOString(),
-            embed: { $type: 'app.bsky.embed.external', external: { uri: m.url, title: cut(`${m.g} – ${m.title}`, 200), description: cut(m.summary, 280) } } } }) });
-        if (!r.ok) console.error('Bluesky 실패', r.status, (await r.text()).slice(0, 200));
-      } catch (e) { console.error('Bluesky 실패', e.message); }
-      await sleep(1500);
-    }
-    console.log('해외 알림', news.length, TG ? 'telegram' : '', bsky ? 'bluesky' : '');
-  }
-}
+// 바뀐 게 있을 때만 쓰고 updated 를 올림 (안 바뀐 실행은 커밋 · 사이트 배포가 안 일어나게)
+if (SNAP() !== was) { db.updated = Date.now(); fs.writeFileSync(OUT, JSON.stringify(db, null, 1)); console.log('data.json 저장'); }
+else console.log('data.json 그대로');
+{ const t = JSON.stringify(st, null, 1) + '\n'; if (t !== stRaw) fs.writeFileSync(STATE, t); }
+// 새 글 목록 → notify.mjs 가 사이트 배포 뒤에 디스코드 · 텔레그램 · 블루스카이로 알림
+fs.writeFileSync(new URL('.fresh.json', DIR), JSON.stringify({ gids: fresh }));
+console.log('추가', added, '총', db.items.length, '알릴 새 글', fresh.length);

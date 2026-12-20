@@ -163,7 +163,11 @@ const saveFavs=()=>{ if(user&&window.FB) FB.saveFavs([...favs]).catch(e=>console
 window.onUserChange=(u,list)=>{ user=u?{name:(window.FB&&FB.profile().nick)||T('set_nick')}:null; favs=new Set(list||[]); if(items.length){drawUser(); render();} if(cur)drawCm(); };
 function toggleFav(game){ if(!user){alertLogin();return false} favs.has(game)?favs.delete(game):favs.add(game); saveFavs(); drawUser(); render(); return true }
 function alertLogin(){ $('who').innerHTML=T('fav_need_login'); openDrawer() }
-function setGame(n){if(n&&![...$('g').options].some(o=>o.value===n))$('g').add(new Option(n,n));$('g').value=n||''}
+function setGame(n){if(n&&![...$('g').options].some(o=>o.value===n))$('g').add(new Option(n,n));$('g').value=n||'';hitGame(n)}
+// 게임별 조회 수(익명 합계, patchnotes-tick) → 많이 보는 게임의 새 글을 더 자주 확인. 한 페이지에서 게임마다 한 번만, 쿠키 · 계정 없이
+const HIT='https://patchnotes-tick.famire-patchnotes.workers.dev/hit',hitDone=new Set();
+function hit(a){a=a==null?'':String(a);if(!a||hitDone.has(a)||!navigator.sendBeacon)return;hitDone.add(a);try{navigator.sendBeacon(HIT,JSON.stringify({a}))}catch(e){}}
+function hitGame(n){const i=n&&typeof items!=='undefined'&&items.find(x=>x.game===n);if(i)hit(i.appid)}
 function fillGames(){
  const sel=$('g'),cur=sel.value,useFav=user&&favs.size;
  const names=useFav?[...favs].sort():[...new Set(items.map(i=>i.game))].sort();
@@ -316,9 +320,9 @@ $('body').addEventListener('click',async e=>{
 
 $('dlg').onclick=e=>{if(e.target.id==='dlg')closeDlg()};
 addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(cmAll&&cur){cmAll=false;drawCm()}else closeDlg()});
-function openItem(i){$('body').innerHTML=detail(i);$('dlg').classList.add('open');$('dlg').scrollTop=0;loadCm(i)}
+function openItem(i){hit(i.appid);$('body').innerHTML=detail(i);$('dlg').classList.add('open');$('dlg').scrollTop=0;loadCm(i)}
 $('revs').onclick=e=>{const r=e.target.closest('[data-rev]');if(!r)return;const i=items.find(x=>PID(x)===r.dataset.rev);if(i){closeDrawer();openItem(i)}};
-$('list').onclick=e=>{const t=e.target.closest('.tile');if(t){$('body').innerHTML=detail(shown[+t.dataset.i]);$('dlg').classList.add('open');$('dlg').scrollTop=0;loadCm(shown[+t.dataset.i])}};
+$('list').onclick=e=>{const t=e.target.closest('.tile');if(t){hit(shown[+t.dataset.i].appid);$('body').innerHTML=detail(shown[+t.dataset.i]);$('dlg').classList.add('open');$('dlg').scrollTop=0;loadCm(shown[+t.dataset.i])}};
 fetch('data.json').then(r=>r.json()).then(d=>{
  items=d.items.sort((a,b)=>b.date-a.date); ICONS=d.icons||{}; NAMES=window.NAMES=d.names||{};
  items.forEach(i=>{i._d=new Date(i.date*1000).toLocaleDateString('sv');i._k=dayKey(i.date);const x=TX(i);i._s=[i.game,GN(i.game),x.title,i.origTitle,x.summary,...(x.highlights||[]),...(x.buffs||[]),...(x.nerfs||[]),...(x.fixes||[])].join(' ').toLowerCase()});
@@ -332,14 +336,14 @@ fetch('data.json').then(r=>r.json()).then(d=>{
 $('infoBtn').onclick=()=>{const g=$('g').value;if(g)location.href=INFO[g]||('info.html?game='+encodeURIComponent(g))};
 $('day').onchange=render;
 $('chips').onclick=e=>{const b=e.target.closest('[data-clr]');if(b)clearF(b.dataset.clr)};
-{let t;$('q').oninput=()=>{clearTimeout(t);t=setTimeout(render,200)}};$('g').onchange=render;$('onlyFav').onchange=render;
+{let t;$('q').oninput=()=>{clearTimeout(t);t=setTimeout(()=>{render();const a=[...new Set(shown.map(i=>i.appid))];if($('q').value.trim().length>=2&&a.length&&a.length<=2)a.forEach(hit)},200)}};$('g').onchange=()=>{hitGame($('g').value);render()};$('onlyFav').onchange=render;
 $('menu').onclick=openDrawer;
 $('evTog').onclick=()=>{$('onlyEv').checked=!$('onlyEv').checked;render();scrollTo(0,0)};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-copy]');if(!b)return;navigator.clipboard.writeText(b.dataset.copy).then(()=>{b.textContent=T('copied');setTimeout(()=>b.textContent=T('copy'),1500)})});
 $('favTog').onclick=()=>{if(!user){alertLogin();return}$('onlyFav').checked=!$('onlyFav').checked;render()};
 $('favHead').onclick=()=>{if(!user){alertLogin();return}$('onlyFav').checked=true;$('g').value='';$('day').value='';$('q').value='';render();closeDrawer();scrollTo(0,0)};$('shade').onclick=closeDrawer;
 $('login').onclick=()=>{ if(user){openDrawer();return} if(!window.FB){alert(T('login_loading'));return} FB.login().catch(e=>{console.error(e);alert(T('login_fail')+(e.code||e.message))}) };
-$('body').onclick=e=>{const al=e.target.closest('[data-all]');if(al){$('q').value='';$('day').value='';$('onlyFav').checked=false;setGame(al.dataset.all);render();closeDlg();scrollTo(0,0);return}const b=e.target.closest('[data-fav]');if(!b)return;if(toggleFav(b.dataset.fav)){const on=favs.has(b.dataset.fav);b.classList.toggle('on',on);b.textContent=on?T('fav_on'):T('fav_off')}};
+$('body').onclick=e=>{const al=e.target.closest('[data-all]');if(al){$('q').value='';$('day').value='';$('onlyFav').checked=false;setGame(al.dataset.all);render();closeDlg();scrollTo(0,0);return}const b=e.target.closest('[data-fav]');if(!b)return;if(toggleFav(b.dataset.fav)){hitGame(b.dataset.fav);const on=favs.has(b.dataset.fav);b.classList.toggle('on',on);b.textContent=on?T('fav_on'):T('fav_off')}};
 $('favs').onclick=e=>{const r=e.target.closest('[data-rm]');if(r){favs.delete(r.dataset.rm);saveFavs();drawUser();render();return}
  const f=e.target.closest('[data-g]');if(f){setGame(f.dataset.g);render();closeDrawer();scrollTo(0,0)}};
 </script>

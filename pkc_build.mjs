@@ -5,6 +5,9 @@ const OUT = new URL('site/pkc/', import.meta.url);
 const CACHE = new URL('.cache/pokeapi/', import.meta.url);
 fs.mkdirSync(OUT, { recursive: true }); fs.mkdirSync(CACHE, { recursive: true });
 const sleep = ms => new Promise(r => setTimeout(r, ms));
+// 내용이 같으면(만든 시각 built 만 다르면) 파일을 그대로 둠 → 실행마다 커밋 · 사이트 배포가 일어나지 않게
+const keep = (u, obj) => { try { const o = JSON.parse(fs.readFileSync(u, 'utf8')); if (JSON.stringify({ ...o, built: 0 }) === JSON.stringify({ ...obj, built: 0 })) return console.log('그대로', u.pathname.split('/').pop()); } catch {} fs.writeFileSync(u, JSON.stringify(obj)); };
+const sortKeys = o => Object.fromEntries(Object.entries(o).sort(([a], [b]) => a < b ? -1 : a > b ? 1 : 0)); // 병렬로 받아 순서가 매번 달라지는 것 고정
 
 async function get(url) {
   const key = new URL(url.replace('https://pokeapi.co/api/v2/', '').replace(/\/$/, '').replace(/[\/?=&]/g, '_') + '.json', CACHE);
@@ -95,7 +98,7 @@ for (const it of items.filter(i => i.kind === 'mega')) {
   const m = who && mons.find(x => x.mega && x.name === '메가' + who + (suf ? ' ' + suf : ''));
   if (m) { it.mega = m.id; megaOf[m.id] = it.id; }
 }
-items.sort((a, b) => a.name.localeCompare(b.name, 'ko'));
+items.sort((a, b) => a.name.localeCompare(b.name, 'ko') || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
 console.log('도구', items.length, '정보 없음', items.filter(i => i.missing).map(i => i.en).join(', '));
 
 // 챔피언스 밸런스 조정 중 PokeAPI 에 아직 없는 것 (pkc_overrides.json)
@@ -107,5 +110,4 @@ for (const [id, o] of Object.entries(OV.moves || {})) if (moves[id]) {
 for (const [en, o] of Object.entries(OV.learn || {})) for (const m of mons.filter(x => x.en === en || x.species === en)) {
   m.moves = m.moves.filter(x => !(o.remove || []).includes(x)).concat((o.add || []).filter(x => !m.moves.includes(x)));
 }
-fs.writeFileSync(new URL('data.json', OUT), JSON.stringify({ built: Date.now(), source: 'PokeAPI', stat: STAT, types, mons, moves, abilities, items, itemSource: IL.source }));
-console.log('저장 site/pkc/data.json');
+keep(new URL('data.json', OUT), { built: Date.now(), source: 'PokeAPI', stat: STAT, types: sortKeys(types), mons, moves: sortKeys(moves), abilities: sortKeys(abilities), items, itemSource: IL.source });

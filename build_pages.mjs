@@ -34,7 +34,9 @@ h2{font-size:16px;margin:24px 0 6px}.up{color:var(--up)}.down{color:var(--down)}
 .list a{display:block;padding:10px 0;border-bottom:1px solid var(--line);color:var(--tx);text-decoration:none}.list a:hover{color:var(--acc)}.list small{color:var(--mute);display:block}`;
 const AD = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2407147539092560" crossorigin="anonymous"></script>';
 
-function page({ L, path, alts, title, desc, body, ld, img }) {
+// 게임 글 · 목록 페이지를 열면 그 게임 조회 수 +1 (익명 합계, patchnotes-tick Worker) → 많이 보는 게임을 더 자주 확인
+const HIT = a => a == null ? '' : `<script>try{navigator.sendBeacon('https://patchnotes-tick.famire-patchnotes.workers.dev/hit',JSON.stringify({a:${JSON.stringify(String(a))}}))}catch(e){}</script>`;
+function page({ L, path, alts, title, desc, body, ld, img, app }) {
   const links = alts.map(a => `<link rel="alternate" hreflang="${HL[a]}" href="${BASE}${pre(a)}${path}">`).join('\n')
     + (alts.includes('en') ? `\n<link rel="alternate" hreflang="x-default" href="${BASE}${path}">` : '');
   return `<!doctype html>
@@ -55,7 +57,7 @@ ${AD}
 <body>
 <header><div class="wrap top"><a href="/?lang=${L}">Patch<b>work</b></a><span class="lg">${alts.filter(a => a !== L).map(a => `<a href="${pre(a)}${path}">${a.toUpperCase()}</a>`).join('')}</span></div></header>
 <main class="wrap">${body}</main>
-<script>window.LANG=${JSON.stringify(L)}</script><script src="/i18n.js"></script><script src="/foot.js"></script>
+<script>window.LANG=${JSON.stringify(L)}</script><script src="/i18n.js"></script><script src="/foot.js"></script>${HIT(app)}
 </body>
 </html>`;
 }
@@ -81,7 +83,7 @@ ${i.ev ? `<p class="meta"><b>${evd(i.ev.s, L)} ~ ${evd(i.ev.e, L)}</b></p>` : ''
 <p>${esc(t.summary)}</p>${sec(U.hl, t.highlights)}${sec(U.buff, t.buffs, 'up')}${sec(U.nerf, t.nerfs, 'down')}${sec(U.fix, t.fixes)}
 <a class="btn" href="/?lang=${L}&p=${encodeURIComponent(PID(i))}">${U.open}</a>
 <p class="meta">${U.src}: <a href="${esc(i.url)}" rel="nofollow noopener" target="_blank">${esc(i.origTitle)}</a></p>`;
-    outP(pre(L) + path, page({ L, path, alts, title, desc: t.summary, body, img: i.img,
+    outP(pre(L) + path, page({ L, path, alts, title, desc: t.summary, body, img: i.img, app: i.appid,
       ld: { '@context': 'https://schema.org', '@type': 'Article', headline: t.title.slice(0, 110), datePublished: iso(i.date), description: t.summary, about: { '@type': 'VideoGame', name: g }, ...(i.img && { image: i.img }), publisher: { '@type': 'Organization', name: 'Patchwork' } } }));
     n++;
   }
@@ -96,7 +98,7 @@ for (const [slug, list] of byGame) {
     const U = UI[L], g = GN(list[0].game, L), mine = list.filter(i => TX(i, L)?.title);
     const body = `<h1>${esc(g)} ${U.pn}</h1><p class="meta">${esc(U.latest.replace('{g}', g))}</p><div class="list">${mine.map(i => `<a href="${pre(L)}/p/${FILE(i)}">${esc(TX(i, L).title)}<small>${day(i.date, L)}</small></a>`).join('')}</div>
 <a class="btn" href="/?lang=${L}&game=${encodeURIComponent(list[0].game)}">${U.all}</a>`;
-    outP(pre(L) + path, page({ L, path, alts, title: `${g} ${U.pn} | Patchwork`, desc: U.latest.replace('{g}', g), body,
+    outP(pre(L) + path, page({ L, path, alts, title: `${g} ${U.pn} | Patchwork`, desc: U.latest.replace('{g}', g), body, app: list[0].appid,
       ld: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${g} ${U.pn}`, about: { '@type': 'VideoGame', name: g } } }));
   }
   urls.push([path, alts, iso(list[0].date)]);
@@ -125,22 +127,26 @@ ${its.map(i => `<item><title>${x(GN(i.game, L) + ': ' + TX(i, L).title)}</title>
 }
 // sitemap: 기존 고정 페이지 + 생성 페이지
 const fixed = ['/', '/board', '/about', '/info', '/lol', '/hs', '/pkc', '/privacy'];
-const now = new Date().toISOString();
+const now = new Date(db.updated || Date.now()).toISOString();
+const SM = new URL('sitemap.xml', DIR);
+const oldLocs = new Set(fs.existsSync(SM) ? [...fs.readFileSync(SM, 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]) : []);
 const ent = (path, alts, mod, q = L => `${BASE}${pre(L)}${path}`) => alts.map(L => `  <url><loc>${q(L)}</loc><lastmod>${mod}</lastmod>
 ${alts.map(a => `    <xhtml:link rel="alternate" hreflang="${HL[a]}" href="${q(a)}"/>`).join('\n')}
   </url>`).join('\n');
 // 고정 페이지(JS로 언어 바꿈)는 주소 하나만: ?lang= 꼴은 canonical 이 같아 hreflang 이 무시되고 중복으로 잡힘
-fs.writeFileSync(new URL('sitemap.xml', DIR), `<?xml version="1.0" encoding="UTF-8"?>
+fs.writeFileSync(SM, `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${fixed.map(p => `  <url><loc>${BASE}${p}</loc><lastmod>${now}</lastmod></url>`).join('\n')}
 ${urls.map(([p, a, m]) => ent(p, a, m)).join('\n')}
 </urlset>
 `);
 console.log('정적 페이지', n, '게임 목록', byGame.size, 'sitemap URL', urls.reduce((s, u) => s + u[1].length, 0) + fixed.length);
-// 새 페이지(2일 안)는 IndexNow 로 Bing·네이버에 바로 알림 (Actions 에서만: INDEXNOW=1)
+// 배포 확인용 작은 파일 (notify.mjs 가 이 값이 바뀌면 사이트에 새 글이 올라갔다고 봄)
+fs.writeFileSync(new URL('ver.json', DIR), JSON.stringify({ updated: db.updated || 0, n: items.length }));
+// 이번에 새로 생긴 주소(옛 sitemap 에 없던 것)만 IndexNow 로 Bing·네이버에 바로 알림 (Actions 에서만: INDEXNOW=1)
 if (process.env.INDEXNOW) {
-  const KEY = 'c873a8ede0ab23209b77dc951359c790', cut = Date.now() - 2 * 864e5;
-  const fresh = urls.filter(u => Date.parse(u[2]) > cut).flatMap(([p, a]) => a.map(L => `${BASE}${pre(L)}${p}`));
+  const KEY = 'c873a8ede0ab23209b77dc951359c790';
+  const fresh = oldLocs.size ? urls.flatMap(([p, a]) => a.map(L => `${BASE}${pre(L)}${p}`)).filter(u => !oldLocs.has(u)) : [];
   if (fresh.length) for (const ep of ['https://api.indexnow.org/indexnow', 'https://searchadvisor.naver.com/indexnow'])
     try { const r = await fetch(ep, { method: 'POST', headers: { 'content-type': 'application/json; charset=utf-8' }, body: JSON.stringify({ host: 'patchworkgg.pages.dev', key: KEY, keyLocation: `${BASE}/${KEY}.txt`, urlList: fresh }) }); console.log('IndexNow', ep, r.status, fresh.length); } catch (e) { console.error('IndexNow', e.message); }
 }

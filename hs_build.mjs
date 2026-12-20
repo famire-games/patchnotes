@@ -4,6 +4,8 @@
 import fs from 'node:fs';
 const OUT = new URL('site/hs/', import.meta.url);
 fs.mkdirSync(OUT, { recursive: true });
+// 내용이 같으면(만든 시각 built 만 다르면) 파일을 그대로 둠 → 실행마다 커밋 · 사이트 배포가 일어나지 않게
+const keep = (u, obj) => { try { const o = JSON.parse(fs.readFileSync(u, 'utf8')); if (JSON.stringify({ ...o, built: 0 }) === JSON.stringify({ ...obj, built: 0 })) return console.log('그대로', u.pathname.split('/').pop()); } catch {} fs.writeFileSync(u, JSON.stringify(obj)); };
 const CID = process.env.BLIZZARD_CLIENT_ID, CSEC = process.env.BLIZZARD_CLIENT_SECRET;
 if (!CID || !CSEC) { console.error('BLIZZARD_CLIENT_ID / BLIZZARD_CLIENT_SECRET 환경변수가 필요합니다'); process.exit(1); }
 
@@ -91,6 +93,6 @@ const unknownTok = (t) => [...(t || '').replace(/<\/?b>/g, '').matchAll(/(?:^|[:
   .flatMap(m => m[1].trim().split(/(?:와|과) /)).filter(n => n.length >= 3 && !/전투/.test(n) && !ref.has(n) && !/^(무작위|내 |내가|그 |이 )|하수인|카드|주문|혈석|능력치|공격력|생명력|피해|동전|방어도|보너스|천상의|골드|포상|오색비룡/.test(n));
 for (const x of [...minions, ...spells, ...timewarp]) { const u = [...new Set(unknownTok(x.text))]; if (u.length) x.missing = u; }
 
-fs.writeFileSync(new URL('bg.json', OUT), JSON.stringify({ built: Date.now(), source: 'Blizzard', heroes, minions, spells, timewarp }));
+keep(new URL('bg.json', OUT), { built: Date.now(), source: 'Blizzard', heroes, minions, spells, timewarp });
 console.log({ heroes: heroes.length, minions: minions.length, spells: spells.length, timewarp: timewarp.length,
   noPower: heroes.filter(h => !h.power.name).length, noImg: minions.filter(m => !m.img).length });

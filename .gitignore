@@ -6,3 +6,4 @@ _*.cjs
 .wrangler/
 geo/.wrangler/
 *adminsdk*.json
+.fresh.json

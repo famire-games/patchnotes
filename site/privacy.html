@@ -31,13 +31,14 @@
 <tr><td>커뮤니티 활동</td><td>별점, 댓글 내용, 좋아요·싫어요, 작성 시각</td><td>커뮤니티 기능 제공 (닉네임·국가와 함께 누구나 볼 수 있음)</td><td>이용자가 지우거나 삭제 요청 시까지</td></tr>
 <tr><td>즐겨찾기(선택)</td><td>즐겨찾기한 게임 목록</td><td>즐겨찾기 기능 제공</td><td>삭제 요청 시까지</td></tr>
 <tr><td>자동 수집</td><td>접속 기록, 브라우저 정보, 언어 설정, 쿠키</td><td>사이트 운영·보안, 언어 표시, (도입 시) 광고 제공</td><td>각 서비스 제공자의 정책에 따름</td></tr>
+<tr><td>게임별 조회 수</td><td>어떤 게임의 글·목록을 열었는지의 날짜별 합계 (IP·계정·쿠키와 연결하지 않고, 누가 봤는지 알 수 없음)</td><td>많이 보는 게임의 새 소식을 더 자주 확인</td><td>60일</td></tr>
 </table>
 <p>로그인하지 않아도 모든 패치노트·게임 정보·댓글을 볼 수 있습니다. 비밀번호는 사이트가 받거나 저장하지 않습니다(구글이 직접 인증합니다). 댓글에는 개인정보를 쓰지 마세요.</p>
 <h2>2. 처리를 맡기는 곳(위탁) 및 국외 이전</h2>
 <table>
 <tr><th>받는 곳</th><th>내용</th><th>위치</th></tr>
 <tr><td>Google LLC (Firebase Authentication, Cloud Firestore)</td><td>로그인 처리, 닉네임·국가·커뮤니티·즐겨찾기 저장</td><td>미국 / 데이터베이스는 대한민국(서울) 리전</td></tr>
-<tr><td>Cloudflare, Inc. (Workers)</td><td>로그인할 때 접속 IP 로 국가 판정</td><td>미국 (전 세계 거점)</td></tr>
+<tr><td>Cloudflare, Inc. (Workers)</td><td>로그인할 때 접속 IP 로 국가 판정, 게임별 조회 수 합계(D1)</td><td>미국 (전 세계 거점)</td></tr>
 <tr><td>GitHub, Inc. (GitHub Pages)</td><td>사이트 파일 제공(접속 기록)</td><td>미국</td></tr>
 <tr><td>flagcdn.com</td><td>국기 그림 제공(접속 기록)</td><td>해외</td></tr>
 <tr><td>Google LLC (AdSense, 도입 시)</td><td>광고 제공, 쿠키를 이용한 광고 측정</td><td>미국</td></tr>
@@ -70,13 +71,14 @@
 <tr><td>Community activity</td><td>Ratings, comments, likes/dislikes, timestamps</td><td>Community features (public, together with your nickname and country)</td><td>Until you delete it or ask us to</td></tr>
 <tr><td>Favorites (optional)</td><td>List of favorite games</td><td>Favorites feature</td><td>Until you ask us to delete it</td></tr>
 <tr><td>Collected automatically</td><td>Access logs, browser info, language setting, cookies</td><td>Running and securing the Site, showing your language, ads (if introduced)</td><td>Per each provider's policy</td></tr>
+<tr><td>Views per game</td><td>Daily totals of which games' posts or lists were opened (not linked to IP, account or cookies; we cannot tell who viewed what)</td><td>Checking popular games for new posts more often</td><td>60 days</td></tr>
 </table>
 <p>You can read all patch notes, game info and comments without logging in. The Site never receives or stores passwords (Google handles sign-in). Please do not post personal information in comments.</p>
 <h2>2. Service providers and international transfers</h2>
 <table>
 <tr><th>Provider</th><th>What they do</th><th>Location</th></tr>
 <tr><td>Google LLC (Firebase Authentication, Cloud Firestore)</td><td>Login; storing nickname, country, community data and favorites</td><td>USA / database in Seoul, South Korea</td></tr>
-<tr><td>Cloudflare, Inc. (Workers)</td><td>Detecting your country from your IP when you log in</td><td>USA (global network)</td></tr>
+<tr><td>Cloudflare, Inc. (Workers)</td><td>Detecting your country from your IP when you log in; daily view totals per game (D1)</td><td>USA (global network)</td></tr>
 <tr><td>GitHub, Inc. (GitHub Pages)</td><td>Serving the Site's files (access logs)</td><td>USA</td></tr>
 <tr><td>flagcdn.com</td><td>Serving flag images (access logs)</td><td>Outside Korea</td></tr>
 <tr><td>Google LLC (AdSense, if introduced)</td><td>Ads and ad measurement using cookies</td><td>USA</td></tr>
@@ -107,13 +109,14 @@
 <tr><td>コミュニティ活動</td><td>評価、コメント、高評価・低評価、日時</td><td>コミュニティ機能（ニックネーム・国とともに誰でも閲覧可能）</td><td>利用者が削除するか削除依頼まで</td></tr>
 <tr><td>お気に入り（任意）</td><td>お気に入りのゲーム一覧</td><td>お気に入り機能</td><td>削除依頼まで</td></tr>
 <tr><td>自動収集</td><td>アクセス記録、ブラウザ情報、言語設定、Cookie</td><td>運営・セキュリティ、言語表示、（導入時）広告</td><td>各事業者のポリシーによる</td></tr>
+<tr><td>ゲーム別の閲覧数</td><td>どのゲームの記事・一覧が開かれたかの日別合計（IP・アカウント・Cookie とは結び付けず、誰が見たかは分かりません）</td><td>よく見られるゲームの新着をより頻繁に確認</td><td>60日</td></tr>
 </table>
 <p>ログインしなくても、すべてのパッチノート・ゲーム情報・コメントを閲覧できます。パスワードは受け取らず保存もしません（Google が認証します）。コメントに個人情報を書かないでください。</p>
 <h2>2. 委託先と国外移転</h2>
 <table>
 <tr><th>委託先</th><th>内容</th><th>所在地</th></tr>
 <tr><td>Google LLC（Firebase Authentication、Cloud Firestore）</td><td>ログイン、ニックネーム・国・コミュニティ・お気に入りの保存</td><td>米国／データベースは韓国（ソウル）リージョン</td></tr>
-<tr><td>Cloudflare, Inc.（Workers）</td><td>ログイン時に接続 IP から国を判定</td><td>米国（世界各地の拠点）</td></tr>
+<tr><td>Cloudflare, Inc.（Workers）</td><td>ログイン時に接続 IP から国を判定、ゲーム別閲覧数の合計（D1）</td><td>米国（世界各地の拠点）</td></tr>
 <tr><td>GitHub, Inc.（GitHub Pages）</td><td>サイトファイルの配信（アクセス記録）</td><td>米国</td></tr>
 <tr><td>flagcdn.com</td><td>国旗画像の配信（アクセス記録）</td><td>国外</td></tr>
 <tr><td>Google LLC（AdSense、導入時）</td><td>広告配信、Cookie による広告測定</td><td>米国</td></tr>
@@ -144,13 +147,14 @@
 <tr><td>社区活动</td><td>评分、评论内容、点赞/点踩、时间</td><td>提供社区功能（与昵称和国家一起公开可见）</td><td>直至用户删除或申请删除</td></tr>
 <tr><td>收藏（可选）</td><td>收藏的游戏列表</td><td>提供收藏功能</td><td>直至申请删除</td></tr>
 <tr><td>自动收集</td><td>访问记录、浏览器信息、语言设置、Cookie</td><td>网站运营与安全、语言显示、（如引入）广告</td><td>依各服务商政策</td></tr>
+<tr><td>各游戏浏览次数</td><td>每天打开了哪些游戏的文章或列表的合计（不与 IP、账号或 Cookie 关联，无法得知是谁浏览）</td><td>更频繁地检查热门游戏的新消息</td><td>60天</td></tr>
 </table>
 <p>无需登录即可查看所有补丁说明、游戏信息和评论。本站不接收也不保存密码（由 Google 进行认证）。请勿在评论中填写个人信息。</p>
 <h2>2. 受托方及跨境传输</h2>
 <table>
 <tr><th>受托方</th><th>内容</th><th>所在地</th></tr>
 <tr><td>Google LLC（Firebase Authentication、Cloud Firestore）</td><td>登录；保存昵称、国家、社区数据和收藏</td><td>美国／数据库位于韩国（首尔）区域</td></tr>
-<tr><td>Cloudflare, Inc.（Workers）</td><td>登录时根据访问 IP 判定国家</td><td>美国（全球节点）</td></tr>
+<tr><td>Cloudflare, Inc.（Workers）</td><td>登录时根据访问 IP 判定国家；各游戏浏览次数合计（D1）</td><td>美国（全球节点）</td></tr>
 <tr><td>GitHub, Inc.（GitHub Pages）</td><td>提供网站文件（访问记录）</td><td>美国</td></tr>
 <tr><td>flagcdn.com</td><td>提供国旗图片（访问记录）</td><td>境外</td></tr>
 <tr><td>Google LLC（AdSense，如引入）</td><td>投放广告，使用 Cookie 衡量广告</td><td>美国</td></tr>
@@ -181,13 +185,14 @@
 <tr><td>Atividade na comunidade</td><td>Avaliações, comentários, curtidas/descurtidas, horários</td><td>Recursos de comunidade (públicos, junto com apelido e país)</td><td>Até você excluir ou pedir a exclusão</td></tr>
 <tr><td>Favoritos (opcional)</td><td>Lista de jogos favoritos</td><td>Recurso de favoritos</td><td>Até você pedir a exclusão</td></tr>
 <tr><td>Coleta automática</td><td>Registros de acesso, dados do navegador, idioma, cookies</td><td>Operação e segurança do Site, idioma de exibição, anúncios (se adotados)</td><td>Conforme a política de cada fornecedor</td></tr>
+<tr><td>Visualizações por jogo</td><td>Totais diários de quais jogos tiveram notas ou listas abertas (sem vínculo com IP, conta ou cookies; não sabemos quem viu o quê)</td><td>Verificar com mais frequência os jogos mais vistos</td><td>60 dias</td></tr>
 </table>
 <p>Você pode ler todas as notas, informações e comentários sem fazer login. O Site nunca recebe nem armazena senhas (o Google faz a autenticação). Não publique dados pessoais nos comentários.</p>
 <h2>2. Fornecedores e transferência internacional</h2>
 <table>
 <tr><th>Fornecedor</th><th>O que faz</th><th>Local</th></tr>
 <tr><td>Google LLC (Firebase Authentication, Cloud Firestore)</td><td>Login; armazenamento de apelido, país, dados da comunidade e favoritos</td><td>EUA / banco de dados em Seul, Coreia do Sul</td></tr>
-<tr><td>Cloudflare, Inc. (Workers)</td><td>Detectar seu país pelo IP no login</td><td>EUA (rede global)</td></tr>
+<tr><td>Cloudflare, Inc. (Workers)</td><td>Detectar seu país pelo IP no login; totais diários de visualizações por jogo (D1)</td><td>EUA (rede global)</td></tr>
 <tr><td>GitHub, Inc. (GitHub Pages)</td><td>Hospedagem dos arquivos do Site (registros de acesso)</td><td>EUA</td></tr>
 <tr><td>flagcdn.com</td><td>Imagens de bandeiras (registros de acesso)</td><td>Exterior</td></tr>
 <tr><td>Google LLC (AdSense, se adotado)</td><td>Anúncios e medição com cookies</td><td>EUA</td></tr>

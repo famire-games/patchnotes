@@ -1,0 +1,24 @@
+# patchnotes-tick (Cloudflare Workers 무료)
+# ① 15분마다 GitHub Actions 수집(daily.yml)을 깨움: 3시간마다(0·3·6…시 첫 15분) full, 나머지는 quick
+# ② 사이트에서 많이 본 게임 조회 수(익명 합계, D1) — /hit 로 받고 /top 으로 update.mjs 에 줌
+# 배포: cd tick && npx wrangler deploy
+# 비밀 값 GH_TOKEN = GitHub fine-grained 토큰(famire-games/patchnotes 저장소의 Actions 읽기·쓰기만) — Cloudflare 대시보드에서 사용자가 직접 넣음
+name = "patchnotes-tick"
+main = "index.js"
+compatibility_date = "2026-11-01"
+
+[triggers]
+crons = ["*/15 * * * *"]
+
+[vars]
+REPO = "famire-games/patchnotes"
+WORKFLOW = "daily.yml"
+ORIGINS = "https://patchworkgg.pages.dev,https://famire-games.github.io,http://localhost:8765"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "patchnotes-hits"
+database_id = "5d46f968-8027-46f5-ab60-6f8defe8b0f4"
+
+[observability]
+enabled = true
