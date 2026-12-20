@@ -1,6 +1,159 @@
 {
  "items": [
   {
+   "gid": "1852363463743392",
+   "appid": 1422450,
+   "game": "데드락",
+   "date": 1797742073,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463743392",
+   "origTitle": "Street Brawl Hotfix - 12-19-2026",
+   "title": "데드락 12월 19일 핫픽스",
+   "summary": "데드락에 영웅 능력 및 아이템 밸런스를 조정하는 핫픽스가 적용되었습니다. 세라핌 윙즈, 베이프, 민아 등 여러 영웅의 능력과 아이템 효과가 변경되었습니다.",
+   "highlights": [
+    "세라핌 윙즈 공중 피해 감소 효과 제거",
+    "베이프 스티키 폭탄 피해량 상향",
+    "그레이브스 보로우드 디크리 쿨타임 증가 및 구울 체력 하향",
+    "전기 슬리퍼 오르막길 슬라이딩 가능",
+    "에코 샤드 강화 효과 개편"
+   ],
+   "buffs": [
+    "베이프: 스티키 폭탄 적중 및 처치 시 보너스 피해량 증가",
+    "도어맨: 도어웨이 쿨타임 감소",
+    "민아: 레이크 처치 시 회복량 증가, 솝 노스트라 시작 박쥐 수 증가",
+    "전기 슬리퍼: 오르막길 슬라이딩 가능하도록 변경"
+   ],
+   "nerfs": [
+    "세라핌 윙즈: 공중 피해 감소 효과 제거",
+    "세라핌 윙즈 칠레스티얼 블레싱: 쿨타임 증가 및 강화 쿨타임 감소량 너프",
+    "그레이브스 보로우드 디크리: 구울 체력 하향 및 쿨타임 증가",
+    "맥기니스 미니 터렛: 지속시간 감소",
+    "페이지 북웜: 반경 및 화상 지속시간 감소",
+    "랫 킹 랫 스웜 및 룰 라타니아: 지속시간 및 쿨타임 너프",
+    "솔로몬 세업 비숍: 이동 쿨타임 증가 및 타일 보폭 감소"
+   ],
+   "fixes": [
+    "섀도우 스트라이크: 정신 저항력 감소가 적용되지 않던 버그 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Street Brawl Hotfix - 12-19-2026",
+     "summary": "A hotfix has been released for Deadlock, adjusting various hero abilities and item balances. Changes include balance tweaks for heroes like Bebop, Graves, and Mina, as well as several item adjustments.",
+     "highlights": [
+      "Seraphim Wings no longer grants air damage reduction",
+      "Bebop Sticky Bomb damage increased",
+      "Graves Borrowed Decree cooldown increased and ghoul health reduced",
+      "Electric Slippers can now slide uphill",
+      "Echo Shard enhanced effect updated"
+     ],
+     "buffs": [
+      "Bebop: Sticky Bomb bonus damage on hit and kill increased",
+      "Doorman: Doorway cooldown reduced",
+      "Mina: Rake heal per kill increased and Nox Nostra starting bats increased",
+      "Electric Slippers: Can now slide uphill"
+     ],
+     "nerfs": [
+      "Seraphim Wings: Air damage reduction removed",
+      "Celestial Blessing: Cooldown increased and enhanced cooldown reduction nerfed",
+      "Graves Borrowed Decree: Ghoul health reduced and cooldown increased",
+      "McGinnis Mini Turret: Lifetime reduced",
+      "Paige Bookwyrm: Radius and burn duration reduced",
+      "Rat King Rat Swarm & Rule, Ratannia!: Duration and cooldown nerfed",
+      "Solomon Setup Bishop: Move cooldown increased and tile steps reduced"
+     ],
+     "fixes": [
+      "Shadow Strike: Fixed spirit resist reduction not applying at all"
+     ]
+    },
+    "ja": {
+     "title": "デッドロック 12月19日ホットフィックス",
+     "summary": "デッドロックにヒーローの能力やアイテムのバランスを調整するホットフィックスが適用されました。ベボップ、グレイブス、ミナなどの調整や、複数のアイテム変更が行われています。",
+     "highlights": [
+      "セラ핌 윙즈の空中ダメージ軽減効果を削除",
+      "ベボップのスティスティッキーボムのダメージがアップ",
+      "グレイブスのボロウド・ディクリーのクールダウン増加とグールの体力減少",
+      "エレクトリック・スリッパーで上り坂のスライディングが可能に",
+      "エコ・シャードの強化効果を改編"
+     ],
+     "buffs": [
+      "ベボップ：スティッキーボムのヒット時およびキル時のボーナスダメージ増加",
+      "ドアマン：ドアウェイのクールダウン減少",
+      "ミナ：レイクのキル時回復量増加、ノックス・ノストラの発動時コウモリ数増加",
+      "エレクトリック・スリッパー：上り坂のスライディングが可能に"
+     ],
+     "nerfs": [
+      "セラ핌 윙즈：空中ダメージ軽減効果の削除",
+      "セレスティアル・ブレッシング：クールダウン増加および強化時のクールダウン減少量低下",
+      "グレイブス ボロウド・ディクリー：グール体力減少およびクールダウン増加",
+      "マクギニス ミニ・タレット：持続時間減少",
+      "ペイジ ブックワーム：半径および火傷持続時間減少",
+      "ラット・キング ラット・スワーム＆ルール、ラタニア！：持続時間およびクールダウンの弱体化",
+      "ソロモン セットアップ・ビ숍：移動クールダウン増加およびタイルステップ減少"
+     ],
+     "fixes": [
+      "シャドウ・ストライク：精神耐性減少が全く適用されていなかった不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "Deadlock 12月19日热修复更新",
+     "summary": "《Deadlock》发布了热修复补丁，对多位英雄技能与装备平衡性进行了调整。更新包含Bebop、Graves、Mina等英雄的平衡性改动以及多项装备优化。",
+     "highlights": [
+      "Seraphim Wings 移除了空中伤害减免效果",
+      "Bebop Sticky Bomb 伤害提高",
+      "Graves Borrowed Decree 冷却时间延长且食尸鬼生命值降低",
+      "Electric Slippers 现在可以上坡滑行",
+      "Echo Shard 强化效果重做"
+     ],
+     "buffs": [
+      "Bebop：Sticky Bomb 命中和击杀奖励伤害提高",
+      "Doorman：Doorway 冷却时间缩短",
+      "Mina：Rake 击杀回复量提高，Nox Nostra 初始蝙蝠数增加",
+      "Electric Slippers：现在可以上坡滑行"
+     ],
+     "nerfs": [
+      "Seraphim Wings：空中伤害减免效果移除",
+      "Celestial Blessing：冷却时间增加，强化冷却减免削弱",
+      "Graves Borrowed Decree：食尸鬼生命值降低，冷却时间增加",
+      "McGinnis Mini Turret：持续时间缩短",
+      "Paige Bookwyrm：半径和燃烧持续时间缩短",
+      "Rat King Rat Swarm & Rule, Ratannia!：持续时间和冷却时间削弱",
+      "Solomon Setup Bishop：移动冷却时间增加，格子步数减少"
+     ],
+     "fixes": [
+      "Shadow Strike：修复了精神抗性减免完全不生效的 Bug"
+     ]
+    },
+    "pt": {
+     "title": "Hotfix de Deadlock - 19/12/2026",
+     "summary": "Um hotfix foi lançado para Deadlock, ajustando o balanceamento de várias habilidades de heróis e itens. As mudanças incluem ajustes para heróis como Bebop, Graves e Mina, além de alterações em vários itens.",
+     "highlights": [
+      "Seraphim Wings não concede mais redução de dano no ar",
+      "Bebop: Sticky Bomb com dano bônus aumentado",
+      "Graves: Borrowed Decree com tempo de recarga aumentado e vida dos ghouls reduzida",
+      "Electric Slippers agora podem deslizar morro acima",
+      "Echo Shard: Efeito aprimorado atualizado"
+     ],
+     "buffs": [
+      "Bebop: Dano bônus de Sticky Bomb ao acertar e ao abater aumentou",
+      "Doorman: Tempo de recarga de Doorway reduzido",
+      "Mina: Cura por abate de Rake aumentou e morcegos iniciais de Nox Nostra aumentaram",
+      "Electric Slippers: Agora podem deslizar morro acima"
+     ],
+     "nerfs": [
+      "Seraphim Wings: Redução de dano no ar removida",
+      "Celestial Blessing: Tempo de recarga aumentado e redução de recarga aprimorada nerfada",
+      "Graves Borrowed Decree: Vida do ghoul reduzida e recarga aumentada",
+      "McGinnis Mini Turret: Duração reduzida",
+      "Paige Bookwyrm: Raio e duração da queima reduzidos",
+      "Rat King Rat Swarm & Rule, Ratannia!: Duração e recarga nerfadas",
+      "Solomon Setup Bishop: Recarga de movimento aumentada e passos de ladrilho reduzidos"
+     ],
+     "fixes": [
+      "Shadow Strike: Corrigido o bug em que a redução de resistência espiritual não era aplicada de forma alguma"
+     ]
+    }
+   }
+  },
+  {
    "gid": "maplestory-ev:1450",
    "appid": "maplestory",
    "game": "메이플스토리",
@@ -21677,13 +21830,13 @@
    "i18n": {
     "en": {
      "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1 with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out this season. A limited-time Duos Tavern Brawl will also be available. (Based on the official preview; final details are subject to change.)",
+     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets rotate out of this season. A limited-time Duos Tavern Brawl will also be available. (Based on the official preview; final content is subject to change)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' launches on December 1, Battlegrounds Rating reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Vancleef (Hero Power 'Sharp Strategy')",
+      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds ratings reset",
+      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New Heroes: Eternus, Boss Vanessa (Hero Power 'Sharpened Strategy')",
       "Return of Timewarp Tavern: Purchase special cards using Chronum on turns 6 and 9",
-      "Trinkets rotated out, Stealth keyword excluded from the bonus pool",
+      "Trinkets rotated out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -30929,19 +31082,19 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Uma Musume October 30 Update",
-     "summary": "In this maintenance-free update, new playable Uma Musume [3-Star] Aines Fujukan and new Support Card pickup banners were released, and the \"Agnes Tachyon's Factor Research\" event began.",
+     "title": "Umamusume October 30 Update",
+     "summary": "A maintenance-free update introduced the new playable ★3 Uma Musume Aines Fujin along with new support card pickups, and the \"Agnes Tachyon's Factor Research\" event began.",
      "highlights": [
-      "[3-Star] Aines Fujukan",
-      "[SSR] Mejiro Ryan",
-      "[SR] Kawakami Princess",
-      "Event: \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
+      "★3 Aines Fujin",
+      "SSR Mejiro Ryan",
+      "SR Kawakami Princess",
+      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing issues in Home Voice lines and training events",
-      "Fixed line break issues in Tamamo Cross's SSR episode"
+      "Fixed mistranslations and spacing errors in home screen voice lines and training events",
+      "Fixed line break issue in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -38672,20 +38825,20 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include battle log viewing and battle data display on the team preview screen.",
+     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
      "highlights": [
       "Added Pokémon and held items for Regulation M-C",
-      "New feature: Log View (records all actions in the current battle)",
-      "New feature: Team Preview Support (displays battle data on the Pokémon selection screen)"
+      "New Feature: Battle Log (records all actions of the current match)",
+      "New Feature: Selection Support (displays battle data on the Pokémon selection screen)"
      ],
      "buffs": [
-      "Can now use Slash"
+      "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Can no longer use Pound",
-      "Archaludon: Can no longer use Mirror Coat and Metal Burst",
-      "Wish PP decreased from 12 to 8",
-      "Strength Sap PP decreased from 12 to 8"
+      "Politoed: Cannot use Pound",
+      "Archaludon: Cannot use Mirror Coat and Metal Burst",
+      "Wish PP: 12 -> 8",
+      "Strength Sap PP: 12 -> 8"
      ],
      "fixes": [
       "Fixed some bugs"
@@ -48889,7 +49042,7 @@
    }
   }
  ],
- "updated": 1797721307033,
+ "updated": 1797742792170,
  "merged": [
   "1849827110445079",
   "1849827110428767",
