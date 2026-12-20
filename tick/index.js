@@ -15,7 +15,7 @@ export default {
         headers: { authorization: 'Bearer ' + env.GH_TOKEN, accept: 'application/vnd.github+json', 'x-github-api-version': '2022-11-28', 'user-agent': 'patchnotes-tick', 'content-type': 'application/json' },
         body: JSON.stringify({ ref: 'main', inputs: { mode } }) });
       if (!r.ok) console.error('수집 깨우기 실패', r.status, (await r.text()).slice(0, 300));
-      else console.log('수집 깨움', mode);
+      else console.log('수집 깨움', mode, '토큰 만료', r.headers.get('github-authentication-token-expiration') || '없음');
     }
     // 60일 지난 조회 수 지우기 (하루 한 번)
     if (d.getUTCHours() === 0 && d.getUTCMinutes() < 15) ctx.waitUntil(env.DB.prepare('DELETE FROM hits WHERE day < ?').bind(day(Date.now() - 60 * 864e5)).run());
