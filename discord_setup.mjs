@@ -41,11 +41,11 @@ for (const g of games) {
 // 2) 온보딩 질문 (🔔 로 시작하는 질문만 우리 것 — 바꿔 끼움)
 const MARK = '🔔 ';
 let sf = (BigInt(Date.now()) - 1420070400000n) << 22n; const nid = () => String(sf++);   // 새 질문 · 선택지 id (디스코드 snowflake 꼴)
-const chunks = []; for (let i = 0; i < games.length; i += 25) chunks.push(games.slice(i, i + 25));
+const chunks = []; for (let i = 0; i < games.length; i += 50) chunks.push(games.slice(i, i + 50));   // 선택지 최대 50
 let onboardingOk = false;
 try {
   const ob = await call('GET', `/guilds/${guild}/onboarding`);
-  const others = (ob.prompts || []).filter(p => !p.title.startsWith(MARK));
+  const others = (ob.prompts || []).filter(p => !p.title.startsWith(MARK)); console.log("기존 질문", others.length);
   const mine = chunks.map((c, k) => ({
     id: nid(), type: 1, title: `${MARK}알림 받을 게임 (${c[0].slice(0, 6)} ~ ${c[c.length - 1].slice(0, 6)})`.slice(0, 100),
     single_select: false, required: false, in_onboarding: true,
