@@ -17156,23 +17156,26 @@
    "date": 1796094000,
    "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/71525",
    "origTitle": "Pokémon Champions Ver. 1.3.0",
-   "title": "포켓몬 챔피언스 Ver. 1.3.0 업데이트",
-   "summary": "포켓몬 챔피언스 Ver. 1.3.0 업데이트가 배포되었습니다. 레귤레이션 셋 M-D용 포켓몬 및 지닌 물건 추가와 배틀 시스템 밸런스 조정, 그리고 다양한 버그 수정이 포함되어 있습니다.",
+   "title": "포켓몬 챔피언스 버전 1.3.0 업데이트",
+   "summary": "포켓몬 챔피언스 버전 1.3.0이 업데이트되어 규격 세트 M-D의 포켓몬과 지닌 물건이 추가되고 배틀 시스템이 조정되었습니다. 여러 포켓몬의 기술 습득이 추가되었으며 일부 기술과 특성, 버그가 수정되었습니다.",
    "highlights": [
-    "레귤레이션 셋 M-D용 포켓몬 및 지닌 물건 추가",
-    "일부 포켓몬의 기술 습득 가능 목록 확대",
-    "일부 기술의 명중률 및 부가효과 조정",
-    "특성 '타오르는불꽃' 및 '스텔스록' 등 효과 조정"
+    "규격 세트 M-D용 포켓몬 및 지닌 물건 추가",
+    "일부 포켓몬의 기술(자기암시, 게으름피우기, 날개쉬기, 순풍, 원더룸, 치근거리기) 습득 추가",
+    "기술 명중률 및 부가 효과 조정 (싫은소리, 스톤샤워, 강철날개, 금속음, 얼음숨결)",
+    "특성 조정 (타오르는불꽃, 굳건한신념)",
+    "버그 수정 반영"
    ],
    "buffs": [
-    "울음소리 명중률 85% → 100%로 상향",
-    "스톤샤워 명중률 90% → 95%로 상향",
-    "강철날개 명중률 90% → 100%로 상향",
-    "금속음 명중률 85% → 100%로 상향",
-    "용의숨결 명중률 90% → 100%로 상향"
+    "싫은소리 명중률 85% → 100%",
+    "스톤샤워 명중률 90% → 95%",
+    "강철날개 명중률 90% → 100%",
+    "금속음 명중률 85% → 100%",
+    "얼음숨결 명중률 90% → 100%",
+    "타오르는불꽃 발동 시 불꽃 부스트 상태 획득 및 메가진화 후 유지",
+    "굳건한신념 대상의 대타출동 무시 효과 추가"
    ],
    "nerfs": [
-    "스톤샤워 풀죽을 확률 30% → 20%로 하향"
+    "스톤샤워 풀죽을 확률 30% → 20%"
    ],
    "fixes": [
     "일부 버그 수정"
@@ -17180,22 +17183,25 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.3.0 Update",
-     "summary": "The Pokémon Champions Ver. 1.3.0 update has been released. It adds Pokémon and held items for Regulation Set M-D, adjusts battle system balance, and fixes several bugs.",
+     "summary": "Pokémon Champions Ver. 1.3.0 is now live, adding Pokémon and held items for Regulation Set M-D and adjusting the battle system. Several Pokémon can now learn new moves, and updates were made to specific moves and Abilities alongside bug fixes.",
      "highlights": [
       "Added Pokémon and held items for Regulation Set M-D",
-      "Expanded move pools for various Pokémon",
-      "Adjusted accuracy and effects for several moves",
-      "Updated abilities like Flash Fire and Stalwart"
+      "Expanded move learnsets for various Pokémon (Psych Up, Slack Off, Roost, Tailwind, Wonder Room, Play Rough)",
+      "Adjusted move accuracy and effects (Screech, Rock Slide, Steel Wing, Metal Sound, Frost Breath)",
+      "Adjusted Abilities (Flash Fire, Stalwart)",
+      "Bug fixes applied"
      ],
      "buffs": [
-      "Screech accuracy increased from 85% to 100%",
-      "Rock Slide accuracy increased from 90% to 95%",
-      "Steel Wing accuracy increased from 90% to 100%",
-      "Metal Sound accuracy increased from 85% to 100%",
-      "Frost Breath accuracy increased from 90% to 100%"
+      "Screech accuracy: 85% → 100%",
+      "Rock Slide accuracy: 90% → 95%",
+      "Steel Wing accuracy: 90% → 100%",
+      "Metal Sound accuracy: 85% → 100%",
+      "Frost Breath accuracy: 90% → 100%",
+      "Flash Fire grants Fire Boost status which persists through Mega Evolution",
+      "Stalwart now ignores targets' Substitutes"
      ],
      "nerfs": [
-      "Rock Slide flinch chance decreased from 30% to 20%"
+      "Rock Slide flinch chance: 30% → 20%"
      ],
      "fixes": [
       "Some bugs have been fixed."
@@ -17203,68 +17209,77 @@
     },
     "ja": {
      "title": "ポケモンチャンピオンズ Ver. 1.3.0アップデート",
-     "summary": "『ポケモンチャンピオンズ』Ver. 1.3.0アップデートが配信されました。レギュレーションセットM-D用のポケモンや持ち物の追加、バトルシステムのバランス調整、および不具合の修正が行われています。",
+     "summary": "『ポケモンチャンピオンズ』Ver. 1.3.0が配信され、レギュレーションセットM-Dのポケモンと持ち物が追加され、バトルシステムの調整が行われました。一部のポケモンが覚える技の追加や、技・特性の調整、不具合の修正が行われています。",
      "highlights": [
-      "レギュレーションセットM-D用のポケモンと持ち物を追加",
-      "一部のポケモンが覚える技を追加",
-      "一部の技の命中率や効果を調整",
-      "「もらいび」や「すじがねいり」などの特性を調整"
+      "レギュレーションセットM-Dのポケモンと持ち物を追加",
+      "一部のポケモンが覚える技を追加（자기암시、なまける、はねやすめ、おいかぜ、ワンダールーム、じゃれつく）",
+      "一部の技の調整（いやなおと、いわなだれ、はがねのつばさ、きんぞくおん、こおりのいぶき）",
+      "一部の特性の調整（もらいび、すじがねいり）",
+      "不具合の修正"
      ],
      "buffs": [
-      "「いやなおと」の命中率が85%から100%に上昇",
-      "「いわなだれ」の命中率が90%から95%に上昇",
-      "「はガネのつばさ」の命中率が90%から100%に上昇",
-      "「きんぞくおん」の命中率が85%から100%に上昇",
-      "「こおりのいぶき」の命中率が90%から100%に上昇"
+      "いやなおと 命中率 85% → 100%",
+      "いわなだれ 命中率 90% → 95%",
+      "はがねのつばさ 命中率 90% → 100%",
+      "きんぞくおん 命中率 85% → 100%",
+      "こおりのいぶき 命中率 90% → 100%",
+      "もらいび発動時にもらいび状態を獲得、メガシンカ後も持続",
+      "すじがねいりに対象のみがわりを無視する効果を追加"
      ],
      "nerfs": [
-      "「いわなだれ」のひるみ確率が30%から20%に低下"
+      "いわなだれ ひるみ確率 30% → 20%"
      ],
      "fixes": [
-      "いくつかの不具合を修正しました。"
+      "一部の不具合を修正"
      ]
     },
     "zh": {
-     "title": "宝可梦 冠军 Ver. 1.3.0 更新",
-     "summary": "《宝可梦 冠军》Ver. 1.3.0 更新现已发布。本次更新添加了规则集 M-D 的宝可梦及携带道具，调整了对战系统平衡性，并修复了一些错误。",
+     "title": "宝可梦冠军 Ver. 1.3.0 更新",
+     "summary": "《宝可梦冠军》Ver. 1.3.0 已更新，追加了规则集 M-D 的宝可梦与携带道具，并调整了对战系统。部分宝可梦可学会新的招式，同时对部分招式和特性进行了调整并修复了Bug。",
      "highlights": [
-      "添加了规则集 M-D 的宝可梦及携带道具",
-      "扩展了部分宝可梦可学习的招式",
-      "调整了部分招式的命中率及效果",
-      "调整了“引火”与“坚毅”等特性效果"
+      "追加规则集 M-D 的宝可梦及携带道具",
+      "扩充了部分宝可梦可学习的招式（自我暗示、偷懒、羽栖、顺风、奇妙空间、嬉闹）",
+      "调整部分招式（刺耳声、岩崩、钢翼、金属音、冰息）",
+      "调整部分特性（引火、坚毅）",
+      "修复了部分Bug"
      ],
      "buffs": [
-      "刺耳声命中率由 85% 提升至 100%",
-      "岩崩命中率由 90% 提升至 95%",
-      "钢翼命中率由 90% 提升至 100%",
-      "金属音命中率由 85% 提升至 100%",
-      "冰息命中率由 90% 提升至 100%"
+      "刺耳声 命中率 85% → 100%",
+      "岩崩 命中率 90% → 95%",
+      "钢翼 命中率 90% → 100%",
+      "金属音 命中率 85% → 100%",
+      "冰息 命中率 90% → 100%",
+      "引火发动时获得火属性提升状态，且Mega进化后仍会持续",
+      "坚毅新增无视目标替身的效果"
      ],
      "nerfs": [
-      "岩崩使目标畏缩的几率由 30% 降低至 20%"
+      "岩崩使目标畏缩的几率 30% → 20%"
      ],
      "fixes": [
-      "修复了一些错误。"
+      "修复了一些Bug"
      ]
     },
     "pt": {
-     "title": "Atualização Ver. 1.3.0 de Pokémon Champions",
-     "summary": "A atualização Ver. 1.3.0 de Pokémon Champions foi lançada. Ela adiciona Pokémon e itens segurados para o Regulamento M-D, ajusta o balanceamento do sistema de batalha e corrige alguns bugs.",
+     "title": "Atualização de Pokémon Champions Ver. 1.3.0",
+     "summary": "A Versão 1.3.0 de Pokémon Champions foi lançada, adicionando Pokémon e itens segurados para o Regulamento M-D e ajustando o sistema de batalha. Vários Pokémon agora podem aprender novos movimentos, e ajustes foram feitos em certos movimentos e Habilidades, além de correções de bugs.",
      "highlights": [
       "Adicionados Pokémon e itens segurados para o Regulamento M-D",
-      "Expandida a lista de golpes que alguns Pokémon podem aprender",
-      "Ajustados a precisão e os efeitos de vários golpes",
-      "Atualizadas habilidades como Flash Fire e Stalwart"
+      "Novos movimentos adicionados à lista de aprendizado de vários Pokémon (Psych Up, Slack Off, Roost, Tailwind, Wonder Room, Play Rough)",
+      "Ajustes realizados em movimentos (Screech, Rock Slide, Steel Wing, Metal Sound, Frost Breath)",
+      "Ajustes realizados em Habilidades (Flash Fire, Stalwart)",
+      "Correções de bugs aplicadas"
      ],
      "buffs": [
-      "Precisão de Screech aumentada de 85% para 100%",
-      "Precisão de Rock Slide aumentada de 90% para 95%",
-      "Precisão de Steel Wing aumentada de 90% para 100%",
-      "Precisão de Metal Sound aumentada de 85% para 100%",
-      "Precisão de Frost Breath aumentada de 90% para 100%"
+      "Precisão de Screech: 85% → 100%",
+      "Precisão de Rock Slide: 90% → 95%",
+      "Precisão de Steel Wing: 90% → 100%",
+      "Precisão de Metal Sound: 85% → 100%",
+      "Precisão de Frost Breath: 90% → 100%",
+      "Flash Fire agora concede o status Fire Boost, persistindo após a Mega Evolução",
+      "Stalwart agora ignora os Substitutes dos alvos"
      ],
      "nerfs": [
-      "Chance de recuo de Rock Slide reduzida de 30% para 20%"
+      "Chance de hesitação de Rock Slide: 30% → 20%"
      ],
      "fixes": [
       "Alguns bugs foram corrigidos."
@@ -21829,14 +21844,14 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Hearthstone Patch 37.2 Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1st with Patch 37.2. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are rotated out this season. A limited-time 2v2 Tavern Brawl will also be available. (Based on the official preview; final content is subject to change)",
+     "title": "Hearthstone 37.2 Patch Preview — Battlegrounds Season 15: Twisted Empire",
+     "summary": "Battlegrounds Season 15 begins on December 1 with the 37.2 patch. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are removed for this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' starts December 1st, Battlegrounds Rating reset",
-      "New keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New heroes: Eternus, Boss Murozond (Hero Power 'Sharp Strategy')",
-      "Return of the Timewarp Tavern: purchase special cards with Chronum on turns 6 and 9",
-      "Trinkets rotated out of the season, Stealth keyword excluded from the bonus pool",
+      "Battlegrounds Season 15 'Twisted Empire' begins December 1, Battlegrounds Rating reset",
+      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
+      "New Heroes: Eternus, Boss Vaneasa (Hero Power 'Sharpened Strategy')",
+      "Timewarp Tavern returns: Purchase special cards using Chronum on turns 6 and 9",
+      "Trinkets rotated out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
      "buffs": [],
@@ -31083,18 +31098,18 @@
    "i18n": {
     "en": {
      "title": "Umamusume October 30 Update",
-     "summary": "A maintenance-free update introduced new playable ★3 Umamusume Ines Fujin, new support card pickups, and the \"Agnes Tachyon's Factor Research\" event.",
+     "summary": "A maintenance-free update introduced the new playable ★3 Umamusume Aines Fujin and new support card banners, along with the \"Agnes Tachyon's Factor Research\" event.",
      "highlights": [
-      "★3 Ines Fujin",
+      "★3 Aines Fujin",
       "SSR Mejiro Ryan",
       "SR Kawakami Princess",
-      "Event \"Agnes Tachyon's Factor Research\" (10/30–11/10)"
+      "Event \"Agnes Tachyon's Factor Research\" (10/30 - 11/10)"
      ],
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed mistranslations and spacing errors in home screen voices and training events",
-      "Fixed line break issues in Tamamo Cross SSR episodes"
+      "Fixed mistranslations and spacing errors in Home screen voice lines and training events",
+      "Fixed line break issue in Tamamo Cross SSR episode"
      ]
     }
    }
@@ -35615,7 +35630,7 @@
      "buffs": [],
      "nerfs": [],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -38825,7 +38840,7 @@
    "i18n": {
     "en": {
      "title": "Pokémon Champions Ver. 1.2.0 — Regulation M-C",
-     "summary": "Pokémon and items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data display on the selection screen.",
+     "summary": "Pokémon and held items for Regulation M-C have been added, and battle balance has been adjusted. New features include Battle Log viewing and battle data on the selection screen.",
      "highlights": [
       "Added Regulation M-C Pokémon and held items",
       "New feature: Battle Log (records all actions in the current battle)",
@@ -38835,13 +38850,13 @@
       "Slash can now be used"
      ],
      "nerfs": [
-      "Politoed: Splash can no longer be used",
-      "Archaludon: Mirror Coat and Metal Burst can no longer be used",
-      "Wish PP reduced from 12 to 8",
-      "Strength Sap PP reduced from 12 to 8"
+      "Politoed: Cannot use Scratch",
+      "Archaludon: Cannot use Mirror Coat and Metal Burst",
+      "Wish PP 12 → 8",
+      "Strength Sap PP 12 → 8"
      ],
      "fixes": [
-      "Fixed several bugs"
+      "Fixed some bugs"
      ]
     }
    }
@@ -49042,56 +49057,7 @@
    }
   }
  ],
- "updated": 1797768940067,
- "merged": [
-  "1849827110445079",
-  "1849827110428767",
-  "1848664643356261",
-  "1847920302252889",
-  "1847286114032016",
-  "1846651706694551",
-  "1826992588590467",
-  "1850460852986875",
-  "1850460852986797",
-  "1850460852987799",
-  "1850460852979495",
-  "1849827110441234",
-  "1849827110427628",
-  "1849827110423343",
-  "1849192144181214",
-  "1848664643344642",
-  "1848664643339882",
-  "1847920302239191",
-  "1847920302237072",
-  "1847920302230610",
-  "1847286114048481",
-  "1846651706675921",
-  "1849192144183200",
-  "1844115010490707",
-  "1850460853000055",
-  "1849827110441941",
-  "1851095567567772",
-  "1851095567572590",
-  "1851095567577502",
-  "1851095567567853",
-  "1851095567586613",
-  "1851095567590731",
-  "1851729137109394",
-  "1851729137113923",
-  "1851729137113913",
-  "1851729137117786",
-  "1851729137118772",
-  "1851095567568744",
-  "1851729137132740",
-  "1851729137133641",
-  "1852363463723731",
-  "1851729137132168",
-  "1850460852987922",
-  "1852363463727321",
-  "1851729137124912",
-  "1852363463732475",
-  "1852363463736229"
- ],
+ "updated": 1797785337328,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
@@ -49970,152 +49936,5 @@
    "zh": "雀魂",
    "en": "Mahjong Soul"
   }
- },
- "skipped": [
-  "1851095567576555",
-  "1851095567575149",
-  "1851095567569257",
-  "1851095567567529",
-  "1851095567567074",
-  "1850460853004082",
-  "1850460853001161",
-  "1850460852998168",
-  "1850460852989100",
-  "1850460852988977",
-  "1850460852985429",
-  "1850460852983863",
-  "1850460852981100",
-  "1849827110442876",
-  "1849827110441979",
-  "1849827110426062",
-  "1849458702689904",
-  "1849458702689537",
-  "1849458702688311",
-  "genshin:167340",
-  "1849192144188493",
-  "1849192144187099",
-  "1849192144186183",
-  "1849192144183182",
-  "1848664643355550",
-  "1848664643354937",
-  "1848664643345005",
-  "1848664643344170",
-  "1847920302245600",
-  "1847920302239205",
-  "1847920302237997",
-  "1847920302237660",
-  "1847286114049337",
-  "1847286114048528",
-  "1847286114046169",
-  "1847286114036878",
-  "1847286114031019",
-  "1846651706695192",
-  "1846651706692010",
-  "1846651706681642",
-  "1846651706674273",
-  "1846018067945101",
-  "1846018067929199",
-  "1845383656396734",
-  "1845383656382892",
-  "1845383656382610",
-  "1845383656381500",
-  "1844751498223869",
-  "1844751498223028",
-  "1843481262692369",
-  "1843481262689306",
-  "1841579228674764",
-  "1841579228661427",
-  "1840944183786534",
-  "1840944183773300",
-  "1839676055888608",
-  "1839041357027171",
-  "1837955055357193",
-  "1836506165554172",
-  "1836506165552371",
-  "1836506165551490",
-  "1834602721197785",
-  "1833968530895629",
-  "1830797770233569",
-  "1827626365754349",
-  "1823191198603877",
-  "1818118366181875",
-  "1817483467045820",
-  "1806698490814073",
-  "1794102528189530",
-  "1786409468883169",
-  "1784506359123116",
-  "1783238125358744",
-  "6339469370185000168",
-  "hsr:123652",
-  "hsr:113656",
-  "hsr:112853",
-  "hsr:112338",
-  "maplestory-ev:1412",
-  "1851095567587101",
-  "1851095567592444",
-  "1851095567593082",
-  "1851729137109070",
-  "1851729137109611",
-  "1851729137111579",
-  "1851729137113792",
-  "1851729137113664",
-  "1851729137113884",
-  "1851729137114810",
-  "1851729137115206",
-  "1851729137116368",
-  "1851729137118484",
-  "1851729137125215",
-  "1851729137121525",
-  "1851729137116083",
-  "1851095567591890",
-  "1851095567590894",
-  "1851095567582568",
-  "1851095567578763",
-  "1850460852986596",
-  "1847920302249132",
-  "1847920302229254",
-  "1847286114045998",
-  "1847286114036213",
-  "1847286114029043",
-  "1846651706696446",
-  "1851729137128546",
-  "1846018067942269",
-  "1844751498224251",
-  "1844751498224099",
-  "1842212951303612",
-  "1833968530898025",
-  "1825727806709759",
-  "1851729137130705",
-  "1851729137130681",
-  "1851729137130385",
-  "1851729137130380",
-  "1851729137129838",
-  "1851729137131989",
-  "1851729137134699",
-  "1851729137134655",
-  "genshin:167688",
-  "genshin:168399",
-  "1852363463725195",
-  "1852363463724759",
-  "1852363463724326",
-  "maplestory-ev:1446",
-  "maplestory-ev:1444",
-  "1852363463728198",
-  "1852363463728866",
-  "1852363463728721",
-  "1852363463732958",
-  "1852363463732818",
-  "1852363463732544",
-  "1852363463731976",
-  "1852363463731964",
-  "1852363463731871",
-  "1852363463731420",
-  "1852363463731411",
-  "1852363463731347",
-  "1852363463731316",
-  "1852363463734131",
-  "1852363463735758",
-  "1852363463737815",
-  "1852363463737593"
- ]
+ }
 }
