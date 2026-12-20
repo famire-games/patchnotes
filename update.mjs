@@ -417,6 +417,8 @@ console.log('추가', added, '총', db.items.length);
 {
   const WP = process.env.DISCORD_WEBHOOK_PATCH, WE = process.env.DISCORD_WEBHOOK_EVENT;
   const BOT = process.env.DISCORD_BOT_TOKEN;
+  // 게임별 알림 역할 (discord_setup.mjs 가 만든 discord_roles.json) — 그 게임 새 글에 멘션
+  let ROLES = {}; try { ROLES = JSON.parse(fs.readFileSync(new URL('discord_roles.json', DIR), 'utf8')).roles || {}; } catch {}
   const news = fresh.map(g => db.items.find(i => i.gid === g)).filter(Boolean).slice(0, 25);
   const PIDd = i => String(i.gid || i.url).replace(/[\/.#$\[\]]/g, '_').slice(0, 500);
   const day = t => t ? new Date(t * 1000).toISOString().slice(0, 10) : '?';
@@ -429,8 +431,8 @@ console.log('추가', added, '총', db.items.length);
     ...(i.coupons && { fields: i.coupons.slice(0, 10).map(c => ({ name: '🎁 ' + c.code, value: ((c.reward.ko || c.reward.en || '-') + (c.exp ? ` (~${day(c.exp)})` : '')).slice(0, 200), inline: false })) }),
     ...(i.img && { thumbnail: { url: i.img } }),
     footer: { text: 'Patchwork' }, timestamp: new Date(i.date * 1000).toISOString() });
-  const post = async (hook, i) => {
-    try { const r = await fetch(hook + (hook.includes('?') ? '&' : '?') + 'wait=true', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ embeds: [embed(i)] }) });
+  const post = async (hook, i, ping) => {
+    try { const r = await fetch(hook + (hook.includes('?') ? '&' : '?') + 'wait=true', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ embeds: [embed(i)], ...(ping && ROLES[i.game] && { content: '<@&' + ROLES[i.game] + '>', allowed_mentions: { roles: [ROLES[i.game]] } }) }) });
       if (!r.ok) console.error('디스코드 실패', r.status, (await r.text()).slice(0, 200));
       // 공지 채널이면 봇이 "발행" → 팔로우한 다른 서버로 전달 (웹훅은 스스로 발행 못 함, 채널당 시간당 10개 제한)
       else if (BOT) { const m = await r.json();
@@ -440,8 +442,8 @@ console.log('추가', added, '총', db.items.length);
     await sleep(1200);
   };
   for (const i of news) {
-    if (WP) await post(WP, i);
-    if (WE && (i.ev || i.coupons)) await post(WE, i);
+    if (WP) await post(WP, i, true);   // 멘션은 #패치노트에서만 (두 번 울리지 않게)
+    if (WE && (i.ev || i.coupons)) await post(WE, i, !WP);
   }
   if (news.length && (WP || WE)) console.log('디스코드 알림', news.length);
 }

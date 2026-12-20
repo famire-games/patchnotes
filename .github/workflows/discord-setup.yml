@@ -1,0 +1,24 @@
+name: discord-setup
+# 손으로 실행: 게임별 알림 역할 · 온보딩 질문 · 초대 링크 → discord_roles.json 커밋
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_WEBHOOK_PATCH: ${{ secrets.DISCORD_WEBHOOK_PATCH }}
+        run: node discord_setup.mjs
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add discord_roles.json
+          git diff --cached --quiet || git commit -m "discord: game roles"
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
