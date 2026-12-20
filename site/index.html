@@ -115,7 +115,7 @@ footer{color:var(--mute);font-size:12px;text-align:center;padding:20px}
 </head>
 <body>
 <header><div class="wrap">
- <div class="top"><button class="iconbtn" id="menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button><h1><a href="index.html" style="color:inherit;text-decoration:none"><span id="brand"></span></a></h1><small id="upd"></small><button class="login" style="margin-left:auto" id="login"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span id="loginTxt"></span></button></div>
+ <div class="top"><button class="iconbtn" id="menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button><h1><a href="index.html" style="color:inherit;text-decoration:none"><span id="brand"></span></a></h1><small id="upd"></small><a class="login" style="margin-left:auto;text-decoration:none" id="dcBtn" href="https://discord.gg/RGvEFq9dtn" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20 5.3A17 17 0 0 0 15.8 4l-.5 1a15.7 15.7 0 0 0-6.6 0l-.5-1A17 17 0 0 0 4 5.3C1.4 9.2.7 13 1 16.8A17 17 0 0 0 6.2 19.4l1.1-1.7c-.6-.2-1.2-.5-1.7-.9l.4-.3a12 12 0 0 0 12 0l.4.3c-.5.4-1.1.7-1.7.9l1.1 1.7a17 17 0 0 0 5.2-2.6c.4-4.4-.7-8.2-3-11.5ZM8.7 14.6c-1 0-1.9-1-1.9-2.1s.8-2.1 1.9-2.1 1.9 1 1.9 2.1-.8 2.1-1.9 2.1Zm6.6 0c-1 0-1.9-1-1.9-2.1s.8-2.1 1.9-2.1 1.9 1 1.9 2.1-.8 2.1-1.9 2.1Z"/></svg></a><button class="login" id="login"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span id="loginTxt"></span></button></div>
  <div class="bar"><input id="q"><input type="date" id="day"><button id="favTog" type="button" class="tog"></button><button id="evTog" type="button" class="tog"></button><input type="checkbox" id="onlyEv" hidden><div class="info"><button id="infoBtn" type="button" hidden></button></div><select id="g" hidden></select></div>
 </div></header>
 <div id="shade"></div>
@@ -126,7 +126,8 @@ footer{color:var(--mute);font-size:12px;text-align:center;padding:20px}
  <div class="msec" id="myH"></div><div class="mi" id="revHead" style="cursor:default"></div><div id="revs"></div>
  <div class="msec" id="bdH"></div>
  <a class="mi" href="board.html"><span class="ic">📢</span><span id="nbLink"></span></a>
- <a class="mi" href="board.html?t=req"><span class="ic">💡</span><span id="rqLink"></span></a></aside>
+ <a class="mi" href="board.html?t=req"><span class="ic">💡</span><span id="rqLink"></span></a>
+ <a class="mi" href="https://discord.gg/RGvEFq9dtn" target="_blank" rel="noopener"><span class="ic">🔔</span><span id="dcLink"></span></a></aside>
 <div class="ad l"></div><div class="ad r"></div>
 <div class="wrap chips" id="chips"></div>
 <main class="wrap" id="list"></main>
@@ -138,7 +139,7 @@ const $=id=>document.getElementById(id);
 // 화면 글자 = 언어별 (i18n.js)
 document.title=T('title');document.querySelector('meta[name=description]').content=T('desc');
 $('brand').innerHTML=T('brand');$('menu').title=T('menu');$('q').placeholder=T('search_ph');$('day').title=T('date_t');$('favTog').title=T('fav_t');
-$('nbLink').textContent=T('nav_notice');$('rqLink').textContent=T('nav_req');$('allLink').textContent=T('nav_all');$('myH').textContent=T('my_menu');$('bdH').textContent=T('boards');
+$('nbLink').textContent=T('nav_notice');$('dcLink').textContent=T('nav_dc');$('dcBtn').title=T('nav_dc');$('rqLink').textContent=T('nav_req');$('allLink').textContent=T('nav_all');$('myH').textContent=T('my_menu');$('bdH').textContent=T('boards');
 $('infoBtn').textContent=T('info_btn');$('menuH').textContent='☰ '+T('menu');$('favHead').textContent=T('favlist');$('favHead').title=T('favlist_t');$('revHead').textContent=T('my_reviews');
 document.querySelectorAll('.ad').forEach(a=>a.textContent=T('ad'));$('note').textContent=T('footer_note');$('login').before(langPicker());
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
