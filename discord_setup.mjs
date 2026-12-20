@@ -40,15 +40,16 @@ for (const g of games) {
 
 // 2) 온보딩 질문 (🔔 로 시작하는 질문만 우리 것 — 바꿔 끼움)
 const MARK = '🔔 ';
+let sf = (BigInt(Date.now()) - 1420070400000n) << 22n; const nid = () => String(sf++);   // 새 질문 · 선택지 id (디스코드 snowflake 꼴)
 const chunks = []; for (let i = 0; i < games.length; i += 25) chunks.push(games.slice(i, i + 25));
 let onboardingOk = false;
 try {
   const ob = await call('GET', `/guilds/${guild}/onboarding`);
   const others = (ob.prompts || []).filter(p => !p.title.startsWith(MARK));
   const mine = chunks.map((c, k) => ({
-    type: 1, title: `${MARK}알림 받을 게임 (${c[0].slice(0, 6)} ~ ${c[c.length - 1].slice(0, 6)})`.slice(0, 100),
+    id: nid(), type: 1, title: `${MARK}알림 받을 게임 (${c[0].slice(0, 6)} ~ ${c[c.length - 1].slice(0, 6)})`.slice(0, 100),
     single_select: false, required: false, in_onboarding: true,
-    options: c.map(g => ({ title: g.slice(0, 50), description: '새 패치 · 점검 · 쿠폰 글이 올라오면 멘션', role_ids: [map[g]], channel_ids: [] })),
+    options: c.map(g => ({ id: nid(), title: g.slice(0, 50), description: '새 패치 · 점검 · 쿠폰 글이 올라오면 멘션', role_ids: [map[g]], channel_ids: [] })),
   }));
   await call('PUT', `/guilds/${guild}/onboarding`, {
     prompts: [...others, ...mine], default_channel_ids: ob.default_channel_ids, enabled: ob.enabled, mode: ob.mode,
