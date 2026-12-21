@@ -1,6 +1,73 @@
 {
  "items": [
   {
+   "gid": "1852363463747441",
+   "appid": 766570,
+   "game": "러시안 피싱 4",
+   "date": 1797854448,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463747441",
+   "origTitle": "Server restart and game update",
+   "maint": {
+    "s": 1703224800,
+    "e": 1703246400
+   },
+   "title": "서버 점검 및 게임 업데이트 안내",
+   "summary": "러시안 피싱 4 서버 재시작 및 게임 클라이언트 업데이트가 진행됩니다. 점검은 약 6시간 동안 소요될 예정입니다.",
+   "highlights": [
+    "서버 재시작 및 클라이언트 업데이트",
+    "예상 소요 시간: 약 6시간"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Server Restart and Game Update Notice",
+     "summary": "Russian Fishing 4 servers will be restarted and the game client will be updated. The maintenance is expected to take approximately 6 hours.",
+     "highlights": [
+      "Server restart and client update",
+      "Expected duration: approximately 6 hours"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "サーバー再起動およびゲームアップデートのお知らせ",
+     "summary": "ロシアンフィッシング4のサーバー再起動とゲームクライアントのアップデートが実施されます。メンテナンスは約6時間を予定しています。",
+     "highlights": [
+      "サーバーの再起動とクライアントのアップデート",
+      "予想所要時間: 約6時間"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "服务器重启与游戏更新通知",
+     "summary": "俄视垂钓4将进行服务器重启与游戏 client 更新。维护预计将持续约 6 小时。",
+     "highlights": [
+      "服务器重启与客户端更新",
+      "预计耗时：约 6 小时"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Aviso de reinicialização do servidor e atualização do jogo",
+     "summary": "O Russian Fishing 4 terá seus servidores reiniciados e o cliente do jogo atualizado. A manutenção tem duração prevista de aproximadamente 6 horas.",
+     "highlights": [
+      "Reinicialização do servidor e atualização do cliente",
+      "Duração prevista: aproximadamente 6 horas"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1852363463747360",
    "appid": 386180,
    "game": "크로스아웃",
@@ -49433,7 +49500,7 @@
    }
   }
  ],
- "updated": 1797852698206,
+ "updated": 1797854537960,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
