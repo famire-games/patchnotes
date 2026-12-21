@@ -1,6 +1,84 @@
 {
  "items": [
   {
+   "gid": "1852363463749035",
+   "appid": 3513350,
+   "game": "명조: 워더링 웨이브",
+   "date": 1797883228,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463749035",
+   "origTitle": "New Content in Version 4.0: Homebound, Into Twilight, Scars and All",
+   "title": "명조: 워더링 웨이브 버전 4.0 업데이트",
+   "summary": "명조: 워더링 웨이브 버전 4.0 업데이트를 통해 신규 공명자 안나와 루시엘, 신규 무기, 그리고 시에라 버팔로 지역이 추가되었습니다. 또한 신규 메인퀘스트, 에코, 탈 것, 게임플레이 최적화 및 다양한 이벤트가 진행됩니다.",
+   "highlights": [
+    "신규 5성 공명자: 안나(용융/증폭기), 루시엘(회절/권총)",
+    "신규 지역: 시에라 버팔로 및 관련 퀘스트 추가",
+    "신규 에코 및 소나타 효과 2종 추가",
+    "신규 탈것 '스트라이더 메카슈트' 추가",
+    "다양한 신규 이벤트 및 상점 아이템 추가"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Wuthering Waves Version 4.0 Update",
+     "summary": "Version 4.0 of Wuthering Waves introduces new Resonators Anna and Lucielle, new weapons, and the Sierra Buffalo area. Players can also experience new main quests, echoes, the Strider Mechsuit vehicle, and various optimizations and events.",
+     "highlights": [
+      "New 5-Star Resonators: Anna (Fusion/Rectifier) and Lucielle (Spectro/Pistols)",
+      "New Area: Sierra Buffalo with new main and exploration quests",
+      "New Echoes and two new Sonata Effects",
+      "New Vehicle: Strider Mechsuit",
+      "Multiple new events, challenges, and store items"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "鳴潮 Ver.4.0アップデート",
+     "summary": "『鳴潮』Ver.4.0アップデートでは、新共鳴者のアンナとルシエル、新武器、新エリア「シエラバッファロー」が追加されました。さらに、メインクエスト、エコー、新ビークル、様々な最適化やイベントも実装されます。",
+     "highlights": [
+      "新星5共鳴者：アンナ（焦熱/増幅器）、ルシエル（回折/拳銃）",
+      "新エリア：シエラバッファローおよび関連クエストの追加",
+      "新エコーおよび新ソナタ効果2種の実装",
+      "新ビークル「ストライダー・メカスーツ」の追加",
+      "多数の新イベントや報酬、ショップアイテムの追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "鸣潮 4.0版本更新",
+     "summary": "《鸣潮》4.0版本更新带来了全新共鸣者安娜与露西尔、全新武器以及新区域“塞拉水牛”。同时开放了主线任务、全新声骸、载具以及多项玩法优化与活动。",
+     "highlights": [
+      "全新5星共鸣者：安娜（熔凝/音感仪）、露西尔（衍射/pistols）",
+      "新区域：塞拉水牛及相关主线与探索任务",
+      "新增多个声骸及2种全新奏鸣效果",
+      "新增载具：行者机甲",
+      "推出多项全新挑战、活动及商店道具"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização da Versão 4.0 de Wuthering Waves",
+     "summary": "A versão 4.0 de Wuthering Waves traz novos Resonadores (Anna e Lucielle), novas armas e a nova área Búfalo de Serra. Os jogadores também encontrarão novas missões principais, ecoes, o veículo Traje Mecanizado Strider e vários eventos e otimizações.",
+     "highlights": [
+      "Novos Resonadores de 5 estrelas: Anna (Fusão/Amplificador) e Lucielle (Espectro/Pistolas)",
+      "Nova Área: Búfalo de Serra com missões de exploração e história",
+      "Novos Ecos e dois novos Efeitos de Sonata",
+      "Novo Veículo: Traje Mecanizado Strider",
+      "Vários novos eventos, desafios e itens na loja"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1852363463747759",
    "appid": 427520,
    "game": "팩토리오",
@@ -49603,7 +49681,7 @@
    }
   }
  ],
- "updated": 1797863504018,
+ "updated": 1797883325268,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
