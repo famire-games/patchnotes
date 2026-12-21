@@ -1,6 +1,176 @@
 {
  "items": [
   {
+   "gid": "bluearchive:3598952",
+   "appid": "bluearchive",
+   "game": "블루 아카이브",
+   "date": 1797843600,
+   "url": "https://forum.nexon.com/bluearchive/board_view?board=1076&thread=3598952",
+   "origTitle": "12/22(화) 업데이트 상세 안내",
+   "maint": {
+    "s": 1640138400,
+    "e": 1640152800
+   },
+   "ev": {
+    "s": 1640138400,
+    "e": 1799114340
+   },
+   "img": "https://dszw1qtcnsa5e.cloudfront.net/community/20261221/c54558f8-e16c-4c5a-9ee4-138009d9e2f5/%EC%83%81%EB%8B%A8%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8.png",
+   "title": "12월 22일(화) 업데이트 상세 안내",
+   "summary": "블루 아카이브 12월 22일 업데이트를 통해 수영복 카스미, 모에, 후부키, 세이아, 하스미 픽업 및 복각, 메인 스토리 2부 오디세이아 편 1장 후반부가 추가됩니다. 여름 하늘의 프로미스 이벤트 복각과 종합전술시험, 대결전 등 다양한 콘텐츠가 진행됩니다.",
+   "highlights": [
+    "신규 학생 카스미(수영복) 및 모에(수영복), 후부키(수영복), 세이아(수영복), 하스미(수영복) 픽업 진행",
+    "메인 스토리 2부 오디세이아 편 1장 “눈동자에 비친 수평선” 후반(9~14화) 업데이트",
+    "이벤트 스토리 “여름 하늘의 프로미스” 복각 및 미니게임 추가",
+    "종합전술시험(사격 시험) 및 대결전 시로&쿠로(시가전) 개최",
+    "Say-Bing! 이벤트 스토리 상설화 및 미니 스토리 “용궁으로 가는 길” 추가"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "12/22(Tue) Update Details",
+     "summary": "The December 22 update for Blue Archive features new and rerun pick-up recruitment for Swimsuit Kasumi, Moe, Fubuki, Seia, and Hasumi, along with the latter half of Main Story Vol. 2, Chapter 1. It also includes the rerun of the 'Summer Sky's Promise' event, Joint Firing Drill, and Grand Assault.",
+     "highlights": [
+      "New & rerun pick-up recruitment: Swimsuit Kasumi, Moe, Fubuki, Seia, and Hasumi",
+      "Main Story Vol. 2, Chapter 1 'A Horizon Cast in Eyes' Part 2 (Episodes 9-14) added",
+      "‘Summer Sky’s Promise’ event story rerun and mini-game added",
+      "Joint Firing Drill (Shooting Drill) and Grand Assault (Shiro & Kuro - Urban Warfare) held",
+      "'Say-Bing!' event story added to permanent archive and mini-story added"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "12/22(火) アップデート詳細のお知らせ",
+     "summary": "ブルーアーカイブの12月22日アップデートでは、水着カスミ、モエ、フブキ、セイア、ハスミのピックアップおよび復刻募集が開催され、メインストーリー Vol.2 オデッセイ篇 第1章の後半が追加されます。「夏の空のウィッシュリスト」イベント復刻や総合戦術試験、大決戦などが実施されます。",
+     "highlights": [
+      "水着カスミ、モエ、フブキ、セイア、ハスミのピックアップ・復刻募集を開催",
+      "メインストーリー Vol.2 オデッセイ篇 第1章「瞳に映る水平線」後半（9〜14話）を追加",
+      "イベントストーリー「夏の空のウィッシュリスト」復刻およびミニゲームを追加",
+      "総合戦術試験（射撃演習）および大決戦「シロ＆クロ（市街地戦）」を開催",
+      "「Say-Bing!」常設化およびミニストーリー追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "12/22(周二) 更新详情公告",
+     "summary": "碧蓝档案12月22日更新推出了泳装霞、萌、吹雪、圣娅、莲实的招募与复刻，并更新了主线剧情第2部奥德赛篇第1章后半部分。同时将开启“盛夏天空的许诺”复刻活动、综合战术考试以及大决战等内容。",
+     "highlights": [
+      "泳装霞、萌、吹雪、圣娅、莲实 PickUp 招募与复刻",
+      "主线剧情第2部奥德赛篇第1章“映入瞳孔的地平线”后半部（第9~14话）更新",
+      "“盛夏天空的许诺”复刻活动及小游戏登场",
+      "开启综合战术考试（射击考试）与大决战（白&黑·市区战）",
+      "“Say-Bing!”常驻化及迷你剧情更新"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Detalhes da Atualização de 22/12 (Terça)",
+     "summary": "A atualização de 22 de dezembro de Blue Archive traz o recrutamento e reprise de Kasumi (Roupa de Banho), Moe, Fubuki, Seia e Hasumi, além da segunda metade do Capítulo 1 do Volume 2 da História Principal. Também inclui a reprise do evento 'Promessa do Céu de Verão', o Exame de Tiro Tático e o Grande Assalto.",
+     "highlights": [
+      "Recrutamento Pick-up novo e de reprise: Kasumi (Roupa de Banho), Moe, Fubuki, Seia e Hasumi",
+      "Adicionada a Parte 2 (Episódios 9 a 14) do Capítulo 1 do Volume 2 da História Principal",
+      "Reprise da história do evento 'Promessa do Céu de Verão' e adição de minijogo",
+      "Realização do Exame de Tiro Tático e do Grande Assalto (Shiro & Kuro - Guerra Urbana)",
+      "Adição da história de evento 'Say-Bing!' ao acervo permanente e novas mini-histórias"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1852363463746896",
+   "appid": 1973530,
+   "game": "림버스 컴퍼니",
+   "date": 1797843594,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463746896",
+   "origTitle": "Planned Improvements to Schemacraft Beta and Update Schedule",
+   "title": "거울공방(Schemacraft) 베타 개선 계획 및 업데이트 일정 안내",
+   "summary": "림버스 컴퍼니의 거울공방(Schemacraft) 베타 테스트 설문조사 결과를 바탕으로 한 개선 계획과 업데이트 일정이 공개되었습니다. E.G.O 자동 사용 기능 추가, 인격 비용별 동기화 파편 요구량 조정, 보스 위치 표시 등의 편의성 개선이 예정되어 있습니다.",
+   "highlights": [
+    "12월 31일 업데이트: E.G.O 자동 사용 기능 추가, 비용에 따른 인격 동기화 파편 요구량 조정, 각 스키마 보스 위치 표시 등 편의성 개선",
+    "1월 14일 업데이트: 스키마 탐색 및 덱 빌딩 시 정보 표시 방식 개선",
+    "거울공방 패스 레벨 제한 상향: 12월 24일 80레벨, 1월 7일 100레벨로 확장",
+    "E.G.O 자동 사용: 수감자의 SP와 E.G.O 자원을 바탕으로 자동으로 E.G.O를 사용하며 수동 조작도 가능",
+    "비용 3 이하의 인격은 동기화 파편 요구량이 대폭 감소하여 초반 인격 육성이 용이해짐",
+    "스키마 탐색 시 적 정보 표시, 미소유 인격 및 E.G.O 인디케이터 추가 등 UI 개선 예정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Schemacraft Beta Planned Improvements and Update Schedule",
+     "summary": "Project Moon has shared the upcoming improvement plans and update schedule for the Schemacraft Beta based on Manager feedback and survey results. Key updates include an E.G.O auto-use function, adjustments to Uptie Sliver requirements based on Identity Cost, and displaying boss locations on the map.",
+     "highlights": [
+      "Dec. 31st update: Add E.G.O auto-use function, adjust Slivers required to Uptie based on Cost, and display Boss locations",
+      "Jan. 14th update: Improve information display during schema exploration and team building",
+      "Schemacraft Pass level cap increase: Raised to 80 on Dec. 24th, and 100 on Jan. 7th",
+      "E.G.O Auto-Use: Automatically uses available E.G.O based on SP and resources, while manual use remains available",
+      "Slivers required to Uptie Identities with a Cost of 3 or lower are significantly reduced",
+      "Quality-of-life improvements including enemy information for encounters and indicators for unowned Identities and E.G.O"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "「Schemacraft」ベータ版の改善予定およびアップデートスケジュールのご案内",
+     "summary": "『Limbus Company』のSchemacraftベータ版に関するアンケート結果を踏まえた今後の改善計画とアップデートスケジュールが発表されました。E.G.O自動使用機能の追加、インコストに応じた紐育片の必要数調整、ボス位置の表示などの利便性改善が予定されています。",
+     "highlights": [
+      "12月31日アップデート：E.G.O自動使用機能の追加、コストに応じた紐育片の必要数調整、各スキマのボス位置表示などのQoL改善",
+      "1月14日アップデート：スキマ探索および編成時の情報表示の改善",
+      "Schemacraftパスのレベル上限引き上げ：12月24日に80レベル、1月7日に100レベルへ拡張",
+      "E.G.O自動使用：SPやリソースに基づいてE.G.Oを自動使用し、手動での使用も可能",
+      "コスト3以下のインカルについて、紐育片の必要数が引き下げられ序盤の育成が容易に",
+      "エンカウントの敵情報表示や、未所持インカル・E.G.Oのインジケーター追加などを予定"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "Schemacraft测试版后续优化计划与更新日程说明",
+     "summary": "《Limbus Company》基于Schemacraft测试版的问卷调查结果，公布了后续的优化计划与更新日程。本次更新将带来E.G.O自动使用功能、根据人格Cost调整同步碎片需求量、显示各Schema首领位置等便利性改进。",
+     "highlights": [
+      "12月31日更新：新增E.G.O自动使用功能、根据Cost调整人格同步碎片需求量、显示Schema首领位置等便民优化",
+      "1月14日更新：改善探索Schema与构筑队伍时的信息展示方式",
+      "Schemacraft通行证等级上限提升：12月24日提升至80级，1月7日提升至100级",
+      "E.G.O自动使用：根据罪卡SP与E.G.O资源自动释放，玩家仍可随时手动介入",
+      "降低了Cost 3及以下人格的同步碎片需求量，使前期更容易培养低Cost人格",
+      "计划新增遭遇战敌人信息显示、未拥有的人格与E.G.O标识等功能"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Planejamento de Melhorias e Cronograma de Atualizações da Beta do Schemacraft",
+     "summary": "A Project Moon divulgou os planos de melhoria e o cronograma de atualizações para a Beta do Schemacraft com base no feedback dos Gerentes e na pesquisa realizada. As melhorias planejadas incluem a função de uso automático de E.G.O, ajustes nos requisitos de Fragmentos para Empate baseados no Custo da Identidade e a exibição da localização dos chefes.",
+     "highlights": [
+      "Atualização de 31 de dez.: Adição da função de uso automático de E.G.O, ajuste de Fragmentos por Custo de Identidade e exibição da localização do Chefe",
+      "Atualização de 14 de jan.: Melhoria na exibição de informações durante a exploração de Esquemas e montagem de equipes",
+      "Aumento do limite de nível do Passe Schemacraft: Nível 80 em 24 de dez. e nível 100 em 7 de jan.",
+      "Uso Automático de E.G.O: Usa E.G.O automaticamente com base na sanidade e recursos, mantendo o controle manual opcional",
+      "Redução drástica na quantidade de Fragmentos necessários para dar Empate em Identidades de Custo 3 ou menor",
+      "Melhorias de qualidade de vida, incluindo informações de inimigos em encontros e indicadores de Identidades e E.G.O não possuídos"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1852363463746461",
    "appid": 1623730,
    "game": "팰월드",
@@ -49155,7 +49325,7 @@
    }
   }
  ],
- "updated": 1797836501217,
+ "updated": 1797843755757,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
