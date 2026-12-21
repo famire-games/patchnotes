@@ -1,6 +1,104 @@
 {
  "items": [
   {
+   "gid": "1852363463746461",
+   "appid": 1623730,
+   "game": "팰월드",
+   "date": 1797833145,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463746461",
+   "origTitle": "v1.1.1: Bug fixes",
+   "title": "v1.1.1 패치 안내",
+   "summary": "팰월드 v1.1.1 버전이 배포되었습니다. 이번 업데이트는 사쿠라지마 던전의 지형 누락 현상 및 가구 배치 오류 등을 포함한 여러 버그를 수정합니다.",
+   "highlights": [
+    "사쿠라지마 일부 던전의 천장, 바닥, 벽이 사라지던 문제 수정",
+    "지상에서 탁자에 가짜 금괴, 설계도, 각종 구체 모델을 배치할 수 없던 문제 수정",
+    "전기가 필요한 고대 워크벤치, 고대 재료 합성기, 고대 용광로를 거점 영역 외부에 건설할 수 있던 문제 수정",
+    "특정 레이드 보스전 중 게임이 강제 종료되던 문제 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "사쿠라지마 일부 던전 지형 누락 수정",
+    "탁자 아이템 배치 오류 수정",
+    "전기 설비 거점 외 건설 오류 수정",
+    "레이드 보스전 크래시 현상 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "v1.1.1 Patch Notes",
+     "summary": "Palworld version v1.1.1 has been released. This update fixes various bugs including missing dungeon structures in Sakurajima and placement issues with certain items.",
+     "highlights": [
+      "Fixed missing ceilings, floors, and walls in some Sakurajima dungeons",
+      "Fixed an issue where players could not place items like Fake Gold Bars or Schematics on tables while on the ground",
+      "Fixed an issue allowing electricity-requiring ancient structures to be built outside the base area",
+      "Fixed a crash that could occur during certain Raid Boss battles"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed missing dungeon structures in Sakurajima",
+      "Fixed item placement issue on tables",
+      "Fixed building electric ancient structures outside base area",
+      "Fixed crash during Raid Boss battles"
+     ]
+    },
+    "ja": {
+     "title": "v1.1.1パッチノート",
+     "summary": "パルワールドのバージョンv1.1.1が配信開始されました。本アップデートでは、桜島の一部ダンジョンにおける地形の欠損や、アイテムの配置に関する不具合などが修正されます。",
+     "highlights": [
+      "桜島の一部ダンジョンで天井、床、壁が消えていた問題を修正",
+      "地上のプレイヤーが탁자(テーブル)の上に偽の金塊、設計図、各種スフィアモデルを配置できなかった問題を修正",
+      "電力が必要な古代の作業台、古代パーツ製造機、古代の炉が拠点外に建設できた問題を修正",
+      "特定のレイドボス戦中にゲームが強制終了する可能性のある問題を修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "桜島の一部ダンジョンの地形欠損を修正",
+      "テーブルへのアイテム配置不良を修正",
+      "電力施設の拠点外建設バグを修正",
+      "レイドボス戦でのクラッシュを修正"
+     ]
+    },
+    "zh": {
+     "title": "v1.1.1 更新说明",
+     "summary": "幻兽帕鲁版本 v1.1.1 现已发布！本次更新修复了樱岛部分地下城地形缺失以及特定道具放置等多个错误。",
+     "highlights": [
+      "修复了樱岛部分地下城中天花板、地板和墙壁缺失的问题",
+      "修复了站在地面时无法在桌子上放置假金条、图纸或各种帕鲁球模型的问题",
+      "修复了需要电力的古代工作台、古代部件合成器和古代熔炉可以在据点范围外建造的问题",
+      "修复了在与某些Raid Boss战斗时可能导致游戏崩溃的问题"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复樱岛部分地下城地形缺失",
+      "修复桌面上放置物品的问题",
+      "修复在据点外建造古代电力设施的问题",
+      "修复Raid Boss战中的崩溃问题"
+     ]
+    },
+    "pt": {
+     "title": "Notas do Patch v1.1.1",
+     "summary": "A versão v1.1.1 de Palworld foi lançada. Esta atualização corrige vários bugs, incluindo tetos, pisos e paredes ausentes em masmorras de Sakurajima e problemas de posicionamento de itens.",
+     "highlights": [
+      "Corrigido um problema em que tetos, pisos e paredes estavam ausentes em algumas masmorras em Sakurajima",
+      "Corrigido um problema em que os jogadores não conseguiam colocar Barras de Ouro Falsas, Esquemas ou modelos de Esferas em mesas estando no chão",
+      "Corrigido um problema em que a Bancada Antiga, o Sintetizador de Material Antigo e o Forno Antigo podiam ser construídos fora da área da base",
+      "Corrigido um problema que podia causar o travamento do jogo durante batalhas contra certos Chefes de Reide"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigidas estruturas ausentes em masmorras de Sakurajima",
+      "Corrigido problema de colocação de itens em mesas",
+      "Corrigido erro de construção de estruturas antigas fora da base",
+      "Corrigido travamento em batalhas de Chefes de Reide"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463743392",
    "appid": 1422450,
    "game": "데드락",
@@ -49057,7 +49155,7 @@
    }
   }
  ],
- "updated": 1797785337328,
+ "updated": 1797836501217,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
