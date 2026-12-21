@@ -1,6 +1,114 @@
 {
  "items": [
   {
+   "gid": "1852363463747360",
+   "appid": 386180,
+   "game": "크로스아웃",
+   "date": 1797852602,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463747360",
+   "origTitle": "Small update, December 21, 2026",
+   "title": "12월 21일 소규모 업데이트",
+   "summary": "크로스아웃에 장갑차의 조향 바퀴 회전 각도 문제 및 펜릴 냉기 대포의 충돌 모델 등의 버그를 수정하는 소규모 업데이트가 적용되었습니다. 또한 어드벤트 캘린더 관련 애니메이션과 타이머 기능이 개선되었습니다.",
+   "highlights": [
+    "장갑차 전·후방에 조향 바퀴 장착 시 회전 각도가 변경되던 버그 수정",
+    "'펜릴' 냉기 대포의 충돌 모델 수정",
+    "신디케이트 차고에서 웨이드가 누락되던 버그 수정",
+    "어드벤트 캘린더 선물 수령 애니메이션 개선 및 캘린더 창 유지",
+    "어드벤트 캘린더 선물 타이머 실시간 업데이트",
+    "특정 해상도에서 아케이드 임무의 캡슐 카운터가 타이머와 겹치던 버그 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "장갑차 전·후방 조향 바퀴 회전 각도 변경 버그 수정",
+    "'펜릴' 냉기 대포 충돌 모델 수정",
+    "신디케이트 차고 웨이드 누락 버그 수정",
+    "특정 해상도 아케이드 임무 캡슐 카운터와 타이머 겹침 현상 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Small update, December 21, 2026",
+     "summary": "A small update has been released for Crossout, fixing bugs related to wheel turning angles, the Fenrir cryo cannon, and the Syndicate garage. It also includes improvements to the advent calendar animations and real-time timer updates.",
+     "highlights": [
+      "Fixed a bug affecting wheel turning angles with ST wheels at the front or rear",
+      "Fixed the collision model of the “Fenrir” cryo cannon",
+      "Fixed a bug where Wade was missing from the Syndicate garage",
+      "Improved advent calendar gift receiving animation to keep the window open",
+      "Advent calendar gift timers are now updated in real time",
+      "Fixed a bug where the capsule counter overlapped with the timer in arcade missions at certain resolutions"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed wheel turning angle bug with front/rear ST wheels",
+      "Fixed collision model of the “Fenrir” cryo cannon",
+      "Fixed missing Wade from the Syndicate garage bug",
+      "Fixed capsule counter overlapping with timer in arcade missions at certain resolutions"
+     ]
+    },
+    "ja": {
+     "title": "12月21日 小規模アップデート",
+     "summary": "Crossoutに小規模アップデートが配信され、装輪車のステ어링ホイールの切れ角に関する不具合や「フェンリル」クライオキャノン、シンディケ이트ガレージの不具合が修正されました。また、アドベントカレンダーのアニメーションやタイマーのリアルタイム更新も改善されました。",
+     "highlights": [
+      "装갑차 전후방의 ステアリングホイール装着時に切れ角が変わる不具合を修正",
+      "「フェンリル」クライオキャノンの当たり判定モデルを修正",
+      "シンディケートガレージからウェイドがいなくなっていた不具合を修正",
+      "アドベントカレンダーのプレゼント受取アニメーションを改善し、ウィンドウが開いたままに",
+      "アドベントカレンダーのプレゼントタイマーがリアルタイムで更新されるように変更",
+      "特定の解像度でアーケードミッションのカプセルカウンターがタイマーと重なる不具合を修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "装갑차 전후방 ステアリングホイールの切れ角変更の不具合を修正",
+      "「フェンリル」クライオキャノンの当たり判定モデルを修正",
+      "シンディケートガレージからウェイドが消失する不具合を修正",
+      "特定解像度でのアーケードミッションのカプセルカウンターとタイマーの重なりを修正"
+     ]
+    },
+    "zh": {
+     "title": "12月21日小更新",
+     "summary": "《交叉共斯》发布了小更新，修复了装甲车转向轮角度、芬里尔冷冻加农炮以及黑帮车库中的相关漏洞。同时优化了圣诞日历的动画效果并实现了礼品计时器的实时更新。",
+     "highlights": [
+      "修复了装甲车前部或后部安装转向轮时转向角会改变的漏洞",
+      "修复了“芬里尔”冷冻加农炮的碰撞模型",
+      "修复了韦德在黑帮车库中缺失的漏洞",
+      "优化了圣诞日历领取礼物的动画，现在日历窗口会保持打开状态",
+      "圣诞日历的礼物计时器现在会实时更新",
+      "修复了在特定分辨率下，街机模式中的胶囊计数器可能与计时器重叠的漏洞"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复装甲车前后转向轮角度变化漏洞",
+      "修复“芬里尔”冷冻加农炮碰撞模型",
+      "修复韦德在黑帮车库缺失漏洞",
+      "修复特定分辨率下街机模式胶囊计数器与计时器重叠漏洞"
+     ]
+    },
+    "pt": {
+     "title": "Pequena atualização, 21 de dezembro de 2026",
+     "summary": "Uma pequena atualização foi lançada para o Crossout, corrigindo bugs relacionados ao ângulo de esterçamento das rodas, ao canhão criogênico \"Fenrir\" e à garagem dos Syndicates. Também trouxe melhorias nas animações e no timer do calendário do advento.",
+     "highlights": [
+      "Corrigido bug que alterava o ângulo de esterçamento com rodas ST na frente ou atrás",
+      "Corrigido o modelo de colisão do canhão criogênico \"Fenrir\"",
+      "Corrigido bug em que Wade estava ausente da garagem dos Syndicates",
+      "Melhorada a animação de recebimento de presente no calendário do advento mantendo a janela aberta",
+      "O timer de presentes do calendário do advento agora é atualizado em tempo real",
+      "Corrigido bug onde o contador de cápsulas em missões de arcade sobrepunha o timer em certas resoluções"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido bug de ângulo de esterçamento com rodas ST dianteiras/traseiras",
+      "Corrigido modelo de colisão do canhão criogênico \"Fenrir\"",
+      "Corrigido sumiço de Wade na garagem dos Syndicates",
+      "Corrigido sobreposição do contador de cápsulas com o timer em missões de arcade em resoluções específicas"
+     ]
+    }
+   }
+  },
+  {
    "gid": "bluearchive:3598952",
    "appid": "bluearchive",
    "game": "블루 아카이브",
@@ -49325,7 +49433,7 @@
    }
   }
  ],
- "updated": 1797843755757,
+ "updated": 1797852698206,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
