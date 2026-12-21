@@ -1,6 +1,109 @@
 {
  "items": [
   {
+   "gid": "1852363463747759",
+   "appid": 427520,
+   "game": "팩토리오",
+   "date": 1797860718,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463747759",
+   "origTitle": "Version 2.1.28 set as stable",
+   "title": "팩토리오 버전 2.1.28 안정화 버전 배포",
+   "summary": "팩토리오 버전 2.1.28이 안정화 버전으로 출시되어 다양한 버그 수정과 편의성 개선이 이루어졌습니다. 마우스 버튼 바인딩, 멀티플레이어 동기화 문제, 충돌 현상 및 그래픽 오류 등이 대거 해결되었습니다.",
+   "highlights": [
+    "버전 2.1.28 안정화 버전 적용",
+    "다수의 게임 충돌 및 멀티플레이어 동기화 오류 수정",
+    "철도 건설 및 청사진 관련 동작 개선",
+    "제조법 및 유체 GUI 표시 방식 조정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "마우스 버튼에 바인딩된 확인 메시지 제어 작동 오류 수정",
+    "플레이어가 축소된 상태에서 장식물이 많을 때 발생하던 FPS 저하 수정",
+    "너무 큰 다리 배치 반경을 가진 스파이더 유닛 경로 탐색 시 충돌 수정",
+    "Technology GUI와 Factoriopedia가 모두 열려 있을 때 게임 종료 시 발생하는 충돌 수정",
+    "멀티플레이어 게임에서 에디터가 기술 가격 배율을 변경할 때 발생하던 동기화 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Factorio Version 2.1.28 Set as Stable",
+     "summary": "Factorio version 2.1.28 has been promoted to stable, bringing numerous bug fixes, stability improvements, and quality-of-life adjustments. Key fixes address crashes, multiplayer desyncs, and various graphical or UI glitches.",
+     "highlights": [
+      "Version 2.1.28 promoted to stable",
+      "Numerous crash and multiplayer desync fixes",
+      "Rail building and blueprint behavior improvements",
+      "Refined crafting machine fluid GUI displays"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed Confirm message control not working when bound to mouse buttons",
+      "Fixed FPS issues when many decoratives were on screen and the player was zoomed out",
+      "Fixed a crash when a spider unit with too large leg placement reach tried to pathfind",
+      "Fixed a crash when closing the game while Technology GUI and Factoriopedia were both open",
+      "Fixed a desync related to editor changing technology price multiplier in a multiplayer game"
+     ]
+    },
+    "ja": {
+     "title": "Factorio バージョン 2.1.28 安定版リリース",
+     "summary": "Factorio バージョン 2.1.28 が安定版としてリリースされ、多数のバグ修正や安定性の向上が行われました。クラッシュ、マルチ플레이어の同期ズレ、グラフィックおよびUIの不具合が多数修正されています。",
+     "highlights": [
+      "バージョン 2.1.28 が安定版に昇格",
+      "多数のクラッシュおよびマルチプレイヤー同期ズレの修正",
+      "線路建設や青写真の動作改善",
+      "組立機の流体GUI表示の調整"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "マウスボタンに割り当てられた確認メッセージコントロールが機能しない不具合を修正",
+      "多くの装飾品が画面にありプレイヤーがズームアウトした際のFPS低下を修正",
+      "足の配置範囲が大きすぎるスパイダーユニットの経路探索時のクラッシュを修正",
+      "Technology GUI と Factoriopedia を両方開いた状態でゲームを終了した際のクラッシュを修正",
+      "マルチプレイヤーゲームでエディターが技術価格倍率を変更した際の同期ズレを修正"
+     ]
+    },
+    "zh": {
+     "title": "异星工厂 2.1.28 版本设为稳定版",
+     "summary": "《异星工厂》2.1.28 版本现已成为稳定版，带来了大量错误修复、稳定性提升以及生活质量调整。重点修复了游戏崩溃、多人联机不同步以及各种图形和界面问题。",
+     "highlights": [
+      "2.1.28 版本升级为稳定版",
+      "修复大量崩溃及多人联机不同步问题",
+      "改进铁路建设与蓝图行为",
+      "优化组装机流体 GUI 显示"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了绑定到鼠标按钮的确认消息控制无效的问题",
+      "修复了屏幕上有大量装饰物且玩家缩小视角时的帧率问题",
+      "修复了腿部放置范围过大的蜘蛛单位寻路时崩溃的问题",
+      "修复了同时打开技术界面和百科全书时关闭游戏导致的崩溃问题",
+      "修复了多人游戏中编辑器更改技术价格乘数引起的不同步问题"
+     ]
+    },
+    "pt": {
+     "title": "Versao 2.1.28 do Factorio definida como estavel",
+     "summary": "A versao 2.1.28 do Factorio foi promovida a estavel, trazendo inumeras correcoes de bugs, melhorias de estabilidade e ajustes de qualidade de vida. As principais correcoes abordam telas de carregamento, dessincronizacoes multijogador e falhas graficas.",
+     "highlights": [
+      "Versao 2.1.28 promovida a estavel",
+      "Inumeras correcoes de travamentos e dessincronizacoes no multijogador",
+      "Melhorias na construcao de trilhos e comportamentos de projetos",
+      "Exibicao de fluidos em maquinas de crafted refinada"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido o controle de mensagem de confirmacao que nao funcionava quando vinculado aos botoes do mouse",
+      "Corrigidos problemas de FPS quando muitos decorativos estavam na tela e o jogador estava afastado",
+      "Corrigido um travamento quando uma unidade aranha com alcance de colocacao de pernas muito grande tentava encontrar caminho",
+      "Corrigido um travamento ao fechar o jogo com a GUI de tecnologia e a Factoriopedia abertas",
+      "Corrigido um problema de dessincronizacao relacionado ao editor alterando o multiplicador de preco de tecnologia em um jogo multijogador"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463747441",
    "appid": 766570,
    "game": "러시안 피싱 4",
@@ -49500,7 +49603,7 @@
    }
   }
  ],
- "updated": 1797854537960,
+ "updated": 1797863504018,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
