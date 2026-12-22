@@ -1,6 +1,123 @@
 {
  "items": [
   {
+   "gid": "1852363463750288",
+   "appid": 766570,
+   "game": "러시안 피싱 4",
+   "date": 1797919684,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463750288",
+   "origTitle": "Patchnotes",
+   "ev": {
+    "s": 1798016400,
+    "e": 1799658000
+   },
+   "title": "러시안 피싱 4 새해 업데이트 패치 노트",
+   "summary": "러시안 피싱 4에 새해 퀘스트와 보상, 개편된 상품 수령 시스템을 포함한 축제 업데이트가 적용되었습니다. 주간 기록 리더보드의 순위권이 확대되고 새로운 낚싯줄과 릴, 전동 릴 모터 교체 기능 등이 추가되었습니다.",
+   "highlights": [
+    "새해 퀘스트 추가 및 보상 수령 방식 개편 (모든 퀘스트를 완료하지 않아도 보상 획득 가능)",
+    "주간 기록 리더보드의 수상 위치가 10개에서 50개로 증가",
+    "프리미엄 구독의 살림망 및 보관함 용량 증가",
+    "새로운 Axion 낚싯줄 추가 및 스피닝/베이트캐스팅/전동 릴 선택 폭 확대",
+    "전동 릴 모터를 작업장에서 호환 가능한 대안으로 교체 가능",
+    "Windows 7 및 Windows 8 운영 체제 지원 중단"
+   ],
+   "buffs": [
+    "모든 플레이어에게 2027년 1월 11일 00:00 UTC까지 해피 아워 보너스 제공 (프리미엄 구독자는 지속 시간 2배)"
+   ],
+   "nerfs": [],
+   "fixes": [
+    "원거리 그림자가 잘못 표시되던 문제 수정",
+    "일부 수중 장애물이 잘못 설정되던 문제 수정",
+    "물고기 트로피 제작 시 최종 게시판 크기가 물고기의 길이에 의존하던 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Russian Fishing 4 New Year Update Patch Notes",
+     "summary": "Russian Fishing 4 has received a festive update featuring New Year quests, rewards, and a revamped prize-receiving system. Improvements include expanded weekly record leaderboards, new fishing gear, and various technical updates.",
+     "highlights": [
+      "New Year quests added with a revamped reward distribution system (no longer need to complete every single quest)",
+      "Weekly record leaderboard prize-winning positions increased from 10 to 50",
+      "Increased keepnet and storage container capacity for Premium subscriptions",
+      "New Axion fishing lines and expanded selection of spinning, baitcasting, and electric reels",
+      "Electric reel motors can now be replaced with compatible alternatives in workshops",
+      "Support for Windows 7 and Windows 8 discontinued"
+     ],
+     "buffs": [
+      "Happy Hour bonus available to all players until January 11, 2027, at 00:00 UTC (double duration for Premium subscribers)"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "Fixed distant shadows displaying incorrectly in some cases",
+      "Fixed some underwater snags being incorrectly configured",
+      "Fixed final board size when crafting a fish trophy depending on the fish length"
+     ]
+    },
+    "ja": {
+     "title": "ロシアンフィッシング4 新年アップデートパッチノート",
+     "summary": "ロシアンフィッシング4に新年のクエストや報酬、改修された賞品受取システムを含むフェスティバルアップデートが適用されました。週間記録リーダーボードの拡大、新しい釣り糸やリールの追加、電動リールモーターの交換機能などが実装されています。",
+     "highlights": [
+      "新年クエストの追加と報酬配布システムの改修（すべてのクエストを完了する必要がなくなりました）",
+      "週間記録リーダーボードの入賞位置が10から50に増加",
+      "プレミアムサブスクリプションのスカリおよび保管コンテナの容量が増加",
+      "新しいAxion釣り糸の追加とスピニング・ベイトキャスティング・電動リールの選択肢拡大",
+      "作業場で電動リールモーターを互換性のある代替品に交換可能に",
+      "Windows 7およびWindows 8オペレーティングシステムのサポート終了"
+     ],
+     "buffs": [
+      "2027年1月11日 00:00 UTCまで、すべてのプレイヤーにハッピーアワーボーナスを適用（プレミアム加入者は持続時間が2倍）"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "遠くの影が正しく表示されない場合がある不具合を修正",
+      "一部の水中の障害物が誤って設定されていた不具合を修正",
+      "魚のトロフィー作成時の最終ボードサイズが魚の長さに依存していた不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "俄罗斯钓鱼4新年更新补丁说明",
+     "summary": "《俄罗斯钓鱼4》现已推出包含新年任务、奖励及全新领奖系统的节日更新。本次更新扩大了周排行榜名额，增加了新的钓鱼线、渔线轮以及电动机更换功能。",
+     "highlights": [
+      "新增新年任务并优化奖励分发系统（无需完成所有任务即可获得奖励）",
+      "每周记录排行榜的获奖位置从10个增加到50个",
+      "高级订阅的鱼护及其他存储容器容量增加",
+      "新增Axion钓鱼线，并扩大了旋转、水滴及电动机的选购范围",
+      "现在可以在工坊将电动机更换为兼容的替代品",
+      "终止对Windows 7和Windows 8操作系统的支持"
+     ],
+     "buffs": [
+      "快乐时光奖励对所有玩家开放至2027年1月11日 00:00 UTC（高级订阅者可获得双倍持续时间）"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "修复了某些情况下远处阴影显示不正确的问题",
+      "修复了部分水下障碍物配置错误的问题",
+      "修复了制作鱼类奖杯时最终板面大小取决于鱼的长度的问题"
+     ]
+    },
+    "pt": {
+     "title": "Notas do Patch de Atualização de Ano Novo do Russian Fishing 4",
+     "summary": "O Russian Fishing 4 recebeu uma atualização festiva com missões de Ano Novo, recompensas e um sistema reformulado de recebimento de prêmios. As melhorias incluem leaderboards semanais expandidas, novos equipamentos de pesca e atualizações técnicas.",
+     "highlights": [
+      "Adicionadas missões de Ano Novo com sistema de distribuição de recompensas reformulado (não é mais necessário concluir todas as missões)",
+      "O número de posições premiadas na leaderboard de recordes semanais aumentou de 10 para 50",
+      "A capacidade de balcões e outros recipientes de armazenamento da assinatura Premium foi aumentada",
+      "Novas linhas de pesca Axion e seleção expandida de molinetes, carretilhas e carretilhas elétricas",
+      "Motores de carretilhas elétricas agora podem ser substituídos por alternativas compatíveis nas oficinas",
+      "O suporte aos sistemas operacionais Windows 7 e Windows 8 foi descontinuado"
+     ],
+     "buffs": [
+      "Bônus de Happy Hour disponível para todos os jogadores até 11 de janeiro de 2027, às 00:00 UTC (duração dupla para assinantes Premium)"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido o problema em que sombras distantes eram exibidas incorretamente em alguns casos",
+      "Corrigido o problema em que alguns enroscos subaquáticos estavam configurados incorretamente",
+      "Corrigido o tamanho final da placa ao criar um troféu de peixe, que dependia do comprimento do peixe"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463749035",
    "appid": 3513350,
    "game": "명조: 워더링 웨이브",
@@ -49681,7 +49798,7 @@
    }
   }
  ],
- "updated": 1797883325268,
+ "updated": 1797920204096,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
