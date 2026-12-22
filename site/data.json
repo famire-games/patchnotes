@@ -1,6 +1,124 @@
 {
  "items": [
   {
+   "gid": "1852363463751693",
+   "appid": 236390,
+   "game": "워 썬더",
+   "date": 1797951452,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751693",
+   "origTitle": "Update 2.63.0.32",
+   "title": "업데이트 2.63.0.32",
+   "summary": "워 썬더에 항공기, 지상 장비, 함선, 인터페이스 등을 개선하고 다양한 버그를 수정한 2.63.0.32 업데이트가 적용되었습니다.",
+   "highlights": [
+    "항공기 무장 및 카메라 시점 관련 수정 및 조정",
+    "일부 지상 장비(Centauro 2 등) 재장전 시간 및 성능 조정",
+    "함선 침몰 및 피해 모델 설정 수정",
+    "인터페이스 및 이벤트 허브 기능 개선"
+   ],
+   "buffs": [
+    "MMPM 발사대 접이 속도 증가 (8 km/h -> 50 km/h)",
+    "M1134 최대 발사대 각도 증가 (29° -> 30°)"
+   ],
+   "nerfs": [
+    "Su-35S 최대 G하중 감소 (14.5G -> 13.7G)"
+   ],
+   "fixes": [
+    "정찰 기능이 작동하지 않던 버그 수정",
+    "M1134 바퀴 수리 불가 버그 수정",
+    "일부 항공기 콕핏 MFD 미사일 오인식 버그 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Update 2.63.0.32",
+     "summary": "War Thunder has received update 2.63.0.32, bringing improvements and bug fixes to aircraft, ground vehicles, naval vessels, and the user interface.",
+     "highlights": [
+      "Adjustments to aircraft cameras and weapon positioning",
+      "Reload time and performance buffs for select ground vehicles",
+      "Corrected flooding and damage models for aircraft carriers and ships",
+      "Interface improvements and bug fixes"
+     ],
+     "buffs": [
+      "Increased MMPM launcher folding speed from 8 km/h to 50 km/h",
+      "Increased M1134 maximum launcher elevation angle from 29° to 30°"
+     ],
+     "nerfs": [
+      "Reduced Su-35S maximum G-load from 14.5G to 13.7G"
+     ],
+     "fixes": [
+      "Fixed a bug that made scouting non-functional",
+      "Fixed a bug that prevented M1134 wheels from being repaired",
+      "Fixed cockpit MFD missile identification bugs on various aircraft"
+     ]
+    },
+    "ja": {
+     "title": "アップデート 2.63.0.32",
+     "summary": "『ウォーサンダー』にアップデート 2.63.0.32が配信され、航空機、地上車両、艦艇、インターフェースの改善や各種不具合の修正が行われました。",
+     "highlights": [
+      "航空機のカメラ視点や兵装配置の調整",
+      "一部地上車両のリロード時間や性能の向上",
+      "空母および艦艇の浸水・ダメージモデルの修正",
+      "インターフェースとイベントハブの機能改善"
+     ],
+     "buffs": [
+      "MMPMの発射機折り畳み速度が 8 km/h から 50 km/h に増加",
+      "M1134の最大発射機仰角が 29° から 30° に増加"
+     ],
+     "nerfs": [
+      "Su-35Sの最大G荷重が 14.5G から 13.7G に減少"
+     ],
+     "fixes": [
+      "偵察が機能しなくなっていた不具合の修正",
+      "M1134の車輪が修理できなかった不具合の修正",
+      "一部航空機のコックピットMFDにおけるミサイル誤認不具合の修正"
+     ]
+    },
+    "zh": {
+     "title": "更新 2.63.0.32",
+     "summary": "《战争雷霆》发布了 2.63.0.32 更新，对航空器、地面载具、海军舰艇和界面进行了多项改进与错误修复。",
+     "highlights": [
+      "调整了航空器摄像机视角与武器挂载位置",
+      "部分地面载具的装填时间与性能得到优化",
+      "修正了航空母舰及各类舰艇的进水与伤害模型",
+      "改进了界面与活动中心功能"
+     ],
+     "buffs": [
+      "MMPM 发射架折叠速度从 8 km/h 提高至 50 km/h",
+      "M1134 最大发射架俯仰角从 29° 提高至 30°"
+     ],
+     "nerfs": [
+      "苏-35S 最大过载从 14.5G 降低至 13.7G"
+     ],
+     "fixes": [
+      "修复侦察功能失效的错误",
+      "修复 M1134 轮子无法修复的错误",
+      "修复多款飞机座舱 MFD 导弹识别错误的Bug"
+     ]
+    },
+    "pt": {
+     "title": "Atualização 2.63.0.32",
+     "summary": "O War Thunder recebeu a atualização 2.63.0.32, trazendo melhorias e correções de bugs para aeronaves, veículos terrestres, navios e interface.",
+     "highlights": [
+      "Ajustes na câmera de aeronaves e posicionamento de armamentos",
+      "Melhorias no tempo de recarga e desempenho de veículos terrestres selecionados",
+      "Correções nos modelos de inundação e dano de porta-aviões e navios",
+      "Aprimoramentos na interface e no Centro de Eventos"
+     ],
+     "buffs": [
+      "Aumento da velocidade de dobramento do lançador MMPM de 8 km/h para 50 km/h",
+      "Aumento do ângulo máximo de elevação do lançador M1134 de 29° para 30°"
+     ],
+     "nerfs": [
+      "Redução da carga G máxima do Su-35S de 14.5G para 13.7G"
+     ],
+     "fixes": [
+      "Corrigido um bug que tornava o reconhecimento inoperante",
+      "Corrigido um bug que impedia o reparo das rodas do M1134",
+      "Corrigidos bugs de identificação de mísseis no MFD do cockpit em várias aeronaves"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463751126",
    "appid": 3889960,
    "game": "워페이스",
@@ -50283,7 +50401,7 @@
    }
   }
  ],
- "updated": 1797947204512,
+ "updated": 1797951758363,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
