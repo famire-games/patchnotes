@@ -1,6 +1,98 @@
 {
  "items": [
   {
+   "gid": "1852363463750355",
+   "appid": 2074920,
+   "game": "퍼스트 디센던트",
+   "date": 1797922801,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463750355",
+   "origTitle": "(In-game) 12.24 (Thu) Event Info",
+   "ev": {
+    "s": 1798066800,
+    "e": 1799276399
+   },
+   "title": "퍼스트 디센던트 연말 이벤트 안내",
+   "summary": "퍼스트 디센던트에서 연말을 맞아 홀리데이 주사위 런, 연말 휴일 혜택 부스트, 반짝반짝 홀리데이 상점 이벤트가 시작됩니다. 미션을 완료하고 주사위와 반짝반짝 토큰을 모아 다양한 보상으로 교환해 보세요.",
+   "highlights": [
+    "홀리데이 주사위 런 이벤트 진행",
+    "연말 휴일 혜택 부스트로 초월급 무기 획득 확률 증가",
+    "적 처치 시 반짝반짝 토큰 획득 가능",
+    "NPC BB-On을 통해 반짝반짝 홀리데이 상점 이용 가능",
+    "다양한 일일, 주간, 특별 미션 보상 제공"
+   ],
+   "buffs": [
+    "오늘의 부스트 콘텐츠 초월급 무기 획득 확률 15%에서 20%로 증가"
+   ],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "The First Descendant Year-End Event Info",
+     "summary": "The First Descendant is holding special year-end events including the Holiday Dice Run, Year-End Holiday Benefit Boost, and Sparkling Holiday Shop. Complete missions to collect Dice and Sparkling Tokens for various rewards.",
+     "highlights": [
+      "Holiday Dice Run event is live",
+      "Year-End Holiday Benefit Boost increases Transcendent Weapon Acquisition Boost",
+      "Defeat enemies to acquire Sparkling Tokens",
+      "Access the Sparkling Holiday Shop via NPC BB-On in Albion",
+      "Complete daily, weekly, and special missions for extra rewards"
+     ],
+     "buffs": [
+      "Today's Boost Content Transcendent Weapon Acquisition Boost increased from 15% to 20%"
+     ],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "ザ・ファースト・デセンダント 年말イベントのご案内",
+     "summary": "『ザ・ファースト・デセンダント』にて、ホリデーダイスラン、年末休日ベネフィットブースト、きらめくホリデーショップなどの年末イベントが開催されます。ミッションを達成してダイスやきらめくトークンを集め、様々な報酬を手に入れましょう。",
+     "highlights": [
+      "ホリデーダイスランイベントの開催",
+      "年末休日ベネフィットブーストで超越武器獲得ブーストが向上",
+      "敵を倒して「きらめくトークン」を獲得",
+      "アルビオンのNPC「BB-On」を通じてきらめくホリデーショップを利用可能",
+      "デイリー、ウィークリー、スペシャルミッションを完了して報酬を獲得"
+     ],
+     "buffs": [
+      "今日のブーストコンテンツの超越武器獲得ブーストが15%から20%に増加"
+     ],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "《第一后裔》岁末活动指南",
+     "summary": "《第一后裔》即将迎来岁末节日活动，包括假日掷骰子奔跑、岁末假日福利加成以及闪亮假日商店。完成任务收集骰子和闪亮代币，即可兑换丰富奖励。",
+     "highlights": [
+      "开启假日掷骰子奔跑活动",
+      "岁末假日福利加成提升超凡武器获得概率",
+      "击败敌人可获得“闪亮代币”",
+      "通过阿尔比恩的NPC“BB-On”使用闪亮假日商店",
+      "完成每日、每周及特殊任务获得丰厚奖励"
+     ],
+     "buffs": [
+      "今日加成内容的超凡武器获得加成从15%提升至20%"
+     ],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Informações dos Eventos de Fim de Ano de The First Descendant",
+     "summary": "The First Descendant traz eventos especiais de fim de ano, incluindo a Corrida de Dados Festiva, o Impulso de Benefícios de Fim de Ano e a Loja Festiva Brilhante. Complete missões para coletar Dados e Tokens Brilhantes em troca de várias recompensas.",
+     "highlights": [
+      "Evento Corrida de Dados Festiva disponível",
+      "Impulso de Benefícios de Fim de Ano aumenta a taxa de obtenção de armas transcendentais",
+      "Derrote inimigos para obter Tokens Brilhantes",
+      "Acesse a Loja Festiva Brilhante através do NPC BB-On em Albion",
+      "Complete missões diárias, semanais e especiais para resgatar recompensas"
+     ],
+     "buffs": [
+      "O Impulso de Aquisição de Arma Transcendental do Conteúdo com Impulso de Hoje aumentou de 15% para 20%"
+     ],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1852363463750288",
    "appid": 766570,
    "game": "러시안 피싱 4",
@@ -49798,7 +49890,7 @@
    }
   }
  ],
- "updated": 1797920204096,
+ "updated": 1797922900601,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
