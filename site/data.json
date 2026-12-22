@@ -1,6 +1,93 @@
 {
  "items": [
   {
+   "gid": "1852363463751126",
+   "appid": 3889960,
+   "game": "워페이스",
+   "date": 1797940683,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751126",
+   "origTitle": "Festive Season Begins: New DLC, Events, and More!",
+   "ev": {
+    "s": 1734998400,
+    "e": 1736639999
+   },
+   "title": "축제 시즌 시작: 신규 DLC, 이벤트 등",
+   "summary": "워페이스에 홀리데이 시즌이 찾아와 '뉴 이어 라이츠' DLC, '사이버 위저드' 이벤트, 다양한 커뮤니티 소식을 전합니다. 12월 24일부터 1월 11일까지 +50% XP 및 +25% WF$ 부스트가 진행됩니다.",
+   "highlights": [
+    "신규 '뉴 이어 라이츠' DLC 팩 출시 (스노우폴 헌팅 나이프, 니스 및 히게 업적, 500 크레딧, 100,000 WF$ 포함)",
+    "블랙 마켓 코인과 굿윈 무기 시리즈를 얻을 수 있는 '사이버 위저드' 이벤트",
+    "12월 24일부터 1월 11일까지 +50% XP 및 +25% WF$ 부스트 제공",
+    "디스코드 어드벤트 캘린더 및 스팀 가이드 콘테스트 결과 발표"
+   ],
+   "buffs": [
+    "+50% XP 및 +25% WF$ 부스트 (12월 24일 ~ 1월 11일)"
+   ],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Festive Season Begins: New DLC, Events, and More!",
+     "summary": "The holiday season has arrived in Warface with the new 'New Year Lights' DLC, the 'Cyber Wizard' event, and community updates. Enjoy a +50% XP and +25% WF$ boost running from December 24 to January 11.",
+     "highlights": [
+      "New 'New Year Lights' DLC pack featuring the Snowfall Hunting Knife, Nisse and Higge achievements, 500 Kredits, and 100,000 WF$",
+      "The 'Cyber Wizard' event offering Black Market Coins and the Goodwin weapon series",
+      "Long boost of +50% XP and +25% WF$ from December 24 to January 11",
+      "Discord Advent Calendar and Steam Guide Contest results"
+     ],
+     "buffs": [
+      "+50% XP and +25% WF$ boost from December 24 to January 11"
+     ],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "フェスティบシーズン開始：新DLC、イベントなど",
+     "summary": "ウォーフェイスにホリデーシーズンが到来し、新しい「ニュー・イヤー・ライツ」DLCや「サイバー・ウィザード」イベントなどが登場します。12月24日から1月11日まで、+50%のXPと+25%のWF$ブーストが実施されます。",
+     "highlights": [
+      "スノーフォール・ハンティングナイフ、ニッセ＆ヒゲの実績、500クレディット、100,000 WF$を含む新「ニュー・イヤー・ライツ」DLC",
+      "ブラックマーケットコインやグッドウィン武器シリーズが手に入る「サイバー・ウィザード」イベント",
+      "12月24日から1月11日までの+50% XPおよび+25% WF$ブースト",
+      "DiscordアドベントカレンダーとSteamガイドコンテストの結果発表"
+     ],
+     "buffs": [
+      "+50% XP および +25% WF$ ブースト（12月24日～1月11日）"
+     ],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "节日季开始：全新 DLC、活动等",
+     "summary": "Warface 迎来了节日季，推出了全新的“New Year Lights”DLC、“Cyber Wizard”活动以及社区动态。12月24日至1月11日期间将提供 +50% XP 和 +25% WF$ 经验金币加成。",
+     "highlights": [
+      "全新“New Year Lights”DLC 包含雪落猎刀、尼瑟与希格成就、500 Kredits 和 100,000 WF$",
+      "“Cyber Wizard”活动带来黑市代币和古德温武器系列奖励",
+      "12月24日至1月11日期间享受 +50% XP 和 +25% WF$ 加成",
+      "Discord 降临日历与 Steam 指南大赛结果公布"
+     ],
+     "buffs": [
+      "+50% XP 和 +25% WF$ 加成（12月24日至1月11日）"
+     ],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Temporada Festiva Iniciada: Novo DLC, Eventos e Mais!",
+     "summary": "A temporada de festas chegou ao Warface com o novo pacote DLC 'New Year Lights', o evento 'Cyber Wizard' e novidades da comunidade. Aproveite o impulso de +50% de XP e +25% de WF$ de 24 de dezembro a 11 de janeiro.",
+     "highlights": [
+      "Novo pacote DLC 'New Year Lights' incluindo a faca de caça Snowfall, conquistas Nisse e Higge, 500 Kredits e 100.000 WF$",
+      "O evento 'Cyber Wizard' com Moedas do Mercado Negro e a série de armas Goodwin",
+      "Impulso de +50% de XP e +25% de WF$ de 24 de dezembro a 11 de janeiro",
+      "Calendário do Advento no Discord e resultados do Concurso de Guias do Steam"
+     ],
+     "buffs": [
+      "Impulso de +50% de XP e +25% de WF$ de 24 de dezembro a 11 de janeiro"
+     ],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "mabinogimobile:3609839",
    "appid": "mabinogimobile",
    "game": "마비노기 모바일",
@@ -50196,7 +50283,7 @@
    }
   }
  ],
- "updated": 1797930155201,
+ "updated": 1797947204512,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
