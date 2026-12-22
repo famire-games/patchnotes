@@ -1,6 +1,102 @@
 {
  "items": [
   {
+   "gid": "hsr:168353",
+   "appid": "hsr",
+   "game": "붕괴: 스타레일",
+   "date": 1797980400,
+   "url": "https://hsr.hoyoverse.com/ko-kr/news/168353",
+   "origTitle": "4.8 버전 「필름에서 온 여행객」 버전 업데이트 안내",
+   "maint": {
+    "s": 1798009200,
+    "e": 1798027200
+   },
+   "img": "https://fastcdn.hoyoverse.com/content-v2/hkrpg/168353/f8de628f3e51bbd7e04c2ff53c98de35_5529306903748004508.jpg",
+   "title": "붕괴: 스타레일 4.8 버전 업데이트 안내",
+   "summary": "붕괴: 스타레일 4.8 버전 「필름에서 온 여행객」이 업데이트되었습니다. 신규 캐릭터 엘렌(파멸•얼음)과 아스트라 야오(화합•양자)가 추가되었으며, 새로운 개척 임무와 다양한 이벤트가 진행됩니다.",
+   "highlights": [
+    "신규 캐릭터 ★5 엘렌, ★5 아스트라 야오 추가",
+    "신규 개척 임무 「이상 낙원」-「필름에서 온 여행객」 개방",
+    "신규 광추 및 코스튬 「세월은 흐르는 빛처럼」 출시",
+    "콜라보 한정 ★5 캐릭터 아스트라 야오 무료 배포 이벤트 진행"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "아케론, 블랙 S 등 일부 캐릭터 스킬 및 추가 공격 비정상 작동 문제 수정",
+    "「화폐 전쟁」 콘텐츠 내 각종 버그 및 수치 오류 수정",
+    "전투 및 임무 진행 중 발생하던 프로세스 이상 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Honkai: Star Rail Ver. 4.8 Update Notice",
+     "summary": "Honkai: Star Rail Version 4.8 \"The Tourist from the Film\" is now live. New characters Ellen (Destruction: Ice) and Astra Yao (Harmony: Quantum) have been added alongside new Trailblaze missions and events.",
+     "highlights": [
+      "Added 5-star characters Ellen and Astra Yao",
+      "New Trailblaze Mission \"Ideal Paradise\" - \"The Tourist from the Film\" unlocked",
+      "New Light Cones and Costume \"Like a Flowing Stream of Time\" released",
+      "Collab-limited 5-star character Astra Yao free login event"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed abnormal extra attacks and skill issues for characters like Acheron and Black Swan",
+      "Resolved various bugs and calculation errors in \"Currency War\"",
+      "Fixed progression and process anomalies during combat and quests"
+     ]
+    },
+    "ja": {
+     "title": "崩壊：スターレイル Ver.4.8アップデートのお知らせ",
+     "summary": "『崩壊：スターレイル』Ver.4.8「フィルムから来た旅行者」がリリースされました。新キャラクターのエレン（壊滅・氷）とアストラ・ヤオ（調和・量子）に加え、新しい開拓クエストやイベントが追加されています。",
+     "highlights": [
+      "新キャラクター星5「エレン」、星5「アストラ・ヤオ」の実装",
+      "新開拓クエスト「理想楽園」-「フィルムから来た旅行者」開放",
+      "新光円錐およびコスチューム「流れる光のように」の追加",
+      "コラボ限定星5キャラクター「アストラ・ヤオ」の配布イベント開催"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "黄泉やブラック・スワンなどの一部キャラクターのスキル・追加攻撃の不具合を修正」「「通貨戦争」コンテンツ内の各種バグや数値エラーを修正」「戦闘およびクエスト進行中の異常プロセスを修正"
+     ]
+    },
+    "zh": {
+     "title": "崩坏：星穹铁道 4.8版本更新说明",
+     "summary": "《崩坏：星穹铁道》4.8版本「自胶片中而来的旅人」现已更新。加入了全新角色艾莲（毁灭•冰）与阿丝特娅•姚（同谐•量子），并开放了全新的开拓任务与丰富活动。",
+     "highlights": [
+      "新增5星角色「艾莲」与「阿丝特娅•姚」",
+      "开放全新开拓任务「理想乐园」-「自胶片中而来的旅人」",
+      "上线全新光锥及衣装「如流光逝水」",
+      "推出联动限定5星角色阿丝特娅•姚免费领取活动"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了黄泉、黑天鹅等部分角色的技能及追加攻击异常问题",
+      "修复了「货币战争」玩法中的各项Bug与数值错误",
+      "修复了战斗及任务进行中发生的进程异常问题"
+     ]
+    },
+    "pt": {
+     "title": "Aviso de Atualização da Versão 4.8 de Honkai: Star Rail",
+     "summary": "A Versão 4.8 de Honkai: Star Rail, \"O Turista do Filme\", já está disponível. Novos personagens, Ellen (Destruição - Gelo) e Astra Yao (Harmonia - Quântico), foram adicionados junto com novas Missões de Desbravamento e eventos.",
+     "highlights": [
+      "Adicionados os personagens de 5 estrelas Ellen e Astra Yao",
+      "Nova Missão de Desbravamento \"Paraíso Ideal\" - \"O Turista do Filme\" desbloqueada",
+      "Novos Cones de Luz e o traje \"Como um Rio de Tempo Fluido\" lançados",
+      "Evento de resgate gratuito da personagem de 5 estrelas colaborativa Astra Yao"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido problemas em ataques extras e habilidades de personagens como Acheron e Black Swan",
+      "Resolvidos vários bugs e erros de cálculo no conteúdo \"Guerra de Moedas\"",
+      "Corrigidas anomalias de processo durante o combate e missões"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463752349",
    "appid": 322330,
    "game": "돈스타브 투게더",
@@ -50616,7 +50712,7 @@
    }
   }
  ],
- "updated": 1797969707857,
+ "updated": 1797980504588,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
