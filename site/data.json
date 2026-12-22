@@ -1,6 +1,104 @@
 {
  "items": [
   {
+   "gid": "1852363463752349",
+   "appid": 322330,
+   "game": "돈스타브 투게더",
+   "date": 1797961945,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463752349",
+   "origTitle": "Hotfix 768999",
+   "title": "핫픽스 768999 업데이트",
+   "summary": "돈스타브 투게더에 여러 버그와 충돌 현상을 해결하는 핫픽스 768999가 적용되었습니다. 곰돌이 방울벌레의 넉백 상태 및 비플레이어의 장비 해제 시 발생하는 충돌 등이 수정되었습니다.",
+   "highlights": [
+    "곰돌이 방울벌레 충돌 수정",
+    "비플레이어 장비 해제 충돌 수정",
+    "W.O.B.O.T. 경기장 밖으로 아이스 스케이팅 방지"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "곰돌이 방울벌레 넉백 상태 충돌 수정",
+    "비플레이어의 엘프 모자 또는 서리 지느러미 모자 해제 시 충돌 수정",
+    "진자림 돼지 집에 눈이 항상 보이던 버그 수정",
+    "진자림 돼지 사냥 관련 성능 문제 수정",
+    "펄의 차, 컴브리이너 제작법 및 겨울의 요정 오븐 제작법을 해체할 수 없던 버그 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Hotfix 768999 Update",
+     "summary": "Hotfix 768999 has been released for Don't Starve Together, addressing various bugs and crashes. Fixes include resolving crashes related to Bell Hum Bug's knockback and unequipping items from non-players.",
+     "highlights": [
+      "Fixed Bell Hum Bug knockback crash",
+      "Fixed non-player equipment unequip crash",
+      "Prevented ice skating out of W.O.B.O.T. arena barrier"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed a crash with Bell Hum Bug’s knockback state",
+      "Fixed a crash when unequipping Elf Cap or Frosted Fin Cap from a non-player",
+      "Fixed a bug where snow would always be visible on Gingerbread Pig House",
+      "Fixed a bug from the Gingerbread Pig Hunts causing performance issues",
+      "Fixed a bug where Pearl’s Teas, Combriner crafts and Winter’s Feast Oven crafts were not deconstructable"
+     ]
+    },
+    "ja": {
+     "title": "ホットフィックス 768999 アップデート",
+     "summary": "『Don't Starve Together』に様々なバグやクラッシュを修正するホットフィックス 768999が配信されました。ベル・ハム・バグのノックバック状態や非プレイヤーの装備解除に関するクラッシュなどが修正されています。",
+     "highlights": [
+      "ベル・ハム・バグのクラッシュ修正",
+      "非プレイヤーの装備解除クラッシュ修正",
+      "W.O.B.O.T.アリーナ外へのアイススケートを防止"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "ベル・ハム・バグのノックバック状態に関するクラッシュを修正",
+      "非プレイヤーからエルフのキャップまたはフロストフィンキャップを外した際のクラッシュを修正",
+      "ジンジャーブレッドのピッグハウスに雪が常に表示されるバグを修正",
+      "ジンジャーブレッドのピッグハントに起因するパフォーマンスの問題を修正",
+      "パールの紅茶、コンブリイナーのクラフト、ウィンター・フィーストのオーブンクラフトが解体できなかったバグを修正"
+     ]
+    },
+    "zh": {
+     "title": "热修复 768999 更新",
+     "summary": "《饥荒联机版》发布了 768999 号热修复补丁，修复了多项错误和崩溃问题。其中包括修复了铃铛嗡嗡虫击退状态以及非玩家卸下装备时的崩溃。",
+     "highlights": [
+      "修复铃铛嗡嗡虫崩溃问题",
+      "修复非玩家卸下装备崩溃问题",
+      "防止滑冰出 W.O.B.O.T. 竞技场护栏"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了铃铛嗡嗡虫击退状态下的崩溃",
+      "修复了非玩家卸下精灵帽或霜冻鳍帽时的崩溃",
+      "修复了姜饼猪屋上总是显示雪的错误",
+      "修复了姜饼猪狩猎导致的性能问题",
+      "修复了珍珠茶、组合器制作和冬宴烤炉制作无法分解的错误"
+     ]
+    },
+    "pt": {
+     "title": "Atualização do Hotfix 768999",
+     "summary": "O Hotfix 768999 foi lançado para Don't Starve Together, corrigindo vários bugs e falhas. As correções incluem problemas de colisão com o estado de recuo do Bell Hum Bug e ao desequipar itens de não-jogadores.",
+     "highlights": [
+      "Correção de falha no recuo do Bell Hum Bug",
+      "Correção de falha ao desequipar itens de não-jogadores",
+      "Impedido patinar para fora da barreira da arena W.O.B.O.T."
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um travamento com o estado de recuo do Bell Hum Bug",
+      "Corrigido um travamento ao desequipar o Chapéu de Elfo ou Chapéu de Barbatana Giada de um não-jogador",
+      "Corrigido um bug em que a neve ficava sempre visível na Casa de Porco de Pão de Mel",
+      "Corrigido um bug das Caças aos Porcos de Pão de Mel que causava problemas de desempenho",
+      "Corrigido um bug em que os Chás da Pearl, os itens do Combriner e do Forno do Festim de Inverno não podiam ser desconstruídos"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463751693",
    "appid": 236390,
    "game": "워 썬더",
@@ -50401,7 +50499,7 @@
    }
   }
  ],
- "updated": 1797951758363,
+ "updated": 1797962564352,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
