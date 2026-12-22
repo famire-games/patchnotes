@@ -1,6 +1,174 @@
 {
  "items": [
   {
+   "gid": "1852363463750539",
+   "appid": 1049590,
+   "game": "이터널 리턴",
+   "date": 1797928205,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463750539",
+   "origTitle": "Eternal Return X DJMAX RESPECT V Collab Event Preview",
+   "ev": {
+    "s": 1797984000,
+    "e": 1802908800
+   },
+   "coupons": [
+    {
+     "code": "12DJMAXRESPECTV23",
+     "exp": 1802908800,
+     "reward": {
+      "ko": "DIEIN 시셀라 쏘리 (이모티콘) + 이벤트 조각 팩 10개 + DMRV 토큰 5개 + 이벤트 교환 조각 2개 + XP 부스트 (1일)",
+      "en": "DIEIN Sissela Sorry (Emote) + 10 Event Fragment Packs + 5 DMRV Tokens + 2 Event Exchange Fragments + XP Boost (1 Day)",
+      "ja": "DIEIN シセラ ソリー (エモート) + イベントのかけらパック10個 + DMRVトークン5個 + イベント交換用のかけら2個 + XPブースト (1日)",
+      "zh": "DIEIN 西瑟拉 抱歉 (表情) + 活动碎片礼包 10个 + DMRV代币 5个 + 活动兑换碎片 2个 + XP加成 (1天)",
+      "pt": "DIEIN Sissela Sorry (Emote) + 10 Pacotes de Fragmentos de Evento + 5 Tokens DMRV + 2 Fragmentos de Troca de Evento + Impulso de XP (1 Dia)"
+     }
+    },
+    {
+     "code": "TOTHEMAXIMUM",
+     "exp": 1802908800,
+     "reward": {
+      "ko": "glory MAX -to the MAXimum- BGM & ENDGAME BGM",
+      "en": "glory MAX -to the MAXimum- BGM & ENDGAME BGM",
+      "ja": "glory MAX -to the MAXimum- BGM & ENDGAME BGM",
+      "zh": "glory MAX -to the MAXimum- BGM & ENDGAME BGM",
+      "pt": "glory MAX -to the MAXimum- BGM & ENDGAME BGM"
+     }
+    }
+   ],
+   "title": "이터널 리턴 X 디제이맥스 리스펙트 V 콜라보 이벤트 안내",
+   "summary": "이터널 리턴과 디제이맥스 리스펙트 V의 콜라보레이션 이벤트가 진행됩니다. 이벤트 컬렉션, 쿠폰, 접속 보상, 게임 플레이 미션을 통해 다양한 보상을 획득할 수 있습니다.",
+   "highlights": [
+    "디제이맥스 리스펙트 V 이벤트 컬렉션 진행",
+    "콜라보레이션 쿠폰 2종 공개",
+    "출석 및 특별 접속 이벤트 진행",
+    "게임 플레이 미션 및 주간 미션 진행"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Eternal Return X DJMAX RESPECT V Collab Event Preview",
+     "summary": "The Eternal Return X DJMAX RESPECT V collaboration event is underway. Players can earn various rewards through the Event Collection, coupons, login events, and gameplay missions.",
+     "highlights": [
+      "DJMAX RESPECT V Event Collection",
+      "Two collaboration coupon codes released",
+      "Daily login and special login events",
+      "Gameplay and weekly missions"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "エターナルリターン X DJMAX RESPECT Vコラボイベントのご案内",
+     "summary": "エターナルリターンとDJMAX RESPECT Vのコラボイベントが開催されます。イベントコレクション、クーポン、ログインイベント、ゲームプレイミッションを通じて様々な報酬を獲得できます。",
+     "highlights": [
+      "DJMAX RESPECT Vイベントコレクションの開催",
+      "コラボクーポン2種の公開",
+      "ログインおよび特別ログインイベント",
+      "ゲームプレイおよび週間ミッション"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "永恒轮回 X DJMAX RESPECT V 联动活动预览",
+     "summary": "永恒轮回与DJMAX RESPECT V的联动活动即将开启。玩家可以通过活动图鉴、兑换码、登录活动和游戏内任务获得各种奖励。",
+     "highlights": [
+      "DJMAX RESPECT V 活动图鉴开启",
+      "发布两个联动兑换码",
+      "签到及特别登录活动",
+      "游戏内任务与周常任务"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Prévia do Evento de Colaboração Eternal Return X DJMAX RESPECT V",
+     "summary": "O evento de colaboração entre Eternal Return e DJMAX RESPECT V começou. Os jogadores podem ganhar várias recompensas por meio da Coleção de Eventos, cupons, eventos de login e missões de gameplay.",
+     "highlights": [
+      "Coleção de Eventos DJMAX RESPECT V",
+      "Dois códigos de cupom de colaboração lançados",
+      "Eventos de login diário e especial",
+      "Missões de gameplay e semanais"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1852363463750461",
+   "appid": 1049590,
+   "game": "이터널 리턴",
+   "date": 1797926404,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463750461",
+   "origTitle": "PATCH NOTES 13.4 - DECEMBER 23RD, 2026",
+   "maint": {
+    "s": 1797991200,
+    "e": 1798005600
+   },
+   "title": "점검 안내",
+   "summary": "패치 13.4 업데이트를 위해 서버가 일시 중단됩니다. 점검 시간 동안에는 게임에 접속할 수 없습니다.",
+   "highlights": [
+    "패치 13.4 업데이트를 위한 임시 점검 진행",
+    "점검 소요 시간: 약 4시간"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Maintenance Notice",
+     "summary": "Servers will be temporarily offline for the Patch 13.4 update. You will not be able to access the game during this maintenance window.",
+     "highlights": [
+      "Temporary maintenance for Patch 13.4 update",
+      "Estimated downtime: 4 hours"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "メンテナンスのお知らせ",
+     "summary": "패치 13.4 (Patch 13.4) アップデートのためサーバーが一時停止します。メンテナンス時間中はゲームにアクセスできません。",
+     "highlights": [
+      "패치 13.4 (Patch 13.4) アップデートのための臨時メンテナンス",
+      "予想所要時間: 4時間"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "维护公告",
+     "summary": "为了更新 패치 13.4 (Patch 13.4)，服务器将暂时关闭。维护期间将无法登录游戏。",
+     "highlights": [
+      "进行 패치 13.4 (Patch 13.4) 更新的临时维护",
+      "预计维护时间：4小时"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Aviso de Manutenção",
+     "summary": "Os servidores ficarão offline temporariamente para a atualização da Patch 13.4. Você não poderá acessar o jogo durante este período.",
+     "highlights": [
+      "Manutenção temporária para a atualização da Patch 13.4",
+      "Tempo estimado: 4 horas"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1852363463750355",
    "appid": 2074920,
    "game": "퍼스트 디센던트",
@@ -49890,7 +50058,7 @@
    }
   }
  ],
- "updated": 1797922900601,
+ "updated": 1797928302340,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
