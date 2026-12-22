@@ -48862,6 +48862,123 @@
    }
   },
   {
+   "gid": "hsr:160735",
+   "appid": "hsr",
+   "game": "붕괴: 스타레일",
+   "date": 1762297200,
+   "url": "https://hsr.hoyoverse.com/ko-kr/news/160735",
+   "origTitle": "3.7 버전 「어제의 내일이 되어」 버전 업데이트 안내",
+   "maint": {
+    "s": 1762293600,
+    "e": null
+   },
+   "ev": {
+    "s": 1762293600,
+    "e": 1765868400
+   },
+   "img": "https://fastcdn.hoyoverse.com/content-v2/hkrpg/160735/9af768479425e130addccb004b11c7fd_6944342127744959160.png",
+   "title": "3.7 버전 「어제의 내일이 되어」 업데이트 안내",
+   "summary": "붕괴: 스타레일 3.7 버전 「어제의 내일이 되어」가 업데이트되었습니다. 신규 개척 임무 「앰포리어스」, ★5 캐릭터 「키레네(기억•얼음)」 및 다양한 신규 콘텐츠와 이벤트가 추가되었습니다. 또한 편의성 시스템이 대거 개선되고 버그가 수정되었습니다.",
+   "highlights": [
+    "신규 개척 임무 「앰포리어스」-「어제의 내일이 되어」 추가",
+    "신규 ★5 캐릭터 「키레네(기억•얼음)」 및 광추 추가",
+    "신규 대규모 상시 콘텐츠 「화폐 전쟁•제로섬 게임」 추가",
+    "개척 코디 및 별빛 커스텀 기능 추가",
+    "행적 [빠른 레벨업] 및 [추천 광추] 등 시스템 편의성 대폭 개선"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "캐릭터 「제이드」 행적 [리버스 레포]의 일부 비정상적 효과 수정",
+    "에버나이트 및 개척자(기억•얼음) 관련 특정 상황에서의 비정상적 작동 수정",
+    "일부 적의 스킬 및 행동 순서 오류 수정",
+    "차분화 우주 내 방정식 「DBS-45 측좌핵」 효과 오류 수정",
+    "전투 중 소환물 관련 일부 상호작용 및 UI 표시 오류 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Version 3.7 \"To Be Yesterday's Tomorrow\" Update Notice",
+     "summary": "Honkai: Star Rail Version 3.7 \"To Be Yesterday's Tomorrow\" is now live. It introduces the new Trailblaze Mission \"Amphoreus\", the 5-star character Cyrene (Remembrance - Ice), new permanent content, and various events. Numerous system optimizations and bug fixes have also been implemented.",
+     "highlights": [
+      "New Trailblaze Mission \"Amphoreus\" - \"To Be Yesterday's Tomorrow\"",
+      "New 5-Star Character Cyrene (Remembrance • Ice) and Light Cone",
+      "New permanent content mode \"Currency War: Zero-Sum Game\"",
+      "New Trailblazer Outfits and Starlight Customization features",
+      "Quality of life updates including quick Trace leveling and recommended Light Cones"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed an issue where some effects of Jade's Trace [Reverse Repo] were abnormal",
+      "Fixed abnormal energy regen and charging issues for Evernight and Trailblazer (Remembrance • Ice)",
+      "Fixed abnormal skill descriptions and action orders for certain enemies",
+      "Fixed an issue with the Equation [DBS-45 Lateral Core] in Simulated Universe: Divergent Universe",
+      "Fixed various UI and summoning interaction bugs during combat"
+     ]
+    },
+    "ja": {
+     "title": "Ver.3.7「昨日の明日となるために」アップデートのお知らせ",
+     "summary": "『崩壊：スターレイル』Ver.3.7「昨日の明日となるために」がアップデートされました。新しい開拓クエスト「アンフォリアス」、星5キャラクター「キレネ（記憶・氷）」、常設コンテンツやイベントが追加されました。さらに、多くのシステム最適化と不具合修正が行われました。",
+     "highlights": [
+      "新開拓クエスト「アンフォリアス」-「昨日の明日となるために」追加",
+      "新星5キャラクター「キレネ（記憶・氷）」および光円錐の登場",
+      "新大型常設コンテンツ「貨幣戦争・ゼロサムゲーム」追加",
+      "開拓者コスチュームおよび星屑カスタム機能の追加",
+      "軌跡のクイックレベルアップや「おすすめ光円錐」などのシステム改善"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "ジェイドの軌跡「リバースレポ」の一部効果が異常だった不具合を修正",
+      "エバーナイトや開拓者（記憶・氷）に関する特定条件下での不具合を修正",
+      "一部の敵のスキル説明や行動順の誤りを修正",
+      "「模擬宇宙：差異アンドロイド」における方程式「DBS-45側座核」の効果異常を修正",
+      "戦闘中の召喚物に関する相互作用やUI表示の不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "3.7版本「成为昨日M的明日」版本更新说明",
+     "summary": "《崩坏：星穹铁道》3.7版本「成为昨日的明日」现已更新。本次更新带来了全新的开拓任务「翁法罗斯」、5星角色「基莲（记忆•冰）」、全新常驻玩法以及丰富活动。同时，游戏进行了多项系统优化与问题修复。",
+     "highlights": [
+      "新增开拓任务「翁法罗斯」-「成为昨日的明日」",
+      "新增5星角色「基莲（记忆•冰）」及专属光锥",
+      "新增大型常驻玩法「货币战争•零和游戏」",
+      "新增开拓者外观系统及星光定制功能",
+      "新增行迹一键快速升级与推荐光锥等便捷系统"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了角色「翡翠」行迹「逆向回购」部分效果异常的问题",
+      "修复了长夜与开拓者（记忆•冰）在特定情况下的异常机制",
+      "修复了部分敌方技能描述与行动顺序错误的问题",
+      "修复了「差分宇宙」中方程式「DBS-45侧座核」效果异常的问题",
+      "修复了战斗中召唤物相关的一些交互与UI显示异常"
+     ]
+    },
+    "pt": {
+     "title": "Atualização da Versão 3.7 \"Para Ser o Amanhã de Ontem\"",
+     "summary": "A Versão 3.7 de Honkai: Star Rail \"Para Ser o Amanhã de Ontem\" já está disponível. Ela traz a nova Missão de Desbravamento \"Amphoreus\", a personagem de 5 estrelas Cyrene (Lembrança • Gelo), novos conteúdos permanentes e eventos. Várias otimizações de sistema e correções de bugs também foram implementadas.",
+     "highlights": [
+      "Nova Missão de Desbravamento \"Amphoreus\" - \"Para Ser o Amanhã de Ontem\"",
+      "Nova personagem de 5 estrelas Cyrene (Lembrança • Gelo) e Cones de Luz",
+      "Novo conteúdo permanente \"Guerra de Moedas: Jogo de Soma Zero\"",
+      "Novos visuais de Desbravador e recursos de personalização",
+      "Otimizações de sistema como subida rápida de Vestígios e Cone de Luz recomendado"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um problema em que alguns efeitos do Vestígio de Jade [Recompra Reversa] eram anormais",
+      "Corrigidos problemas de energia e recarga anormais para Evernight e Desbravador (Lembrança • Gelo)",
+      "Corrigidos erros de descrição de habilidades e ordem de ação de certos inimigos",
+      "Corrigido um problema com a Equação [Núcleo Lateral DBS-45] no Universo Divergente",
+      "Corrigidos vários bugs de interface e interação com invocações durante o combate"
+     ]
+    }
+   }
+  },
+  {
    "gid": "maplestoryworlds:3200473",
    "appid": "maplestoryworlds",
    "game": "메이플스토리 월드",
@@ -50499,7 +50616,7 @@
    }
   }
  ],
- "updated": 1797962564352,
+ "updated": 1797969707857,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
