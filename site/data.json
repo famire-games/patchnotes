@@ -1,6 +1,144 @@
 {
  "items": [
   {
+   "gid": "mabinogimobile:3609839",
+   "appid": "mabinogimobile",
+   "game": "마비노기 모바일",
+   "date": 1797930000,
+   "url": "https://forum.nexon.com/mabinogimobile/board_view?board=4559&thread=3609839",
+   "origTitle": "12/23(수) 업데이트 노트",
+   "ev": {
+    "s": 1798437600,
+    "e": 1799906340
+   },
+   "img": "https://dszw1qtcnsa5e.cloudfront.net/community/20260623/1198e421-8b5a-4772-a5b2-410f8e0d39eb/%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8.png",
+   "title": "12월 23일(수) 업데이트 노트",
+   "summary": "마비노기 모바일의 12월 23일 업데이트 상세 내용입니다. 신규 이벤트 퀘스트 추가, 클래스 및 룬 밸런스 상향 조정, 그리고 레이드 전리품 변경 및 오류 수정이 적용되었습니다.",
+   "highlights": [
+    "콜헨 NPC '게렌'을 통한 '언덕 위의 불빛 이벤트' 퀘스트 4종 및 일일 반복 퀘스트 추가",
+    "기사 클래스 '기사단 소집' 스킬 대미지 156% 증가 및 기타 액티브/패시브 스킬 대미지 5% 증가",
+    "연주 계열 및 스크류 대거 스킬 상향 조정",
+    "에이렐, 카브락, 적월의 스카스 레이드 전리품으로 획득 가능한 시즌2 미스틱 던전 차원 열쇠 관련 아이템이 시즌3 아이템으로 변경 (12월 28일 오전 6시 이후)",
+    "사냥터 휴게 전리품 포인트 미적립 현상 및 시즌2 타이틀 관련 오류 수정"
+   ],
+   "buffs": [
+    "기사단 소집 스킬 대미지 156% 증가",
+    "기사 클래스 나머지 액티브 및 패시브 스킬 대미지 5% 증가",
+    "연주: 별의 소나타(1악장, 2악장, 3악장) 및 흉성/매혹 장신구 룬 적용 시 대미지 증가",
+    "스크류 대거에 찰나 룬 적용 시 슬라이스 앤 다이스 치명타 확률 100% 증가"
+   ],
+   "nerfs": [],
+   "fixes": [
+    "사냥터에서 휴게 전리품 포인트가 쌓이지 않는 현상 수정",
+    "시즌2 타이틀이 시즌3에도 획득 가능한 현상 수정",
+    "미지를 향한 예장 퀘스트 종료 일시 표기 오류 수정",
+    "행동: 얼음나비 사용 시 팔 동작이 부자연스러운 현상 수정",
+    "나이트메어 드릴 시즌 종료 후 한계를 넘어, 나이트메어 드릴 퀘스트 진행 불가 현상 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Dec 23 (Wed) Update Notes",
+     "summary": "The Mabinogi Mobile update on December 23 introduces new event quests, class and rune balance adjustments, raid loot changes, and various bug fixes.",
+     "highlights": [
+      "Added 4 new 'Light on the Hill' event quests and daily repeatable quests via NPC Geren in Colhen",
+      "Increased Knight class 'Knights' Summon' skill damage by 156% and overall active/passive skill damage by 5%",
+      "Buffed performance for Performance skill line and Screw Dagger with certain Rune combinations",
+      "Updated raid loot from Season 2 Mystic Dungeon Dimension Keys to Season 3 items for Airell, Cabrak, and Red Moon Skath (effective Dec 28)",
+      "Fixed various bugs including resting loot points not accumulating in hunting grounds"
+     ],
+     "buffs": [
+      "Knight's Summon skill damage increased by 156%",
+      "All other Knight active and passive skill damage increased by 5%",
+      "Increased damage for Performance: Sonata of Stars and Serenade with specific rune setups",
+      "Screw Dagger with Rune: Flash increases Slice and Dice critical hit chance by 100%"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "Fixed an issue where resting loot points did not accumulate in hunting grounds",
+      "Fixed an issue where Season 2 titles could be obtained in Season 3",
+      "Fixed an incorrect end date display for 'Ament for the Unknown' quest",
+      "Fixed unnatural arm movements when using 'Action: Ice Butterfly'",
+      "Fixed an issue preventing progression of 'Beyond the Limit, Nightmare Drill' quest after the season ended"
+     ]
+    },
+    "ja": {
+     "title": "12/23(水) アップデートノート",
+     "summary": "マビノギモバイルの12月23日アップデートでは、新規イベントクエストの追加、クラス・ルーンのバランス調整、レイド報酬の変更および各種不具合の修正が行われました。",
+     "highlights": [
+      "コレンのNPC「ゲレン」を通じた「丘の上の灯火イベント」クエスト4種およびデイリー反復クエストを追加",
+      "ナイトクラスの「騎士団召集」スキルダメージ156%増加、およびその他のアクティブ・パッシブスキルダメージ5%増加",
+      "演奏系スキルおよびスクリューダガーの一部ルーン適用時における性能を上方修正",
+      "エイレル、カブラック、赤い月のスカスのレイド報酬におけるシーズン2次元の鍵アイテムをシーズン3アイテムに変更（12月28日午前6時以降）",
+      "狩り場での休息戦利品ポイント未蓄積現象やシーズン2タイトル関連の不具合を修正"
+     ],
+     "buffs": [
+      "騎士団召集スキルのダメージが156%増加",
+      "ナイトクラスのその他のアクティブおよびパッシブスキルのダメージが5%増加",
+      "「演奏：星のソナタ」「演奏：セレナーデ」の特定ルーン適用時におけるダメージ増加",
+      "「スクリューダガー」に「装飾品ルーン：刹那」適用時、「スライス＆ダイス」のクリティカル確率が100%増加"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "狩り場で休息戦利品ポイントがたまらない現象を修正",
+      "シーズン2期間中に達成すると支給される一部タイトルがシーズン3でも獲得できる現象を修正",
+      "「未知に向かう礼装」クエストの終了日時の誤表記を修正",
+      "「アクション：氷蝶」使用時の不自然な腕の動きを修正",
+      "ナイト메어 드릴シーズン終了後のクエスト進行不可現象を修正"
+     ]
+    },
+    "zh": {
+     "title": "12/23(周三) 更新公告",
+     "summary": "《洛奇移动版》（マビノギ モ바일）12月23日更新带来了全新活动任务、职业与符文平衡性调整、副本战利品变更以及多项错误修复。",
+     "highlights": [
+      "添加了通过科尔汉NPC“盖伦”进行的4个“山丘上的灯火活动”任务及每日重复任务",
+      "骑士类“骑士团召集”技能伤害增加156%，其余主动及被动技能伤害增加5%",
+      "对演奏系列及“回旋短剑”等技能在装备特定符文时的效果进行了上调",
+      "自12月28日上午6点起，艾雷尔、卡布拉克、红月斯卡斯的3种副本战利品中的第2赛季神秘地下城次元钥匙变更为第3赛季道具",
+      "修复了狩猎场无法积累休息战利品点数及第2赛季头衔相关错误"
+     ],
+     "buffs": [
+      "骑士团召集技能伤害增加156%",
+      "骑士类其余主动及被动技能伤害增加5%",
+      "演奏：星之奏鸣曲与小夜曲应用特定饰品符文时的伤害增加",
+      "回旋短剑应用“饰品符文：刹那”时，“切块与切碎”技能的暴击率增加100%"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "修复了狩猎场无法积累休息战利品点数的问题",
+      "修复了第2赛季部分头衔在第3赛季仍可获得的问题",
+      "修复了“面向未知的礼装”任务结束时间显示过早的问题",
+      "修复了使用“动作：冰蝴蝶”时角色手臂动作不自然的问题",
+      "修复了恶梦钻孔机赛季结束后无法进行相关任务的问题"
+     ]
+    },
+    "pt": {
+     "title": "Notas de Atualização de 23/12 (Qua)",
+     "summary": "A atualização de 23 de dezembro de Mabinogi Mobile traz novas missões de evento, ajustes de balanceamento de classes e runas, mudanças nas recompensas de raide e várias correções de bugs.",
+     "highlights": [
+      "Adicionadas 4 novas missões do evento 'Luz sobre a Colina' e missões diárias repetíveis através do NPC 'Geren' em Colhen",
+      "Aumentado o dano da habilidade 'Convocação dos Cavaleiros' da classe Cavaleiro em 156% e o dano das demais habilidades ativas/passivas em 5%",
+      "Melhorias no desempenho de habilidades da linha de Performance e Punhal Rotativo com runas específicas",
+      "Atualizado o saque de raide das Chaves Dimensionais da Masmorra Mística da Temporada 2 para itens da Temporada 3 para Airell, Cabrak e Skath da Lua Vermelha (a partir de 28 de dezembro)",
+      "Corrigido o problema em que os pontos de espólio de descanso não acumulavam nos campos de caça e outros erros"
+     ],
+     "buffs": [
+      "Dano da habilidade Convocação dos Cavaleiros aumentado em 156%",
+      "Dano das demais habilidades ativas e passivas do Cavaleiro aumentado em 5%",
+      "Aumento de dano nas habilidades de Performance (Sonata das Estrelas e Serenata) com runas de acessório aplicadas",
+      "Punhal Rotativo com a 'Runa de Acessório: Instante' aumenta a taxa crítica de 'Fatiar e Picar' em 100%"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um problema onde os pontos de espólio de descanso não acumulavam nos campos de caça",
+      "Corrigido um problema em que títulos da Temporada 2 podiam ser obtidos na Temporada 3",
+      "Corrigida a exibição incorreta da data de término da missão 'Traje Rumo ao Desconhecido'",
+      "Corrigido o movimento ant 자연al dos braços ao usar a 'Ação: Borboleta de Gelo'",
+      "Corrigido um problema que impedia o progresso da missão do Pesadelo após o término da temporada"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463750539",
    "appid": 1049590,
    "game": "이터널 리턴",
@@ -50058,7 +50196,7 @@
    }
   }
  ],
- "updated": 1797928302340,
+ "updated": 1797930155201,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
