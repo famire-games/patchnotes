@@ -1,6 +1,123 @@
 {
  "items": [
   {
+   "gid": "1852363463754556",
+   "appid": 5019180,
+   "game": "에픽세븐",
+   "date": 1798018221,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754556",
+   "origTitle": "Epic Seven Winter Festa! ❄️ December Week 2 Events",
+   "ev": {
+    "s": 1765324800,
+    "e": 1799290799
+   },
+   "title": "에픽세븐 겨울 페스타 12월 2주 차 이벤트 안내",
+   "summary": "에픽세븐에 신규 영웅 프시케 출시 기념 이벤트와 골든 디스티니, 닐과 함께하는 따뜻한 겨울 이벤트가 진행됩니다. 또한 크리스마스 기념 무료 성약 소환 이벤트 및 연말 기념 핫타임 버프 이벤트가 순차적으로 개최됩니다.",
+   "highlights": [
+    "신규 영웅 프시케 출시 기념 '프시케의 계시' 이벤트 진행",
+    "신비 메달 소환 횟수에 따라 보상을 얻는 '골든 디스티니' 이벤트 진행",
+    "'닐과 함께하는 따뜻한 겨울' 스페셜 이벤트 및 선물 교환",
+    "크리스마스 기념 7일간 매일 11회 무료 성약 소환 이벤트",
+    "12월 연말 기념 핫타임 풀 버프 이벤트 진행"
+   ],
+   "buffs": [
+    "정령의 제단 룬 드랍율 2배 증가",
+    "골드 획득량 30% 증가",
+    "토벌 장비 제작 재료 드랍율 50% 증가",
+    "이세계의 틈 및 이세계 토벌 장비 드랍율 20% 증가",
+    "촉매제 획득 포인트 50% 증가",
+    "경험치 30% 증가"
+   ],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Epic Seven Winter Festa! December Week 2 Events",
+     "summary": "Epic Seven is hosting special events to celebrate the release of the new Hero Psyche, including mission and summon events. Players can also enjoy a Christmas Free Covenant Summon event and year-end full buff events throughout December.",
+     "highlights": [
+      "Psyche's Revelation event to celebrate the release of Psyche",
+      "Golden Destiny event offering rewards based on Mystic Medal summons",
+      "Have a Warm Winter with Nil special event and gift exchange",
+      "Merry Christmas! Free Covenant Summon event providing 11 free summons daily for 7 days",
+      "Year-End Celebration Full Buffs event with various drop and currency boosts"
+     ],
+     "buffs": [
+      "2x Rune Drop Rate Increase in Spirit Altar",
+      "30% Gold Increase",
+      "50% Hunt Equipment Craft Material Drop Rate Increase",
+      "20% Otherworld Breach & Otherworldly Hunt Equipment Drop Rate Increase",
+      "50% Catalyst Points Received Increase",
+      "30% EXP Increase"
+     ],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "エ픽세븐 윈터 페스타! 12월 2週目イベントのご案内",
+     "summary": "エ픽세븐にて新規英雄「プシュケ」の実装記念イベントやゴールデンディスティニーイベントが開催されます。さらに、クリスマス記念の無料聖約召喚や年末フルバフイベントも順次実施されます。",
+     "highlights": [
+      "新規英雄プシュケ実装記念「プシュケの啓示」イベント開催",
+      "神秘メダル召喚回数に応じて報酬がもらえる「ゴールデンディスティニー」イベント",
+      "「ニルと一緒に温かい冬を」スペシャルイベント及びプレゼント交換",
+      "クリスマス記念！7日間毎日11回無料聖約召喚イベント",
+      "年末記念フルバフイベント開催"
+     ],
+     "buffs": [
+      "精霊の祭壇ルーンドロップ率2倍増加",
+      "ゴールド獲得量30%増加",
+      "討伐装備製作素材ドロップ率50%増加",
+      "異世界の裂け目＆異世界討伐装備ドロップ率20%増加",
+      "触媒素材獲得ポイント50%増加",
+      "経験値30%増加"
+     ],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "第七史诗冬季庆典！12月第2周活动公告",
+     "summary": "第七史诗为庆祝新英雄“普赛克”登场，推出了专属启示活动与黄金命运召唤活动。此外还将进行圣诞免费圣约召唤活动以及年末全加成Buff活动。",
+     "highlights": [
+      "为庆祝新英雄普赛克登场开放“普赛克之启示”活动",
+      "根据神秘奖牌召唤次数获取奖励的“黄金命运”活动",
+      "“与尼尔共度温暖冬天”特别活动及礼物兑换",
+      "圣诞快乐！每日11次、持续7天的免费圣约召唤活动",
+      "年末庆祝全加成Buff活动"
+     ],
+     "buffs": [
+      "精灵祭坛符文掉落率提升2倍",
+      "金币获取量增加30%",
+      "讨伐装备制作材料掉落率增加50%",
+      "异界裂隙及异界讨伐装备掉落率增加20%",
+      "催化剂获得点数增加50%",
+      "经验值增加30%"
+     ],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Festa de Inverno de Epic Seven! Eventos da 2ª Semana de Dezembro",
+     "summary": "O Epic Seven traz eventos especiais para celebrar o lançamento da nova Heróica Psyche, incluindo missões e eventos de invocação. Os jogadores também poderão aproveitar o evento de Invocação do Covenant Gratuita de Natal e eventos de buffs de fim de ano.",
+     "highlights": [
+      "Evento 'Revelação de Psyche' para celebrar o lançamento da heroína",
+      "Evento 'Destino Dourado' com recompensas baseadas em invocações com Medalhas Místicas",
+      "Evento especial 'Tenha um Inverno Quentinho com Nil' e troca de presentes",
+      "Evento de Invocação do Covenant Gratuita de Natal com 11 invocações diárias por 7 dias",
+      "Evento de Buffs Completos de Fim de Ano com bônus de recursos e taxas"
+     ],
+     "buffs": [
+      "Aumento de 2x na Taxa de Queda de Runas no Altar dos Espíritos",
+      "Aumento de 30% de Ouro",
+      "Aumento de 50% na Taxa de Queda de Materiais de Fabricação de Equipamentos da Caçada",
+      "Aumento de 20% na Taxa de Queda de Equipamentos da Fenda do Outro Mundo e Caçada do Outro Mundo",
+      "Aumento de 50% nos Pontos de Catalisadores Recebidos",
+      "Aumento de 30% de EXP"
+     ],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1852363463754511",
    "appid": 3889960,
    "game": "워페이스",
@@ -51209,7 +51326,7 @@
    }
   }
  ],
- "updated": 1798017415235,
+ "updated": 1798019215963,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
