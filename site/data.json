@@ -1,6 +1,118 @@
 {
  "items": [
   {
+   "gid": "1852363463753660",
+   "appid": 1056640,
+   "game": "판타시 스타 온라인 2 뉴 제네시스",
+   "date": 1797993994,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463753660",
+   "origTitle": "12/22 Server maintenance announcement",
+   "maint": {
+    "s": 1797991200,
+    "e": 1798012800
+   },
+   "title": "12/22 서버 점검 및 업데이트 안내",
+   "summary": "판타시 스타 온라인 2 뉴 제네시스 서버 점검이 2026년 12월 23일 02:00부터 08:00(UTC)까지 진행됩니다. 점검 시간 동안 게임에 접속할 수 없으며, 크리에이티브 스페이스 검색 사양 변경 및 다양한 버그가 수정됩니다.",
+   "highlights": [
+    "크리에이티브 스페이스 검색 사양 변경 (이외 검색 시 쿨다운 미발생)",
+    "보스 적 베노기아, 베노기아 베라, 제페토 베노기아의 공격 판정 버그 수정",
+    "네임리스 시티 탐색 필드 레이스 트라이얼 언락 사인 관련 버그 수정",
+    "브레이버 클래스 스킬 '브레이브 스피릿' 효과 유지 버그 수정",
+    "점검 시간 동안 프리미엄 세트 및 각종 창고 기간 연장"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "일부 보스 적들의 공격이 플레이어에게 올바르게 맞지 않던 버그 수정",
+    "네임리스 시티 탐색 필드 레이스 트라이얼에서 의도하지 않은 언락 사인이 생성되던 버그 수정",
+    "특정 조건에서 브레이버 클래스 스킬 '브레이브 스피릿' 효과가 유지되던 버그 수정",
+    "Joul Valt Hair 헤어스타일 썸네일 미표시 버그 수정",
+    "Marin Kitagawa Ears 살롱 아이템 썸네일 미표시 버그 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "12/22 Server Maintenance and Update",
+     "summary": "Server maintenance for Phantasy Star Online 2 New Genesis is scheduled from 12/23/2026 at 02:00 to 08:00 UTC. Players will be unable to log in during this period, and the update brings Creative Space search changes and several bug fixes.",
+     "highlights": [
+      "Creative Space search specifications changed to remove cooldowns for searches other than by name",
+      "Fixed hit detection bugs for boss enemies Venogia, Venogia Vera, and Zephetto Venogia",
+      "Fixed unintended Unlock Signs spawning during Field Race Trial in Nameless City Exploration",
+      "Fixed Braver Class Skill Brave Spirit effect persisting under certain conditions",
+      "Expiration times for Premium Sets and various storages extended by maintenance duration"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed a bug where some attacks by Venogia, Venogia Vera, and Zephetto Venogia did not hit players correctly",
+      "Fixed a bug where unintended Unlock Signs spawned during the Field Race Trial in Nameless City Exploration",
+      "Fixed a bug where the effect of Braver Class Skill Brave Spirit remained after retrying or abandoning a quest under certain conditions",
+      "Fixed a bug with the Joul Valt Hair hairstyle where the thumbnail did not display correctly",
+      "Fixed a bug with the Marin Kitagawa Ears salon item where the thumbnail did not display correctly"
+     ]
+    },
+    "ja": {
+     "title": "12/22 サーバーメンテナンスおよびアップデートのお知らせ",
+     "summary": "『ファンタシースターオンライン2 ニュージェネシス』のサーバーメンテナンスが2026年12月23日02:00から08:00（UTC）まで実施されます。メンテナンス中はログインできず、クリエイティブスペースの検索仕様変更や各種不具合の修正が行われます。",
+     "highlights": [
+      "クリエイティブスペース/アライアンススペースの検索仕様変更（名前検索以外でクールダウンが発生しないように変更）",
+      "ボスエネミー「ヴェノギア」「ヴェノギア・ヴェラ」「ゼフェット・ヴェノギア」の攻撃判定の不具合修正",
+      "「 Nameless City Exploration」フィールドレーストライアルでの意図しないアンロックサイン発生の修正",
+      "ブレイバースキル「ブレイブスピリット」の効果残りに関する不具合修正",
+      "メンテナンス時間に応じたプレミアムセットや各種倉庫の有効期限延長"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "一部のボスエネミーの攻撃がプレイヤーに正しくヒットしていなかった不具合の修正",
+      "「 Nameless City Exploration」のフィールドレーストライアルで意図しないアンロックサインが発生する不具合の修正",
+      "特定の条件でブレイバースキル「ブレイブスピリット」の効果が残り続ける不具合の修正",
+      "ヘアスタイル「Joul Valt Hair」のサムネイルが正しく表示されない不具合の修正",
+      "サロンアイテム「Marin Kitagawa Ears」のサムネイルが正しく表示されない不具合の修正"
+     ]
+    },
+    "zh": {
+     "title": "12/22 服务器维护与更新公告",
+     "summary": "《梦幻之星Online2 新世界》将于2026年12月23日 02:00至08:00（UTC）进行服务器维护。维护期间将无法登录游戏，本次更新包含创造空间搜索规格调整以及多项bug修复。",
+     "highlights": [
+      "更改创造空间/同盟空间除按名称搜索外的其他搜索冷却时间规格",
+      "修复首领敌人维诺吉亚、维诺吉亚·维拉、泽菲托·维诺吉亚部分攻击未正确命中的bug",
+      "修复无名之城探索野外竞速试炼中生成意外解锁标志的bug",
+      "修复勇者职业技能“勇敢精神”效果在特定条件下持续存在的bug",
+      "维护期间自动延长高级套装及各种仓库的使用期限"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了以下首领敌人的某些攻击未能正确命中玩家的bug：维诺吉亚、维诺吉亚·维拉、泽菲托·维诺吉亚",
+      "修复了无名之城探索野外竞速试炼中生成意外解锁标志的bug",
+      "修复了在特定条件下重试或放弃任务时勇者职业技能“勇敢精神”效果依然存在的bug",
+      "修复了Joul Valt Hair发型缩略图显示不正确的bug",
+      "修复了Marin Kitagawa Ears沙龙物品缩略图显示不正确的bug"
+     ]
+    },
+    "pt": {
+     "title": "Manutenção de Servidor e Atualização de 22/12",
+     "summary": "A manutenção do servidor de Phantasy Star Online 2 New Genesis está agendada das 02:00 às 08:00 UTC de 23/12/2026. Os jogadores não poderão fazer login durante este período, e a atualização traz alterações nas buscas do Creative Space e diversas correções de bugs.",
+     "highlights": [
+      "Alteradas as especificações de busca do Creative Space para que tempos de recarga não ocorram em buscas que não sejam por nome",
+      "Corrigido bug de detecção de acerto em ataques dos chefes Venogia, Venogia Vera e Zephetto Venogia",
+      "Corrigido bug de surgimento de Sinais de Desbloqueio indesejados no Field Race Trial de Nameless City Exploration",
+      "Corrigido bug em que o efeito da Habilidade de Classe Braver Brave Spirit persistia sob certas condições",
+      "Prorrogação do tempo de expiração de Sets Premium e diversos armazenamentos pela duração da manutenção"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido bug em que alguns ataques dos chefes Venogia, Venogia Vera e Zephetto Venogia não atingiam os jogadores corretamente",
+      "Corrigido bug em que Sinais de Desbloqueio indesejados surgiam durante o Field Race Trial em Nameless City Exploration",
+      "Corrigido bug em que o efeito da Habilidade de Classe Braver Brave Spirit permanecia após tentar novamente ou abandonar uma missão",
+      "Corrigido bug com o penteado Joul Valt Hair que impedia a exibição correta da miniatura",
+      "Corrigido bug com o item de salão Marin Kitagawa Ears que impedia a exibição correta da miniatura"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463753424",
    "appid": 1049590,
    "game": "이터널 리턴",
@@ -50784,7 +50896,7 @@
    }
   }
  ],
- "updated": 1797988602379,
+ "updated": 1797994943806,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
