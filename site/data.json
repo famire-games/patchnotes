@@ -1,6 +1,84 @@
 {
  "items": [
   {
+   "gid": "1852363463756992",
+   "appid": 304930,
+   "game": "언턴드",
+   "date": 1798060384,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463756992",
+   "origTitle": "3.26.3.17 Patch Notes",
+   "title": "3.26.3.17 패치 노트",
+   "summary": "이번 언턴드 패치에서는 서버가 ICE 전송을 선택 해제할 수 있는 설정이 추가되었으며, 보안 취약점 익스플로잇이 수정되었습니다. 또한 신뢰할 수 없는 서버나 악성 워크샵 콘텐츠에 대한 주의가 당부되었습니다.",
+   "highlights": [
+    "Server.Disable_ICE 설정으로 서버가 ICE 전송을 선택 해제할 수 있도록 수정",
+    "MythicalEffectController 컴포넌트를 이용한 잠재적 익스플로잇 수정",
+    "악성 워크샵 콘텐츠 및 예기치 않은 서버 초대 주의 안내"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "MythicalEffectController 관련 잠재적 익스플로잇 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "3.26.3.17 Patch Notes",
+     "summary": "This Unturned patch introduces a setting for servers to opt-out of ICE transport and fixes a potential exploit involving the MythicalEffectController. Players are also reminded to exercise caution regarding malicious Workshop content and unexpected server invites.",
+     "highlights": [
+      "Added Server.Disable_ICE setting for servers to opt-out of ICE transport",
+      "Fixed potential exploit using MythicalEffectController component",
+      "Reminder to use caution with malicious Workshop content and untrusted server invites"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed potential exploit using MythicalEffectController component"
+     ]
+    },
+    "ja": {
+     "title": "3.26.3.17 パッチノート",
+     "summary": "今回のアンターンドのパッチでは、サーバーがICEトランスポートをオプトアウトできる設定が追加され、MythicalEffectControllerコンポーネントを使用する潜在的なエクスプロイトが修正されました。また、悪意のあるワークショップコンテンツや予期しないサーバー招待に対する注意喚起が行われました。",
+     "highlights": [
+      "Server.Disable_ICE設定によりサーバーがICEトランスポートをオプトアウト可能に",
+      "MythicalEffectControllerコンポーネントを使用する潜在的なエクスプロイトを修正",
+      "悪意のあるワークショップコンテンツやサーバー招待に対する注意喚起"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "MythicalEffectControllerコンポーネントを使用する潜在的なエクスプロイトを修正"
+     ]
+    },
+    "zh": {
+     "title": "3.26.3.17 更新说明",
+     "summary": "本次求生之路（Unturned）补丁新增了允许服务器选择退出 ICE 传输的设置，并修复了涉及 MythicalEffectController 组件的潜在漏洞。同时提醒玩家在面对恶意创意工坊内容和意外的服务器邀请时保持警惕。",
+     "highlights": [
+      "新增 Server.Disable_ICE 设置，允许服务器选择退出 ICE 传输",
+      "修复使用 MythicalEffectController 组件的潜在漏洞",
+      "提醒玩家防范恶意创意工坊内容和不受信任的服务器邀请"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复使用 MythicalEffectController 组件的潜在漏洞"
+     ]
+    },
+    "pt": {
+     "title": "Notas de Atualização 3.26.3.17",
+     "summary": "Esta atualização do Unturned adiciona uma configuração para servidores desativarem o transporte ICE e corrige um exploit potencial envolvendo o componente MythicalEffectController. Os jogadores também são lembrados de terem cautela com conteúdo malicioso da Oficina e convites de servidores inesperados.",
+     "highlights": [
+      "Adicionada configuração Server.Disable_ICE para servidores desativarem o transporte ICE",
+      "Corrigido exploit potencial usando o componente MythicalEffectController",
+      "Lembrete para ter cautela com conteúdo malicioso da Oficina e convites de servidores"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido exploit potencial usando o componente MythicalEffectController"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463756878",
    "appid": 440,
    "game": "팀 포트리스 2",
@@ -51587,7 +51665,7 @@
    }
   }
  ],
- "updated": 1798060610580,
+ "updated": 1798063301887,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
