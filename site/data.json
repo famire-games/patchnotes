@@ -1,6 +1,164 @@
 {
  "items": [
   {
+   "gid": "1852363463754783",
+   "appid": 1363080,
+   "game": "매너 로드",
+   "date": 1798022622,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754783",
+   "origTitle": "New BETA version is available for testing (0.8.126)",
+   "title": "매너 로드 베타 버전 0.8.126 업데이트",
+   "summary": "신규 영지 유형인 '영지 직할지(Demesne)'와 새로운 '주라(Jura)' 맵이 추가되었습니다. 무역 시스템 전면 개편, 외교 및 동맹 시스템 개편, 그리고 주민과 생산 건물에 대한 대규모 밸런스 조정이 이루어졌습니다.",
+   "highlights": [
+    "신규 영지 유형 '영지 직할지(Demesne)' 추가",
+    "신규 맵 '주라(Jura)' 추가",
+    "무역 시스템 개편 (무역소와 팩 스테이션 분리)",
+    "외교 및 동맹 시스템(WIP) 개편",
+    "연료 시스템 개편 (일반 연료와 정제 연료 분리)",
+    "성벽 건설 범위 확대"
+   ],
+   "buffs": [
+    "시작 지역 재화 100으로 증가",
+    "도적 캠프 재화 보상 +50% 증가",
+    "승인도에 따른 주거지 수당 일괄 지급 방식으로 변경 및 일부 단계 상향"
+   ],
+   "nerfs": [
+    "야채 부패율 16.6% 증가",
+    "용병 회사 비용 +50% 증가",
+    "수행원 고용 비용 +50% 증가",
+    "벌목소, 제재소, 제련소 및 각종 생산 건물의 노동 속도 대폭 하향"
+   ],
+   "fixes": [
+    "풍부하지 않은 자원 노드에 광산이 건설되지 않던 문제 수정",
+    "생산할 수 없는 건물에 작업자 가족이 계속 배치되던 문제 수정",
+    "누락된 건설 물품이 제대로 예약되지 않던 문제 수정",
+    "숯가 kiln 점수 계산 시 동적 요구 사항이 고려되지 않던 문제 수정",
+    "새로운 부지가 자원 노드와 겹치는 것을 놓치던 버그 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Manor Lords Beta Version 0.8.126 Update",
+     "summary": "A new Demesne settlement type and Jura map have been added, alongside a complete trade system overhaul. Major changes include diplomacy and alliance updates, fuel categorization, and widespread production and balance adjustments.",
+     "highlights": [
+      "Added new Demesne settlement type",
+      "Added new map: Jura",
+      "Traded refactored to separate Foreign and Local trade",
+      "Diplomacy and Alliance system overhaul (WIP)",
+      "Fuel split into Common Fuel (Firewood) and Refined Fuel (Charcoal)",
+      "Town walls now supported outside Castle Planner"
+     ],
+     "buffs": [
+      "Starting Regional Wealth increased to 100",
+      "Bandit Camp wealth reward increased +50%",
+      "Approval grants a flat income to all plots based on Approval Tier"
+     ],
+     "nerfs": [
+      "Vegetables Spoilage Rate increased 16.6%",
+      "Mercenary Company costs increased +50%",
+      "Retinue recruitment cost increased +50%",
+      "Labor speed significantly slowed across many production buildings"
+     ],
+     "fixes": [
+      "Fixed sometimes not building mines for non-rich Resource Nodes",
+      "Fixed worker families sometimes being kept on buildings that can’t produce anything",
+      "Fixed not reserving missing construction goods",
+      "Fixed score for building Charcoal Kilns not taking dynamic needs into account",
+      "Fixed bug where it sometimes missed that a new plot would overlap a Resource Node"
+     ]
+    },
+    "ja": {
+     "title": "マナー・ロード ベータ版 0.8.126アップデート",
+     "summary": "新集落タイプ「直轄領（Demesne）」と新マップ「ジュラ」が追加され、貿易システムが全面的に刷新されました。外交・同盟システムの改修や、燃料システムの分離、多数の生産バランス調整が行われました。",
+     "highlights": [
+      "新集落タイプ「直轄領（Demesne）」の追加",
+      "新マップ「ジュラ」の追加",
+      "貿易システムの刷新（交易所と荷馬車ステーションの分離）",
+      "外交および同盟システム（WIP）の改修",
+      "燃料の「共通燃料」と「精製燃料」への分割",
+      "城の設計図外での城壁建設のサポート"
+     ],
+     "buffs": [
+      "初期地域富が100に増加",
+      "山賊の野営地の富の報酬が+50%増加",
+      "承認度による各区画への一律収入の付与"
+     ],
+     "nerfs": [
+      "野菜の腐敗率が16.6%増加",
+      "傭兵会社のコストが+50%増加",
+      "従士の雇用コストが+50%増加",
+      "多くの生産建物の労働速度の大幅な低下"
+     ],
+     "fixes": [
+      "資源が豊富でないノードで鉱山が建設されないことがある不具合を修正",
+      "生産できない建物に作業員家族が留まり続ける不具合を修正",
+      "不足している建設資材が予約されない不具合を修正",
+      "木炭窯のスコア計算に動的ニーズが考慮されていなかった不具合を修正",
+      "新しい区画が資源ノードと重複していることを見落とすバグを修正"
+     ]
+    },
+    "zh": {
+     "title": "《庄园领主》测试版 0.8.126 更新",
+     "summary": "新增了领地直辖地（Demesne）类型和汝拉（Jura）新地图，并对贸易系统进行了全面重构。同时带来了外交与同盟系统更新、燃料分类以及广泛的生产和平衡性调整。",
+     "highlights": [
+      "新增领地直辖地（Demesne）类型",
+      "新增地图：汝拉（Jura）",
+      "贸易系统重构（区分海外贸易与本地贸易）",
+      "外交与同盟系统重构（WIP）",
+      "燃料拆分为普通燃料与精炼燃料",
+      "城墙现在支持在城堡规划器之外建造"
+     ],
+     "buffs": [
+      "初始区域财富增加至 100",
+      "强盗营地财富奖励增加 +50%",
+      "根据支持度阶层为所有地块提供固定收入"
+     ],
+     "nerfs": [
+      "蔬菜腐败率增加 16.6%",
+      "雇佣兵公司费用增加 +50%",
+      "随从招募成本增加 +50%",
+      "许多生产建筑的劳动力速度显著放缓"
+     ],
+     "fixes": [
+      "修复了有时不会为非富饶资源点建造矿井的问题",
+      "修复了工匠家庭有时被保留在无法生产任何东西的建筑上的问题",
+      "修复了未预留缺失建筑物资的问题",
+      "修复了炭窑评分未考虑动态需求的问题",
+      "修复有时会忽略新地块与资源节点重叠的漏洞"
+     ]
+    },
+    "pt": {
+     "title": "Atualização da Versão Beta 0.8.126 de Manor Lords",
+     "summary": "Um novo tipo de assentamento (Demesne) e o mapa Jura foram adicionados, junto com uma reformulação completa do sistema de comércio. As mudanças incluem atualizações na diplomacia e alianças, separação de combustíveis e amplos ajustes de balanceamento e produção.",
+     "highlights": [
+      "Adicionado o novo tipo de assentamento Demesne",
+      "Adicionado novo mapa: Jura",
+      "Sistema de comércio reformulado (separando comércio exterior e local)",
+      "Reformulação do sistema de Diplomacia e Alianças (WIP)",
+      "Combustível dividido em Combustível Comum e Combustível Refinado",
+      "Muralhas da cidade agora são suportadas fora do Planejador de Castelo"
+     ],
+     "buffs": [
+      "A riqueza regional inicial foi aumentada para 100",
+      "Recompensa de riqueza do Acampamento de Bandidos aumentada em +50%",
+      "Aprovação concede renda fixa a todos os lotes com base no Nível de Aprovação"
+     ],
+     "nerfs": [
+      "Taxa de estrago de vegetais aumentada em 16.6%",
+      "Custos da Companhia Mercenária aumentados em +50%",
+      "Custo de recrutamento da comitiva aumentado em +50%",
+      "Velocidade de trabalho desacelerada em vários edifícios de produção"
+     ],
+     "fixes": [
+      "Corrigido o problema em que minas não eram construídas para nós de recursos não ricos",
+      "Corrigido famílias de trabalhadores mantidas em edifícios que não podem produzir nada",
+      "Corrigido a falta de reserva de materiais de construção ausentes",
+      "Corrigido a pontuação para a construção de Carvoarias que não levava em conta as necessidades dinâmicas",
+      "Corrigido bug em que às vezes não percebia que um novo lote sobrepunha um Nó de Recurso"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463754556",
    "appid": 5019180,
    "game": "에픽세븐",
@@ -51326,7 +51484,7 @@
    }
   }
  ],
- "updated": 1798019215963,
+ "updated": 1798023720866,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
