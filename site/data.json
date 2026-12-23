@@ -1,6 +1,83 @@
 {
  "items": [
   {
+   "gid": "1852363463753684",
+   "appid": 1049590,
+   "game": "이터널 리턴",
+   "date": 1797994802,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463753684",
+   "origTitle": "Changes to Item Probabilities (Effective December 23rd, 2026 after maintenance)",
+   "maint": {
+    "s": 1797984000,
+    "e": null
+   },
+   "title": "아이템 확률 변경 안내",
+   "summary": "2026년 12월 23일 목요일 점검 이후 이터널 리턴의 아이템 확률이 변경됩니다. 박스 목록, 해체 목록, 그리고 개인 상점에 표시되는 아이템 목록의 확률 정보가 갱신됩니다.",
+   "highlights": [
+    "2026년 12월 23일 점검 후 아이템 확률 변경",
+    "박스 목록 5종 확률 변경",
+    "해체 목록 34종 확률 변경",
+    "개인 상점 1, 2번 슬롯 표시 아이템 목록 변경"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Changes to Item Probabilities",
+     "summary": "Item probabilities in Eternal Return will change after the maintenance on Thursday, December 23rd, 2026. Updates include probabilities for box lists, disassemble lists, and the personal store display items.",
+     "highlights": [
+      "Item probability changes after maintenance on December 23rd, 2026",
+      "Changes to 5 Box List categories",
+      "Changes to 34 Disassemble List categories",
+      "Changes to Personal Store 1st and 2nd slot displayed items"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "アイテム確率変更のご案内",
+     "summary": "2026年12月23日(木)のメンテナンス後、エターナルリターンにおけるアイテムの確率が変更されます。ボックスリスト、分解リスト、パーソナルショップの表示アイテム情報の確率が更新されます。",
+     "highlights": [
+      "2026年12月23日のメンテナンス後にアイテム確率が変更",
+      "ボックスリスト5カテゴリーの確率変更",
+      "分解リスト34カテゴリーの確率変更",
+      "パーソナルショップの1・2番スロット表示アイテムの変更"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "道具概率变更公告",
+     "summary": "永恒轮回（Eternal Return）将于2026年12月23日星期四维护后更改道具概率。更新内容包括宝箱列表、分解列表以及个人商店显示道具的概率信息。",
+     "highlights": [
+      "2026年12月23日维护后更改道具概率",
+      "更改 5 个宝箱列表类别的概率",
+      "更改 34 个分解列表类别的概率",
+      "更改个人商店第 1 和第 2 格显示道具的列表"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Alterações nas Probabilidades de Itens",
+     "summary": "As probabilidades de itens no Eternal Return serão alteradas após a manutenção de quinta-feira, 23 de dezembro de 2026. As atualizações incluem informações de probabilidade para listas de caixas, listas de desmantelamento e itens exibidos na Loja Pessoal.",
+     "highlights": [
+      "Alterações nas probabilidades de itens após a manutenção em 23 de dezembro de 2026",
+      "Alterações em 5 categorias da Lista de Caixas",
+      "Alterações em 34 categorias da Lista de Desmantelamento",
+      "Alterações nos itens exibidos no 1º e 2º slot da Loja Pessoal"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1852363463753660",
    "appid": 1056640,
    "game": "판타시 스타 온라인 2 뉴 제네시스",
@@ -50896,7 +50973,7 @@
    }
   }
  ],
- "updated": 1797994943806,
+ "updated": 1797996707908,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
