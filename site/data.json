@@ -1,6 +1,119 @@
 {
  "items": [
   {
+   "gid": "trickcal:8616987",
+   "appid": "trickcal",
+   "game": "트릭컬 리바이브",
+   "date": 1798012838,
+   "url": "https://game.naver.com/lounge/Trickcal/board/detail/8616987",
+   "origTitle": "[업데이트] 12월 24일(목) 업데이트 예정 내역 안내",
+   "ev": {
+    "s": 1766534400,
+    "e": 1767178740
+   },
+   "img": "https://nng-phinf.pstatic.net/MjAyNjEyMjNfMTg2/MDAxNzk4MDEwMTY2OTU1.5t4e9TYS9dbnt6pGGTwXiyqkGPLkf1m_nwZRFOyowgwg.Y820EgGbY18Yh09E80RZy8loRguS_xzY5BI4bRNhENog.PNG/2_2.png",
+   "title": "12월 24일(목) 업데이트 안내",
+   "summary": "트릭컬 리바이브 12월 24일 업데이트를 통해 엘리아스 프론티어 정규 시즌이 시작되고 메인 스토리 시즌4 1챕터가 추가되었습니다. 또한 클론 팩토리 보상 증명서 목록 변경, 사도 및 편의성 개선, 신규 패키지 및 테마 사복 할인 판매가 진행됩니다.",
+   "highlights": [
+    "엘리아스 프론티어 12월 정규 시즌 개막",
+    "메인 스토리 시즌4 1챕터(에피소드 8~14화) 추가",
+    "클론 팩토리 보상 사도 증명서 목록 변경",
+    "사도 스토리, 이펙트 및 편의성 기능 일괄 개선",
+    "테마 사복 5종 40% 할인 및 특별 픽업 사도 모집",
+    "움직이는 로비 포함 신규 패키지 상품 추가"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "크레페(맛들림) 이펙트 비정상 노출 현상 수정",
+    "재개봉관 테마극장 일부 대사 음성 미출력 현상 수정",
+    "일부 사도 상태이상 효과 비정상 적용 현상 수정",
+    "재개봉관 테마극장 설명 오탈자 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "December 24 (Thu) Update Notice",
+     "summary": "Trickcal Re:Dive's December 24 update introduces the new Elias Frontier regular season and Main Story Season 4 Chapter 1. Additionally, Clone Factory reward lists have been updated, various convenience features and apostle stories were improved, and new packages and theme outfits are on sale.",
+     "highlights": [
+      "Elias Frontier December regular season begins",
+      "Main Story Season 4 Chapter 1 (Episodes 8-14) added",
+      "Clone Factory reward apostle certificate list updated",
+      "Apostle stories, effects, and quality-of-life features improved",
+      "40% discount on 5 theme outfits and special apostle recruitment",
+      "New package including an animated lobby added"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed abnormal Crepe (Flavorful) effect display",
+      "Fixed missing voice lines in the Re-release Theme Theater",
+      "Fixed abnormal status effect application for certain apostles",
+      "Fixed typos in Re-release Theme Theater description"
+     ]
+    },
+    "ja": {
+     "title": "12月24日(木)アップデートのご案内",
+     "summary": "トリカルリバイブの12月24日アップデートにより、エリアスフロンティアレギュラーシーズンが開始され、メインストーリーシーズン4第1章が追加されました。さらにクローンファクトリーの報酬証書リスト変更、各種利便性および使徒の改善、新規パッケージやテーマ私服の割引販売が行われます。",
+     "highlights": [
+      "エリアスフロンティア12月レギュラーシーズン開幕",
+      "メインストーリーシーズン4第1章（エピソード8～14話）追加",
+      "クローンファクトリー報酬の使徒証書リスト変更",
+      "使徒ストーリー、エフェクト、および利便性機能の一括改善",
+      "テーマ私服5種40%割引およびスペシャル使徒募集",
+      "動くロビーを含む新規パッケージ商品の追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "クレープ（味覚）のエフェクトが異常に表示される現象を修正",
+      "リバイバル上映館テーマ劇場のセリフ音声が再生されない現象を修正",
+      "一部使徒の状態異常効果が異常に適用される現象を修正",
+      "リバイバル上映館テーマ劇場の説明の誤字脱字を修正"
+     ]
+    },
+    "zh": {
+     "title": "12月24日(周四)更新公告",
+     "summary": "《Trickcal Re:Dive》12月24日更新带来了埃利亚斯前线常规赛季的开启以及主线剧情第四季第1章。此外，克隆工厂奖励证明书列表已更新，优化了使徒剧情及各项便利性功能，并上架了全新礼包与主题便服折扣活动。",
+     "highlights": [
+      "埃利亚斯前线12月常规赛季开启",
+      "新增主线剧情第四季第1章（第8~14话）",
+      "更改克隆工厂奖励使徒证明书列表",
+      "批量优化使徒剧情、特效及便利性功能",
+      "5款主题便服40%折扣及特别使徒招募",
+      "新增包含动态大厅的全新礼包商品"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复克雷佩（觉醒/风味）特效显示异常的现象",
+      "修复重映馆主题剧场部分台词语音未播放的现象",
+      "修复部分使徒异常状态效果应用异常的现象",
+      "修正重映馆主题剧场说明中的部分错别字"
+     ]
+    },
+    "pt": {
+     "title": "Aviso de Atualização de 24 de Dezembro (Qui)",
+     "summary": "A atualização de 24 de dezembro de Trickcal Re:Dive traz o início da temporada regular da Fronteira de Elias e o Capítulo 1 da Temporada 4 da história principal. Além disso, a lista de recompensas do Clone Factory foi alterada, histórias de apóstolos e recursos de conveniência foram melhorados, e novos pacotes e roupas temáticas estão em promoção.",
+     "highlights": [
+      "Início da temporada regular de dezembro da Fronteira de Elias",
+      "Adição do Capítulo 1 (Episódios 8 a 14) da História Principal da Temporada 4",
+      "Atualização da lista de certificados de apóstolos de recompensa do Clone Factory",
+      "Melhorias gerais nas histórias de apóstolos, efeitos e conveniência",
+      "Desconto de 40% em 5 roupas temáticas e recrutamento especial de apóstolos",
+      "Adição de novo pacote incluindo lobby animado"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido bug de exibição anormal do efeito da Crepe",
+      "Corrigido bug de áudio ausente em falas do Teatro Temático de Relançamento",
+      "Corrigido bug de aplicação anormal de efeitos de status em certos apóstolos",
+      "Corrigidos erros de digitação na descrição do Teatro Temático de Relançamento"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463753684",
    "appid": 1049590,
    "game": "이터널 리턴",
@@ -50973,7 +51086,7 @@
    }
   }
  ],
- "updated": 1797996707908,
+ "updated": 1798012905447,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
