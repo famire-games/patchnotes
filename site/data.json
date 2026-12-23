@@ -1,6 +1,78 @@
 {
  "items": [
   {
+   "gid": "1852363463753424",
+   "appid": 1049590,
+   "game": "이터널 리턴",
+   "date": 1797988021,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463753424",
+   "origTitle": "Maintenance Notice",
+   "maint": {
+    "s": 1703296800,
+    "e": 1703311200
+   },
+   "title": "서버 점검 안내",
+   "summary": "패치 13.4 업데이트를 위해 서버가 일시적으로 중단됩니다. 점검 시간 동안 게임을 이용하실 수 없습니다.",
+   "highlights": [
+    "패치 13.4 업데이트 진행",
+    "점검 시간 동안 게임 이용 불가",
+    "점검 후 클라이언트 재시작 필요"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Maintenance Notice",
+     "summary": "Servers will be temporarily offline for Patch 13.4 update. The game will be unavailable during this maintenance period.",
+     "highlights": [
+      "Patch 13.4 update",
+      "Game unavailable during maintenance",
+      "Restart client after update"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "メンテナンスのお知らせ",
+     "summary": "パッチ13.4アップデートのため、サーバーの臨時メンテナンスを実施いたします。メンテナンス期間中はゲームをご利用いただけません。",
+     "highlights": [
+      "パッチ13.4アップデートの適用",
+      "メンテナンス中のゲームプレイ不可",
+      "アップデート後にクライアントの再起動が必要"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "服务器维护公告",
+     "summary": "为了进行 13.4 版本更新，服务器将进行临时维护。维护期间将无法进行游戏。",
+     "highlights": [
+      "进行 13.4 版本更新",
+      "维护期间无法进行游戏",
+      "更新后请重启客户端"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Aviso de Manutenção",
+     "summary": "Os servidores ficarão temporariamente offline para a atualização do Patch 13.4. O jogo ficará indisponível durante o período de manutenção.",
+     "highlights": [
+      "Atualização do Patch 13.4",
+      "Jogo indisponível durante a manutenção",
+      "Reinicie o cliente após a atualização"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "hsr:168353",
    "appid": "hsr",
    "game": "붕괴: 스타레일",
@@ -50712,7 +50784,7 @@
    }
   }
  ],
- "updated": 1797980504588,
+ "updated": 1797988602379,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
