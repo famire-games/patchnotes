@@ -1,6 +1,109 @@
 {
  "items": [
   {
+   "gid": "1852363463756878",
+   "appid": 440,
+   "game": "팀 포트리스 2",
+   "date": 1798057342,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463756878",
+   "origTitle": "Team Fortress 2 Update Released",
+   "title": "팀 포트리스 2 업데이트",
+   "summary": "팀 포트리스 2에 새로운 업데이트가 적용되었습니다. 게임을 재시작하면 자동으로 업데이트가 적용됩니다. 이번 업데이트에서는 맵 스크립트 수정 및 다양한 아이템과 비정상(Unusual) 효과 수정이 이루어졌습니다.",
+   "highlights": [
+    "맵 스크립트의 플레이어 정보 읽기 오류 수정",
+    "다수의 아이템 아이템 타입 이름 및 줍기/떨구기 사운드 업데이트",
+    "각종 비정상(Unusual) 효과 및 치장 아이템 수정",
+    "토너먼트 메달 업데이트 및 추가"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "일부 맵 스크립트가 특정플레이어 정보를 읽지 못하던 문제 수정",
+    "Boreal Maelstrom 비정상 효과의 재질 문제 수정",
+    "Company Gift 비정상 효과의 밝은 곳 가시성 수정",
+    "Smokey Sombrero의 RED 및 BLU 페인트 영역 불일치 수정",
+    "Captain Kringle의 리깅 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Team Fortress 2 Update Released",
+     "summary": "An update has been released for Team Fortress 2. It will be applied automatically upon restarting the game. This update includes fixes for map scripts, community-contributed item updates, and various Unusual effect adjustments.",
+     "highlights": [
+      "Fixed map script player information reading issues",
+      "Updated item type names and pickup/drop sounds for many items",
+      "Fixed various Unusual effects and cosmetic items",
+      "Updated and added tournament medals"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed some map scripts not being able to read certain player information",
+      "Updated Boreal Maelstrom Unusual effect material issue",
+      "Updated Company Gift Unusual effect visibility in bright areas",
+      "Updated Smokey Sombrero RED and BLU paint region inconsistencies",
+      "Updated Captain Kringle rigging problem"
+     ]
+    },
+    "ja": {
+     "title": "チームフォートレス 2 アップデート",
+     "summary": "チームフォートレス 2のアップデートが配信されました。ゲームを再起動すると自動的に適用されます。今回のアップデートでは、マップスクリプトの修正や、多数のアイテムおよび特殊効果の調整が行われました。",
+     "highlights": [
+      "マップスクリプトのプレイヤー情報読み込み不具合を修正",
+      "多数のアイテムのアイテムタイプ名と拾う/捨てる音を更新",
+      "各種特殊（Unusual）効果と装飾アイテムの修正",
+      "大会メダルの更新および追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "一部のマップスクリプトが特定のプレイヤー情報を読み込めない問題を修正",
+      "Boreal Maelstrom特殊効果のマテリアルの問題を修正",
+      "Company Gift特殊効果の明るい場所での視認性を修正",
+      "Smokey SombreroのREDおよびBLUペイント領域の不整合を修正",
+      "Captain Kringleのリギングの問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "军团要塞 2 更新发布",
+     "summary": "《军团要塞 2》已发布更新。重新启动游戏后将自动应用该更新。本次更新包含了地图脚本修复、社区贡献的物品更新以及多项异常（Unusual）效果调整。",
+     "highlights": [
+      "修复了地图脚本无法读取特定玩家信息的问题",
+      "更新了许多物品的物品类型名称以及拾取/丢弃音效",
+      "更新了各种异常效果和饰品",
+      "更新并添加了比赛奖牌"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了部分地图脚本无法读取某些玩家信息的问题",
+      "修复了 Boreal Maelstrom 异常效果的材质问题",
+      "修复了 Company Gift 异常效果在明亮区域的可见性问题",
+      "修复了 Smokey Sombrero 的 RED 和 BLU 涂漆区域不一致问题",
+      "修复了 Captain Kringle 的绑定（rigging）问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização do Team Fortress 2 Lançada",
+     "summary": "Uma atualização foi lançada para o Team Fortress 2. Ela será aplicada automaticamente ao reiniciar o jogo. Esta atualização inclui correções em scripts de mapas, atualizações de itens e ajustes em vários efeitos Incomuns (Unusual).",
+     "highlights": [
+      "Corrigido problema de leitura de informações de jogadores em scripts de mapas",
+      "Atualizados nomes de tipos de itens e sons de pegar/soltar para vários itens",
+      "Atualizados vários efeitos Incomuns e itens cosméticos",
+      "Atualizadas e adicionadas medalhas de torneio"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido problema onde alguns scripts de mapas não conseguiam ler certas informações de jogadores",
+      "Atualizado o efeito Incomum Boreal Maelstrom para corrigir um problema com os materiais",
+      "Atualizado o efeito Incomum Company Gift para corrigir a visibilidade em áreas claras",
+      "Atualizado o Smokey Sombrero para corrigir inconsistências na região de tinta RED e BLU",
+      "Updated o Captain Kringle para corrigir um problema com a rigidez/rigging"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463754783",
    "appid": 1363080,
    "game": "매너 로드",
@@ -51484,7 +51587,7 @@
    }
   }
  ],
- "updated": 1798023720866,
+ "updated": 1798060610580,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
