@@ -1,6 +1,129 @@
 {
  "items": [
   {
+   "gid": "1852363463754511",
+   "appid": 3889960,
+   "game": "워페이스",
+   "date": 1798017211,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754511",
+   "origTitle": "Game Update [December 23]",
+   "title": "워페이스 12월 23일 업데이트",
+   "summary": "이번 업데이트는 2027년 초를 위한 신규 콘텐츠 준비, 무기 메타 변경 및 다양한 버그 수정을 포함하고 있습니다. 스틸 고스트 이벤트, 라델리 PX 110 게이트키퍼 샷건, 음력 설 계약 등이 앞으로 추가될 예정입니다. 또한 라이브 서버에 무기 상향 및 각종 UI, 장비, 특수 작전 관련 버그 수정이 적용되었습니다.",
+   "highlights": [
+    "2027년 초에 출시될 스틸 고스트 이벤트 및 레플리카 무기 시리즈 예고",
+    "새로운 펌프액션 메딕 샷건 '라델리 PX 110 게이트키퍼' 공개",
+    "2월 음력 설(붉은 불의 염소의 해)을 기념하는 신규 테마 계약 추가",
+    "F90 MBR 소총의 메타 적응을 위한 능력치 상향 적용",
+    "TEC-9, 루파라, SKS FAB 등 무기 관련 버그 수정",
+    "냉동 벙커 특수 작전 및 UI, 클랜 리더보드 관련 오류 수정"
+   ],
+   "buffs": [
+    "F90 MBR 소총 능력치 상향"
+   ],
+   "nerfs": [],
+   "fixes": [
+    "TEC-9 재장전 애니메이션 버그 수정",
+    "장치 위장 적용 오류 및 모션 센서 감지 영역 표시 오류 수정",
+    "루파라 인터페이스의 빈 진화 레벨 제거",
+    "냉동 벙커 특수 작전의 미니 업적 사라짐 현상 및 그래픽 이슈 수정",
+    "최근 플레이어 목록, 클랜 리더보드 및 PvE 결과 화면 UI 표시 오류 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Warface Game Update [December 23]",
+     "summary": "This update installs changes preparing the game for early 2027, featuring content for the Ghost in the Steel event, a new shotgun, Lunar New Year contracts, weapon stats adjustments, and bug fixes. The live servers now include a stat boost for the F90 MBR and numerous bug fixes across weapons, UI, and special operations.",
+     "highlights": [
+      "Preview of the upcoming Ghost in the Steel event and Replicant weapon series for 2027",
+      "New Radelli PX 110 Gatekeeper pump-action shotgun for Medics coming in early 2027",
+      "Lunar New Year contract for the Year of the Red Fire Goat arriving in February",
+      "Weapon meta changes including a stat boost for the F90 MBR rifle",
+      "Bug fixes for TEC-9, Lupara, and SKS FAB",
+      "Various fixes for the Frozen Bunker Special Operation, UI, and custom rooms"
+     ],
+     "buffs": [
+      "F90 MBR rifle stat boost"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "Fixed a reload animation bug for the TEC-9",
+      "Fixed a bug preventing device camos from being applied and motion sensor radar display issues",
+      "Removed an empty progression level from the Lupara interface",
+      "Fixed mini-achievements disappearing and graphical issues in the Frozen Bunker Special Operation",
+      "Fixed UI issues including recent players list, clan leaderboard display, and missing PvE mission results screen"
+     ]
+    },
+    "ja": {
+     "title": "Warface ゲームアップデート（12月23日）",
+     "summary": "今回のアップデートでは、2027年初頭に向けたコンテンツの準備として、「Ghost in the Steel」イベント、新しいショットガン、旧正月に関する情報のほか、武器のメタ変更やバグ修正が行われました。ライブサーバーにはF90 MBRのステータス強化や多数の不具合修正が適用されています。",
+     "highlights": [
+      "2027年に向けた「Ghost in the Steel」イベントとレプリカント武器シリーズの予告",
+      "新登場のメディック用ポンプアクションショットガン「Radelli PX 110 Gatekeeper」",
+      "2月の旧正月（赤い火のヤギ年）に向けた新規テーマ契約の追加",
+      "メタに合わせるためのF90 MBRライフルのステータス上方修正",
+      "TEC-9、ルパラ、SKS FABなどの武器に関する不具合修正",
+      "「凍結バンカー」スペシャル作戦やUI、カスタムルームの各種修正"
+     ],
+     "buffs": [
+      "F90 MBRライフルのステータス強化"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "TEC-9のリロードアニメーションのバグを修正",
+      "デバイス迷彩が適用されない場合がある不具合や、モーションセンサーのレーダー表示の修正",
+      "ルパラのインターフェースから空の進行レベルを削除",
+      "「凍結バンカー」スペシャル作戦でのミニーチメント消失やグラフィックの不具合を修正",
+      "最近のプレイヤーリスト、クランリーダーボード、PvEミッション結果画面のUI表示不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "《战争前线》游戏更新（12月23日）",
+     "summary": "本次更新为游戏2027年初的内容做好了准备，带来了“钢铁幽灵”活动、新霰弹枪、农历新年合同、武器平衡性调整以及错误修复。F90 MBR步枪的属性得到了提升，同时修复了武器、UI及特殊行动中的多项错误。",
+     "highlights": [
+      "预告2027年初推出的“钢铁幽灵”活动及复制人武器系列",
+      "专为医疗兵打造的全新泵动式霰弹枪“Radelli PX 110 Gatekeeper”",
+      "加入以红火山羊年为主题的农历新年合同",
+      "调整武器平衡，提升F90 MBR步枪的属性",
+      "修复TEC-9、Lupara和SKS FAB等武器相关错误",
+      "修复“冰冻地堡”特殊行动、UI界面以及自建房间中的各种问题"
+     ],
+     "buffs": [
+      "F90 MBR 步枪属性提升"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "修复了 TEC-9 的换弹动画错误",
+      "修复了在某些情况下无法应用装置涂装以及雷达与小地图上运动传感器检测区域显示不同的问题",
+      "移除了 Lupara 界面中一个多余的空的进度等级",
+      "修复了“冰冻地堡”特殊行动中迷你成就消失及各种图形问题",
+      "修复了近期玩家列表、战队排行榜显示以及 PvE 结算界面未正常显示等 UI 问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização do Jogo Warface (23 de dezembro)",
+     "summary": "Esta atualização prepara o jogo para o início de 2027, trazendo conteúdos para o evento Ghost in the Steel, uma nova escopeta, contrato de Ano Novo Lunar, alterações no meta de armas e correções de bugs. Os servidores ao vivo receberam um aumento de atributos para o F90 MBR e diversas correções em armas, interface e operações especiais.",
+     "highlights": [
+      "Prévia do evento Ghost in the Steel e da série de armas Replicant para o início de 2027",
+      "Nova escopeta calibre 12 Radelli PX 110 Gatekeeper para Medic",
+      "Novo contrato temático do Ano Novo Lunar (Ano da Cabra de Fogo Vermelha) em fevereiro",
+      "Alterações no meta de armas, incluindo melhoria de atributos para o rifle F90 MBR",
+      "Correções de bugs para TEC-9, Lupara e SKS FAB",
+      "Diversas correções na Operação Especial Bunker Congelado, interface e salas personalizadas"
+     ],
+     "buffs": [
+      "Aumento de atributos do rifle F90 MBR"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um bug na animação de recarga da TEC-9",
+      "Corrigido um bug que impedia a aplicação de camuflagens de dispositivos e problemas na exibição do sensor de movimento no radar",
+      "Removido um nível de progressão vazio da interface da Lupara",
+      "Corrigido um bug em que as miniconquistas desapareciam na missão Bunker Congelado e vários problemas gráficos",
+      "Corrigidos problemas de interface na lista de jogadores recentes, placar de clãs e tela de resultados de PvE"
+     ]
+    }
+   }
+  },
+  {
    "gid": "trickcal:8616987",
    "appid": "trickcal",
    "game": "트릭컬 리바이브",
@@ -51086,7 +51209,7 @@
    }
   }
  ],
- "updated": 1798012905447,
+ "updated": 1798017415235,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
