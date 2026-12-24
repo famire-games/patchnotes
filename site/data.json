@@ -64,6 +64,114 @@
    }
   },
   {
+   "gid": "1852363463759141",
+   "appid": 236390,
+   "game": "워 썬더",
+   "date": 1798112677,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759141",
+   "origTitle": "Update 2.63.0.42",
+   "title": "워 썬더 업데이트 2.63.0.42",
+   "summary": "워 썬더 업데이트 2.63.0.42가 적용되어 항공기, 전투 레이팅, 인터페이스 및 그래픽 등에 다양한 변경 사항과 수정 사항이 적용되었습니다. 지상 전투 및 핵 에스컬레이션의 핵 타격 항공기가 ☢F-16CM으로 변경되었으며, F/A-18E, F/A-18F 및 여러 탑티어 항공기의 전투 레이팅과 무장 관련 개조 사항이 조정되었습니다. 또한 조종석 빗물 효과, 사운드, 각종 버그가 수정되었습니다.",
+   "highlights": [
+    "지상 전투의 핵 타격 항공기가 ☢F-16CM으로 교체되었습니다.",
+    "F/A-18E, F/A-18F, Typhoon FGR.4, Su-30SM, J-10C 등 여러 항공기의 전투 레이팅(BR)이 조정되었습니다.",
+    "조종석 시점에서 빗물이 얇은 수막을 형성하여 시야를 흐리게 하는 효과가 추가되었습니다.",
+    "플레어 및 채프 전개 시 조종석 내부 전용 사운드가 추가되었습니다.",
+    "ARM 튜토리얼 임무를 이제 개조 창에서 실행할 수 있습니다."
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "공대지 미사일(ASM)을 조준점으로 발사할 수 있었던 버그가 수정되었습니다.",
+    "격납고에서 보조 무장 메뉴를 열 때 선택한 무장 프리셋과 다른 프리셋이 표시되던 버그가 수정되었습니다.",
+    "일부 트로피 보상 설명에 HTML 태그가 노출되던 버그가 수정되었습니다.",
+    "지상 아케이드 전투 시작 전 카운트다운 중에 항공기 아이콘이 표시되지 않던 버그가 수정되었습니다.",
+    "카고 포트 맵의 도로 표지판에 그래픽 아티팩트가 발생하던 버그가 수정되었습니다."
+   ],
+   "i18n": {
+    "en": {
+     "title": "War Thunder Update 2.63.0.42",
+     "summary": "Update 2.63.0.42 brings various changes and bug fixes to aircraft, battle ratings, interfaces, and graphics in War Thunder. The nuclear strike aircraft in Ground Battles and Nuclear Escalation has been replaced with the ☢F-16CM, and battle ratings and modifications for aircraft like F/A-18E, F/A-18F, Typhoon, Su-30, and J-10C have been adjusted. Additionally, cockpit rain effects, sound improvements, and various bug fixes were implemented.",
+     "highlights": [
+      "The ☢F-16A ADF nuclear strike aircraft in Ground Battles was replaced with the ☢F-16CM.",
+      "Battle ratings for several aircraft including F/A-18E, F/A-18F, Typhoon FGR.4, Su-30SM, and J-10C have been adjusted.",
+      "Raindrops now leave a thin film of water on the cockpit canopy, realistically blurring the view.",
+      "Deploying flares and chaff in the cockpit view now features a dedicated cockpit sound.",
+      "The ARM tutorial mission can now be launched via the modifications window."
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed a bug that allowed ASMs to be launched at aiming points.",
+      "Fixed a bug where aircraft occasionally displayed a different weapon preset in the hangar secondary weapons menu.",
+      "Fixed a bug causing HTML tags to appear in some trophy reward descriptions.",
+      "Fixed a bug preventing aircraft icons from displaying during the countdown in Ground Arcade Battles.",
+      "Fixed visual artifacts on road markings on the Cargo Port map with certain graphics settings."
+     ]
+    },
+    "ja": {
+     "title": "ウォーサンダー アップデート 2.63.0.42",
+     "summary": "ウォーサンダーにアップデート 2.63.0.42が適用され、航空機、バトルレーティング、インターフェース、グラフィックなどに様々な変更と修正が行われました。地上戦および核エスカレーションの核攻撃機が☢F-16CMに変更され、F/A-18E、F/A-18F、Su-30SMなどのバトルレーティングや武装改造が調整されました。さらに、コックピットの雨粒エフェクトやサウンド、多数の不具合が修正されました。",
+     "highlights": [
+      "地上戦の核攻撃機が☢F-16CMに変更されました。",
+      "F/A-18E、F/A-18F、Typhoon FGR.4、Su-30SM、J-10Cなどの航空機のバトルレーティング（BR）が調整されました。",
+      "コックピットのキャノピーに雨粒が薄い水の膜を作り、リアルに視界をぼかすエフェクトが追加されました。",
+      "コックピット視点でのフレアおよびチャップの投下音に専用のサウンドが追加されました。",
+      "ARMチュートリアルミッションを改造画面から起動できるようになりました。"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "ASMが照準地点に向けて発射できてしまう不具合を修正しました。",
+      "格納庫でサブ兵装メニューを開いた際、選択したものとは異なる兵装プリセットが表示されることがある不具合を修正しました。",
+      "一部のトロフィー報酬の説明にHTMLタグが表示される不具合を修正しました。",
+      "地上アーケードバトル開始時のカウントダウン中に航空機アイコンが表示されない不具合を修正しました。",
+      "特定の設定でカーゴポートマップの道路標示にビジュアルアーティファクトが発生する不具合を修正しました。"
+     ]
+    },
+    "zh": {
+     "title": "战争雷霆 更新 2.63.0.42",
+     "summary": "《战争雷霆》发布了 2.63.0.42 更新，对载具、战斗全重、界面和图形进行了多项调整与修复。地面战斗与核危机模式中的核打击飞机已替换为 ☢F-16CM，同时 F/A-18E、F/A-18F 以及多款战机的战斗全重与挂载改装件进行了调整。此外，更新还带来了座舱雨滴效果、音效优化以及多项漏洞修复。",
+     "highlights": [
+      "地面战斗中的核打击飞机已更换为 ☢F-16CM。",
+      "调整了 F/A-18E、F/A-18F、Typhoon FGR.4、Su-30SM、J-10C 等多款战机的战斗全重（BR）。",
+      "雨滴现在会在座舱盖上留下薄薄的水膜，从座舱内部观看时会逼真地模糊视线。",
+      "在座舱视角下投放红外诱饵弹和干扰箔片现在拥有专属的音效。",
+      "现在可以通过改装件窗口直接启动 ARM 教程任务。"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了空地导弹可以向瞄准点发射的漏洞。",
+      "修复了机库中打开副武器菜单时，飞机偶尔显示与所选不同的武器预设的漏洞。",
+      "修复了部分奖杯奖励描述中出现 HTML 标签的漏洞。",
+      "修复了陆战街机模式战斗倒计时期间无法显示飞机图标的漏洞。",
+      "修复了在特定图形设置下，货运港口地图道路标线出现视觉伪影的漏洞。"
+     ]
+    },
+    "pt": {
+     "title": "Atualização 2.63.0.42 do War Thunder",
+     "summary": "A atualização 2.63.0.42 traz várias alterações e correções de bugs para aeronaves, índices de batalha (BR), interfaces e gráficos no War Thunder. A aeronave de ataque nuclear em Batalhas Terrestres e Escalada Nuclear foi substituída pela ☢F-16CM, e os BRs e modificações de aeronaves como F/A-18E, F/A-18F, Typhoon, Su-30 e J-10C foram ajustados. Além disso, efeitos de chuva no cockpit, melhorias de som e correções de bugs foram implementados.",
+     "highlights": [
+      "A aeronave de ataque nuclear ☢F-16A ADF em Batalhas Terrestres foi substituída pela ☢F-16CM.",
+      "Os índices de batalha de várias aeronaves, incluindo F/A-18E, F/A-18F, Typhoon FGR.4, Su-30SM e J-10C, foram ajustados.",
+      "Gotas de chuva agora deixam uma fina película de água no canopy do cockpit, embaçando a visão de forma realista.",
+      "O lançamento de flares e chaff na visão do cockpit agora possui seu próprio som dedicado.",
+      "A missão tutorial de ARM agora pode ser iniciada através da janela de modificações."
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um bug que permitia que mísseis ASM fossem lançados em pontos de mira.",
+      "Corrigido um bug que fazia com que uma aeronave exibisse ocasionalmente um predefinição de arma diferente da selecionada no menu de armas secundárias no hangar.",
+      "Corrigido um bug que fazia com que tags HTMLaparecessem nas descrições de recompensas de alguns troféus.",
+      "Corrigido um bug que impedia que os ícones das aeronaves fossem exibidos durante a contagem regressiva em Batalhas Terrestres Arcade.",
+      "Corrigido um bug que causava artefatos visuais nas marcações de estrada no mapa Porto de Carga ao usar certas configurações gráficas."
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463758542",
    "appid": 2767030,
    "game": "마블 라이벌즈",
@@ -52021,7 +52129,7 @@
    }
   }
  ],
- "updated": 1798102960662,
+ "updated": 1798112810708,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
