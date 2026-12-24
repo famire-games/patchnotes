@@ -64,6 +64,187 @@
    }
   },
   {
+   "gid": "1852363463758518",
+   "appid": 1282270,
+   "game": "스트리노바",
+   "date": 1798101000,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463758518",
+   "origTitle": "December 17, 2026, Update Announcement",
+   "maint": {
+    "s": 1797465600,
+    "e": 1797490800
+   },
+   "ev": {
+    "s": 1797490800,
+    "e": 1805957940
+   },
+   "title": "스트리노바 12월 17일 업데이트 안내",
+   "summary": "신규 무기 '플래시'가 추가되었으며 돌발 모드 콘텐츠 및 슈퍼스트링 밸런스가 조정되었습니다. 또한 겨울 축제 테마 맵과 다양한 신규 이벤트가 시작됩니다.",
+   "highlights": [
+    "신규 현악 에너지 저격총 '플래시' 추가",
+    "돌발 모드 신규 카드 및 탤런트 조정",
+    "폴라 연구소, 설경 구역, 바람의 마을 겨울 축제 테마 적용",
+    "다양한 슈퍼스트링 캐릭터 밸런스 조정",
+    "레전더리 셀렉션 III 및 돌발 보급 페이즈 IV 이벤트 개최",
+    "헤르메스 '인지 재구성 - 별빛의 예언' 상점 오픈"
+   ],
+   "buffs": [
+    "라빈 액티브 및 전술 스킬 피해량 증가",
+    "이베트 액티브 스킬 빙하지대 생성 피해량 증가",
+    "미셸 액티브, 전술, 얼티밋 스킬 성능 상향",
+    "치요 얼티밋 스킬 피해량 증가",
+    "메레디스 액티브 및 얼티밋 스킬 피해량 증가",
+    "오드리 전술 스킬 피해량 증가",
+    "유기리 패시브 스킬 반경 및 피해량 상향"
+   ],
+   "nerfs": [
+    "밍 얼티밋 스킬 임시 방어구 흡수 효율 감소",
+    "마라 패시브 힐 효율 및 얼티밋 스킬 지속시간 감소",
+    "마델레나 얼티밋 스킬 폭발 피해량 감소",
+    "카나미 얼티밋 스킬 에너지 소모량 증가",
+    "플라비아 액티브 스킬 쿨타임 증가",
+    "바이모 액티브 스킬 쿨타임 환급 효율 감소"
+   ],
+   "fixes": [
+    "치요 각성 3 피해량이 비정상적으로 낮던 문제 수정",
+    "갈라테아 텔레포트 시전 시간 변경사항이 적용되지 않던 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Strinova December 17 Update Announcement",
+     "summary": "A new String Energy sniper rifle 'Flash' has been added, alongside Outbreak mode updates and character balance adjustments. Winter Festival themed maps and multiple new events are now live.",
+     "highlights": [
+      "Added new String Energy Sniper Rifle - Flash",
+      "Outbreak gameplay updates with 6 new cards and talent adjustments",
+      "Winter Festival decorations added to Polar Research Institute, Snowveil District, and Windy Town",
+      "Superstring character balance adjustments",
+      "Legendary Selection III and Outbreak Supply Phase IV events",
+      "Hermes Cognitive Reconstruction - Starlit Prophecy draw pool open"
+     ],
+     "buffs": [
+      "Lawine Active and Tactical skill damage increased",
+      "Yvette Active skill ice field generation damage increased",
+      "Michele Active, Tactical, and Ultimate skill stats improved",
+      "Chiyo Ultimate skill damage increased",
+      "Meredith Active and Ultimate skill damage increased",
+      "Audrey Tactical skill damage increased",
+      "Yugiri Passive skill radius and damage increased"
+     ],
+     "nerfs": [
+      "Ming Ultimate skill temporary armor absorption efficiency decreased",
+      "Mara Passive healing efficiency and Ultimate duration decreased",
+      "Maddelena Ultimate explosion damage decreased",
+      "Kanami Ultimate energy cost increased",
+      "Flavia Active skill cooldown increased",
+      "Bai Mo Active skill cooldown refund efficiency decreased"
+     ],
+     "fixes": [
+      "Fixed an issue where Chiyo's Awaken 3 damage was abnormally low",
+      "Fixed an issue where Galatea's teleport cast time change had not taken effect"
+     ]
+    },
+    "ja": {
+     "title": "スト리노바 12月17日アップデートのお知らせ",
+     "summary": "新武器「フラッシュ」の実装に加え、アウトブレイクモードの更新やキャラクターのバランス調整が行われました。ウィンターフェスティバル仕様のマップや様々なイベントが開催されます。",
+     "highlights": [
+      "新武器・弦エネルギー狙撃銃「フラッシュ」追加",
+      "アウトブレイクモードのアップデートとタレント調整",
+      "ポーラー研究所、スノーベイル地区、ウィンドタウンに冬祭りテーマの装飾を追加",
+      "スーパーストリングキャラクターのバランス調整",
+      "レジェンダリーセレクションIIIおよびアウトブレイク補給フェーズIVの開催",
+      "ヘルメス「認知再構成・星明かりの予言」ガチャプールオープン"
+     ],
+     "buffs": [
+      "ラヴィーネのアクティブおよび戦術スキルのダメージ増加",
+      "イヴェットのアクティブスキルの氷原生成ダメージ増加",
+      "ミシェルのアクティブ、戦術、究極スキルの性能上方修正",
+      "チヨの究極スキルダメージ増加",
+      "メレディスのアクティブおよび究極スキルダメージ増加",
+      "オードリーの戦術スキルダメージ増加",
+      "ユギリのパッシブスキルの半径とダメージ増加"
+     ],
+     "nerfs": [
+      "ミングの究極スキル一時アーマー吸収効率減少",
+      "マラのパッシブ回復効率および究極スキル持続時間減少",
+      "マッデレナの究極スキル爆発ダメージ減少",
+      "カナミの究極スキルエネルギーコスト増加",
+      "フラヴィアのアクティブスキルクールタイム増加",
+      "バイモのアクティブスキルクールタイム還元効率減少"
+     ],
+     "fixes": [
+      "チヨの覚醒3のダメージが異常に低かった不具合を修正",
+      "ガラテアのテレポート詠唱時間の変更が適用されていなかった不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "卡拉彼之星 12月17日更新公告",
+     "summary": "全新弦能狙击枪“闪”登场，突围玩法及超弦体平衡性进行调整。冬季节日主题地图上线，多项全新活动同步开启。",
+     "highlights": [
+      "新增武器 弦能狙击枪-闪",
+      "突围玩法更新，新增6张卡牌及天赋调整",
+      "极地研究所、雪veil区、风之小镇限时加入冬季节日氛围地图",
+      "超弦体平衡性调整",
+      "传奇甄选III与突围补给第四期活动开启",
+      "赫尔墨斯“认知重构-星光预言”卡池开放"
+     ],
+     "buffs": [
+      "拉维妮娅主动技能与战术技能伤害提高",
+      "伊薇特主动技能冰面生成伤害提高",
+      "米歇尔主动技能、战术技能及终极技能数值提升",
+      "千岁终极技能伤害提高",
+      "梅瑞狄斯主动技能与终极技能伤害提高",
+      "奥黛丽战术技能伤害提高",
+      "夕雾被动技能范围与伤害提高"
+     ],
+     "nerfs": [
+      "明终极技能临时护甲吸收效率下调",
+      "玛拉被动技能治疗效率及终极技能持续时间下调",
+      "玛德蕾娜终极技能爆炸伤害下调",
+      "kanami终极技能能量消耗增加",
+      "弗拉维娅主动技能冷却时间增加",
+      "白墨主动技能冷却返还效率下调"
+     ],
+     "fixes": [
+      "修复了千岁觉醒3伤害异常偏低的问题",
+      "修复了加拉蒂亚此前传送施法时间调整未生效的问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização de Strinova de 17 de dezembro",
+     "summary": "Uma nova arma de precisão de energia de corda 'Flash' foi adicionada, junto com atualizações no modo Surto e ajustes de equilíbrio de personagens. Mapas temáticos de Festival de Inverno e novos eventos já estão disponíveis.",
+     "highlights": [
+      "Adicionada nova arma de precisão de energia de corda - Flash",
+      "Atualizações de jogabilidade do Surto com 6 novas cartas e ajustes de talentos",
+      "Decorações de Festival de Inverno adicionadas ao Instituto de Pesquisa Polar, Distrito Véu de Neve e Vila Ventosa",
+      "Ajustes de balanceamento dos personagens Superstring",
+      "Eventos de Seleção Lendária III e Suprimento de Surto Fase IV",
+      "Piscina de recrutamento de Reconstrução Cognitiva - Profecia Estelar de Hermes aberta"
+     ],
+     "buffs": [
+      "Dano da habilidade ativa e tática de Lawine aumentado",
+      "Dano de geração de campo de gelo da habilidade ativa de Yvette aumentado",
+      "Estatísticas das habilidades ativa, tática e ultimate de Michele melhoradas",
+      "Dano da habilidade ultimate de Chiyo aumentado",
+      "Dano das habilidades ativa e ultimate de Meredith aumentado",
+      "Dano da habilidade tática de Audrey aumentado",
+      "Raio e dano da habilidade passiva de Yugiri aumentados"
+     ],
+     "nerfs": [
+      "Eficiência de absorção de armadura temporária da ultimate de Ming reduzida",
+      "Eficiência de cura passiva e duração da ultimate de Mara reduzidas",
+      "Dano de explosão da ultimate de Maddelena reduzido",
+      "Custo de energia da ultimate de Kanami aumentado",
+      "Tempo de recarga da habilidade ativa de Flavia aumentado",
+      "Eficiência de reembolso de recarga da habilidade ativa de Bai Mo reduzida"
+     ],
+     "fixes": [
+      "Corrigido um problema em que o dano do Despertar 3 de Chiyo estava anormalmente baixo",
+      "Corrigido um problema em que a alteração no tempo de lançamento de teletransporte de Galatea não havia entrado em vigor"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463756992",
    "appid": 304930,
    "game": "언턴드",
@@ -51728,7 +51909,7 @@
    }
   }
  ],
- "updated": 1798074098253,
+ "updated": 1798102013112,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
