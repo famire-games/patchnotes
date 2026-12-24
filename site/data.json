@@ -64,6 +64,118 @@
    }
   },
   {
+   "gid": "1852363463758542",
+   "appid": 2767030,
+   "game": "마블 라이벌즈",
+   "date": 1798101702,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463758542",
+   "origTitle": "Marvel Rivals Version 20261224 Patch Notes",
+   "ev": {
+    "s": 1798102800,
+    "e": 1800583200
+   },
+   "title": "마블 라이벌즈 2026년 12월 24일 패치 노트",
+   "summary": "신규 상점 상품, 스톰의 성스러운 하늘 번들 한정 복귀, 팝 앤 윈 이벤트 및 겨울 선물 이벤트가 추가되었습니다. 또한 여러 영웅, 맵, 시스템의 버그가 수정되고 최적화되었습니다.",
+   "highlights": [
+    "아이언맨, 엠마 프로스트, 투명 인간의 신규 상점 크로마 및 궁극기 시각 효과 추가",
+    "스톰의 '성스러운 하늘 번들' 한정 기간 복귀 및 품질 업그레이드",
+    "겨울 선물 이벤트: 타임스퀘어 크리스마스 트리를 통해 매일 유닛과 감정 표현 획득",
+    "나이트크롤러, 드라큘라, 블랙 위도우 등 영웅 관련 버그 수정",
+    "18 대 18 모드 및 커스텀 토너먼트 방 관련 시스템 최적화"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "나이트크롤러의 궁극기 추적 텔레포트 사용 시 적 스폰 실내로 떨어지던 문제 수정",
+    "드라큘라의 붉은 회오리가 방패를 든 적을 추적하지 못하던 버그 수정",
+    "블랙 위도우 관전 모드에서 궁극기 사용 후 스코프 해제 시 카메라가 흔들리던 문제 수정",
+    "타임스퀘어 대형 화면에 소리가 나지 않던 문제 수정",
+    "영웅 선택 화면에서 영웅을 선택하거나 확정할 수 없었던 간헐적 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Marvel Rivals Version 20261224 Patch Notes",
+     "summary": "New store items, the limited-time return of Storm's Sacred Skies Bundle, the Pop & Win event, and the Winter Gift event have been added. Additionally, various hero, map, and system bug fixes and optimizations were implemented.",
+     "highlights": [
+      "New store chromas and Ultimate Ability VFX for Iron Man, Emma Frost, and Invisible Woman",
+      "Limited-time return and quality upgrade for Storm's Sacred Skies Bundle",
+      "Winter Gift event: interact with the Times Square Christmas tree to get Units and an emote",
+      "Bug fixes for heroes including Nightcrawler, Dracula, and Black Widow",
+      "System optimizations including 18 VS. 18 mode and custom tournament room fixes"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed Nightcrawler's Ultimate follow-up teleport dropping him inside the enemy spawn room",
+      "Fixed Dracula's Crimson Vortex failing to track enemies raising a shield",
+      "Fixed Black Widow spectator camera jolting abnormally when unscoping after firing her Ultimate",
+      "Fixed giant screen in Times Square playing without audio",
+      "Fixed occasional issue on Hero Select screen where players couldn't select or lock in a hero"
+     ]
+    },
+    "ja": {
+     "title": "マーベル・ライバルズ バージョン20261224 パッチノート",
+     "summary": "新しいストアアイテム、ストームの「聖天の空」バンドルの期間限定復帰、ポップ＆ウィンイベント、ウィンターギフトイベントが追加されました。さらに、ヒーロー、マップ、システムの様々なバグ修正と最適化が行われました。",
+     "highlights": [
+      "アイアンマン、エマ・フロスト、インビジブル・ウーマンの新ストアクロマとウルトVFX追加",
+      "ストームの「聖天の空」バンドルの期間限定復帰と品質アップグレード",
+      "ウィンターギフトイベント：タイムズスクエアのクリスマスツリーでユニットとエモートを獲得",
+      "ナイトクロウラー、ドラキュラ、ブラック・ウィドウなどのヒーローのバグ修正",
+      "18対18モードやカスタムトーナメントルームのシステム最適化"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "ナイトクロウラーのウルトのテレポートで敵のスポーンルーム内に落下する問題を修正",
+      "ドラキュラのクリムゾン・ボルテックスがシールドを展開した敵を追尾しないバグを修正",
+      "ブラック・ウィドウの観戦モードでウルト使用後のスコープ解除時にカメラが異常に揺れる問題を修正",
+      "タイムズスクエアの巨大画面で音声が出なかった問題を修正",
+      "ヒーロー選択画面でヒーローを選択またはロックインできないことがある問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "漫威争锋 20261224 版本更新说明",
+     "summary": "新增了商城物品、暴风女“圣空”礼包限时返场、“扭蛋乐”活动以及冬季礼物活动。此外，还对多位英雄、地图和系统进行了错误修复与优化。",
+     "highlights": [
+      "新增钢铁侠、艾玛·弗罗斯特、隐形女侠的商城新色调与终极技能特效",
+      "暴风女“圣空”礼包限时返场并进行全面品质升级",
+      "冬季礼物活动：与时代广场圣诞树互动可获取代币和表情",
+      "修复了夜行者、德古拉、黑寡妇等英雄相关错误",
+      "优化了18v18模式及自定义锦标赛房间系统"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了夜行者终极技能传送可能导致其掉入敌方复活室的问题",
+      "修复了德古拉的猩红漩涡无法追踪举盾敌人的漏洞",
+      "修复了黑寡妇观战视角在终极技能开镜后取消时镜头异常抖动的问题",
+      "修复了时代广场巨型屏幕播放时没有声音的问题",
+      "修复了英雄选择界面中偶尔无法选择或锁定英雄的问题"
+     ]
+    },
+    "pt": {
+     "title": "Notas do Patch de Marvel Rivals - Versão 20261224",
+     "summary": "Novos itens na loja, o retorno por tempo limitado do Pacote Céus Sagrados da Tempestade, o evento Pop & Win e o evento Presente de Inverno foram adicionados. Além disso, várias correções de bugs e otimizações de heróis, mapas e sistemas foram implementadas.",
+     "highlights": [
+      "Novas Cromas de loja e efeitos visuais de Habilidade Suprema para Homem de Ferro, Emma Frost e Mulher Invisível",
+      "Retorno por tempo limitado e atualização de qualidade do Pacote Céus Sagrados da Tempestade",
+      "Evento Presente de Inverno: interaja com a árvore de Natal na Times Square para obter Unidades e um emote",
+      "Correções de bugs para heróis incluindo Noturno, Drácula e Viúva Negra",
+      "Otimizações de sistema, incluindo correções para o modo 18x18 e salas de torneio personalizadas"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um problema onde o teleporte da Suprema do Noturno podia fazê-lo cair dentro da sala de renascimento inimiga",
+      "Corrigido um bug onde o Vórtice Carmesim do Drácula falhava em rastrear inimigos com escudo",
+      "Corrigido um problema no modo espetador onde a câmera da Viúva Negra tremia ao sair da mira após a Suprema",
+      "Corrigido um problema onde a tela gigante na Times Square reproduzia sem áudio",
+      "Corrigido um problema ocasional na tela de seleção de heróis onde jogadores não conseguiam selecionar ou travar um herói"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463758518",
    "appid": 1282270,
    "game": "스트리노바",
@@ -51909,7 +52021,7 @@
    }
   }
  ],
- "updated": 1798102013112,
+ "updated": 1798102960662,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
