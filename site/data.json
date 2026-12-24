@@ -1,6 +1,69 @@
 {
  "items": [
   {
+   "gid": "maplestory-ev:1453",
+   "appid": "maplestory",
+   "game": "메이플스토리",
+   "date": 1798333200,
+   "url": "https://maplestory.nexon.com/News/Event/1453",
+   "origTitle": "스페셜 썬데이 메이플",
+   "ev": {
+    "s": 1798297200,
+    "e": 1798383599
+   },
+   "img": "https://file.nexon.com/NxFile/download/FileDownloader.aspx?oidFile=4692843479934435957",
+   "title": "스페셜 썬데이 메이플 이벤트 안내",
+   "summary": "메이플스토리에서 스페셜 썬데이 메이플 이벤트가 진행됩니다. 이벤트 기간은 2026년 12월 27일부터 2026년 12월 27일 오후 11시 59분까지입니다.",
+   "highlights": [
+    "스페셜 썬데이 메이플 이벤트 진행"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Special Sunday Maple Event Notice",
+     "summary": "The Special Sunday Maple event is being held in MapleStory. The event period is from December 27, 2026 to December 27, 2026, 11:59 PM.",
+     "highlights": [
+      "Special Sunday Maple event takes place"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "スペシャルサンデーメイプルイベントのご案内",
+     "summary": "メイプルストーリーにてスペシャルサンデーメイプルイベントが開催されます。イベント期間は2026年12月27日から2026年12月27日午後11時59分までです。",
+     "highlights": [
+      "スペシャルサンデーメイプルイベント開催"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "特别星期日冒险岛活动公告",
+     "summary": "冒险岛将进行特别星期日冒险岛活动。活动时间为2026年12月27日至2026年12月27日下午11点59分。",
+     "highlights": [
+      "举办特别星期日冒险岛活动"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Aviso do Evento Special Sunday Maple",
+     "summary": "O evento Special Sunday Maple está sendo realizado no MapleStory. O período do evento é de 27 de dezembro de 2026 a 27 de dezembro de 2026, às 23h59.",
+     "highlights": [
+      "Realização do evento Special Sunday Maple"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1852363463756992",
    "appid": 304930,
    "game": "언턴드",
@@ -51665,7 +51728,7 @@
    }
   }
  ],
- "updated": 1798063301887,
+ "updated": 1798074098253,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
