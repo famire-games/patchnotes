@@ -64,6 +64,119 @@
    }
   },
   {
+   "gid": "1852363463762609",
+   "appid": 236390,
+   "game": "워 썬더",
+   "date": 1798203336,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463762609",
+   "origTitle": "Update 2.63.0.47",
+   "title": "워 썬더 업데이트 2.63.0.47",
+   "summary": "워 썬더 업데이트 2.63.0.47이 적용되어 항공기 비행 안정성, 미사일 유도 채널, 지상 장비 탐지 거리 등이 개선되었습니다. 각종 버그 수정과 인터페이스 및 그래픽 관련 오류가 해결되었습니다.",
+   "highlights": [
+    "F-35 전용 변형 기종들의 요우 안정성 부족 문제 수정",
+    "AIM-9X Block 2, IRIS-T, R-74М2, ASRAAM, MICA IR 등 적외선 유도 미사일의 기만체 탐지 채널 각도 범위 증가",
+    "조종사가 지상 장비를 탐지할 수 있는 거리 증가 및 시야에서 사라진 후 15 동안 마크 유지",
+    "F-16CM 기만체 적재함에서 플레어만 나오고 채프가 나오지 않던 버그 수정",
+    "항공기 투하 자기 지뢰가 떨어질 때 떨리던 현상 수정"
+   ],
+   "buffs": [],
+   "nerfs": [
+    "AIM-9X Block 2, IRIS-T, R-74М2, ASRAAM, MICA IR, FB-10, PL-10, Python-5 미사일의 플레어 기만 효과가 더 넓은 각도에서 작용하여 회피가 용이해짐"
+   ],
+   "fixes": [
+    "'비관통' 및 '고폭탄 비관통' 데칼 획득 후 빈 팝업 창이 나타나던 버그 수정",
+    "관전 모드에서 인터페이스를 숨긴 후 다시 표시되지 않던 버그 수정",
+    "특정 그래픽 카드 사용 시 Linux 그래픽 설정에서 FSR 옵션이 누락되던 버그 수정",
+    "컨트롤러 사용 중 폭탄이나 미사일 재목표 설정 시 폭탄/미사일 카메라 시점이 항공기 기수 방향으로 재조정되던 버그 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "War Thunder Update 2.63.0.47",
+     "summary": "Update 2.63.0.47 for War Thunder brings improvements to aircraft yaw stability, missile countermeasure detection ranges, and ground vehicle spotting distances for pilots. Various bug fixes for interfaces, graphics, and controls have also been implemented.",
+     "highlights": [
+      "Corrected insufficient yaw stability on F-35 variants",
+      "Increased angular range of countermeasure detection channel for advanced AAMs like AIM-9X Block 2, IRIS-T, and R-74М2, making them easier to evade with flares",
+      "Increased ground vehicle detection range for pilots; detected targets remain marked for 15 seconds after being lost from sight",
+      "Fixed F-16CM countermeasure loadout having only flares and no chaff",
+      "Fixed falling dropped magnetic mines twitching"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "Advanced AAMs (AIM-9X Block 2, IRIS-T, R-74М2, ASRAAM, MICA IR, FB-10, PL-10, Python-5) can now be disrupted by flares from a wider range of angles"
+     ],
+     "fixes": [
+      "Fixed empty popup window appearing after acquiring 'Non-penetration' and 'Non-penetration HE' decals",
+      "Fixed interface not displaying again after hiding it in spectator mode",
+      "Fixed FSR missing from anti-aliasing options in Linux graphics settings with certain GPUs",
+      "Fixed Bomb/Missile Camera View realigning with aircraft nose when retargeting with a controller"
+     ]
+    },
+    "ja": {
+     "title": "War Thunder アップデート 2.63.0.47",
+     "summary": "『War Thunder』のアップデート2.63.0.47が配信され、航空機のヨー安定性の修正、ミサイルの妨害対策検知範囲の拡大、パイロットによる地上車両の探知距離の延長が行われました。その他、インターフェースやグラフィック、コントロールに関する様々なバグが修正されました。",
+     "highlights": [
+      "F-35（全バリエーション）の不十分なヨー安定性を修正",
+      "AIM-9X Block 2、IRIS-T、R-74М2、ASRAAM、MICA IRなどの対空ミサイルの妨害対策検知チャンネルの角度範囲を拡大し、フレアでの回避が容易に",
+      "パイロットが地上車両を検知できる距離を延長し、視界から外れた後も15秒間ターゲットのマークが持続",
+      "F-16CMのカウンターメジャーにチャフがなくフレアのみになっていたバグを修正",
+      "航空機から投下された磁気機雷が落下中に痙攣するように揺れていたバグを修正"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "AIM-9X Block 2、IRIS-T、R-74М2、ASRAAM、MICA IR、FB-10、PL-10、Python-5などのミサイルは、より広い角度からフレアによる追尾妨害を受けやすくなった"
+     ],
+     "fixes": [
+      "「非貫通」および「HE弾非貫通」デカール獲得後に空のポップアップウィンドウが表示されるバグを修正",
+      "観戦モードでインターフェースを非表示にした後、再表示できなくなるバグを修正",
+      "特定のグラフィックボードを使用しているLinuxのグラフィック設定でFSRのオプションが欠落していたバグを修正",
+      "コントローラー使用時に爆弾やミサイルの再ターゲットを試みた際、爆弾／ミサイルカメラビューが航空機の機首に再整列してしまうバグを修正"
+     ]
+    },
+    "zh": {
+     "title": "战争雷霆 更新 2.63.0.47",
+     "summary": "战争雷霆发布了 2.63.0.47 更新，修复了航空机偏航稳定性、增加了先进导弹的干扰弹探测角度范围，并提升了飞行员发现地面载具的距离。同时修复了多项界面、图形以及控制相关的漏洞。",
+     "highlights": [
+      "修正了 F-35（所有型号）偏航稳定性不足的问题",
+      "增加了 AIM-9X Block 2、IRIS-T、R-74М2、ASRAAM、MICA IR、FB-10、PL-10、Python-5 等导弹干扰弹探测通道的角度范围，使其更容易被热焰弹干扰",
+      "增加了飞行员探测地面载具的距离，目标丢失视野后仍会标记 15 秒",
+      "修复了 F-16CM 诱饵弹配置只有热焰弹而没有箔条的漏洞",
+      "修复了飞机投掷的磁性水雷在下落时抽搐的问题"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "AIM-9X Block 2、IRIS-T、R-74М2、ASRAAM、MICA IR 等导弹现在更容易被更广角度的干扰弹破坏追踪，从而更容易躲避"
+     ],
+     "fixes": [
+      "修复了完成任务获得“非贯通”和“高爆弹非贯通”贴花后出现空白弹出窗口的漏洞",
+      "修复了在观战模式下隐藏界面后无法再次显示的漏洞",
+      "修复了在 Linux 下使用某些显卡时图形设置中缺少 FSR 选项的漏洞",
+      "修复了使用手柄尝试重新锁定炸弹或导弹时，炸弹/导弹摄像机视角与飞机机头重新对齐的漏洞"
+     ]
+    },
+    "pt": {
+     "title": "War Thunder Atualização 2.63.0.47",
+     "summary": "A atualização 2.63.0.47 do War Thunder traz melhorias na estabilidade de guinada de aeronaves, aumento no alcance de detecção de contramedidas em mísseis e ampliação da distância de avistamento de veículos terrestres por pilotos. Várias correções de bugs de interface, gráficos e controles também foram aplicadas.",
+     "highlights": [
+      "Corrigida a estabilidade de guinada insuficiente nas variantes do F-35",
+      "Aumentado o alcance angular do canal de detecção de contramedidas de mísseis avançados como AIM-9X Block 2, IRIS-T, R-74М2, facilitando a evasão com flares",
+      "Aumentado o alcance em que pilotos podem detectar veículos terrestres; alvos detectados continuam marcados por 15 segundos após perderem o campo de visão",
+      "Corrigido bug que fazia a carga de contramedidas do F-16CM ter apenas flares e nenhum chaff",
+      "Corrigido bug que fazia minas magnéticas lançadas por aeronaves tremerem ao cair"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "Mísseis como AIM-9X Block 2, IRIS-T, R-74М2, ASRAAM, MICA IR, FB-10, PL-10 e Python-5 agora podem ter seu rastreamento perturbado por flares a partir de uma gama maior de ângulos"
+     ],
+     "fixes": [
+      "Corrigido bug que exibia uma janela pop-up vazia após obter os decalques 'Não-penetração' e 'Não-penetração HE'",
+      "Corrigido bug que impedia a interface de ser exibida novamente após ser ocultada no modo espectador",
+      "Corrigido bug que causava a ausência do FSR nas opções de anti-aliasing nas configurações gráficas no Linux com certas placas de vídeo",
+      "Corrigido bug que fazia a visão da câmera de bomba/míssil realinhar com o nariz da aeronave ao tentar retargetar usando um controle"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463759141",
    "appid": 236390,
    "game": "워 썬더",
@@ -52129,7 +52242,7 @@
    }
   }
  ],
- "updated": 1798112810708,
+ "updated": 1798204605781,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
