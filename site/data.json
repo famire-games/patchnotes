@@ -177,6 +177,89 @@
    }
   },
   {
+   "gid": "1852363463762588",
+   "appid": 2073620,
+   "game": "아레나 브레이크아웃: 인피니트",
+   "date": 1798202827,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463762588",
+   "origTitle": "Christmas gift for all! Season 8: Undercurrent Launches January 5!",
+   "title": "아레나 브레이크아웃: 인피니트 시즌 8: 언더커런트 업데이트 안내",
+   "summary": "아레나 브레이크아웃: 인피니트 시즌 8: 언더커런트는 2027년 1월 5일에 출시되는 역대 최대 규모의 업데이트입니다. 신규 맵인 TV 스테이션 랩과 베이 에어, 개편된 반동 시스템, 신규 무기 및 장비, 짚라인과 오토바이 등의 이동 수단이 추가됩니다.",
+   "highlights": [
+    "신규 맵 'TV 스테이션 랩' 및 '베이 에어' 추가",
+    "자동 반동 보정이 제거된 신규 반동 시스템 및 건플레이 업그레이드",
+    "Evolys LMG, M1887 샷건 등 신규 무기 및 탄약 추가",
+    "신규 모드 '듀오 작전', '무인지대(PvE)', '1v1 결투' 추가",
+    "짚라인 및 오토바이 이동 수단 추가",
+    "문 상호작용 및 연막탄 관통 효과 개선"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Arena Breakout: Infinite Season 8: Undercurrent Update",
+     "summary": "Arena Breakout: Infinite Season 8: Undercurrent launches on January 5, 2027, bringing the biggest update ever to the game. It introduces two new maps (TV Station Lab and Bay Area), a reworked recoil system, new weapons and gear, Duos Op, and traversal options like ziplines and motorcycles.",
+     "highlights": [
+      "New maps: TV Station Lab and Bay Area",
+      "New recoil system removing automatic recoil compensation",
+      "New weapons, ammo, and gear including Evolys LMG and M1887 Shotgun",
+      "New modes: Duos Op, No Man's Land PvE, and 1v1 Showdown",
+      "New traversal options: Ziplines and Motorcycles",
+      "Improved door mechanics and smoke interaction"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": " Arena Breakout: Infinite シーズン8：アンダーカレント アップデート",
+     "summary": "Arena Breakout: Infiniteのシーズン8「アンダーカレント」が2027年1月5日に開幕します。新マップ「TVステーション・ラボ」や「ベイエリア」、刷新された反動システム、新武器や装備、新モードなどが追加される過去最大規模のアップデートです。",
+     "highlights": [
+      "新マップ「TVステーション・ラボ」と「ベイエリア」を追加",
+      "自動反動補正を削除した新しい反動システムとガンプレイのアップグレード",
+      "Evolys LMGやM1887ショットガンなどの新武器・弾薬・装備を追加",
+      "新モード「デュ오作戦」「ノーマンズランド（PvE）」「1v1ショーダウン」を追加",
+      "ジップラインやオートバイなどの新機能を追加",
+      "ドアの双方向操作と煙の相互作用を改善"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "暗区突围：无限 第8赛季：暗流更新公告",
+     "summary": "《暗区突围：无限》第8赛季“暗流”将于2027年1月5日上线，带来游戏史上最大规模的更新。本次更新推出了两个全新地图（电视台实验室和海湾地区）、全新的后坐力系统、新武器与装备、双人行动模式以及滑索和摩托车等新功能。",
+     "highlights": [
+      "新地图：电视台实验室与海湾地区",
+      "全新后坐力系统，移除了自动后坐力补偿",
+      "新增Evolys轻机枪、M1887霰弹枪等武器及装备",
+      "新增双人行动、无人区（PvE）及1v1对决模式",
+      "新增滑索和摩托车移动方式",
+      "改进了双向门交互和烟雾弹穿透机制"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização da Temporada 8: Sob 코 Correnteza de Arena Breakout: Infinite",
+     "summary": "A Temporada 8: Sob a Correnteza de Arena Breakout: Infinite chega em 5 de janeiro de 2027, trazendo a maior atualização já lançada para o jogo. Ela introduz dois novos mapas (Laboratório da Estação de TV e Área da Baía), um sistema de recuo reformulado, novas armas e equipamentos, além de opções de locomoção como tirolesas e motocicletas.",
+     "highlights": [
+      "Novos mapas: Laboratório da Estação de TV e Área da Baía",
+      "Novo sistema de recuo sem compensação automática de recuo",
+      "Novas armas, munições e equipamentos, incluindo a metralhadora Evolys e a escopeta M1887",
+      "Novos modos de jogo: Operação em Duopólio, Terra de Ninguém (PvE) e Confronto 1v1",
+      "Novas mecânicas de locomoção: Tirolesas e Motocicletas",
+      "Melhorias nas interações com portas e fumaça"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1852363463759141",
    "appid": 236390,
    "game": "워 썬더",
@@ -52242,7 +52325,7 @@
    }
   }
  ],
- "updated": 1798204605781,
+ "updated": 1798206401152,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
