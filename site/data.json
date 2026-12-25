@@ -64,6 +64,158 @@
    }
   },
   {
+   "gid": "1852363463762696",
+   "appid": 3564740,
+   "game": "연운십육성 (Where Winds Meet)",
+   "date": 1798205917,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463762696",
+   "origTitle": "Version 2.5 Optimization and Fixes Announcement (December 25)",
+   "maint": {
+    "s": 1796907600,
+    "e": 1796925600
+   },
+   "title": "연운십육성 12월 패치 및 최적화 안내",
+   "summary": "연운십육성에서 다양한 무공 밸런스 조정, 협동 및 경쟁 모드 개선, 그리고 헤어 염색 및 의상 관리 시스템이 대폭 업그레이드되었습니다.",
+   "highlights": [
+    "무공 밸런스 조정: 버들잎 부채, 하늘베기 건틀릿 등 일부 무공의 선후딜 및 경직 시간 조정",
+    "경쟁 모드 편의성: 투기장 1대1 매치 중 특성 인터페이스 이용 가능 및 탈주 페널티 도입",
+    "외형 시스템 확장: 헤어 염색에 그라데이션 및 하이라이트 기능 추가, 의상 세트 슬롯 7개에서 12개로 확장",
+    "탈것 및 무공 휠 추가: 손쉽게 탈것과 의상 세트를 전환할 수 있는 휠 기능 도입",
+    "전투 모드 추가: 훈련 테라스에서 재진진허 전투 연습 지원"
+   ],
+   "buffs": [
+    "천진창: '소번수' 사용 시 시전 중 패기 및 60% 피해 감소 효과 추가",
+    "해탈삭: 특수기 '분토' 사용 시 은혜의 증표 1개 회복",
+    "파진도: '혼소' 강화 상태 진입 시간 단축 및 피해량 50% 증가",
+    "천균권: '천상포'의 활력 소모량 80에서 30으로 감소"
+   ],
+   "nerfs": [
+    "천공삭: 패시브 기술 '포라: 갈라짐'의 피해량 감소",
+    "반약선: 기 모으기 기술 '조조'의 지속 피해 중 기(Qi) 피해량 대폭 감소"
+   ],
+   "fixes": [
+    "강호 전술 매치 메이킹 성공 후 매치가 시작되지 않던 문제 수정",
+    "업데이트 후 캐릭터 화장 설정이 비정상적으로 작동하던 문제 수정",
+    "청주 전초기지: 암파 섬에서 캐릭터 의상 모델이 누락되던 문제 수정",
+    "영웅의 경지: 지평선 차트 보스의 우산 관련 스킬 모델 표시 문제 수정",
+    "우주를 품은 컵 시나리오 포즈에서 컵 모델이 누락되던 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Where Winds Meet December Patch and Optimizations",
+     "summary": "Where Winds Meet has received comprehensive updates featuring martial arts balance adjustments, arena and social system improvements, and major upgrades to the hair dyeing and outfit management features.",
+     "highlights": [
+      "Martial Arts Adjustments: Combat timing and stagger durations adjusted for Willowbend Fan, Skystrike Gauntlets, and other weapons.",
+      "Arena Improvements: Matchmaking quality-of-life updates, abandon penalties, and training terrace simulation modes added.",
+      "Customization Upgrades: Gradient and highlight options added to hair dyeing, and outfit slots expanded from 7 to 12.",
+      "Quick Access Wheels: New Outfit Plan and Mount wheels for fast switching during exploration.",
+      "Transdust Ruins Updates: Combat mechanics adjustments and Relic Stand displays."
+     ],
+     "buffs": [
+      "Heavenquaker Spear: Casting Sober Sorrow grants Tenacity and 60% Damage Reduction.",
+      "Unfettered Rope Dart: Casting Burn and Bury restores 1 Token of Gratitude.",
+      "Phalanxbane Blade: Soul Burning enters enhanced state faster and deals 50% more damage.",
+      "Celestial Seize: Vitality cost reduced from 80 to 30."
+     ],
+     "nerfs": [
+      "Skygrasp Rope Dart: Reduced damage of Snaring Lash: Sever.",
+      "Panacea Fan: Significantly reduced Qi damage portion of Morning Drizzle over-time effect."
+     ],
+     "fixes": [
+      "Fixed an issue where matches failed to start after successful matchmaking in Jianghu Tactics.",
+      "Fixed an issue where character makeup settings functioned abnormally after updating.",
+      "Fixed missing character outfit models in Qingzhou Outpost: Murkwave Isle.",
+      "Fixed umbrella-related skill model display issues for the boss in Hero's Realm: Horizon's Chart.",
+      "Fixed a missing cup model in the Cosmos in a Cup scenario pose."
+     ]
+    },
+    "ja": {
+     "title": "燕雲十六声 12月パッチおよび最適化のお知らせ",
+     "summary": "『燕雲十六声』にて、武学のバランス調整、アリーナやソーシャル機能の改善、そして髪の染色や衣装管理システムの大型アップデートが実施されました。",
+     "highlights": [
+      "武学バランス調整：柳の葉の扇や破天のガントレットなどのスキル発動タイミングと硬直時間を調整",
+      "アリーナの改善：1v1アリーナでのマッチング中タレント画面利用や、放棄ペナルティの導入",
+      "カスタマイズ強化：髪の染色にグラデーション・ハイライト機能を追加し、衣装プラン枠を7個から12個に拡張",
+      "クイックホイール機能：探索中に素早く衣装や乗り物を切り替えられるホイールを追加",
+      "塵埃の遺跡の更新：戦闘メカニズムの調整や遺物スタンドの設置に対応"
+     ],
+     "buffs": [
+      "天震槍：武技「清き悲しみ」発動時に頑強と60%のダメージ軽減効果を付与",
+      "拘束なき縄矢：特殊技「焚身埋葬」使用時に感謝の印を1個回復",
+      "破陣刀：強化状態への移行時間を短縮し、ダメージを50%増加",
+      "天の捕縛：活力の消費量を80から30に減少"
+     ],
+     "nerfs": [
+      "天空の縄矢：連携スキルのダメージを減少",
+      "万薬の扇：チャージスキルの継続気ダメージを大幅に減少"
+     ],
+     "fixes": [
+      "江湖戦術でマッチング成功後に試合が開始しない不具合を修正",
+      "アップデート後、キャラクターのメイク設定が正常に機能しない不具合を修正",
+      "青州前哨基地：暗波島でキャラクターの衣装モデルが消える不具合を修正",
+      "英雄の境界：地平線のチャートのボスにおける傘スキルのモデル表示不具合を修正",
+      "「杯中の宇宙」のシナリオポーズでカップモデルが消える不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "燕云十六声 12月版本更新与优化公告",
+     "summary": "《燕云十六声》迎来了全面的版本更新，包含多项武学平衡性调整、竞技与社交系统优化，以及发型染色和外观管理功能的大幅升级。",
+     "highlights": [
+      "武学平衡调整：对柳叶扇、破天铁拳等武器的技能释放时机与硬直时间进行优化",
+      "竞技与社交优化：1v1竞技场匹配中支持升级天赋，并新增中途退赛惩罚机制",
+      "外观系统升级：发型染色新增渐变与挑染功能，外观方案槽位从7个扩展至12个",
+      "便捷转盘功能：新增外观方案转盘与坐骑转盘，大世界中可快速切换",
+      "尘埃遗迹更新：调整战斗机制，新增遗迹展台摆放功能"
+     ],
+     "buffs": [
+      "震天枪：施放武技时获得霸体和60%减伤效果",
+      "无拘绳镖：施放特殊技恢复1个知恩符",
+      "破阵刀：缩短进入强化状态所需时间，伤害提高50%",
+      "天罡擒拿：活力消耗从80降至30"
+     ],
+     "nerfs": [
+      "天穹绳镖：降低相关技能伤害",
+      "百草扇：大幅降低蓄力技持续气势伤害"
+     ],
+     "fixes": [
+      "修复了江湖战术匹配成功后比赛未能开始的问题",
+      "修复了更新后角色捏脸设置异常的问题",
+      "修复了青州前哨：暗波岛角色外观模型丢失的问题",
+      "修复了英雄本中BOSS伞相关技能模型显示问题",
+      "修复了场景动作中杯子模型丢失的问题"
+     ]
+    },
+    "pt": {
+     "title": "Where Winds Meet: Atualização e Otimizações de Dezembro",
+     "summary": "Where Winds Meet recebeu uma atualização abrangente trazendo ajustes de balanceamento de artes marciais, melhorias em modos competitivos e grandes melhorias no sistema de tintura de cabelo e gerenciamento de trajes.",
+     "highlights": [
+      "Ajustes de Artes Marciais: Tempo de interrupção e duração de atordoamento ajustados para o Leque de Salgueiro, Manoplas dos Céus e outras armas.",
+      "Melhorias na Arena: Facilidades durante o pareamento 1v1, penalidades por abandono e novas opções na Terra de Treinamento.",
+      "Atualizações de Customização: Opções de gradiente e mechas adicionadas à tintura de cabelo, e espaços de trajes expandidos de 7 para 12.",
+      "Rodas de Acesso Rápido: Novas rodas de planos de trajes e montarias para trocas rápidas durante a exploração.",
+      "Atualizações nas Ruínas de Poeira: Ajustes de mecânicas de combate e exibição de relíquias."
+     ],
+     "buffs": [
+      "Lança Abalamundos: Concede Tenacidade e 60% de Redução de Dano ao conjurar a habilidade.",
+      "Dardo Amarrado Livre: Conjuração agora restaura 1 Símbolo de Gratidão.",
+      "Lâmina Antifraqueza: Entra no estado aprimorado mais rápido e causa 50% a mais de dano.",
+      "Captura Celestial: Custo de Vitalidade reduzido de 80 para 30."
+     ],
+     "nerfs": [
+      "Dardo do Céu: Reduzido o dano de habilidades específicas.",
+      "Leque Panaceia: Reduzido significativamente o dano de Qi da habilidade de carga."
+     ],
+     "fixes": [
+      "Corrigido um problema onde as partidas falhavam ao iniciar após o pareamento em Táticas Jianghu.",
+      "Corrigido um problema onde as configurações de maquiagem funcionavam de forma anormal após a atualização.",
+      "Corrigido o desaparecimento de modelos de trajes na Ilha das Ondas Sombrias.",
+      "Corrigido problema de exibição de modelo de habilidades de guarda-chuva do chefe no Reino dos Heróis.",
+      "Corrigido o modelo ausente da xícara na pose de cenário Cosmos em uma Xícara."
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463762609",
    "appid": 236390,
    "game": "워 썬더",
@@ -52325,7 +52477,7 @@
    }
   }
  ],
- "updated": 1798206401152,
+ "updated": 1798207320411,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
