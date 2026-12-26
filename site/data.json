@@ -64,6 +64,119 @@
    }
   },
   {
+   "gid": "1852363463765816",
+   "appid": 3932890,
+   "game": "이스케이프 프롬 타르코프",
+   "date": 1798302077,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463765816",
+   "origTitle": "Update 1.4.0.0",
+   "title": "업데이트 1.4.0.0 및 시즌 2: UNTAR Control 시작",
+   "summary": "이스케이프 프롬 타르코프 업데이트 1.4.0.0이 적용되어 시즌 2: UNTAR Control이 시작되었습니다. 새로운 시즌 모디파이어, 배틀 패스, 신규 지역 'End of the Line'과 보스 'Povodyr'가 추가되었으며, 다중 아이템 이동 및 문맥 메뉴 무기 모드 설정 등의 편의성 개선이 이루어졌습니다.",
+   "highlights": [
+    "시즌 2: UNTAR Control 개시 및 글로벌/개인 모디파이어 추가",
+    "새로운 UNTAR Control 배틀 패스 출시 (아카이브 기능 추가)",
+    "신규 멀티레벨 벙커 지역 'End of the Line' 및 신규 보스 'Povodyr' 추가",
+    "창고 내 다중 아이템 선택 및 그룹 이동 기능 추가",
+    "문맥 메뉴를 통한 무기 발사 모드, 조준경, 전술 장치 모드 설정 기능 추가",
+    "EFT: Arena와 PvP 시즌 간 진행도 동기화 기능 추가"
+   ],
+   "buffs": [
+    "Smart PMCs 모디파이어로 스킬 경험치 25% 빠르게 획득 가능"
+   ],
+   "nerfs": [
+    "장비 보험 가입 불가 (Peacekeeper의 개인 모디파이어 제외)",
+    "의료품, 식량, 대형 배낭, 폭발물 물량 감소 및 대부분의 상인 판매 중지",
+    "탈출구 제한 및 유저 스시브 부활 대기시간 대폭 증가"
+   ],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Update 1.4.0.0 & Season 2: UNTAR Control",
+     "summary": "Escape from Tarkov Update 1.4.0.0 has arrived, launching Season 2: UNTAR Control. This update introduces new seasonal modifiers, a Battle Pass, the new 'End of the Line' location, boss Povodyr, and quality-of-life features such as multi-item selection and context menu weapon mode settings.",
+     "highlights": [
+      "Season 2: UNTAR Control started with global and personal modifiers",
+      "New UNTAR Control Battle Pass available with archive system",
+      "New location 'End of the Line' and new boss Povodyr added",
+      "Added ability to select multiple items and move them as a group in stash",
+      "Weapon fire modes, sight settings, and tactical device modes selectable via context menu",
+      "Synchronization between EFT: Arena and PvP Season implemented"
+     ],
+     "buffs": [
+      "Smart PMCs modifier grants 25% faster skill experience gain"
+     ],
+     "nerfs": [
+      "Gear cannot be insured through traders (except via Peacekeeper's personal modifier)",
+      "Supply shortage of medical items, provisions, large backpacks, and explosives from most traders",
+      "Extract limitations and significantly increased Player Scav respawn timer at the start of the season"
+     ],
+     "fixes": []
+    },
+    "ja": {
+     "title": "アップデート 1.4.0.0 ＆ シーズン2：UNTAR Control",
+     "summary": "Escape from Tarkovのアップデート1.4.0.0が配信され、シーズン2「UNTAR Control」が開始されました。新たなシーズンモディファイア、バトルパス、新ロケーション「End of the Line」、ボス「Povodyr」が追加され、複数アイテムの選択移動やコンテキストメニューでの武器モード変更などの改善が行われました。",
+     "highlights": [
+      "シーズン2「UNTAR Control」開始、グローバルおよびパーソナルモディファイアの追加",
+      "新バトルパスの登場とアーカイブ機能の実装",
+      "新ロケーション「End of the Line」および新ボス「Povodyr」の追加",
+      "Stash内での複数アイテム選択およびグループ移動機能の追加",
+      "コンテキストメニューを通じた武器の発射モード、照準器、戦術デバイスモードの選択機能",
+      "EFT: ArenaとPvPシーズンの進行状況同期機能の実装"
+     ],
+     "buffs": [
+      "Smart PMCsモディファイアによりスキル経験値の獲得速度が25%上昇"
+     ],
+     "nerfs": [
+      "トレーダーを通じた装備の保険適用不可（Peacekeeperの個人モディファイアを除く）",
+      "医療品、食料、大型バックパック、爆発物の物資不足により大半のトレーダーで購入不可",
+      "脱出地点の制限およびプレイヤーScavのリスポーンタイマーの大幅な延長"
+     ],
+     "fixes": []
+    },
+    "zh": {
+     "title": "更新 1.4.0.0 与 2赛季：UNTAR Control",
+     "summary": "《逃离塔科夫》现已发布 1.4.0.0 更新，开启了第 2 赛季：UNTAR Control。本次更新带来了全新的赛季词条、战令、新地图“End of the Line”以及首领 Povodyr，并加入了多选物品移动、通过右键菜单设置武器模式等诸多优化功能。",
+     "highlights": [
+      "开启第 2 赛季：UNTAR Control，引入全局与个人词条",
+      "推出全新的 UNTAR Control 战令及战令归档系统",
+      "新增大型多层地堡地图“End of the Line”及新首领 Povodyr",
+      "在仓库中新增多选物品并进行群组移动的功能",
+      "可通过右键上下文菜单选择武器开火模式、瞄具及战术设备模式",
+      "实现 EFT: Arena 与 PvP 赛季之间的进度同步"
+     ],
+     "buffs": [
+      "“Smart PMCs”词条使技能经验获取速度提升 25%"
+     ],
+     "nerfs": [
+      "无法通过商人为装备购买保险（Peacekeeper的个人词条除外）",
+      "医疗物资、食品、大背包及爆炸物供应短缺，多数商人不再出售",
+      "撤离点受限，且赛季初玩家 Scav 复活冷却时间显著增加"
+     ],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização 1.4.0.0 e Temporada 2: UNTAR Control",
+     "summary": "A Atualização 1.4.0.0 de Escape from Tarkov chegou, dando início à Temporada 2: UNTAR Control. A atualização traz novos modificadores sazonais, um Passe de Batalha, a nova localização 'End of the Line', o chefe Povodyr e melhorias de qualidade de vida, como seleção de múltiplos itens e ajustes de modo de arma pelo menu de contexto.",
+     "highlights": [
+      "Início da Temporada 2: UNTAR Control com modificadores globais e pessoais",
+      "Novo Passe de Batalha do UNTAR Control disponível com sistema de arquivo",
+      "Adicionada a nova localização 'End of the Line' e o novo chefe Povodyr",
+      "Adicionada a capacidade de selecionar múltiplos itens e movê-los em grupo no esconderijo",
+      "Modos de disparo, miras e dispositivos táteis selecionáveis pelo menu de contexto",
+      "Sincronização entre EFT: Arena e a Temporada PvP implementada"
+     ],
+     "buffs": [
+      "O modificador Smart PMCs concede ganho de experiência de habilidade 25% mais rápido"
+     ],
+     "nerfs": [
+      "Equipamentos não podem ser insured (segurados) através dos traders (com exceção do modificador pessoal do Peacekeeper)",
+      "Escassez de suprimentos médicos, provisões, mochilas grandes e explosivos na maioria dos traders",
+      "Limitações de extração e aumento significativo no tempo de reaparecimento do Scav de Jogador"
+     ],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1852363463762696",
    "appid": 3564740,
    "game": "연운십육성 (Where Winds Meet)",
@@ -52477,7 +52590,7 @@
    }
   }
  ],
- "updated": 1798207320411,
+ "updated": 1798305399333,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
