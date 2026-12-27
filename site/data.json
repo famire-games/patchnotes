@@ -1,6 +1,79 @@
 {
  "items": [
   {
+   "gid": "1852363463769470",
+   "appid": 3224770,
+   "game": "우마무스메 프리티 더비",
+   "date": 1798408836,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463769470",
+   "origTitle": "New Story Event—Why Your Blossom Blooms Brightest",
+   "title": "신규 스토리 이벤트 'Why Your Blossom Blooms Brightest' 개최",
+   "summary": "'Why Your Blossom Blooms Brightest' 스토리 이벤트가 개최되어 새로운 스토리를 감상하고 이벤트 포인트를 모아 전용 서포트 카드와 무지개 수정 조각 등을 획득할 수 있습니다. 또한, 새로운 승부복을 착용한 ★3 트레이너 메지로 알단과 사쿠라 치요노 오의 스포트라이트 스카우트와 나이스 네이처, 메지로 맥퀸의 신규 SSR 서포트 카드가 등장합니다.",
+   "highlights": [
+    "스토리 이벤트 'Why Your Blossom Blooms Brightest' 개최",
+    "이벤트 포인트 보상으로 전용 서포트 카드 및 무지개 수정 조각 획득",
+    "★3 메지로 알단, 사쿠라 치요노 오 스포트라이트 스카우트 진행",
+    "신규 SSR 서포트 카드 나이스 네이처, 메지로 맥퀸 등장"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "New Story Event: Why Your Blossom Blooms Brightest",
+     "summary": "Experience a brand-new story and collect Event Points to earn an exclusive Support Card, Rainbow Crystal Shards, and more in the Why Your Blossom Blooms Brightest story event. In addition, Spotlight Scouts featuring 3-star trainees Mejiro Ardan and Sakura Chiyono O in new racewear, along with new SSR Support Cards for Nice Nature and Mejiro McQueen, are now available.",
+     "highlights": [
+      "Story Event 'Why Your Blossom Blooms Brightest' begins",
+      "Collect Event Points for exclusive Support Cards and Rainbow Crystal Shards",
+      "Spotlight Scouts for 3-star Mejiro Ardan and Sakura Chiyono O",
+      "New SSR Support Cards featuring Nice Nature and Mejiro McQueen"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "新しいストーリーイベント「Why Your Blossom Blooms Brightest」開催",
+     "summary": "ストーリーイベント「Why Your Blossom Blooms Brightest」が開催され、新しいストーリーを楽しんでイベントptを集めることで、限定サポートカードや虹の結晶の破片などを獲得できます。また、新しい勝負服を着た★3育成ウマ娘のメジロアルダンとサクラチヨノオーのピックアップスカウトや、ナイスネイチャとメジロマックイーンの新SSRサポートカードが登場します。",
+     "highlights": [
+      "ストーリーイベント「Why Your Blossom Blooms Brightest」開催",
+      "イベントpt報酬で限定サポートカードや虹の結晶の破片を獲得",
+      "★3メジロアルダン、サクラチヨノオーのピックアップスカウト実施",
+      "新SSRサポートカードとしてナイスネイチャ、メジロマックイーンが登場"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "全新剧情活动“Why Your Blossom Blooms Brightest”开启",
+     "summary": "全新剧情活动“Why Your Blossom Blooms Brightest”现已开启，玩家可以通过体验新剧情并收集活动Pt来获得专属支援卡、彩虹晶石碎片等奖励。此外，穿戴全新赛服的3星马娘目白阿尔丹与樱花千代王迎来聚光灯招募，同时还有ナ이스ネイチャ（优秀素质）与目白麦昆的全新SSR支援卡登场。",
+     "highlights": [
+      "开启剧情活动“Why Your Blossom Blooms Brightest”",
+      "收集活动Pt可获取专属支援卡及彩虹晶石碎片",
+      "3星马娘目白阿尔丹与樱花千代王开启聚光灯招募",
+      "全新SSR支援卡优秀素质与目白麦昆登场"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Novo Evento de História: Why Your Blossom Blooms Brightest",
+     "summary": "Assista a uma história inédita e colete Pontos de Evento para ganhar um Cartão de Suporte exclusivo, Fragmentos de Cristal Arco-Íris e muito mais no evento de história Why Your Blossom Blooms Brightest. Além disso, confira os Recrutamentos em Destaque para as trainees de 3 estrelas Mejiro Ardan e Sakura Chiyono O com novas roupas de corrida, bem com novos Cartões de Suporte SSR de Nice Nature e Mejiro McQueen.",
+     "highlights": [
+      "Evento de história 'Why Your Blossom Blooms Brightest' iniciado",
+      "Colete Pontos de Evento para Cartão de Suporte exclusivo e Fragmentos de Cristal Arco-Íris",
+      "Recrutamentos em Destaque para Mejiro Ardan e Sakura Chiyono O de 3 estrelas",
+      "Novos Cartões de Suporte SSR de Nice Nature e Mejiro McQueen"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "maplestory-ev:1453",
    "appid": "maplestory",
    "game": "메이플스토리",
@@ -52590,7 +52663,7 @@
    }
   }
  ],
- "updated": 1798305399333,
+ "updated": 1798410701547,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
