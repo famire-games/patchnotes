@@ -111,17 +111,17 @@ jobs:
           BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
           BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
         run: node notify.mjs || echo "notify failed"
-      # 예전 주소(famire-games.github.io/patchnotes)는 새 주소로 넘기기만 함 (사이트는 Cloudflare Pages: patchworkgg.pages.dev) — 코드 push 때만
+      # 예전 주소(famire-games.github.io/patchnotes)는 새 주소로 넘기기만 함 (사이트는 Cloudflare Pages: patchworkgg.com) — 코드 push 때만
       - name: redirect pages
         if: github.event_name == 'push'
         run: |
           mkdir -p _redirect
           for f in site/*.html; do n=$(basename "$f"); cat > "_redirect/$n" <<HTML
           <!doctype html><meta charset="utf-8"><title>Patchwork</title>
-          <link rel="canonical" href="https://patchworkgg.pages.dev/$n">
-          <meta http-equiv="refresh" content="0;url=https://patchworkgg.pages.dev/$n">
-          <script>location.replace('https://patchworkgg.pages.dev/$n'+location.search+location.hash)</script>
-          <a href="https://patchworkgg.pages.dev/$n">patchworkgg.pages.dev</a>
+          <link rel="canonical" href="https://patchworkgg.com/$n">
+          <meta http-equiv="refresh" content="0;url=https://patchworkgg.com/$n">
+          <script>location.replace('https://patchworkgg.com/$n'+location.search+location.hash)</script>
+          <a href="https://patchworkgg.com/$n">patchworkgg.com</a>
           HTML
           done
           cp _redirect/index.html _redirect/404.html

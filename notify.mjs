@@ -11,7 +11,7 @@ const db = JSON.parse(fs.readFileSync(new URL('site/data.json', DIR), 'utf8'));
 if (process.env.WAIT_DEPLOY === '1') {
   const t0 = Date.now(); let ok = false;
   while (Date.now() - t0 < 8 * 60e3) {
-    try { const v = await (await fetch('https://patchworkgg.pages.dev/ver.json?t=' + Date.now(), { cache: 'no-store' })).json(); if (v.updated >= db.updated) { ok = true; break; } } catch {}
+    try { const v = await (await fetch('https://patchworkgg.com/ver.json?t=' + Date.now(), { cache: 'no-store' })).json(); if (v.updated >= db.updated) { ok = true; break; } } catch {}
     await sleep(15000);
   }
   console.log(ok ? '사이트 배포 확인 ' + Math.round((Date.now() - t0) / 1000) + '초' : '사이트 배포 확인 못 함(8분) — 그래도 보냄');
@@ -28,7 +28,7 @@ if (process.env.WAIT_DEPLOY === '1') {
   const day = t => t ? new Date(t * 1000).toISOString().slice(0, 10) : '?';
   const embed = i => ({
     title: (`[${i.game}] ${i.title}`).slice(0, 250),
-    url: i.full?.ko ? 'https://patchworkgg.pages.dev/ko/p/' + PIDd(i).replace(/[^A-Za-z0-9_-]/g, '_').slice(0, 120) : 'https://patchworkgg.pages.dev/?lang=ko&p=' + encodeURIComponent(PIDd(i)),
+    url: i.full?.ko ? 'https://patchworkgg.com/ko/p/' + PIDd(i).replace(/[^A-Za-z0-9_-]/g, '_').slice(0, 120) : 'https://patchworkgg.com/?lang=ko&p=' + encodeURIComponent(PIDd(i)),
     description: [i.maint && `🛠 점검 ${new Date(i.maint.s * 1000).toISOString().slice(0, 16).replace('T', ' ')} UTC`,
       i.ev && `📅 이벤트 ${day(i.ev.s)} ~ ${day(i.ev.e)}`, i.summary, i.full?.ko && `📋 바뀐 점 전체 ${i.full.ko}개를 한국어로 정리했습니다`].filter(Boolean).join('\n').slice(0, 1500),
     color: i.coupons ? 0x2fbf71 : i.ev ? 0x9b6cff : i.maint ? 0xe0a030 : 0x5aa9ff,
@@ -86,7 +86,7 @@ if (process.env.WAIT_DEPLOY === '1') {
     const one = i => {
       const t = en(i) || i, L = en(i) ? '' : '/ko';
       const g = (en(i) && db.names?.[i.game]?.en) || i.game;
-      return { g, title: t.title, summary: t.summary || '', url: `https://patchworkgg.pages.dev${L}/p/${FILEo(i)}` };
+      return { g, title: t.title, summary: t.summary || '', url: `https://patchworkgg.com${L}/p/${FILEo(i)}` };
     };
     let bsky = null;
     if (BH && BP) try {

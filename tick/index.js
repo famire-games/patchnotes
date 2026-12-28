@@ -24,7 +24,7 @@ export default {
   async fetch(req, env) {
     const url = new URL(req.url), origin = req.headers.get('origin') || '';
     const allowed = env.ORIGINS.split(',').includes(origin);
-    const cors = { 'access-control-allow-origin': allowed ? origin : 'https://patchworkgg.pages.dev', vary: 'origin' };
+    const cors = { 'access-control-allow-origin': allowed ? origin : 'https://patchworkgg.com', vary: 'origin' };
     if (url.pathname === '/hit' && req.method === 'POST') {
       if (!allowed) return new Response(null, { status: 403 });
       // 같은 접속에서 1분에 40번까지 (이 서버 인스턴스 메모리에서만, 저장 안 함)

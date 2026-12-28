@@ -13,7 +13,7 @@ crons = ["*/15 * * * *"]
 [vars]
 REPO = "famire-games/patchnotes"
 WORKFLOW = "daily.yml"
-ORIGINS = "https://patchworkgg.pages.dev,https://famire-games.github.io,http://localhost:8765"
+ORIGINS = "https://patchworkgg.com,https://patchworkgg.pages.dev,https://famire-games.github.io,http://localhost:8765"
 
 [[d1_databases]]
 binding = "DB"

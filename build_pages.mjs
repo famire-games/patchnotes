@@ -3,7 +3,7 @@
 import fs from 'fs';
 process.env.TZ = 'UTC';   // 날짜 표시를 서버(Actions)와 같게 — 내 PC(한국 시간)에서 만들면 날짜가 하루씩 달라져 페이지가 전부 바뀜
 const DIR = new URL('./site/', import.meta.url);
-const BASE = 'https://patchworkgg.pages.dev';
+const BASE = 'https://patchworkgg.com';
 const db = JSON.parse(fs.readFileSync(new URL('data.json', DIR)));
 const LANGS = ['en', 'ko', 'ja', 'zh', 'pt'];
 const HL = { en: 'en', ko: 'ko', ja: 'ja', zh: 'zh-Hans', pt: 'pt-BR' };
@@ -162,5 +162,5 @@ if (process.env.INDEXNOW) {
   const KEY = 'c873a8ede0ab23209b77dc951359c790';
   const fresh = oldLocs.size ? urls.flatMap(([p, a]) => a.map(L => `${BASE}${pre(L)}${p}`)).filter(u => !oldLocs.has(u)) : [];
   if (fresh.length) for (const ep of ['https://api.indexnow.org/indexnow', 'https://searchadvisor.naver.com/indexnow'])
-    try { const r = await fetch(ep, { method: 'POST', headers: { 'content-type': 'application/json; charset=utf-8' }, body: JSON.stringify({ host: 'patchworkgg.pages.dev', key: KEY, keyLocation: `${BASE}/${KEY}.txt`, urlList: fresh }) }); console.log('IndexNow', ep, r.status, fresh.length); } catch (e) { console.error('IndexNow', e.message); }
+    try { const r = await fetch(ep, { method: 'POST', headers: { 'content-type': 'application/json; charset=utf-8' }, body: JSON.stringify({ host: 'patchworkgg.com', key: KEY, keyLocation: `${BASE}/${KEY}.txt`, urlList: fresh }) }); console.log('IndexNow', ep, r.status, fresh.length); } catch (e) { console.error('IndexNow', e.message); }
 }
