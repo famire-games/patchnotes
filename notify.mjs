@@ -45,7 +45,29 @@ if (process.env.WAIT_DEPLOY === '1') {
     } catch (e) { console.error('디스코드 실패', e.message); }
     await sleep(1200);
   };
+  // 게임별 공지 채널: 서버에 "타르코프-패치" 처럼 게임 별명(games.json nick)이 들어간 공지 채널이 있으면 그 게임 새 글을 거기에도 올리고 발행
+  // → 다른 서버가 그 채널만 팔로우하면 그 게임 소식만 받아 감. 채널은 사용자가 만들고, 여기서는 이름으로 찾기만 함
+  const GCH = {};
+  if (BOT && news.length) try {
+    const nick = JSON.parse(fs.readFileSync(new URL('games.json', DIR), 'utf8')).filter(g => g.nick), guild = JSON.parse(fs.readFileSync(new URL('discord_roles.json', DIR), 'utf8')).guild;
+    if (news.some(i => nick.some(g => g.name === i.game))) {
+      const r = await fetch(`https://discord.com/api/v10/guilds/${guild}/channels`, { headers: { authorization: 'Bot ' + BOT } });
+      if (r.ok) for (const c of await r.json()) { const g = c.type === 5 && nick.find(g => c.name.includes(g.nick)); if (g) GCH[g.name] = c.id; }
+      else console.error('디스코드 채널 목록 실패', r.status);
+    }
+  } catch (e) { console.error('디스코드 게임 채널 찾기 실패', e.message); }
+  const postCh = async (ch, i) => {
+    try {
+      const H = { 'content-type': 'application/json', authorization: 'Bot ' + BOT }, A = `https://discord.com/api/v10/channels/${ch}/messages`;
+      const r = await fetch(A, { method: 'POST', headers: H, body: JSON.stringify({ embeds: [embed(i)] }) });
+      if (!r.ok) return console.error('디스코드 게임 채널 실패', r.status, (await r.text()).slice(0, 200));
+      const c = await fetch(`${A}/${(await r.json()).id}/crosspost`, { method: 'POST', headers: H });
+      if (!c.ok) console.error('디스코드 게임 채널 발행 실패', c.status, (await c.text()).slice(0, 200)); else console.log('디스코드 게임 채널 발행', i.game);
+    } catch (e) { console.error('디스코드 게임 채널 실패', e.message); }
+    await sleep(1200);
+  };
   for (const i of news) {
+    if (GCH[i.game]) await postCh(GCH[i.game], i);
     if (WP) await post(WP, i, true);   // 멘션은 #패치노트에서만 (두 번 울리지 않게)
     if (WE && (i.ev || i.coupons)) await post(WE, i, !WP);
   }
