@@ -28,7 +28,7 @@ const iso = t => new Date(t * 1000).toISOString();
 
 const CSS = `:root{--bg:#0f1115;--card:#171a21;--line:#262a33;--tx:#e6e8ec;--mute:#8a909c;--acc:#5aa9ff;--up:#4cc38a;--down:#ef6b6b}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.7 system-ui,"Malgun Gothic",sans-serif}
-header{border-bottom:1px solid var(--line)}.wrap{max-width:820px;margin:0 auto;padding:0 16px}.top{display:flex;gap:12px;align-items:center;padding:12px 0}
+header{border-bottom:1px solid var(--line)}.wrap{max-width:820px;margin:0 auto;padding:0 16px}.top{display:flex;gap:12px;align-items:center;padding:12px 16px}
 .top a{color:inherit;text-decoration:none;font-weight:700;font-size:19px}.top b{color:var(--acc)}.lg{margin-left:auto;font-size:13px}.lg a{color:var(--mute);font-size:13px;font-weight:400;margin-left:8px}
 main{padding:20px 16px 40px}h1{font-size:24px;line-height:1.35;margin:6px 0}.meta{color:var(--mute);font-size:13px}.meta a{color:var(--acc)}
 h2{font-size:16px;margin:24px 0 6px}.up{color:var(--up)}.down{color:var(--down)}li{color:#cfd3da}.hero{width:100%;border-radius:10px;margin:14px 0}
@@ -40,9 +40,15 @@ const AD = '<script async src="https://pagead2.googlesyndication.com/pagead/js/a
 const HIT = a => a == null ? '' : `<script>try{navigator.sendBeacon('https://patchnotes-tick.famire-patchnotes.workers.dev/hit',JSON.stringify({a:${JSON.stringify(String(a))}}))}catch(e){}</script>`;
 // 전체 정리(site/full/<글>.json, full.mjs 가 만듦): 공식 공지의 항목을 빠짐없이 옮긴 한국어 목록. 항목 앞 탭 수 = 들여쓰기
 const FULL = i => { try { const f = JSON.parse(fs.readFileSync(new URL(`full/${FILE(i)}.json`, DIR), 'utf8')); return f.ko?.length ? f : null; } catch { return null; } };
-const FULLCSS = 'main{word-break:keep-all;overflow-wrap:anywhere}.toc{display:flex;flex-wrap:wrap;gap:4px 16px;margin:10px 0 0;padding:0;font-size:14px}.toc a{color:var(--acc);text-decoration:none}h3{font-size:15px;margin:22px 0 4px;scroll-margin-top:12px}main ul ul{margin:2px 0 6px}main li{margin:3px 0}';
+const FULLCSS = 'main{word-break:keep-all;overflow-wrap:anywhere}.toc{display:flex;flex-wrap:wrap;gap:4px 16px;margin:10px 0 0;padding:0;font-size:14px}.toc a{color:var(--acc);text-decoration:none}h3{font-size:15px;margin:22px 0 4px;scroll-margin-top:12px}main ul ul{margin:2px 0 6px}main li{margin:3px 0}button.btn{border:0;font:inherit;font-weight:600;cursor:pointer;margin:10px 0 4px}';
+// 글 복사 단추: 전체 정리를 커뮤니티에 그대로 붙여 넣을 글로 만들어 복사 (제목 · 요약 · 바뀐 점 전부 · 맨 아래 원문과 이 페이지 주소)
+const COPY = `<script>(()=>{const b=document.getElementById('cp'),o=b.textContent;b.onclick=async()=>{const L=[b.dataset.t,'',document.querySelector('main>p:not(.meta)').textContent],w=(u,d)=>{for(const l of u.children){L.push('  '.repeat(d)+'- '+l.firstChild.textContent);for(const c of l.children)if(c.tagName==='UL')w(c,d+1)}};
+for(const e of document.querySelectorAll('#all~h3,#all~ul')){if(e.tagName==='H3')L.push('','■ '+e.textContent);else w(e,0)}
+L.push('','원문: '+b.dataset.u,'한국어 정리: '+document.querySelector('link[rel=canonical]').href,'※ AI로 번역해 정리한 글입니다. 뜻이 다르게 읽히면 원문이 맞습니다.');const x=L.join('\\n');let ok=true;
+try{await navigator.clipboard.writeText(x)}catch{const a=document.createElement('textarea');a.value=x;a.style.cssText='position:fixed;top:0;opacity:0';document.body.append(a);a.select();ok=document.execCommand('copy');a.remove()}
+b.textContent=ok?'복사했습니다':'복사하지 못했습니다';setTimeout(()=>b.textContent=o,2500)}})()</script>`;
 const tree = items => { let h = '', d = -1; for (const x of items) { const t = x.replace(/^\t+/, ''), k = Math.min(x.length - t.length, d + 1); if (k > d) h += '<ul>'; else h += '</li>' + '</ul></li>'.repeat(d - k); h += '<li>' + esc(t); d = k; } return h + '</li></ul>'.repeat(d + 1); };
-const fullHtml = (f, i) => `<h2 id="all">바뀐 점 전체 (${f.n}개)</h2><p class="meta">공식 공지의 항목을 빠짐없이 한국어로 옮기고 숫자와 이름을 원문과 대조했습니다.${f.miss ? ` 확인하지 못해 뺀 항목이 ${f.miss}개 있습니다.` : ''} 뜻이 다르게 읽히면 <a href="${esc(i.url)}" rel="nofollow noopener" target="_blank">원문</a>이 맞습니다.</p>${f.ko.length > 4 ? `<nav class="toc">${f.ko.map((s, k) => s.h ? `<a href="#s${k + 1}">${esc(s.h)}</a>` : '').join('')}</nav>` : ''}${f.ko.map((s, k) => `${s.h ? `<h3 id="s${k + 1}">${esc(s.h)}</h3>` : ''}${tree(s.items)}`).join('')}`;
+const fullHtml = (f, i, copyTitle) => `<h2 id="all">바뀐 점 전체 (${f.n}개)</h2><p class="meta">공식 공지의 항목을 빠짐없이 한국어로 옮기고 숫자와 이름을 원문과 대조했습니다.${f.miss ? ` 확인하지 못해 뺀 항목이 ${f.miss}개 있습니다.` : ''} 뜻이 다르게 읽히면 <a href="${esc(i.url)}" rel="nofollow noopener" target="_blank">원문</a>이 맞습니다.</p><button class="btn" id="cp" data-t="${esc(copyTitle)}" data-u="${esc(i.url)}">글 복사 (커뮤니티에 붙여 넣기)</button>${f.ko.length > 4 ? `<nav class="toc">${f.ko.map((s, k) => s.h ? `<a href="#s${k + 1}">${esc(s.h)}</a>` : '').join('')}</nav>` : ''}${f.ko.map((s, k) => `${s.h ? `<h3 id="s${k + 1}">${esc(s.h)}</h3>` : ''}${tree(s.items)}`).join('')}${COPY}`;
 function page({ L, path, alts, title, desc, body, ld, img, app, css = '' }) {
   const links = alts.map(a => `<link rel="alternate" hreflang="${HL[a]}" href="${BASE}${pre(a)}${path}">`).join('\n')
     + (alts.includes('en') ? `\n<link rel="alternate" hreflang="x-default" href="${BASE}${path}">` : '');
@@ -88,7 +94,7 @@ for (const i of items) {
     const body = `<div class="meta"><a href="${pre(L)}/g/${gslug(i)}">${esc(g)}</a> · <time datetime="${iso(i.date)}">${day(i.date, L)}</time></div>
 <h1>${esc(t.title)}</h1>${i.maint ? `<p class="meta"><b>UTC ${new Date(i.maint.s * 1000).toISOString().slice(0, 16).replace("T", " ")} ~ ${i.maint.e ? new Date(i.maint.e * 1000).toISOString().slice(11, 16) : "?"}</b></p>` : ""}${i.img ? `<img class="hero" src="${esc(i.img)}" alt="${esc(g)}" loading="lazy">` : ''}
 ${i.ev ? `<p class="meta"><b>${evd(i.ev.s, L)} ~ ${evd(i.ev.e, L)}</b></p>` : ''}${i.coupons ? `<h2>🎁 Coupon codes</h2><ul>${i.coupons.map(c => `<li><b><code>${esc(c.code)}</code></b> ${esc(c.reward[L] || c.reward.en || '')}${c.exp ? ' (~' + evd(c.exp, L) + ')' : ''}</li>`).join('')}</ul>` : ''}
-<p>${esc(t.summary)}</p>${sec(U.hl, t.highlights)}${sec(U.buff, t.buffs, 'up')}${sec(U.nerf, t.nerfs, 'down')}${sec(U.fix, t.fixes)}${f ? fullHtml(f, i) : ''}
+<p>${esc(t.summary)}</p>${sec(U.hl, t.highlights)}${sec(U.buff, t.buffs, 'up')}${sec(U.nerf, t.nerfs, 'down')}${sec(U.fix, t.fixes)}${f ? fullHtml(f, i, `[${nick || g}] ${t.title} (바뀐 점 ${f.n}개 전체)`) : ''}
 <a class="btn" href="/?lang=${L}&p=${encodeURIComponent(PID(i))}">${U.open}</a>
 <p class="meta">${U.src}: <a href="${esc(i.url)}" rel="nofollow noopener" target="_blank">${esc(i.origTitle)}</a></p>`;
     outP(pre(L) + path, page({ L, path, alts, title, desc: t.summary, body, img: i.img, app: i.appid, css: f ? FULLCSS : '',
