@@ -51,6 +51,7 @@ ul{margin:4px 0 8px;padding-left:20px}
 .box h3{font-size:13px;margin:0 0 2px}
 .up h3{color:var(--up)}.down h3{color:var(--down)}
 details summary{cursor:pointer;color:var(--mute);font-size:13px;margin-top:6px}
+.fl{word-break:keep-all;overflow-wrap:anywhere;margin:14px 0 4px;border-top:1px solid var(--line);padding-top:8px}.fl summary{color:var(--acc);font-size:15px;font-weight:600;margin:0}.fl h4{margin:16px 0 2px;font-size:14px}.fl ul ul{margin:2px 0 4px}.fl li{margin:2px 0;color:#cfd3da}.mb.fu{background:#2a3546;color:#a9cfff}
 a{color:var(--acc)}
 .foot{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:8px}.foot .src{margin:0;flex:1}.allp{background:var(--acc);color:#071425;border:0;border-radius:8px;padding:8px 14px;font:inherit;font-weight:600;cursor:pointer}
 .src{font-size:13px;margin-top:8px}
@@ -208,7 +209,14 @@ function closeDrawer(){$('drawer').classList.remove('open');$('shade').classList
 function MT(i){const m=i.maint;if(!m)return'';const f=t=>new Date(t*1000).toISOString().slice(11,16),s=new Date(m.s*1000);
  const d=(s.getUTCMonth()+1)+'/'+s.getUTCDate(),h=m.e?Math.round((m.e-m.s)/360)/10:'?';return T('maint_line',d,f(m.s),m.e?f(m.e):'?',h)}
 const fdt=t=>t?new Date(t*1000).toLocaleDateString(LOC,{month:'short',day:'numeric'}):'?';
-const BADGE=i=>(i.maint?'<span class="mb">'+T('maint')+'</span>':'')+(i.coupons?'<span class="mb cp">'+T('cp_b')+'</span>':'')+(i.ev?'<span class="mb ev">'+T('ev_b')+'</span>':'');
+// 전체 정리(한국어만): 공식 공지의 항목을 빠짐없이 옮긴 목록 /full/<글>.json — 누르면 그때 읽어 옴
+const FILEF=i=>String(i.gid||i.url).replace(/[\/.#$\[\]]/g,'_').slice(0,500).replace(/[^A-Za-z0-9_-]/g,'_').slice(0,120);
+const FTREE=a=>{let h='',d=-1;for(const x of a){const t=x.replace(/^\t+/,''),k=Math.min(x.length-t.length,d+1);h+=k>d?'<ul>':'</li>'+'</ul></li>'.repeat(d-k);h+='<li>'+esc(t);d=k}return h+'</li></ul>'.repeat(d+1)};
+const FULLBOX=i=>LANG==='ko'&&i.full&&i.full.ko?`<details class="fl" data-f="${FILEF(i)}" ontoggle="openFull(this)"><summary>바뀐 점 전체 보기 (${i.full.ko}개)</summary><div>불러오는 중…</div></details>`:'';
+async function openFull(d){if(!d.open||d.dataset.ok)return;d.dataset.ok=1;const b=d.querySelector('div');
+ try{const f=await(await fetch('/full/'+d.dataset.f+'.json')).json();b.innerHTML='<small style="color:var(--mute)">공식 공지의 항목을 빠짐없이 옮기고 숫자와 이름을 원문과 대조했습니다.'+(f.miss?' 확인하지 못해 뺀 항목 '+f.miss+'개.':'')+'</small>'+f.ko.map(s=>(s.h?'<h4>'+esc(s.h)+'</h4>':'')+FTREE(s.items)).join('')}
+ catch(e){b.textContent='불러오지 못했습니다. 다시 열어 주세요.';delete d.dataset.ok}}
+const BADGE=i=>(LANG==='ko'&&i.full?'<span class="mb fu">전체 정리</span>':'')+(i.maint?'<span class="mb">'+T('maint')+'</span>':'')+(i.coupons?'<span class="mb cp">'+T('cp_b')+'</span>':'')+(i.ev?'<span class="mb ev">'+T('ev_b')+'</span>':'');
 function CPS(i){if(!i.coupons)return'';const now=Date.now()/1000;
  return '<div class="cps"><h3>🎁 '+T('cp_h')+'</h3>'+i.coupons.map(c=>{const old=c.exp&&c.exp<now,rw=c.reward[LANG]||c.reward.en||c.reward.ko||'';
   return `<div class="cpr${old?' old':''}"><code>${esc(c.code)}</code><span class="rw">${esc(rw)}</span><span class="ex">${old?T('expired'):c.exp?T('exp_on',fdt(c.exp)):''}</span>${old?'':`<button data-copy="${esc(c.code)}">${T('copy')}</button>`}</div>`}).join('')+'</div>'}
@@ -219,7 +227,7 @@ function detail(o){
  return `<button class="x" onclick="closeDlg()">×</button>${ICON(i)?`<img class="hero" src="${ICON(i)}" alt="">`:`<div class="hero txtban" style="${BANBG(i)}">${BANTX(i)}</div>`}<button class="star${favs.has(i.game)&&user?' on':''}" data-fav="${esc(i.game)}" title="${T('fav_game_t')}">${favs.has(i.game)&&user?T('fav_on'):T('fav_off')}</button>
   <div class="meta"><span class="game">${esc(GN(i.game))}</span>·<span>${new Date(i.date*1000).toLocaleDateString(LOC)}</span></div>
   <h2>${BADGE(i)}${esc(i.title)}</h2>${i.maint?'<p class="mt">'+esc(MT(i))+'</p>':''}${i.ev?'<p class="evl">'+esc(T('ev_line',fdt(i.ev.s),fdt(i.ev.e)))+'</p>':''}${CPS(i)}<p class="sum">${esc(i.summary)}</p>${li(i.highlights)}${bal}
-  ${i.fixes.length?`<details><summary>${T('fixes',i.fixes.length)}</summary>${li(i.fixes)}</details>`:''}
+  ${i.fixes.length?`<details><summary>${T('fixes',i.fixes.length)}</summary>${li(i.fixes)}</details>`:''}${FULLBOX(i)}
   <div class="foot"><div class="src">${T('source')}<a href="${url}" target="_blank" rel="noopener">${esc(i.origTitle)}</a></div><button class="allp" data-all="${esc(i.game)}">${esc(T('all_patches',GN(i.game)))}</button></div>
   <div class="cm" id="cm"><small style="color:var(--mute)">${T('cm_loading')}</small></div>`;
 }

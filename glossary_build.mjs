@@ -2,6 +2,7 @@
 // 요약할 때 원문에 나온 이름만 골라 프롬프트에 붙이고, 요약 뒤 원문에 없는 공식 이름이 나오면 다시 쓰게 함(summ.mjs).
 // 한 줄 = [en, ko, ja, zh, pt, 종류, 다른 표기…]  (빈 칸 = 그 언어 공식 이름 없음, pt 가 없으면 en)
 // 종류: 포켓몬 m 기술 · a 특성 · p 포켓몬 · i 도구 · t 타입 / 롤 c 챔피언 · s 스킬 · i 아이템 · r 룬 · u 소환사 주문 / TFT C 챔피언 · T 특성 · I 아이템 · G 증강 / 하스스톤 h 카드
+//       타르코프 M 지도 · R 상인 · q 퀘스트 · e 아이템 · H 은신처 / 데바데 k 살인마 · v 생존자 · P 기술 · i 아이템 · d 애드온 · o 오퍼링 · M 지도 · w 능력 용어
 // 사용: node glossary_build.mjs   (원본이 그대로면(ETag · 버전) 다시 받지 않고, 결과가 같으면 파일도 안 고침)
 import fs from 'node:fs';
 const DIR = new URL('glossary/', import.meta.url);
@@ -120,5 +121,59 @@ async function hs() {
   save('hs', { source: 'HearthstoneJSON', etag: first.etag }, rows);
 }
 
-for (const [n, f] of [['포켓몬', pkc], ['롤 · TFT', riot], ['하스스톤', hs]])
+// ── 타르코프(tarkov.dev JSON) · 데드 바이 데이라이트(dbd.tricky.lol): 게임 속 공식 번역. 새 패치 이름이 들어오게 하루에 한 번만 다시 받음
+const DAYOLD = o => o?.at && Date.now() / 1000 - o.at < 86000;
+const now = () => Math.floor(Date.now() / 1000);
+async function many(list) { const out = {}; for (let k = 0; k < list.length; k += 5) await Promise.all(list.slice(k, k + 5).map(async ([key, url]) => { out[key] = (await get(url)).body; })); return out; }
+// 이름표가 그대로면 받은 날짜만 바뀌므로 파일을 다시 쓰지 않음 → 날짜는 파일이 바뀔 때만 · 확인한 날짜는 .cache 에
+const CK = new URL('../.cache/', DIR), ckf = n => new URL('gl_' + n + '.txt', CK);
+const checked = n => { try { return DAYOLD({ at: +fs.readFileSync(ckf(n), 'utf8') }); } catch { return false; } };
+const mark = n => { fs.mkdirSync(CK, { recursive: true }); fs.writeFileSync(ckf(n), String(now())); };
+async function eft() {
+  if (read('eft') && checked('eft')) return console.log('타르코프 하루 안에 확인함');
+  const K = ['maps', 'traders', 'tasks', 'items', 'hideout'], T = { maps: 'M', traders: 'R', tasks: 'q', items: 'e', hideout: 'H' };
+  const D = await many(K.flatMap(k => L5.map(L => [k + L, 'https://json.tarkov.dev/regular/' + k + '_' + L])));
+  const cut = (s, en) => { s = tidy(s); const e = '(' + en + ')'; return s.toLowerCase().endsWith(e.toLowerCase()) ? s.slice(0, -e.length).trim() : s; };   // "물품 보관함 (Item case)" → "물품 보관함"
+  const rows = [];
+  for (const k of K) for (const [id, v] of Object.entries(D[k + 'en'].data)) {
+    if (!/ (?:name|nickname)$/i.test(id) || typeof v !== 'string') continue;
+    const en = tidy(v); if (en.length < 3 || en.length > 90 || / Default$/.test(en)) continue;
+    if (k === 'tasks' && en.split(' ').length < 2 && en !== 'Collector') continue;   // 한 낱말 퀘스트 이름(Checking · Supplier)은 보통 낱말과 헷갈림
+    const r = L5.map(L => cut(D[k + L].data[id] || '', en)); r[0] = en;
+    if (r.slice(1).every(x => !x || x === en)) continue;                             // 번역이 없는 이름은 넣을 필요 없음
+    rows.push([...r, T[k]]);
+  }
+  if (rows.length < 1000) throw new Error('이름이 너무 적음 ' + rows.length);
+  save('eft', { source: 'tarkov.dev (json.tarkov.dev)' }, rows); mark('eft');
+}
+// 능력 용어 — 게임 속 설명문(영어 · 한국어)을 나란히 보고 고른 것 (dbd.tricky.lol 에는 이름만 따로 있지 않음)
+const DBD_TERMS = `Feral Frenzy=음산한 광기; Feral Slash=음산한 베기; Divine Light=신성한 빛; Zealous=열정; Night Shroud=밤의 장막; Blood Fury=핏빛 분노; Yamaoka's Haunting=야마오카의 원혼;
+Chainsaw Sprint=전기톱 질주; Chainsaw Sweep=전기톱 싹쓸이; Tantrum=울부짖음; Overdrive=증속 구동; Blink=점멸; Bear Trap=곰덫; Bear Traps=곰덫; Phantasm Trap=환영 덫; Static Blast=정전기 폭발; Illusionary Red Stain=환영 같은 붉은 불빛;
+Affliction of Calm=침착함의 고통; Affliction of Order=질서의 고통; Affliction of Discipline=징계의 고통; Dream Projection=꿈 투영; Dream Snare=꿈 올가미; Jump Scare=깜짝 폴짝; Ambush=매복; Afterpiece Antidote=특제 해독제;
+Vile Purge=끔찍한 숙청; Corrupt Purge=부정한 숙청; Ingest Corruption=부패 흡수; Fountain of Devotion=헌신의 웅덩이; Pool of Devotion=헌신의 웅덩이; The Redeemer=구속자; Reel=감기; Punishment of the Damned=지옥의 처벌; Cage of Atonement=속죄의 우리; Final Judgment=최종 판결;
+Lethal Rush=치명적인 질주; Slam=충돌; Pounce=덮치기; Crushing Victor=달라붙어있는 빅터; Victor=빅터; Charlotte=샬롯; Summons of Pain=고통의 소환; Dire Crow=절망의 까마귀; Dire Crows=절망의 까마귀; Birds of Torment=절망의 까마귀;
+Condemned=죽음의 선고; Manifestation=실체화; Projection=투영; Nightfall=나이트폴; Remnant=잔류물; Virulent Bound=악성 속박; Uroboros Infection=우로보로스 감염; First Aid Spray=응급 처치 스프레이; Intestinal Whip=창자 채찍; Slaughtering Strike=살육 공격;
+Slice & Dice=쓱싹쓱싹; Hidey-Ho Mode=만나서 반가워 모드; Headlong Flight=황급한 도주; Leech Meter=거머리 미터기; Leeching Gland=거머리샘; Omnipresent Evil=편재한 악; Evil Incarnate=인간의 모습을 한 악; Pursuer=추적자; Stalker=스토커; Stalk=미행;
+Bat Form=박쥐 형태; Wolf Form=늑대 형태; Shapeshift=변신; Scent Orb=향기 구체; Houndsense=사냥개의 감각; Kagune Leap=카구네 도약; Kagune Leaps=카구네 도약; Enraged Mode=분노 모드; Fire Axe=불 도끼; Security Doors=경비실 문; Security System=보안 시스템; Glowing Fungi=발광 곰팡이;
+Corporeal Weave=살결의 직조; Moonlight Burrow=월광 굴; Mist Clouds=안개 구름; Blighted Generator=황폐화된 발전기; Blighted Hook=황폐화된 갈고리; Regurgitate=역류; Laceration=열상; Snap Out Of It=정신 가다듬기;
+Bag of Toys=장난감 주머니; Acid Bottle=산성 병; Acid Puddle=산성 웅덩이; Flamethrower=화염방사기; Handgun=권총; Flail=철퇴; Bike Horn=자전거 경음기; Torture=고문; Tortured=고문; Deadliness=살상력; Terrified=공포; Taunt=조롱;
+Power Struggle=힘찬 발버둥; Fast Locker Entry=빠른 캐비닛 입장; Fast Locker Exit=빠른 캐비닛 퇴장; Fragile Pallet=부서지기 쉬운 판자; Scourge Hook=재앙의 갈고리; Scourge Hooks=재앙의 갈고리; Killer Instinct=살인마의 본능; Terror Radius=공포 범위; Red Stain=붉은 불빛;
+Haste=이동 속도 증가; Hindered=근육 손상; Exhausted=탈진; Oblivious=인지 불가능; Exposed=약점 노출; Broken=치료 불능; Mangled=깊은 상흔; Hemorrhage=출혈; Haemorrhage=출혈; Blindness=실명; Undetectable=감지 불가능; Endurance=인내; Incapacitated=불구화; Deep Wound=심각한 부상; Bloodlust=분노`;
+async function dbd() {
+  if (read('dbd') && checked('dbd')) return console.log('데바데 하루 안에 확인함');
+  const K = ['characters', 'perks', 'items', 'addons', 'offerings', 'maps'], T = { perks: 'P', items: 'i', addons: 'd', offerings: 'o', maps: 'M' }, Q = { en: 'en', ko: 'ko', ja: 'ja', pt: 'pt-BR' };
+  const D = await many(K.flatMap(k => Object.keys(Q).map(L => [k + L, 'https://dbd.tricky.lol/api/' + k + '?locale=' + Q[L]])));
+  const rows = [];
+  for (const k of K) for (const [id, o] of Object.entries(D[k + 'en'])) {
+    const en = tidy(o.name); if (en.length < 3 || en.startsWith('@')) continue;
+    const r = L5.map(L => tidy(D[k + L]?.[id]?.name)); if (r.slice(1).every(x => !x || x === en)) continue;
+    rows.push([...r, k === 'characters' ? (o.role === 'killer' ? 'k' : 'v') : T[k]]);
+  }
+  const have = new Set(rows.map(r => r[0]));
+  for (const x of DBD_TERMS.split(';')) { const [e, w] = x.split('=').map(t => t.trim()); if (e && w && !have.has(e)) rows.push([e, w, '', '', '', 'w']); }
+  if (rows.length < 800) throw new Error('이름이 너무 적음 ' + rows.length);
+  save('dbd', { source: 'dbd.tricky.lol' }, rows); mark('dbd');
+}
+
+for (const [n, f] of [['포켓몬', pkc], ['롤 · TFT', riot], ['하스스톤', hs], ['타르코프', eft], ['데바데', dbd]])
   try { await f(); } catch (e) { console.error(n, '이름표 실패', e.message); process.exitCode = 1; }

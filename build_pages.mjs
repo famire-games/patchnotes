@@ -1,6 +1,7 @@
 // 검색 등록용 정적 페이지: 패치마다 한 장(언어별), 게임마다 목록 한 장, sitemap.xml·RSS(feed.xml)
 // 영어 = 기본(/p/, /g/), 다른 언어 = /ko/p/ 처럼 앞에 언어. 번역이 있는 언어만 만든다.
 import fs from 'fs';
+process.env.TZ = 'UTC';   // 날짜 표시를 서버(Actions)와 같게 — 내 PC(한국 시간)에서 만들면 날짜가 하루씩 달라져 페이지가 전부 바뀜
 const DIR = new URL('./site/', import.meta.url);
 const BASE = 'https://patchworkgg.pages.dev';
 const db = JSON.parse(fs.readFileSync(new URL('data.json', DIR)));
@@ -15,6 +16,7 @@ const UI = {
 };
 const PID = i => String(i.gid || i.url).replace(/[\/.#$\[\]]/g, '_').slice(0, 500);
 const FILE = i => PID(i).replace(/[^A-Za-z0-9_-]/g, '_').slice(0, 120);
+const GAMES = JSON.parse(fs.readFileSync(new URL('games.json', import.meta.url))), NICK = new Map(GAMES.filter(g => g.nick).map(g => [g.appid, g.nick]));
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const GN = (g, L) => L === 'ko' ? g : (db.names?.[g]?.[L] || db.names?.[g]?.en || g);
 const gslug = i => String(typeof i.appid === 'number' ? 'steam-' + i.appid : i.appid).replace(/[^A-Za-z0-9_-]/g, '_');
@@ -36,7 +38,12 @@ const AD = '<script async src="https://pagead2.googlesyndication.com/pagead/js/a
 
 // 게임 글 · 목록 페이지를 열면 그 게임 조회 수 +1 (익명 합계, patchnotes-tick Worker) → 많이 보는 게임을 더 자주 확인
 const HIT = a => a == null ? '' : `<script>try{navigator.sendBeacon('https://patchnotes-tick.famire-patchnotes.workers.dev/hit',JSON.stringify({a:${JSON.stringify(String(a))}}))}catch(e){}</script>`;
-function page({ L, path, alts, title, desc, body, ld, img, app }) {
+// 전체 정리(site/full/<글>.json, full.mjs 가 만듦): 공식 공지의 항목을 빠짐없이 옮긴 한국어 목록. 항목 앞 탭 수 = 들여쓰기
+const FULL = i => { try { const f = JSON.parse(fs.readFileSync(new URL(`full/${FILE(i)}.json`, DIR), 'utf8')); return f.ko?.length ? f : null; } catch { return null; } };
+const FULLCSS = 'main{word-break:keep-all;overflow-wrap:anywhere}.toc{display:flex;flex-wrap:wrap;gap:4px 16px;margin:10px 0 0;padding:0;font-size:14px}.toc a{color:var(--acc);text-decoration:none}h3{font-size:15px;margin:22px 0 4px;scroll-margin-top:12px}main ul ul{margin:2px 0 6px}main li{margin:3px 0}';
+const tree = items => { let h = '', d = -1; for (const x of items) { const t = x.replace(/^\t+/, ''), k = Math.min(x.length - t.length, d + 1); if (k > d) h += '<ul>'; else h += '</li>' + '</ul></li>'.repeat(d - k); h += '<li>' + esc(t); d = k; } return h + '</li></ul>'.repeat(d + 1); };
+const fullHtml = (f, i) => `<h2 id="all">바뀐 점 전체 (${f.n}개)</h2><p class="meta">공식 공지의 항목을 빠짐없이 한국어로 옮기고 숫자와 이름을 원문과 대조했습니다.${f.miss ? ` 확인하지 못해 뺀 항목이 ${f.miss}개 있습니다.` : ''} 뜻이 다르게 읽히면 <a href="${esc(i.url)}" rel="nofollow noopener" target="_blank">원문</a>이 맞습니다.</p>${f.ko.length > 4 ? `<nav class="toc">${f.ko.map((s, k) => s.h ? `<a href="#s${k + 1}">${esc(s.h)}</a>` : '').join('')}</nav>` : ''}${f.ko.map((s, k) => `${s.h ? `<h3 id="s${k + 1}">${esc(s.h)}</h3>` : ''}${tree(s.items)}`).join('')}`;
+function page({ L, path, alts, title, desc, body, ld, img, app, css = '' }) {
   const links = alts.map(a => `<link rel="alternate" hreflang="${HL[a]}" href="${BASE}${pre(a)}${path}">`).join('\n')
     + (alts.includes('en') ? `\n<link rel="alternate" hreflang="x-default" href="${BASE}${path}">` : '');
   return `<!doctype html>
@@ -52,7 +59,7 @@ ${links}
 <link rel="alternate" type="application/rss+xml" title="Patchwork" href="${BASE}${pre(L)}/feed.xml">
 ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>` : ''}
 ${AD}
-<style>${CSS}</style>
+<style>${CSS}${css}</style>
 </head>
 <body>
 <header><div class="wrap top"><a href="/?lang=${L}">Patch<b>work</b></a><span class="lg">${alts.filter(a => a !== L).map(a => `<a href="${pre(a)}${path}">${a.toUpperCase()}</a>`).join('')}</span></div></header>
@@ -76,18 +83,19 @@ for (const i of items) {
   for (const L of alts) {
     const t = TX(i, L), U = UI[L], g = GN(i.game, L);
     const sec = (h, a, c = '') => a?.length ? `<h2 class="${c}">${h}</h2><ul>${a.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
-    const title = `${t.title} – ${g} ${U.pn}`;
+    const f = L === 'ko' && i.full?.ko ? FULL(i) : null, nick = L === 'ko' && NICK.get(i.appid);
+    const title = f ? `${nick && !t.title.includes(nick) ? nick + ' ' : ''}${t.title} (바뀐 점 전체 ${f.n}개) – ${g} ${U.pn}` : `${t.title} – ${g} ${U.pn}`;
     const body = `<div class="meta"><a href="${pre(L)}/g/${gslug(i)}">${esc(g)}</a> · <time datetime="${iso(i.date)}">${day(i.date, L)}</time></div>
 <h1>${esc(t.title)}</h1>${i.maint ? `<p class="meta"><b>UTC ${new Date(i.maint.s * 1000).toISOString().slice(0, 16).replace("T", " ")} ~ ${i.maint.e ? new Date(i.maint.e * 1000).toISOString().slice(11, 16) : "?"}</b></p>` : ""}${i.img ? `<img class="hero" src="${esc(i.img)}" alt="${esc(g)}" loading="lazy">` : ''}
 ${i.ev ? `<p class="meta"><b>${evd(i.ev.s, L)} ~ ${evd(i.ev.e, L)}</b></p>` : ''}${i.coupons ? `<h2>🎁 Coupon codes</h2><ul>${i.coupons.map(c => `<li><b><code>${esc(c.code)}</code></b> ${esc(c.reward[L] || c.reward.en || '')}${c.exp ? ' (~' + evd(c.exp, L) + ')' : ''}</li>`).join('')}</ul>` : ''}
-<p>${esc(t.summary)}</p>${sec(U.hl, t.highlights)}${sec(U.buff, t.buffs, 'up')}${sec(U.nerf, t.nerfs, 'down')}${sec(U.fix, t.fixes)}
+<p>${esc(t.summary)}</p>${sec(U.hl, t.highlights)}${sec(U.buff, t.buffs, 'up')}${sec(U.nerf, t.nerfs, 'down')}${sec(U.fix, t.fixes)}${f ? fullHtml(f, i) : ''}
 <a class="btn" href="/?lang=${L}&p=${encodeURIComponent(PID(i))}">${U.open}</a>
 <p class="meta">${U.src}: <a href="${esc(i.url)}" rel="nofollow noopener" target="_blank">${esc(i.origTitle)}</a></p>`;
-    outP(pre(L) + path, page({ L, path, alts, title, desc: t.summary, body, img: i.img, app: i.appid,
-      ld: { '@context': 'https://schema.org', '@type': 'Article', headline: t.title.slice(0, 110), datePublished: iso(i.date), description: t.summary, about: { '@type': 'VideoGame', name: g }, ...(i.img && { image: i.img }), publisher: { '@type': 'Organization', name: 'Patchwork' } } }));
+    outP(pre(L) + path, page({ L, path, alts, title, desc: t.summary, body, img: i.img, app: i.appid, css: f ? FULLCSS : '',
+      ld: { '@context': 'https://schema.org', '@type': 'Article', headline: t.title.slice(0, 110), datePublished: iso(i.date), ...(i.mod && { dateModified: iso(i.mod) }), description: t.summary, about: { '@type': 'VideoGame', name: g }, ...(i.img && { image: i.img }), publisher: { '@type': 'Organization', name: 'Patchwork' } } }));
     n++;
   }
-  if (alts.length) urls.push([path, alts, iso(i.date)]);
+  if (alts.length) urls.push([path, alts, iso(Math.max(i.date, i.mod || 0))]);
 }
 // 게임별 목록
 const byGame = new Map();

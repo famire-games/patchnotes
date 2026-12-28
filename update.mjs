@@ -5,7 +5,9 @@
 //   RESUM=gid,gid : 그 글을 다시 요약(디스코드 알림 없음)
 // 새 글 목록은 .fresh.json 에 남기고, 알림은 사이트 배포 뒤 notify.mjs 가 보냄. 바뀐 게 없으면 data.json 을 고치지 않음.
 import fs from 'node:fs';
-import { gemini, clean, summarize } from './summ.mjs';
+import { gemini, clean, summarize, usage, fixDates } from './summ.mjs';
+import { duplicates } from './merge.mjs';
+import { makeFull, wantFull, saveNames } from './full.mjs';
 const DIR = new URL('.', import.meta.url);
 const MODE = process.env.MODE === 'quick' ? 'quick' : 'full';
 const RESUM = (process.env.RESUM || '').split(',').map(s => s.trim()).filter(Boolean);
@@ -30,7 +32,7 @@ const MAINT_RE = /maintenance|downtime|server (?:down|outage)|점검|メンテ�
 const MAX_NEW = +(process.env.MAX_NEW || 20);
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
-const candidates = [];
+const candidates = [], RAW = new Map();   // RAW = 전체 정리할 게임(games.json "full": true)의 스팀 원문
 // 스팀: quick 이면 많이 본 게임(사이트 조회 수 상위 30) + 최근 3일 안에 글이 난 게임 + 돌아가며 1/4 (모든 게임이 한 시간 안에 한 번은 돌아옴)
 let steamGames = games;
 if (MODE === 'quick') {
@@ -39,13 +41,14 @@ if (MODE === 'quick') {
   const hot = new Set(top.slice(0, 30).map(([a]) => String(a)));
   const recent = new Set(db.items.filter(i => i.date > Date.now() / 1000 - 3 * 86400).map(i => String(i.appid)));
   const slot = Math.floor(Date.now() / 9e5) % 4;
-  steamGames = games.filter((g, k) => hot.has(String(g.appid)) || recent.has(String(g.appid)) || k % 4 === slot);
+  steamGames = games.filter((g, k) => g.full || hot.has(String(g.appid)) || recent.has(String(g.appid)) || k % 4 === slot);
   console.log('스팀', steamGames.length, '/', games.length, '(많이 본 게임', [...hot].filter(a => games.some(g => String(g.appid) === a)).length + ')');
 }
 for (const g of steamGames) {
   try {
     const r = await fetch(`https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=${g.appid}&count=8&maxlength=0&feeds=steam_community_announcements`);
     const j = await r.json();
+    if (g.full) for (const n of j.appnews?.newsitems || []) RAW.set(n.gid, { g, n });
     for (const n of j.appnews?.newsitems || []) {
       if (seen.has(n.gid) || !PATCH_RE.test(n.title) && !MAINT_RE.test(n.title) && !EVENT_RE.test(n.title)) continue;
       candidates.push({ g, n });
@@ -303,7 +306,7 @@ const evOf = s => s.event && (T0(s.event.start) || T0(s.event.end)) ? { ev: { s:
 const cpOf = s => { const a = (s.coupons || []).filter(x => x && typeof x.code === 'string' && /^[A-Za-z0-9_-]{3,40}$/.test(x.code.trim()))
   .map(x => ({ code: x.code.trim(), exp: T0(x.expires), reward: x.reward || {} })); return a.length ? { coupons: a } : {}; };
 for (const { g, n } of candidates.slice(0, MAX_NEW)) {
-  const body = clean(n.contents).slice(0, ['lol', 'val', 'tft'].includes(g.appid) ? 30000 : 12000);
+  const body = clean(n.contents).slice(0, 30000);   // 예전엔 12,000자에서 잘려 긴 글의 뒷부분이 요약에 안 들어갔음
   if (body.length < 80) { skip(n.gid); continue; }
   try {
     console.log('요약', g.name, '-', n.title);
@@ -312,10 +315,12 @@ for (const { g, n } of candidates.slice(0, MAX_NEW)) {
     const pick = o => ({ title: o?.title || '', summary: o?.summary || '', highlights: o?.highlights || [], buffs: o?.buffs || [], nerfs: o?.nerfs || [], fixes: o?.fixes || [] });
     const ko = pick(s.ko || s.en), i18n = {};
     for (const L of ['en', 'ja', 'zh', 'pt']) if (s[L]?.title) i18n[L] = pick(s[L]);
+    const old = db.items.find(i => i.gid === n.gid);
     db.items = db.items.filter(i => i.gid !== n.gid);   // 다시 요약(RESUM)이면 옛 요약을 바꿈
     db.items.push({ ...(['hs', 'hsbg'].includes(g.appid) && { split: true }), gid: n.gid, appid: g.appid, game: g.name, date: n.date, url: n.url,
       origTitle: n.title, ...(s.maint?.start && Date.parse(s.maint.start) && { maint: { s: Date.parse(s.maint.start) / 1000, e: Date.parse(s.maint.end) / 1000 || null } }), ...evOf(s), ...cpOf(s), img: (n.img || '').replace(/&amp;/g, '&') || undefined, ...ko, i18n,
-      ...(chk.length && { chk })});
+      ...(old?.full && { full: old.full, mod: Math.round(Date.now() / 1000) }), ...(chk.length && { chk })});
+    if (fixDates(db.items[db.items.length - 1])) console.log('  날짜 연도 바로잡음');
     added++; if (!RESUM.includes(n.gid)) fresh.push(n.gid); console.log('✓', g.name, '-', ko.title);
   } catch (e) { console.error('요약 실패', g.name, e.message); }
   await sleep(1500);
@@ -327,22 +332,30 @@ try { const man = JSON.parse(fs.readFileSync(new URL('manual.json', DIR))); db.i
   for (const m of man) { db.items = db.items.filter(i => i.gid !== m.gid); const t = st.tr[m.gid];
     db.items.push(!m.i18n?.en && t?.sig === SIG(m) ? { ...m, i18n: { ...(m.i18n || {}), en: t.en } } : m); } }
 catch (e) { console.error('manual.json', e.message); }
-// 같은 게임·같은 버전 번호 글은 하나로 (언어별·미리보기·본 공지 중복). 내용이 가장 많은 글을 남김
+// 같은 업데이트를 두 번 알린 글(예고 · 출시 알림 · 다시 올린 글)만 하나로 — 규칙은 merge.mjs. 핫픽스 · 번호 붙은 패치는 버전이 같아도 따로 둠
 {
-  const ver = i => (i.origTitle + ' ' + i.title).match(/\d+\.\d+(?:\.\d+)*[a-z]?/i)?.[0];
-  // 스팀 공지만 (공식 홈페이지 글은 같은 버전이라도 내용이 다른 별도 글), PTB·테스트 서버는 따로
-  const key = i => typeof i.appid === 'number' && ver(i) && i.appid + '|' + ver(i) + (/PTB|테스트|베타|beta/i.test(i.origTitle + i.title) ? '|ptb' : '');
-  const size = i => [i.highlights, i.buffs, i.nerfs, i.fixes].reduce((n, a) => n + (a || []).length, 0) + (i.summary || '').length / 100;
-  const best = new Map();
+  const dup = duplicates(db.items), drop = new Set(dup.map(x => x.drop));
+  st.merged = [...new Set([...st.merged, ...dup.map(x => x.drop.gid)])].slice(-2000);
+  db.items = db.items.filter(i => !drop.has(i));
+  for (const x of dup) console.log('중복 합침 (' + x.why + ')', x.drop.game, '|', x.drop.origTitle, '→', x.keep.origTitle);
+}
+// 전체 정리 (full.mjs): 한국어 공식 공지가 없는 게임의 긴 패치 글은 항목을 빠짐없이 한국어로 → site/full/<글>.json, 글에는 full:{ko:항목 수}
+//   실행마다 최대 3개. 실패하면 한 시간, 두 시간 … 뒤에 다시(여섯 번까지)
+st.fullFail = st.fullFail || {};
+{
+  let k = 0; const now = Date.now() / 1000;
   for (const i of db.items) {
-    const v = key(i); if (!v) continue;
-    const k = v, b = best.get(k);
-    if (!b || size(i) > size(b)) best.set(k, i);
+    const r = RAW.get(i.gid), [c, t] = st.fullFail[i.gid] || [0, 0];
+    if (!r || i.full || i.maint || i.date < now - 14 * 86400 || c >= 6 || now - t < c * 3600 || !wantFull(r.n)) continue;
+    if (++k > 3) break;
+    let f = null; try { console.log('전체 정리', r.g.name, '-', r.n.title); f = await makeFull(r.g, r.n); } catch (e) { console.error('  전체 정리 실패', e.message.slice(0, 200)); }
+    if (!f) { st.fullFail[i.gid] = [c + 1, Math.round(now)]; continue; }
+    fs.mkdirSync(new URL('site/full/', DIR), { recursive: true });
+    fs.writeFileSync(new URL('site/full/' + String(i.gid).replace(/[^A-Za-z0-9_-]/g, '_').slice(0, 120) + '.json', DIR), JSON.stringify(f));
+    i.full = { ko: f.n }; if (!fresh.includes(i.gid)) i.mod = Math.round(now); delete st.fullFail[i.gid];
   }
-  const keep = new Set(best.values()), drop = db.items.filter(i => key(i) && !keep.has(i));
-  st.merged = [...new Set([...st.merged, ...drop.map(i => i.gid)])].slice(-2000);
-  db.items = db.items.filter(i => !drop.includes(i));
-  if (drop.length) console.log('중복 합침', drop.length);
+  if (k) saveNames();
+  for (const g of Object.keys(st.fullFail)) if (!db.items.some(i => i.gid === g && i.date > now - 14 * 86400)) delete st.fullFail[g];
 }
 // 예전(한국어만 있던) 요약을 영어로 번역 — 8개씩 묶어서, 실행마다 최대 BACKFILL 개
 {
@@ -409,3 +422,4 @@ else console.log('data.json 그대로');
 // 새 글 목록 → notify.mjs 가 사이트 배포 뒤에 디스코드 · 텔레그램 · 블루스카이로 알림
 fs.writeFileSync(new URL('.fresh.json', DIR), JSON.stringify({ gids: fresh }));
 console.log('추가', added, '총', db.items.length, '알릴 새 글', fresh.length);
+if (Object.keys(usage).length) console.log('Gemini 사용', JSON.stringify(usage));

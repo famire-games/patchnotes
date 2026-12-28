@@ -28,9 +28,9 @@ if (process.env.WAIT_DEPLOY === '1') {
   const day = t => t ? new Date(t * 1000).toISOString().slice(0, 10) : '?';
   const embed = i => ({
     title: (`[${i.game}] ${i.title}`).slice(0, 250),
-    url: 'https://patchworkgg.pages.dev/?lang=ko&p=' + encodeURIComponent(PIDd(i)),
+    url: i.full?.ko ? 'https://patchworkgg.pages.dev/ko/p/' + PIDd(i).replace(/[^A-Za-z0-9_-]/g, '_').slice(0, 120) : 'https://patchworkgg.pages.dev/?lang=ko&p=' + encodeURIComponent(PIDd(i)),
     description: [i.maint && `🛠 점검 ${new Date(i.maint.s * 1000).toISOString().slice(0, 16).replace('T', ' ')} UTC`,
-      i.ev && `📅 이벤트 ${day(i.ev.s)} ~ ${day(i.ev.e)}`, i.summary].filter(Boolean).join('\n').slice(0, 1500),
+      i.ev && `📅 이벤트 ${day(i.ev.s)} ~ ${day(i.ev.e)}`, i.summary, i.full?.ko && `📋 바뀐 점 전체 ${i.full.ko}개를 한국어로 정리했습니다`].filter(Boolean).join('\n').slice(0, 1500),
     color: i.coupons ? 0x2fbf71 : i.ev ? 0x9b6cff : i.maint ? 0xe0a030 : 0x5aa9ff,
     ...(i.coupons && { fields: i.coupons.slice(0, 10).map(c => ({ name: '🎁 ' + c.code, value: ((c.reward.ko || c.reward.en || '-') + (c.exp ? ` (~${day(c.exp)})` : '')).slice(0, 200), inline: false })) }),
     ...(i.img && { thumbnail: { url: i.img } }),
