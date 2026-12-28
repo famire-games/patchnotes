@@ -1,6 +1,89 @@
 {
  "items": [
   {
+   "gid": "1852363463770777",
+   "appid": 2139460,
+   "game": "원스 휴먼",
+   "date": 1798449014,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463770777",
+   "origTitle": "Dev Blog | Custom Servers: December Update Coming Soon",
+   "title": "원스 휴먼 커스텀 서버 12월 업데이트 안내",
+   "summary": "원스 휴먼 커스텀 서버에 새로운 이벤트 시스템, 확장된 게임 모드 규칙 및 서버 관리 도구가 추가됩니다. 서버 호스트는 이벤트 구성, 적 능력치 및 드롭 커스텀, 플레이어 등록 한도 확대 등의 기능을 활용할 수 있습니다.",
+   "highlights": [
+    "신규 이벤트 시스템 도입 및 기존 Glory Raid, Hyper Brawl 등의 기능 이전",
+    "도전자, 영광의 습격, 하이퍼 브롤, 리더보드 등 4가지 게임 모드 템플릿 제공",
+    "적 능력치, 사망 시 드롭 아이템, 지역별 무작위 버프 및 전리품 상자 리스폰 타이머 세부 설정 가능",
+    "다중 영지 간 시설물 공유 제한 규칙 도입 (발전기 및 방어 시설 제외)",
+    "서버 이용 가능 시간 설정 및 PayPal을 통한 월드코인 인출 기능 추가",
+    "서버 호스트 등급에 따라 최대 5,000명까지 플레이어 등록 한도 확대"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Once Human Custom Servers December Update",
+     "summary": "The December update brings a new event system, custom game mode improvements, and enhanced management tools for Once Human custom servers. Server hosts gain finer control over events, enemy stats, loot drops, and player registration limits.",
+     "highlights": [
+      "Introduces a new event system integrating previous features like Glory Raid and Hyper Brawl",
+      "Four game mode templates available: Challenge the Server Host, Glory Raid, Hyper Brawl, and Leaderboard",
+      "Custom enemy stats, death drops, randomized region effects, and timed loot crate respawns",
+      "Shared facility limits across multiple territories owned by a character (excluding generators and defenses)",
+      "New server availability settings and PayPal withdrawal option for Worldcoin",
+      "Increased player registration limits up to 5,000 depending on the server host tier"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "ワンスヒューマン カスタムサーバー12月アップデート",
+     "summary": "ワンスヒューマンのカスタムサーバーに新しいイベントシステム、ゲームモード規則の改善、サーバー管理ツールの強化が導入されます。ホストはイベント構築、敵のステータスやドロップの設定、プレイヤー登録上限の拡張などを利用できます。",
+     "highlights": [
+      "従来の機能を統合した新しいイベントシステムの導入",
+      "「サーバーホストに挑戦」「栄光のレイド」「ハイパーブロウル」「リーダーボード」の4つのテンプレート",
+      "敵のステータス、デスドロップ、ランダム地域効果、戦利品箱のリスポーンタイマーの細かな調整が可能",
+      "複数領地間で施設制限が共有されるように変更（発電機と防御施設を除く）",
+      "サーバー利用可能時間の設定およびPayPalによるワールドコイン出金機能の追加",
+      "サーバーホストのティアに応じて最大5,000人までプレイヤー登録上限を拡大"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "《七日世界》自定义服务器12月更新前瞻",
+     "summary": "《七日世界》自定义服务器即将迎来December更新，带来全新的活动系统、自定义游戏模式规则以及服务器管理优化。服务器 hosts 可以更灵活地组织活动、配置敌方数值与掉落，并享受更高的玩家注册上限。",
+     "highlights": [
+      "推出全新的活动系统，原有的“荣耀突袭”和“极限乱斗”等功能移入新系统",
+      "上线4种游戏模式模板：挑战房主、荣耀突袭、极限乱斗、排行榜模板",
+      "支持精细调整敌方战斗数值、死亡掉落、区域随机效果以及限时宝箱刷新",
+      "调整多领地设施上限规则，所有领地内的设施会计入一个共享上限（发电机和防守设施除外）",
+      "新增服务器可用时间设置，支持通过 PayPal 提取 Worldcoin",
+      "根据房主等级，自定义服务器的玩家注册上限最高可提升至 5,000 人"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização de Dezembro de Servidores Personalizados de Once Human",
+     "summary": "A atualização de dezembro traz um novo sistema de eventos, melhorias nas regras de modos de jogo personalizados e ferramentas de gerenciamento aprimoradas para os servidores personalizados de Once Human. Os hosts ganham mais controle sobre eventos, estatísticas de inimigos, saques e limites de registro de jogadores.",
+     "highlights": [
+      "Introdução de um novo sistema de eventos integrando recursos anteriores como Raid da Glória e Hyper Brawl",
+      "Quatro modelos de modos de jogo disponíveis: Desafiar o Host do Servidor, Raid da Glória, Hyper Brawl e Placar",
+      "Ajustes detalhados em estatísticas de inimigos, itens dropados na morte, efeitos de região aleatórios e respawn de caixas de saque",
+      "Limite de instalações compartilhado entre múltiplos territórios de um personagem (excluindo geradores e defesas)",
+      "Novas configurações de disponibilidade de servidor e opção de retirada de Worldcoin via PayPal",
+      "Aumento do limite de registro de jogadores para até 5.000 dependendo do nível do host"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1852363463769470",
    "appid": 3224770,
    "game": "우마무스메 프리티 더비",
@@ -52663,7 +52746,7 @@
    }
   }
  ],
- "updated": 1798410701547,
+ "updated": 1798450304986,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
