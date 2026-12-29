@@ -1,6 +1,83 @@
 {
  "items": [
   {
+   "gid": "1852363463774605",
+   "appid": 4732690,
+   "game": "명일방주: 엔드필드",
+   "date": 1798549215,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463774605",
+   "origTitle": "[The Pallid's End] New Version Guide",
+   "ev": {
+    "s": 1798502400,
+    "e": 1799352000
+   },
+   "title": "[창백한 종말] 신규 버전 가이드: 사전예약 및 보상 안내",
+   "summary": "명일방주: 엔드필드 [창백한 종말] 신규 버전 가이드 페이지가 오픈되었습니다. 사전예약 및 신규 버전 콘텐츠 열람을 통해 다양한 보상을 획득할 수 있습니다.",
+   "highlights": [
+    "[창백한 종말] 신규 버전 가이드 페이지 오픈",
+    "사전예약 및 보상 획득 기간: 2026년 12월 29일 ~ 2027년 1월 7일 04:00 (UTC+8)",
+    "총 보상: ×2000, [T-Creds]×10000, [초급 인지 운반체]×8, [무기 INSP 세트]×4",
+    "사전예약 및 콘텐츠 열람 후 게임 내 우편함으로 지급"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "[The Pallid's End] New Version Guide: Pre-registration and Rewards",
+     "summary": "The New Version Guide Page for Arknights: Endfield [The Pallid's End] is now live. Pre-register and browse the new version content to claim various rewards.",
+     "highlights": [
+      "[The Pallid's End] New Version Guide Page is live",
+      "Pre-registration and claiming period: Dec. 29, 2026 - Jan. 7, 2027 at 04:00 (UTC+8)",
+      "Total rewards: ×2000, [T-Creds]×10000, [Elementary Cognitive Carrier]×8, and [Arms INSP Set]×4",
+      "Rewards are sent via in-game mail after successful pre-registration and browsing"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "[蒼白の終焉] 新バージョンガイド：事前登録と報酬のご案内",
+     "summary": "アークナイツ：エンドフィールドの「[蒼白の終焉] 新バージョンガイド」ページが公開されました。事前登録や新バージョンコンテンツの閲覧で様々な報酬を獲得できます。",
+     "highlights": [
+      "「[蒼白の終焉] 新バージョンガイド」ページ公開",
+      "事前登録および報酬受取期間：2026年12月29日 ～ 2027年1月7日 04:00 (UTC+8)",
+      "獲得できる報酬：×2000、[T-Creds]×10000、[初級認知キャリア]×8、[武器INSPセット]×4",
+      "事前登録やコンテンツ閲覧後、ゲーム内メールに報酬が配布されます"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "[苍白之终] 新版本指南：预约与奖励说明",
+     "summary": "《明茨方舟：终末地》（明일방주: 엔드필드）[苍白之终]新版本指南页面现已上线。通过预约和浏览新版本内容可领取丰富奖励。",
+     "highlights": [
+      "[苍白之终] 新版本指南页面上线",
+      "预约及领取时间：2026年12月29日至2027年1月7日 04:00 (UTC+8)",
+      "总奖励：×2000、[T-Creds]×10000、[初级认知载体]×8、[武器INSP套装]×4",
+      "完成预约或浏览后奖励将发送至游戏内邮箱"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "[O Fim Pálido] Guia da Nova Versão: Pré-registro e Recompensas",
+     "summary": "A página do Guia da Nova Versão de Arknights: Endfield [O Fim Pálido] já está no ar. Faça o pré-registro e navegue pelo conteúdo da nova versão para resgatar recompensas.",
+     "highlights": [
+      "Página do Guia da Nova Versão [O Fim Pálido] no ar",
+      "Período de pré-registro e resgate: 29 de dez. de 2026 - 7 de jan. de 2027 às 04:00 (UTC+8)",
+      "Recompensas totais: ×2000, [T-Creds]×10000, [Portador Cognitivo Elementar]×8 e [Conjunto INSP de Armas]×4",
+      "Recompensas enviadas para o correio do jogo após o pré-registro e navegação"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1852363463774281",
    "appid": 5019180,
    "game": "에픽세븐",
@@ -56242,7 +56319,7 @@
    }
   }
  ],
- "updated": 1798541222235,
+ "updated": 1798551109946,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
