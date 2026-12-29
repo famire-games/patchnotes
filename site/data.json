@@ -1,6 +1,101 @@
 {
  "items": [
   {
+   "gid": "1852363463774281",
+   "appid": 5019180,
+   "game": "에픽세븐",
+   "date": 1798540227,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463774281",
+   "origTitle": "12/30 (Wed) Version 8.8 2nd Update Content",
+   "ev": {
+    "s": 1799290800,
+    "e": 1801105140
+   },
+   "title": "버전 8.8 2차 업데이트 및 신규 영웅 '혈류의 무희 라비' 등장",
+   "summary": "에픽세븐 버전 8.8 2차 업데이트가 진행되었습니다. 신규 영웅 '혈류의 무희 라비'와 아티팩트 '태양을 삼킨 냉혈'이 추가되며, 서브 스토리 '거짓을 품은 항구' 및 고대 유산 시즌 19가 시작됩니다. 또한 각인 각인, 미궁 탐사, 배경 자동 전투 등 다양한 편의성 개선이 적용되었습니다.",
+   "highlights": [
+    "신규 5성 영웅 '혈류의 무희 라비' 및 5성 아티팩트 '태양을 삼킨 냉혈' 추가",
+    "서브 스토리 '거짓을 품은 항구' 및 고대 유산 시즌 19 오픈",
+    "배경 자동 전투 및 각인 각인 시스템 개편",
+    "차원 탐사 하드 난이도(11~15단계) 추가",
+    "코인 상점 및 상점 품목 로테이션 갱신"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "5성 카웨릭의 투지가 0이 되었을 때 마나 필드가 유지되던 현상 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Version 8.8 2nd Update and New Hero Azure Blood Dancer Ravi",
+     "summary": "The Version 8.8 2nd update for Epic Seven is now live. It introduces the new 5★ Hero Azure Blood Dancer Ravi and 5★ Artifact Cold Blood That Swallowed the Sun, along with the Side Story \"A Soul Harboring Falsehood\" and Ancient Inheritance Season 19. Various quality-of-life improvements including Imprint Circuit, Dimensional Exploration, and Background Battling have also been applied.",
+     "highlights": [
+      "Added 5★ Hero Azure Blood Dancer Ravi and 5★ Artifact Cold Blood That Swallowed the Sun",
+      "Side Story \"A Soul Harboring Falsehood\" and Ancient Inheritance Season 19 begin",
+      "Reworked Imprint Circuit and improved Background Battling",
+      "Added Hard difficulty (Stages 11–15) to Dimensional Exploration",
+      "Coin Shops and Mystic Summon lineup rotations updated"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed an issue where Mana Field remained active after 5★ Kawerik's Fighting Spirit reached 0"
+     ]
+    },
+    "ja": {
+     "title": "バージョン8.8 2ndアップデートおよび新英雄「血流の舞姫 ラビ」登場",
+     "summary": "エピックセブン バージョン8.8 2ndアップデートが実施されました。新英雄「血流の舞姫 ラビ」と古代遺物「太陽を飲み込んだ冷血」が追加され、サブストーリー「虚偽を抱く港」や古代遺産シーズン19が開催されます。また、刻印回路や次元探索、背景自動戦闘などの利便性改善が行われました。",
+     "highlights": [
+      "新5성 英雄「血流の舞姫 ラビ」および5성 古代遺物「太陽を飲み込んだ冷血」を追加",
+      "サブストーリー「虚偽を抱く港」と古代遺産シーズン19の開催",
+      "刻印回路システムの改修および背景自動戦闘の改善",
+      "次元探索へのハード難易度（ステージ11〜15）追加",
+      "コインショップおよび聖約召喚・神秘召喚ラインナップの更新"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "5성 カウェリクの闘志が0になった後もマナフィールドが維持されていた不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "版本8.8 2nd更新与全新英雄“血流舞姬 拉维”登场",
+     "summary": "《第七史诗》版本8.8 2nd更新已上线。推出了全新5星英雄“血流舞姬 拉维”及5星神器“吞日冷血”，并开启了支线故事“怀抱谎言的港口”及远古遗迹第19赛季。同时优化了刻印回路、次元探索和背景自动战斗等系统。",
+     "highlights": [
+      "新增5星英雄“血流舞姬 拉维”与5星神器“吞日冷血”",
+      "开启支线故事“怀抱谎言的港口”与远古遗迹第19赛季",
+      "改版刻印回路并优化背景自动战斗功能",
+      "次元探索新增困难难度（11~15关卡）",
+      "更新硬币商店及神秘召唤阵容"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了5星卡韦利克的斗志归零后“法力田野”仍维持并抵消伤害的问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização da Versão 8.8 2ª e Nova Heroína Ravi Dançarina de Sangue Azul",
+     "summary": "A 2ª atualização da Versão 8.8 de Epic Seven foi lançada. Traz a nova Heroína 5★ Ravi Dançarina de Sangue Azul e o Artefato 5★ Sangue Frio que Engoliu o Sol, junto com a História Paralela \"Um Porto que Esconde a Falsidade\" e a Herança Ancestral Temporada 19. Várias melhorias como no Circuito de Impressão e Exploração Dimensional também foram aplicadas.",
+     "highlights": [
+      "Adicionadas a Heroína 5★ Ravi Dançarina de Sangue Azul e o Artefato 5★ Sangue Frio que Engoliu o Sol",
+      "Início da História Paralela \"Um Porto que Esconde a Falsidade\" e Herança Ancestral Temporada 19",
+      "Reformulação do Circuito de Impressão e melhorias na Batalha em Segundo Plano",
+      "Adicionada a dificuldade Difícil (Estágios 11–15) na Exploração Dimensional",
+      "Atualização das Lojas de Moedas e rotação de Invocação Mística"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um problema em que o Campo de Mana continuava ativo após o Espírito de Luta de Kawerik 5★ chegar a 0"
+     ]
+    }
+   },
+   "chk": [
+    "event.start 2026-01-07T03:00:00Z is far from the posting date 2026-12-29: check the year"
+   ]
+  },
+  {
    "gid": "1852363463771088",
    "appid": 2139460,
    "game": "원스 휴먼",
@@ -56147,7 +56242,7 @@
    }
   }
  ],
- "updated": 1798479048464,
+ "updated": 1798541222235,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
