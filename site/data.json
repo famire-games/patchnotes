@@ -1,6 +1,74 @@
 {
  "items": [
   {
+   "gid": "1852363463775880",
+   "appid": 322330,
+   "game": "돈스타브 투게더",
+   "date": 1798577399,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463775880",
+   "origTitle": "[Hotfix] - 770015",
+   "title": "770015 핫픽스: 서버 보안 문제 수정",
+   "summary": "돈스타브 투게더 770015 핫픽스가 배포되었습니다. 권한 없이 플레이어가 서버를 조작할 수 있던 서버 문제가 수정되었습니다.",
+   "highlights": [
+    "플레이어가 권한 없이 서버를 조작할 수 있던 서버 문제 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "권한 없는 플레이어의 서버 조작 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Hotfix 770015: Server Issue Fix",
+     "summary": "Don't Starve Together Hotfix 770015 has been released. A server issue that allowed a player to manipulate the server without permissions was fixed.",
+     "highlights": [
+      "Fixed server issue allowing players to manipulate the server without permissions"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed server issue allowing player to manipulate server without permissions"
+     ]
+    },
+    "ja": {
+     "title": "ホットフィックス 770015：サーバー問題の修正",
+     "summary": "『Don't Starve Together』のホットフィックス 770015が配信されました。プレイヤーが権限なしでサーバーを操作できるサーバー問題が修正されました。",
+     "highlights": [
+      "プレイヤーが権限なしでサーバーを操作できるサーバー問題を修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "権限なしでサーバーを操作できたサーバー問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "热修复 770015：修复服务器问题",
+     "summary": "《饥荒联机版》发布了 770015 热修复。修复了允许玩家在无权限情况下操纵服务器的服务器问题。",
+     "highlights": [
+      "修复了允许玩家在无权限情况下操纵服务器的问题"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复无权限操纵服务器的问题"
+     ]
+    },
+    "pt": {
+     "title": "Hotfix 770015: Correção de problema no servidor",
+     "summary": "O hotfix 770015 de Don't Starve Together foi lançado. Foi corrigido um problema no servidor que permitia que um jogador o manipulasse sem permissões.",
+     "highlights": [
+      "Corrigido problema no servidor que permitia a um jogador manipulá-lo sem permissões"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido problema de manipulação de servidor sem permissão"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463775142",
    "appid": 236390,
    "game": "워 썬더",
@@ -56583,7 +56651,7 @@
    }
   }
  ],
- "updated": 1798564607363,
+ "updated": 1798578141082,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
