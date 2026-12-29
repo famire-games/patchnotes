@@ -129,6 +129,142 @@
    }
   },
   {
+   "gid": "1852363463775100",
+   "appid": 1203220,
+   "game": "나라카: 블레이드포인트",
+   "date": 1798558590,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463775100",
+   "origTitle": "NARAKA: BLADEPOINT Update – December 30th, 2026",
+   "maint": {
+    "s": 1798585200,
+    "e": 1798603200
+   },
+   "ev": {
+    "s": 1798588800,
+    "e": 1806537600
+   },
+   "title": "나라카: 블레이드포인트 12월 30일 업데이트",
+   "summary": "나라카: 블레이드포인트가 신규 맵 플레이, 영생전 및 천추절멸 시즌 오픈, 다양한 영웅 및 무기 조정을 포함한 대규모 업데이트를 진행합니다. 서버 점검은 2026년 12월 29일 23:00부터 12월 30일 04:00(UTC)까지 진행됩니다.",
+   "highlights": [
+    "서바이벌 모드에 이동식 음기 침식 및 풍추자 리더보드 추가",
+    "알펜글로우 시즌 영생전 및 설산참화(천추절멸) 신규 콘텐츠 오픈",
+    "영산(Wuchen), 쾌(Kael), 월산(Yueshan), 샤욜 웨이(Shayol Wei) 등 영웅 조정",
+    "대검 및 태도, 횡도 혼옥 조정",
+    "클라이언트 용량 2.2GB 감소 및 프레임 레이트/최적화 대폭 개선"
+   ],
+   "buffs": [
+    "대검 '조수 격동' 선딜 단축, 공격 범위 및 이동 거리 증가, 피해 배율 상향",
+    "태도 '기력참' 이동 거리 약간 증가",
+    "횡도 '철갑 파괴' 첫 타격 피해 배율 상향"
+   ],
+   "nerfs": [
+    "무진 '태극 전이: 검우' 거대 기검의 피해 배율 조정 및 기검 총 생성 수 감소"
+   ],
+   "fixes": [
+    "자동 유휴 리소스 정리 중 화면이 멈추던 문제 수정",
+    "게임 종료, 창 모드 전환, 해상도 또는 그래픽 설정 조정 시 간헐적으로 클라이언트가 강제 종료되던 문제 수정",
+    "고부하 또는 VRAM 부족 상황에서 화면 멈춤 및 충돌 현상 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "NARAKA: BLADEPOINT December 30th, 2026 Update",
+     "summary": "NARAKA: BLADEPOINT brings new map gameplay, Alpenglow Season Immortal War, Showdown: Skyfall Cataclysm updates, and various hero and weapon adjustments. Servers are down for maintenance from Dec. 29, 2026 at 23:00 (UTC) to Dec. 30, 2026 at 04:00 (UTC).",
+     "highlights": [
+      "Added Moving Shadow Corruption and Windchaser Leaderboard to Survival mode",
+      "Launched Alpenglow Season Immortal War and Showdown: Skyfall Cataclysm new content",
+      "Hero balance adjustments for Yueshan, Wuchen, Kael, and Shayol Wei",
+      "Greatsword, Katana, and Heng Sword Souljade adjustments",
+      "Reduced client package size by 2.2GB and significantly improved overall frame rate and performance"
+     ],
+     "buffs": [
+      "Greatsword 'Tidal Upheaval': Shorter startup, increased range/distance, higher damage multiplier",
+      "Katana 'Stamina Strike': Slightly increased movement distance",
+      "Heng Sword 'Rent Firmament': Increased damage multiplier for the first strike"
+     ],
+     "nerfs": [
+      "Wuchen 'Tai Chi Teleport: Blade Storm': Reduced total duration and number of homing Qi Blades, lowered large Qi Blade damage multiplier"
+     ],
+     "fixes": [
+      "Fixed screen freezing during automatic idle resource cleanup",
+      "Fixed client crashing when quitting, switching window modes, or adjusting graphics",
+      "Fixed freezes and crashes under high load or tight VRAM conditions"
+     ]
+    },
+    "ja": {
+     "title": "ナーカ: ブレードポイント 12月30日アップデート",
+     "summary": "『NARAKA: BLADEPOINT』は新マップゲームプレイ、アルペングロウシーズンの無双戦、ショウダウン：天墜の災厄の新コンテンツ、さらにヒーローや武器の調整を含むアップデートを実施します。サーバーメンテナンスは2026年12月29日23:00から12월30日04:00(UTC)まで行われます。",
+     "highlights": [
+      "サバイバルモードに移動式陰気侵蝕と風追者リーダーボードを追加",
+      "アルペングロウシーズンの無双戦および天墜の災厄の新コンテンツを実装",
+      "岳山、無塵、カイ、シャヨル・ウェイなどのヒーロー調整",
+      "大剣、太刀、横刀の魂玉を調整",
+      "クライアントの容量を2.2GB削減し、フレームレートとパフォーマンスを大幅に最適化"
+     ],
+     "buffs": [
+      "大剣「潮汐激動」：攻撃発生フレーム短縮、攻撃範囲と移動距離の増加、ダメージ倍率アップ",
+      "太刀「気力斬」：移動距離がわずかに増加",
+      "横刀「破天」：1撃目のダメージ倍率を上方修正"
+     ],
+     "nerfs": [
+      "無塵「太極転移・剣雨」：追尾気剣の総継続時間と生成数を減少し、大型気剣のダメージ倍率を調整"
+     ],
+     "fixes": [
+      "自動アイドルリソースクリーンアップ中に画面がフリーズする不具合を修正",
+      "ゲームの終了、ウィンドウモードの切り替え、解像度やグラフィック設定の調整時にクライアントがクラッシュする不具合を修正",
+      "高負荷時やVRAM不足時の画面フリーズやクラッシュを修正"
+     ]
+    },
+    "zh": {
+     "title": "永劫无间 12月30日更新公告",
+     "summary": "《永劫无间》推出全新地图玩法、无常赛季无双修罗、征神之路天坠灾变新内容以及英雄与武器调整。停服维护时间为2026年12月29日 23:00 至 2026年12月30日 04:00（UTC）。",
+     "highlights": [
+      "生存模式新增移动阴气侵蚀机制及逐风者排行榜",
+      "开启无常赛季无双修罗与征神之路天坠灾变新内容",
+      "对岳山、无尘、凯、沈妙、崔三娘等英雄进行调整",
+      "调整大剑、太刀、横刀部分魂玉",
+      "客户端包体缩减2.2GB，全面提升游戏帧率与运行性能"
+     ],
+     "buffs": [
+      "大剑魂玉【潮汐激流】缩短前摇，增加攻击范围与移动距离，提高伤害倍率",
+      "太刀魂玉【体力斩】略微增加移动距离",
+      "横刀魂玉【裂穹】第一击伤害倍率提升"
+     ],
+     "nerfs": [
+      "无尘奥义【太极转·剑雨】减少追踪气剑总持续时间与生成数量，下调大型气剑伤害倍率"
+     ],
+     "fixes": [
+      "修复了游戏内自动闲置资源清理时画面卡死的问题",
+      "修复了退出游戏、切换窗口模式或调整分辨率/画质设置时客户端偶发崩溃的问题",
+      "修复在高负荷或显存紧张情况下画面卡死、报错和崩溃的问题"
+     ]
+    },
+    "pt": {
+     "title": "NARAKA: BLADEPOINT Atualização de 30 de Dezembro",
+     "summary": "NARAKA: BLADEPOINT traz novas mecânicas de mapa, a Guerra Imortal da Temporada Alpenglow, novos conteúdos de Desafios: Cataclisma Celestial, além de ajustes em heróis e armas. A manutenção dos servidores ocorre das 23:00 de 29 de dez. de 2026 até as 04:00 de 30 de dez. de 2026 (UTC).",
+     "highlights": [
+      "Adicionada a Corrupção Sombria Móvel e o Placar Caçador de Vento ao modo Sobrevivência",
+      "Lançamento da Guerra Imortal da Temporada Alpenglow e novos conteúdos do Cataclisma Celestial",
+      "Ajustes de balanceamento para os heróis Yueshan, Wuchen, Kael e Shayol Wei",
+      "Ajustes em Gemas de Alma de Espadão, Katana e Dao Horizontal",
+      "Tamanho do cliente reduzido em 2.2GB e melhorias significativas de taxa de quadros e desempenho geral"
+     ],
+     "buffs": [
+      "Espadão 'Upheaval das Marés': Frames de inicialização reduzidos, alcance/distância aumentados e multiplicador de dano maior",
+      "Katana 'Golpe de Vigor': Distância de movimento ligeiramente aumentada",
+      "Dao Horizontal 'Rent Firmament': Aumentado o multiplicador de dano do primeiro golpe"
+     ],
+     "nerfs": [
+      "Wuchen 'Teleporte Tai Chi: Chuva de Lâminas': Reduzida a duração total e o número de lâminas de Qi teleguiadas, além de ajustar o multiplicador de dano"
+     ],
+     "fixes": [
+      "Corrigido um problema em que a tela travava ocasionalmente durante a limpeza automática de recursos ociosos",
+      "Corrigido travamento ocasional do cliente ao sair do jogo, alterar modos de janela ou ajustar configurações gráficas",
+      "Corrigidos travamentos e erros sob alta carga ou condições de VRAM limitada"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463774605",
    "appid": 4732690,
    "game": "명일방주: 엔드필드",
@@ -56447,7 +56583,7 @@
    }
   }
  ],
- "updated": 1798561965290,
+ "updated": 1798564607363,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
