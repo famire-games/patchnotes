@@ -1,6 +1,134 @@
 {
  "items": [
   {
+   "gid": "1852363463775142",
+   "appid": 236390,
+   "game": "워 썬더",
+   "date": 1798559549,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463775142",
+   "origTitle": "Update 2.63.0.50",
+   "title": "업데이트 2.63.0.50 - RWR 데이터베이스 확장 및 중·장거리 SAM 조정",
+   "summary": "다양한 항공기 및 대공 위협을 식별할 수 있도록 RWR(레이더 경보 수신기) 데이터베이스가 대대적으로 확장되었습니다. 지상 및 해상 중·장거리 대공 미사일이 저고도 표적을 덜 공격하도록 조정되었으며 각종 인터페이스 및 사운드 버그가 수정되었습니다.",
+   "highlights": [
+    "Su-30SM, Su-35S 및 5랭크 이상 장비의 레이더를 식별하도록 RWR 데이터베이스 대폭 확장",
+    "중·장거리 SAM이 고도 60m 이하 등 저고도 표적을 교전하는 범위 및 빈도 완화",
+    "P-47 계열기(N형 제외)의 요 안정성 소폭 상향",
+    "Su-35S의 HMS PD 모드 레이더 계측 거리를 25km에서 20km로 감소",
+    "클래식 MAWS 경고음 복구 및 RWR/MAWS 경고 볼륨 밸런스 조정"
+   ],
+   "buffs": [
+    "P-47 (N형 제외 전 기종): 요(Yaw) 축 비행 안정성 소폭 증가"
+   ],
+   "nerfs": [
+    "Su-35S: HMS PD 모드 레이더 계측 범위가 25km에서 20km로 감소"
+   ],
+   "fixes": [
+    "F-1, T-2 계열기에서 SAS 수평 모드 사용 시 스틱 조작과 반대로 롤링하던 버그 수정",
+    "미구매 프리미엄 전차 시승 시 탄약 슬롯이 교체 불가능한 기본 포탄으로 채워지던 현상 수정",
+    "보조 무장 프리셋 스폰 포인트(SP) 비용이 명칭과 겹쳐 보이던 UI 문제 수정",
+    "컨트롤러(패드) 사용자가 전적 화면 스크롤, 포탄 정보 열람, 칭호 변경을 할 수 없던 오류 수정",
+    "일본 역사 캠페인 '동부 솔로몬 해전' 미션을 완료할 수 없던 버그 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Update 2.63.0.50 - RWR Expansion & SAM Target Engagement Adjustments",
+     "summary": "RWR threat libraries have received a major expansion to identify numerous aircraft and ground/naval radars of rank V and above. Ground and naval medium/long-range SAMs now engage low-flying targets less aggressively, alongside several interface and sound adjustments.",
+     "highlights": [
+      "RWR libraries expanded to identify radars for Rank V+ vehicles, Su-30SM, and various modern jets",
+      "Ground and naval mid/long-range SAMs engage low-flying targets (e.g. below 60 m) only at closer ranges (15–20 km)",
+      "Yaw stability slightly increased for P-47 variants (except N)",
+      "Su-35S radar instrumented range in HMS PD mode reduced from 25 km to 20 km",
+      "Classic MAWS warning tone restored and alert volume levels rebalanced"
+     ],
+     "buffs": [
+      "P-47 (all variants except N): Yaw stability slightly increased"
+     ],
+     "nerfs": [
+      "Su-35S: Radar instrumented range in HMS PD mode reduced from 25 km to 20 km"
+     ],
+     "fixes": [
+      "Fixed an issue causing F-1 and T-2 variants to roll right when moving the stick left under SAS horizon mode",
+      "Fixed a bug where test driving unpurchased premium tanks filled ammo slots with irreplaceable shells",
+      "Fixed secondary weapon Spawn Point cost overlapping preset names on the spawn screen",
+      "Fixed controller issues preventing scrolling battle results, viewing shell stats, and changing titles",
+      "Fixed a bug preventing completion of the 'Battle of the Eastern Solomons' historical campaign mission"
+     ]
+    },
+    "ja": {
+     "title": "アップデート 2.63.0.50 - RWRデータベースの拡張とSAM迎撃調整",
+     "summary": "ランクV以上の車輌や艦艇、多数の航空機レーダーを識別できるようにRWRデータベースが大幅に拡張されました。また、中・長距離SAMによる低空飛行目標への過度な迎撃が抑制され、UIや音響の不具合が修正されています。",
+     "highlights": [
+      "Su-30SMやSu-35S、ランクV以上の各種レーダーを網羅するようRWRデータベースを拡張",
+      "中・長距離SAMが低空飛行目標（高度60m以下など）を迎撃する距離を15〜20km以内に緩和",
+      "P-47シリーズ（N型を除く）のヨー安定性をわずかに向上",
+      "Su-35SのHMS PDモード時のレーダー測定距離を25kmから20kmに縮小",
+      "クラシックなMAWS警告音の復帰および警告音量のバランス調整"
+     ],
+     "buffs": [
+      "P-47（N型を除く全タイプ）：ヨー方向の安定性をわずかに向上"
+     ],
+     "nerfs": [
+      "Su-35S：HMS PDモードでのレーダー計測距離を25kmから20kmに縮小"
+     ],
+     "fixes": [
+      "F-1、T-2各機でSAS水平モード時に操縦桿を左に倒すと右にロールする不具合を修正",
+      "未購入プレミアム戦車の試乗時に弾薬スロットが交換不能な弾薬で埋まる不具合を修正",
+      "出撃画面で副武装プリセットのSPコストと名称が重複表示される問題を修正",
+      "コントローラー使用時に戦闘結果のスクロールや弾薬諸元確認、称号変更ができない不具合を修正",
+      "日本ヒストリカルキャンペーン「第二次ソロモン海戦」ミッションがクリア不能だった不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "更新 2.63.0.50 - RWR 数据库扩展与地空导弹拦截调整",
+     "summary": "全面扩展了雷达告警接收机 (RWR) 数据库以识别 V 级及以上载具的各类雷达信号。调整了中远程防空导弹对超低空目标的索敌与交战逻辑，并修复了多项界面操作和音效问题。",
+     "highlights": [
+      "扩充 RWR 威胁库，新增对 Su-30SM、Su-35S 及 V 级以上载具雷达的识别能力",
+      "陆基与海基中远距防空导弹减少对低空目标交战，60米以下目标仅在15-20公里内迎头拦截",
+      "微调提升了 P-47 系列（除 N 型外）的偏航稳定性",
+      "Su-35S 雷达在 HMS PD 模式下的仪表量程由 25 千米缩减至 20 千米",
+      "恢复经典的 MAWS 告警音效，并平衡了 RWR 与 MAWS 的警报音量"
+     ],
+     "buffs": [
+      "P-47（除 N 型以外的所有型号）：偏航稳定性略微提升"
+     ],
+     "nerfs": [
+      "Su-35S：HMS PD 模式下的雷达仪表量程从 25 千米下调至 20 千米"
+     ],
+     "fixes": [
+      "修复 F-1 与 T-2 系列在自动平飞 SAS 模式下向左压杆会导致飞机向右滚转的漏洞",
+      "修复从试驾界面测试未购买金币载具时弹药栏被不可替换的默认弹药填满的问题",
+      "修复出击界面挂载预设的重生点 (SP) 花费与名称重叠的显示问题",
+      "修复手柄玩家无法滚动结算页面、无法查看弹药属性卡及无法更改称号的缺陷",
+      "修复日本历史战役中“东所罗门海战”任务无法顺利完成的问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização 2.63.0.50 - Expansão do RWR e Ajustes em Mísseis SAM",
+     "summary": "O banco de dados do RWR foi expandido para identificar radares de veículos de nível V em diante e diversos caças modernos. Os sistemas SAM de médio e longo alcance agora são menos agressivos contra alvos voando baixo, além de melhorias sonoras e correções de interface.",
+     "highlights": [
+      "Biblioteca de ameaças do RWR expandida para incluir radares de veículos Rank V+ e caças modernos",
+      "SAMs médios/longos reduzem disparos contra alvos a baixa altitude (engajando alvos abaixo de 60m apenas a 15–20 km)",
+      "Estabilidade de guinada ligeiramente aumentada nas variantes do P-47 (exceto N)",
+      "Alcance instrumentado do radar do Su-35S no modo HMS PD reduzido de 25 km para 20 km",
+      "Tom clássico de aviso do MAWS restaurado e volumes de alerta do RWR/MAWS rebalanceados"
+     ],
+     "buffs": [
+      "P-47 (todas as variantes exceto N): Estabilidade de guinada ligeiramente aumentada"
+     ],
+     "nerfs": [
+      "Su-35S: Alcance instrumentado do radar em modo HMS PD reduzido de 25 km para 20 km"
+     ],
+     "fixes": [
+      "Correção no F-1 e T-2 que inclinava para a direita ao mover o controle para a esquerda no modo SAS horizonte",
+      "Correção no test drive de tanques premium não comprados que preenchia os slots com munições não substituíveis",
+      "Correção de sobreposição de texto entre o custo de Spawn Points e o nome do armamento secundário",
+      "Correção de falhas no controle que impediam rolar os resultados da batalha, ver cartões de projéteis e mudar títulos",
+      "Correção do erro que impedia a conclusão da missão 'Batalha das Salomão Orientais' da campanha histórica japonesa"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463774605",
    "appid": 4732690,
    "game": "명일방주: 엔드필드",
@@ -56319,7 +56447,7 @@
    }
   }
  ],
- "updated": 1798551109946,
+ "updated": 1798561965290,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
