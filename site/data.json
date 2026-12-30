@@ -1,6 +1,84 @@
 {
  "items": [
   {
+   "gid": "1852363463776670",
+   "appid": 2646460,
+   "game": "소울마스크",
+   "date": 1798599325,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463776670",
+   "origTitle": "Soulmask 1.0 Update Patch #29",
+   "title": "Soulmask 1.0 업데이트 패치 #29: 버그 수정",
+   "summary": "소울마스크 1.0 업데이트 패치 #29가 배포되었습니다. 원활한 플레이를 위해 게임 클라이언트를 업데이트해 주세요.",
+   "highlights": [
+    "클라이언트 업데이트 포함"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "싱글 플레이에서 빠른 배치에 할당된 부족원이 세이브 파일 전반에 걸쳐 나타나던 문제 수정",
+    "부족원 할당 시 빠른 배치가 오작동하던 문제 수정",
+    "침략 적들이 지하에 생성되던 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Soulmask 1.0 Update Patch #29: Bug Fixes",
+     "summary": "Soulmask 1.0 Update Patch #29 has been released. Please update your game client to ensure normal gameplay.",
+     "highlights": [
+      "Includes client update"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed an issue where tribesmen assigned to Quick Deploy in single-player appeared across save files",
+      "Fixed an issue where assigning tribesmen caused Quick Deploy to malfunction",
+      "Fixed an issue where invasion enemies could spawn underground"
+     ]
+    },
+    "ja": {
+     "title": "ソウルマスク 1.0 アップデートパッチ #29: バグ修正",
+     "summary": "ソウルマスク 1.0 アップデートパッチ #29が配信されました。正常にプレイを続けるためにゲームクライアントをアップデートしてください。",
+     "highlights": [
+      "クライアントアップデートを含む"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "シングルプレイでクイック配備に割り当てられた部族民がセーブファイル全体に表示される問題を修正",
+      "部族民の割り当てによりクイック配備が誤動作する問題を修正",
+      "侵略の敵が地下に出現する可能性のある問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "魂之面 1.0 更新补丁 #29：错误修复",
+     "summary": "《魂之面》1.0 更新补丁 #29 现已发布。为了确保正常游戏，请更新您的游戏客户端。",
+     "highlights": [
+      "包含客户端更新"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了单人模式中分配给快速部署的族人在不同存档中出现的问题",
+      "修复了分配族人导致快速部署发生故障的问题",
+      "修复了入侵敌人可能在地表以下生成的问题"
+     ]
+    },
+    "pt": {
+     "title": "Soulmask 1.0 Atualização Patch #29: Correções de Erros",
+     "summary": "A Atualização Patch #29 de Soulmask 1.0 foi lançada. Por favor, atualize o seu cliente de jogo para continuar jogando normalmente.",
+     "highlights": [
+      "Inclui atualização do cliente"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um problema onde membros da tribo designados para Implantação Rápida no modo solo apareciam em arquivos de salvamento",
+      "Corrigido um problema onde a designação de membros da tribo causava o mau funcionamento da Implantação Rápida",
+      "Corrigido um problema onde inimigos de invasão podiam nascer no subsolo"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463776626",
    "appid": 4732690,
    "game": "명일방주: 엔드필드",
@@ -69,6 +147,79 @@
      "buffs": [],
      "nerfs": [],
      "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "1852363463776590",
+   "appid": 2074920,
+   "game": "퍼스트 디센던트",
+   "date": 1798596244,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463776590",
+   "origTitle": "The First Descendant Hotfix 1.4.12d",
+   "title": "핫픽스 1.4.12d: 서버 이동 오류 수정",
+   "summary": "퍼스트 디센던트 핫픽스 1.4.12d가 클라이언트 업데이트 없이 적용되었습니다. 이번 패치를 통해 구역 간 이동 시 서버 전송이 간헐적으로 실패하던 문제가 수정되었습니다. 게임 이용 중 해당 문제가 발생한 경우 타이틀 화면으로 돌아가 재접속하시면 적용됩니다.",
+   "highlights": [
+    "구역 간 이동 시 서버 전송 실패 문제 수정",
+    "클라이언트 업데이트 없이 즉시 적용"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "구역 간 이동 시 서버 전송이 간헐적으로 실패하던 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Hotfix 1.4.12d: Server Transfer Fix",
+     "summary": "The First Descendant Hotfix 1.4.12d has been applied without a client update. This patch resolves an issue where server transfers would intermittently fail when moving between zones. Please return to the title screen and reconnect to apply the patch.",
+     "highlights": [
+      "Fixed intermittent server transfer failure between zones",
+      "Applied without a client update"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed an issue where server transfers would intermittently fail when moving between zones."
+     ]
+    },
+    "ja": {
+     "title": "ホットフィックス1.4.12d：サーバー転送の修正",
+     "summary": "『퍼스트 디센던트』ホットフィックス1.4.12dがクライアントのアップデートなしで適用されました。今回のパッチにより、ゾーン間の移動時にサーバー転送が一時的に失敗する不具合が修正されました。タイトル画面に戻り再接続することで適用されます。",
+     "highlights": [
+      "ゾーン間移動時のサーバー転送失敗の問題を修正",
+      "クライアントのアップデートなしで適用"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "ゾーン間の移動時にサーバー転送が一時的に失敗する問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "热 1.4.12d：服务器转移修复",
+     "summary": "《第一后裔》热更新 1.4.12d 现已无需客户端更新即可生效。本次补丁修复了在区域之间移动时服务器转移间歇性失败的问题。请返回标题界面并重新连接以应用补丁。",
+     "highlights": [
+      "修复了区域间移动时服务器转移失败的问题",
+      "无需客户端更新即可直接应用"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了区域之间移动时服务器转移间歇性失败的问题。"
+     ]
+    },
+    "pt": {
+     "title": "Hotfix 1.4.12d: Correção de Transferência de Servidor",
+     "summary": "O hotfix 1.4.12d de The First Descendant foi aplicado sem uma atualização de cliente. Este patch resolve um problema em que as transferências de servidor falhavam intermitentemente ao mover-se entre zonas. Retorne à tela título e reconecte-se para aplicar o patch.",
+     "highlights": [
+      "Corrigida falha intermitente na transferência de servidor entre zonas",
+      "Aplicado sem atualização de cliente"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um problema em que as transferências de servidor falhavam intermitentemente ao mover-se entre zonas."
+     ]
     }
    }
   },
@@ -56723,7 +56874,7 @@
    }
   }
  ],
- "updated": 1798597910731,
+ "updated": 1798599746924,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
