@@ -259,15 +259,18 @@ export function maintUTC(m, src, date) {
 // ===== 다른 나라 글자가 섞인 말 =====
 // 일본어 요약 속 한글, "어nihilation" 같은 깨진 낱말이 든 말만 골라 다시 씀(그 말 하나만 물어서 쌈). 그래도 남으면 그대로 둠
 // 태국 · 아랍 · 히브리 · 인도 · 러시아 글자는 다섯 말 어디에도 안 씀 (예: "클로ปิด 베타", "モดの")
-const ODD = '\\u0e00-\\u0e7f\\u0600-\\u06ff\\u0590-\\u05ff\\u0900-\\u0dff\\u0400-\\u052f', KANA = '\\u3041-\\u3096\\u30a1-\\u30fa', MIXED = { ko: new RegExp(`[가-힣][a-z]{2,}|[${KANA}${ODD}]`), en: new RegExp(`[가-힣${KANA}\\u4e00-\\u9fff${ODD}]`), ja: new RegExp(`[가-힣${ODD}]`), zh: new RegExp(`[가-힣${KANA}${ODD}]`), pt: new RegExp(`[가-힣${KANA}\\u4e00-\\u9fff${ODD}]`) };
+const ODD = '\\u0e00-\\u0e7f\\u0600-\\u06ff\\u0590-\\u05ff\\u0900-\\u0dff\\u0400-\\u052f', KANA = '\\u3041-\\u3096\\u30a1-\\u30fa', MIXED = { ko: new RegExp(`[가-힣][a-z]{2,}|[가-힣] [a-z]{4,} ?[가-힣]|(?<![A-Za-z0-9])u[0-9a-f]{4}[가-힣]|[${KANA}${ODD}]`), en: new RegExp(`[가-힣${KANA}\\u4e00-\\u9fff${ODD}]`), ja: new RegExp(`[가-힣${ODD}]`), zh: new RegExp(`[가-힣${KANA}${ODD}]`), pt: new RegExp(`[가-힣${KANA}\\u4e00-\\u9fff${ODD}]`) };
 // "R-74М2" 의 М 처럼 영어 글자와 똑같이 생긴 러시아 글자는 AI 를 부르지 않고 영어 글자로 바꿈
 const LOOK = { А: 'A', В: 'B', Е: 'E', К: 'K', М: 'M', Н: 'H', О: 'O', Р: 'P', С: 'C', Т: 'T', Х: 'X', а: 'a', е: 'e', о: 'o', р: 'p', с: 'c', у: 'y', х: 'x' }, sameLook = x => typeof x === 'string' ? x.replace(/(?<=[A-Za-z0-9-])[АВЕКМНОРСТХаеорсух]|[АВЕКМНОРСТХаеорсух](?=[A-Za-z0-9-])/g, c => LOOK[c]) : x;
 const LNAME = { ko: 'Korean', en: 'English', ja: 'Japanese', zh: 'Simplified Chinese', pt: 'Brazilian Portuguese' };
 const PARTS = ['title', 'summary', 'highlights', 'buffs', 'nerfs', 'fixes'];
-export const mixed = (o, L) => PARTS.flatMap(f => [o?.[f]].flat()).some(x => typeof x === 'string' && MIXED[L].test(x));
+// 한국어가 통째로 깨진 글 (2026-12-17 에이펙스 "조치림을 밒회소다", "7,539걼의"): 잘 안 쓰는 글자(KS X 1001 의 2,350자 밖)가 두 가지 넘게 나옴. "궨트" 처럼 하나만 있는 글은 괜찮음
+const COMMON = new Set(); try { const d = new TextDecoder('euc-kr'); for (let a = 0xb0; a <= 0xc8; a++) for (let b = 0xa1; b <= 0xfe; b++) COMMON.add(d.decode(Uint8Array.of(a, b))); } catch { }
+export const broken = o => COMMON.size > 2000 && new Set((PARTS.flatMap(f => [o?.[f]].flat()).join(' ').match(/[가-힣]/g) || []).filter(c => !COMMON.has(c))).size >= 2;
+export const mixed = (o, L) => PARTS.flatMap(f => [o?.[f]].flat()).some(x => typeof x === 'string' && MIXED[L].test(x)) || L === 'ko' && broken(o);
 export async function unmix(s, game, names) {
   for (const L of L5) for (const f of PARTS) if (s[L]?.[f]) s[L][f] = Array.isArray(s[L][f]) ? s[L][f].map(sameLook) : sameLook(s[L][f]);
-  for (const L of L5) for (let t = 0; t < 2 && s[L]?.title && mixed(s[L], L); t++) try {   // 한 번 고쳐 보고, 그래도 남으면 다른 말에서 새로 옮김
+  for (const L of L5) for (let t = L === 'ko' && broken(s.ko) ? 1 : 0; t < 2 && s[L]?.title && mixed(s[L], L); t++) try {   // 한 번 고쳐 보고, 그래도 남으면(깨진 글은 바로) 다른 말에서 새로 옮김
     const base = L === 'en' || mixed(s.en, 'en') ? 'ko' : 'en', pick = x => Object.fromEntries(PARTS.map(f => [f, x?.[f] ?? (f === 'title' || f === 'summary' ? '' : [])])), o = pick(t ? s[base] : s[L]);
     const rule = `same keys, same number of items in the same order, same meaning and numbers. Use the official ${LNAME[L]} names of the game, characters and items; if you do not know one, write it ${L === 'ja' ? 'in katakana or in English letters' : L === 'ko' ? '한글로' : 'in English letters'}. ${L === 'ko' ? '' : 'Never write Korean letters. '}${callIt(names, [L]).trim()} Answer with JSON only.`;
     const r = await gemini(t ? `Translate this patch-notes summary for the game "${game}" into natural ${LNAME[L]}: ${rule}\n\n${JSON.stringify(o)}` : `This JSON is the ${LNAME[L]} version of a patch-notes summary for the game "${game}", but some words were left in another language or script. Write it again completely in natural ${LNAME[L]}: ${rule}
