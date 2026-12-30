@@ -3,6 +3,7 @@
 // ② 요약 뒤 대조: 원문에 없는 숫자(패치 내용 줄) · 원문에 없는 공식 이름(다른 기술 이름 등으로 잘못 옮긴 것)
 //    → 문제를 알려 주고 한 번 다시 요약. 그래도 남으면 글은 그대로 올리고 chk 에 적어 둠(버리지 않음)
 import fs from 'node:fs';
+import { createHash } from 'node:crypto';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const KEY = process.env.GEMINI_API_KEY;
 const MODELS = (process.env.GEMINI_MODEL || 'gemini-flash-lite-latest,gemini-3.8-flash').split(',');
@@ -18,23 +19,40 @@ export function clean(s) {
 let QUOTA_OUT = false;
 export const quotaOut = () => QUOTA_OUT;   // 한도나 크레딧이 없어서 못 한 것은 글 탓이 아니므로 실패로 세지 않게
 export const usage = {};   // 모델별 { n 번, i 넣은 토큰, o 나온 토큰(생각 포함) } — 실행 끝에 적어 둠(비용 확인용)
+// ===== 돈 막기: 이 PC 에서 손으로 돌릴 때만 (GitHub 에서 저절로 도는 것은 그대로) =====
+// · 금액을 정해 줘야만 AI 를 부름: WON=300 → 오늘 이 PC 에서 쓴 돈이 300원에 닿으면 멈춤 (여러 개를 함께 돌려도 장부 하나로 셈)
+// · 같은 물음은 저장해 둔 답을 다시 씀 → 다시 돌려도 달라진 글만 돈이 듦 (한 번 도는 동안 같은 물음을 또 하면 다시 해 보라는 뜻이라 새로 부름)
+const HERE = !process.env.GITHUB_ACTIONS, WON = +process.env.WON || 0, BOX = new URL('.cache/ai/', import.meta.url), asked = {};
+const ledger = () => new URL(`won_${new Date(Date.now() + 324e5).toISOString().slice(0, 10)}.txt`, BOX);
+export const spentToday = () => { try { return fs.readFileSync(ledger(), 'utf8').split('\n').reduce((a, x) => a + (+x || 0), 0); } catch { return 0; } };
+const pay = w => { if (HERE) { fs.mkdirSync(BOX, { recursive: true }); fs.appendFileSync(ledger(), w.toFixed(2) + '\n'); } };
+const price = (m, i, o) => (/lite/.test(m) ? i * 0.3 + o * 2.5 : i * 1.5 + o * 9) * 0.0015; // 100만 토큰 값($) x 1,500원, 넉넉히 잡음
 // schema = 답 모양(있으면 그 모양으로만 답함 → JSON 이 깨지지 않음), think = 'low' 면 생각을 짧게(빠르고 쌈)
 // images = [{ mimeType, data(base64) }] 를 글 앞에 붙임
 export async function gemini(prompt, models = MODELS, { schema, think, images = [] } = {}) {
+  const id = HERE && createHash('sha256').update(JSON.stringify([models, prompt, schema, think, images])).digest('hex').slice(0, 32), saved = id && new URL(`${id}_${asked[id] = (asked[id] || 0) + 1}.json`, BOX);
+  if (saved && fs.existsSync(saved)) return JSON.parse(fs.readFileSync(saved, 'utf8'));
   if (QUOTA_OUT) throw new Error('quota out');
   let last, q429 = 0;
   for (const m of models) for (let k = 0; k < 2; k++) {
+    const hold = price(m, prompt.length / 2 + images.length * 1100, 6000);   // 부르기 전에 먼저 적어 두고, 답이 오면 실제 값으로 바꿈
+    if (HERE && spentToday() + hold > WON) { QUOTA_OUT = true; console.error(WON ? `정한 금액 ${WON}원에 닿아 멈춤 (오늘 이 PC 에서 약 ${Math.round(spentToday())}원)` : '금액을 안 정해서 AI 를 부르지 않음 (예: WON=300)'); throw new Error('quota out'); }
+    pay(hold);
     try {
       const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`, {
         method: 'POST', signal: AbortSignal.timeout(120000),
         headers: { 'x-goog-api-key': KEY, 'content-type': 'application/json' },
         body: JSON.stringify({ contents: [{ role: 'user', parts: [...images.map(d => ({ inlineData: d })), { text: prompt }] }],
           generationConfig: { responseMimeType: 'application/json', temperature: 0.3, ...(schema && { responseSchema: schema }), ...(think && { thinkingConfig: { thinkingLevel: think } }) } }) });
+      if (!r.ok) pay(-hold);   // 실패한 호출은 돈이 안 듦
       if (r.status === 402) { QUOTA_OUT = true; console.error('Gemini 크레딧이 바닥남 — 충전하면 다음 실행부터 이어서 함'); throw new Error('quota out'); }
       if (!r.ok) { if (r.status === 429) q429++; throw new Error(m + ' ' + r.status); }
       const j = await r.json(), u = j.usageMetadata || {}, c = usage[m] = usage[m] || { n: 0, i: 0, o: 0 };
       c.n++; c.i += u.promptTokenCount || 0; c.o += (u.candidatesTokenCount || 0) + (u.thoughtsTokenCount || 0);
-      return JSON.parse(j.candidates[0].content.parts.map(p => p.text || '').join(''));
+      pay(price(m, u.promptTokenCount || 0, (u.candidatesTokenCount || 0) + (u.thoughtsTokenCount || 0)) - hold);
+      const ans = JSON.parse(j.candidates[0].content.parts.map(p => p.text || '').join(''));
+      if (saved) fs.writeFileSync(saved, JSON.stringify(ans));
+      return ans;
     } catch (e) { if (QUOTA_OUT) throw e; last = e; await sleep(3000); }
   }
   if (q429 >= models.length * 2) { QUOTA_OUT = true; console.error('Gemini 한도 소진 — 나머지는 다음 실행에서'); }
