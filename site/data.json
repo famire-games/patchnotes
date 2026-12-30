@@ -1,6 +1,84 @@
 {
  "items": [
   {
+   "gid": "1852363463778598",
+   "appid": 227300,
+   "game": "유로 트럭 시뮬레이터 2",
+   "date": 1798646459,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463778598",
+   "origTitle": "UK Rework: Portsmouth",
+   "title": "영국 리워크: 포츠머스 소개",
+   "summary": "유로 트럭 시뮬레이터 2의 무료 업데이트인 영국 리워크 프로젝트의 일환으로 제작된 신도시 포츠머스가 공개되었습니다. 해군 역사와 해 waterfront를 충실히 재현한 포츠머스에는 군항, 역사적인 조선소, 스피네커 타워 등 다양한 랜드마크가 포함되어 있습니다. 플레이어는 새로운 마리나, 조선소, 페리 터미널, 버스 정류장 등으로 화물을 운송하거나 코치를 운전할 수 있습니다.",
+   "highlights": [
+    "영국 리워크 프로젝트의 일환인 신도시 포츠머스 추가",
+    "HMS 빅토리아와 HMS 워리어가 있는 해군 기지 및 역사적인 조선소 재현",
+    "스피네커 타워, 성 요한 대성당 등 주요 랜드마크 구현",
+    "마리나, 조선소, 페리 터미널, 버스 정류장 등 배달 및 방문 장소 마련",
+    "세 개의 복잡한 다중 레벨 분기점이 포함된 도로망 구축"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "UK Rework: Portsmouth",
+     "summary": "A first look at Portsmouth has been revealed as part of the upcoming free UK Rework update for Euro Truck Simulator 2. Built entirely from scratch, the city features a detailed waterfront, historic naval base, famous landmarks like the Spinnaker Tower, and a ferry terminal. Players will be able to deliver to and from new depots including a marina, shipyard, and industrial area.",
+     "highlights": [
+      "Portsmouth added as a new city in the UK Rework project",
+      "Naval base and Historic Dockyard featuring HMS Victory and HMS Warrior",
+      "Notable landmarks including Spinnaker Tower and St John's Cathedral",
+      "New delivery locations such as a marina, shipyard depot, and industrial area",
+      "Ferry terminal with dedicated truck and coach access and three complex multi-level junctions"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "イギリスリワーク：ポーツマス",
+     "summary": "Euro Truck Simulator 2の無料アップデートとなるイギリスリワークプロジェクトの一環として、新都市ポーツマスが発表されました。海軍の歴史と豊かな waterfront を持つこの都市には、ポーツマス海軍基地、歴史的造船所、スピネッカー・タワーなどの著名なランドマークが再現されています。プレイヤーは、マリーナ、造船所デポ、フェリーターミナルなどで新たな配送や訪問を楽しむことができます。",
+     "highlights": [
+      "イギリスリワークプロジェクトによる新都市「ポーツマス」の追加",
+      "HMSヴィクトリアやHMSウォリアーを見ることができる海軍基地と歴史的造船所",
+      "スピネッカー・タワーや聖ジョン大聖堂などのランドマークの再現",
+      "マリーナ、造船所デポ、産業エリアなどの配送先やサービスセンターの設置",
+      "3つの複雑な多層式ジャンクションを含む道路網の構築"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "英国重制：朴茨茅斯",
+     "summary": "作为欧洲卡车模拟 2 免费更新英国重制项目的一部分，全新城市朴茨茅斯首次亮相。这座城市完全从零开始建造，拥有丰富的海军历史、海滨风貌以及诸如斯皮纳克塔等标志性地标。玩家可以在马力纳、造船厂、渡轮码头及工业区等全新地点进行货物运输。",
+     "highlights": [
+      "英国重制项目中新增城市朴茨茅斯",
+      "重现包括“胜利”号和“勇士”号在内的海军基地与历史造船厂",
+      "包含斯皮纳克塔和圣约翰大教堂等知名地标",
+      "新增马力纳、造船厂仓库和工业区等可交付货物的地点",
+      "设有专供卡车和客车通行的渡轮码头及三个复杂的立体交叉路口"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Reformulação do Reino Unido: Portsmouth",
+     "summary": "Uma prévia de Portsmouth foi revelada como parte do projeto de reformulação do Reino Unido, uma atualização gratuita para o Euro Truck Simulator 2. Construída do zero, a cidade traz uma rica herança naval, marcos como a Spinnaker Tower e um terminal de balsas. Os jogadores poderão realizar entregas em novos locais, incluindo uma marina, um estaleiro e uma área industrial.",
+     "highlights": [
+      "Portsmouth adicionada como uma nova cidade no projeto de reformulação do Reino Unido",
+      "Base naval e Estaleiro Histórico com os navios HMS Victory e HMS Warrior",
+      "Marcos notáveis, incluindo a Spinnaker Tower e a Catedral de St John",
+      "Novos locais de entrega como marina, depósito de estaleiro e área industrial",
+      "Terminal de balsas com acesso dedicado e três complexos cruzamentos multinível"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1852363463778042",
    "appid": 2507950,
    "game": "델타 포스",
@@ -69760,7 +69838,7 @@
    }
   }
  ],
- "updated": 1798636615353,
+ "updated": 1798648317680,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
