@@ -1,6 +1,103 @@
 {
  "items": [
   {
+   "gid": "1852363463778042",
+   "appid": 2507950,
+   "game": "델타 포스",
+   "date": 1798635648,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463778042",
+   "origTitle": "New Year Update | Midnight Fireworks and the Return of Red MandelBricks",
+   "ev": {
+    "s": 1798718400,
+    "e": 1798804800
+   },
+   "title": "신년 업데이트 | 자정 불꽃놀이 및 레드 만델브릭 복귀",
+   "summary": "2026년을 마무리하며 델타 포스의 마지막 신년 업데이트가 진행됩니다. 서버 점검 없이 진행되며, 제로 댐 불꽃놀이, 레드 만델브릭 러시, 신년 로그인 보상 등 다양한 이벤트가 시작됩니다. 또한 비콘 에어리어 시 아사라 포수 모델 크기 비정상 노출 문제가 수정되었습니다.",
+   "highlights": [
+    "제로 댐 신년 불꽃놀이 이벤트 진행",
+    "레드 만델브릭 및 레드 헌트 이벤트 오픈",
+    "아늑한 겨울 비콘 로그인 보상 이벤트",
+    "전면전 신년 킥오프 이벤트 및 2주년 차량 외형 획득",
+    "다크 타이드 상점 및 보급 이벤트 개방",
+    "쏘우 및 다이어 울프 외형 복귀 드로우 상점 오픈"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "3인칭 시점에서 아사라 포수 모델 크기가 비정상적으로 표시되던 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "New Year Update | Midnight Fireworks and the Return of Red MandelBricks",
+     "summary": "Delta Force rolls out its final update of 2026 with no downtime, bringing New Year fireworks, the return of Red MandelBricks, login rewards, and various warfare and operations events. A bug involving the Ahsarah Skyrocket model size in third-person view has also been fixed.",
+     "highlights": [
+      "New Year's Fireworks event at Zero Dam in Operations",
+      "RED Brick Rush and Red Hunt events featuring Red MandelBricks",
+      "Cozy Winter Beacon 7-day login event for exclusive collectables",
+      "Warfare New Year Kickoff for 2nd Anniversary vehicle appearances",
+      "Dark Tide store and missions for Detonation mode",
+      "The SAW and D-wolf appearance returns draw events"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed an issue where the Ahsarah Skyrocket's model size displayed abnormally in third-person view."
+     ]
+    },
+    "ja": {
+     "title": "新年アップデート | 真夜中の花火とレッドマンデルブリックの復帰",
+     "summary": "Delta Forceの2026年最後のアップデートがメンテナンスなしで実施されます。ゼロダムでの新年花火、レッドマンデルブリックイベント、ログイン報酬などが登場します。また、三人称視点でのアサハラスカイロケットのモデルサイズ異常修正などの不具合修正が行われました。",
+     "highlights": [
+      "ゼロダムでの新年花火イベント",
+      "レッドマンデルブリックラッシュおよびレッドハントイベント",
+      "コージーウインタービーコンのログイン報酬イベント",
+      "ウォーフェア新年キックオフと2周年記念ビークル外観",
+      "ダークタイドストアおよび補給イベント",
+      "The SAWおよびD-wolfの外観復帰ドローイベント"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "三人称視点でアサハラスカイロケットのモデルサイズが異常に表示されていた問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "新年更新 |午夜烟花与红色曼德砖回归",
+     "summary": "Delta Force推出2026年最后一次更新，本次更新无需停机，带来了零大坝新年烟花、红色曼德砖回归、登录奖励以及丰富的行动与 Warfare 活动。同时修复了第三人称视角下阿萨拉星箭模型大小显示异常的问题。",
+     "highlights": [
+      "零大坝行动新年烟花活动",
+      "红色曼德砖冲刺与红色猎捕活动",
+      "温馨冬季灯塔七日登录奖励活动",
+      "战场新年启动及2周年载具外观",
+      "暗潮商店及爆破模式补给活动",
+      "THE SAW和D-wolf外观回归抽奖活动"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了第三人称视角下阿萨拉星箭模型大小显示异常的问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização de Ano Novo | Fogos de Artifício da Meia-Noite e o Retorno dos Tijolos Mandel Vermelhos",
+     "summary": "O Delta Force traz sua última atualização de 2026 sem tempo de inatividade, contando com fogos de artifício de Ano Novo em Zero Dam, o retorno dos Tijolos Mandel Vermelhos, recompensas de login e vários eventos. Um bug no tamanho do modelo do Foguete Ahsarah em terceira pessoa também foi corrigido.",
+     "highlights": [
+      "Evento de fogos de artifício de Ano Novo em Zero Dam",
+      "Eventos RED Brick Rush e Red Hunt com Tijolos Mandel Vermelhos",
+      "Evento de login Cozy Winter Beacon de 7 dias",
+      "Evento Warfare New Year Kickoff com aparências de veículos de 2º aniversário",
+      "Loja Dark Tide e missões no modo Detonação",
+      "Eventos de retorno de aparências The SAW e D-wolf"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um problema em que o tamanho do modelo do Foguete Ahsarah era exibido de forma anormal na visão em terceira pessoa."
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463777782",
    "appid": 261550,
    "game": "마운트 앤 블레이드 II: 배너로드",
@@ -69663,7 +69760,7 @@
    }
   }
  ],
- "updated": 1798632145737,
+ "updated": 1798636615353,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
