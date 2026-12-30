@@ -379,7 +379,8 @@ for (const { g, n } of candidates.slice(0, MAX_NEW)) {
   try {
     console.log('요약', g.name, '-', n.title);
     const en = await englishOf(g, n); if (en) console.log('  공식 영어판', en.length + '자');   // english.mjs: 한국어로 읽은 글은 영어판의 이름을 그대로 쓰게
-    const { s, chk } = await summarize(g, n, body, en);   // summ.mjs: 공식 이름표 + 원문 대조(문제 있으면 한 번 다시)
+    const K = !en && typeof g.appid === 'number' && (body.match(/[가-힣]/g) || []).length < 40 && await koreanOf(g.appid, n.date), kr = K ? clean(K.headline + '\n' + K.body) : '';   // 스팀에 공식 한국어판이 따로 있으면 그 이름을 씀
+    const { s, chk } = await summarize(g, n, body, en, (kr.match(/[가-힣]/g) || []).length > 80 ? kr : '');   // summ.mjs: 공식 이름표 + 원문 대조(문제 있으면 한 번 다시)
     if (!s.isPatch) { skip(n.gid); continue; }
     const pick = o => ({ title: o?.title || '', summary: o?.summary || '', highlights: o?.highlights || [], buffs: o?.buffs || [], nerfs: o?.nerfs || [], fixes: o?.fixes || [] });
     const ko = pick(s.ko || s.en), i18n = {};

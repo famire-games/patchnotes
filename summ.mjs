@@ -11,10 +11,12 @@ const KEY = process.env.GEMINI_API_KEY;
 const MODELS = (process.env.GEMINI_MODEL || 'gemini-flash-lite-latest,gemini-3.8-flash').split(',');
 
 // 문단 · 목록 · 제목 태그는 줄바꿈으로 (예전엔 그냥 지워서 "…90s)WhispersWhile within" 처럼 앞뒤 낱말이 붙었음)
+// 글에 쓴 대괄호는 스팀이 \[이름] 처럼 적어 줌 → 꾸밈표가 아니므로 남김. 예전엔 [Oroberyl] ×900 · [Si] 같은 한 낱말 이름이 통째로 지워져 요약에 빈 자리가 났음
+const TAGS = /\[\/?(?:b|i|u|s|c|p|h[1-6]|hr|url|img|video|code|color|size|font|center|left|right|strike|spoiler|noparse|quote|sticker|emoticon|carousel|expand|o?list|\*|tr|t[dh]|table|previewyoutube|dynamiclink)(?:=[^\]]*|\s+[\w-]+=[^\]]*)?\]/gi;
 export function clean(s) {
-  return s.replace(/\[img[^\]]*\][^\[]*\[\/img\]/gi, '').replace(/\[\*\]/g, '\n- ').replace(/\[\/?(?:p|\*|o?list|h[1-6]|tr|table|hr|quote|carousel|expand)(?:[=\s][^\]]*)?\]/gi, '\n').replace(/\[\/t[dh]\]/gi, ' | ')
-    .replace(/\[\/?[a-z0-9*]+(=[^\]]*)?\]/gi, '')
-    .replace(/<[^>]+>/g, '').replace(/\{STEAM_CLAN_IMAGE\}\S*/g, '').replace(/[ \t]*\n\s*\n+/g, '\n').replace(/\n- *\n+(?!- )/g, '\n- ').trim();
+  return s.replace(/\\\[/g, '\u0001').replace(/\[img[^\]]*\][^\[]*\[\/img\]/gi, '').replace(/\[\*\]/g, '\n- ').replace(/\[\/?(?:p|\*|o?list|h[1-6]|tr|table|hr|quote|carousel|expand)(?:[=\s][^\]]*)?\]/gi, '\n').replace(/\[\/t[dh]\]/gi, ' | ')
+    .replace(TAGS, '')
+    .replace(/<[^>]+>/g, '').replace(/\{STEAM_CLAN_IMAGE\}\S*/g, '').replace(/\u0001/g, '[').replace(/[ \t]*\n\s*\n+/g, '\n').replace(/\n- *\n+(?!- )/g, '\n- ').trim();
 }
 
 // 무료 한도(429)가 다 차면 그날은 더 부르지 않음 (헛도는 시간 줄이기)
@@ -256,11 +258,15 @@ export function maintUTC(m, src, date) {
 
 // ===== 다른 나라 글자가 섞인 말 =====
 // 일본어 요약 속 한글, "어nihilation" 같은 깨진 낱말이 든 말만 골라 다시 씀(그 말 하나만 물어서 쌈). 그래도 남으면 그대로 둠
-const MIXED = { ko: /[가-힣][a-z]{2,}|[\u3041-\u3096\u30a1-\u30fa]/, en: /[가-힣\u3041-\u3096\u30a1-\u30fa\u4e00-\u9fff]/, ja: /[가-힣]/, zh: /[가-힣\u3041-\u3096\u30a1-\u30fa]/, pt: /[가-힣\u3041-\u3096\u30a1-\u30fa\u4e00-\u9fff]/ };
+// 태국 · 아랍 · 히브리 · 인도 · 러시아 글자는 다섯 말 어디에도 안 씀 (예: "클로ปิด 베타", "モดの")
+const ODD = '\\u0e00-\\u0e7f\\u0600-\\u06ff\\u0590-\\u05ff\\u0900-\\u0dff\\u0400-\\u052f', KANA = '\\u3041-\\u3096\\u30a1-\\u30fa', MIXED = { ko: new RegExp(`[가-힣][a-z]{2,}|[${KANA}${ODD}]`), en: new RegExp(`[가-힣${KANA}\\u4e00-\\u9fff${ODD}]`), ja: new RegExp(`[가-힣${ODD}]`), zh: new RegExp(`[가-힣${KANA}${ODD}]`), pt: new RegExp(`[가-힣${KANA}\\u4e00-\\u9fff${ODD}]`) };
+// "R-74М2" 의 М 처럼 영어 글자와 똑같이 생긴 러시아 글자는 AI 를 부르지 않고 영어 글자로 바꿈
+const LOOK = { А: 'A', В: 'B', Е: 'E', К: 'K', М: 'M', Н: 'H', О: 'O', Р: 'P', С: 'C', Т: 'T', Х: 'X', а: 'a', е: 'e', о: 'o', р: 'p', с: 'c', у: 'y', х: 'x' }, sameLook = x => typeof x === 'string' ? x.replace(/(?<=[A-Za-z0-9-])[АВЕКМНОРСТХаеорсух]|[АВЕКМНОРСТХаеорсух](?=[A-Za-z0-9-])/g, c => LOOK[c]) : x;
 const LNAME = { ko: 'Korean', en: 'English', ja: 'Japanese', zh: 'Simplified Chinese', pt: 'Brazilian Portuguese' };
 const PARTS = ['title', 'summary', 'highlights', 'buffs', 'nerfs', 'fixes'];
 export const mixed = (o, L) => PARTS.flatMap(f => [o?.[f]].flat()).some(x => typeof x === 'string' && MIXED[L].test(x));
 export async function unmix(s, game) {
+  for (const L of L5) for (const f of PARTS) if (s[L]?.[f]) s[L][f] = Array.isArray(s[L][f]) ? s[L][f].map(sameLook) : sameLook(s[L][f]);
   for (const L of L5) for (let t = 0; t < 2 && s[L]?.title && mixed(s[L], L); t++) try {   // 한 번 고쳐 보고, 그래도 남으면 다른 말에서 새로 옮김
     const base = L === 'en' || mixed(s.en, 'en') ? 'ko' : 'en', pick = x => Object.fromEntries(PARTS.map(f => [f, x?.[f] ?? (f === 'title' || f === 'summary' ? '' : [])])), o = pick(t ? s[base] : s[L]);
     const rule = `same keys, same number of items in the same order, same meaning and numbers. Use the official ${LNAME[L]} names of the game, characters and items; if you do not know one, write it ${L === 'ja' ? 'in katakana or in English letters' : L === 'ko' ? '한글로' : 'in English letters'}. ${L === 'ko' ? '' : 'Never write Korean letters. '}Answer with JSON only.`;
@@ -335,7 +341,39 @@ ${en}`;
     for (const L of ['en', 'pt']) sub(s[L], new RegExp(`${EN_MON[k]} ${+a[3]}(?!\\d)(, ${a[1]})?`, 'g'), (m, y) => `${b[1]} ${b[2]}${y ? ', ' + b[3] : ''}`); sub(s.pt, new RegExp(`(?<!\\d)${+a[3]} de ${PT_MON[k]}( de ${a[1]})?`, 'gi'), (m, y) => `${b[2] === '1' ? '1º' : b[2]} de ${PT_MON[EN_MON.indexOf(b[1])]}${y ? ' de ' + b[3] : ''}`); }
   return true;
 }
-export async function summarize(g, n, body, en = '') {   // en = 같은 글의 공식 영어판(english.mjs, 없으면 '')
+// 스팀에 공식 한국어판이 따로 있는 글: 영어를 옮기며 지어낸 한국어 이름을 공식 이름으로 바꿈 (2026-12-30: 그런 글 237개에서 따옴표로 적은 이름 4개 중 3개가 공식 이름과 달랐음)
+// AI 는 "이 글자 → 공식 글자" 목록만 답하고, 바꾸는 것은 코드가 함: 공식 한국어판에 있는 글자로만 · 숫자는 그대로 · 이미 공식 이름이면 안 건드림 · 뒤의 조사도 맞춤 → 요약이 짧아지거나 내용이 바뀔 수 없음
+const flat = s => String(s).toLowerCase().replace(/[^0-9a-z\u00c0-\u024f가-힣\u3041-\u30ff\u4e00-\u9fff]+/g, ''), digits = s => (String(s).match(/\d+/g) || []).join();
+const JOSA = ['은|는', '이|가', '을|를', '과|와', '으로|로', '이나|나', '이라|라', '이랑|랑'], TAIL = '(?:은|는|이|가|을|를|과|와|으로|로|이나|나|이라|라|이랑|랑|의|에|에서|에게|도|만|까지|부터|처럼|보다|용|들|별|및)?';
+const batchim = s => { const c = s.replace(/[^0-9A-Za-z가-힣]+$/, '').slice(-1); if (/[가-힣]/.test(c)) { const k = (c.charCodeAt(0) - 0xac00) % 28; return k === 8 ? 2 : k ? 1 : 0; } return /\d/.test(c) ? ({ 0: 1, 1: 2, 3: 1, 6: 1, 7: 2, 8: 2 })[c] || 0 : /[lr]/i.test(c) ? 2 : /[mn]/i.test(c) ? 1 : 0; };   // 0 받침 없음 · 1 있음 · 2 ㄹ
+export function swapNames(o, list, official) {
+  const F = flat(official), all = PARTS.flatMap(f => o[f] || []), use = new Map();
+  for (const [a, b] of list) { const x = String(a ?? '').trim(), y = String(b ?? '').trim();
+    if (x.length < 2 || !y || y.length > 80 || x === y || digits(x) !== digits(y) || !/[0-9A-Za-z가-힣]/.test(y) || !F.includes(flat(y)) || F.includes(flat(x)) || !all.some(l => l.includes(x))) continue; use.set(x, y); }
+  if (!use.size) return [];
+  const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), keys = [...use.keys()].sort((a, b) => b.length - a.length), done = new Set();
+  const re = new RegExp(`(?<![0-9A-Za-z가-힣])(${keys.map(esc).join('|')})(?=(['’"”」』》〉)\\]]*)${TAIL}(?![0-9A-Za-z가-힣]))(['’"”」』》〉)\\]]*)(${JOSA.join('|')})?(?![0-9A-Za-z가-힣])?`, 'g');
+  const fix = l => l.replace(re, (m, a, _, close, josa, at) => { const b = use.get(a), k = batchim(b), next = l[at + m.length]; done.add(a); let j = josa || '';
+    if (j && !/[0-9A-Za-z가-힣]/.test(next || '')) { const p = JOSA.find(x => x.split('|').includes(j)).split('|'); j = p[0] === '으로' ? (k === 1 ? '으로' : '로') : k ? p[0] : p[1]; } return b + (close || '') + j; });
+  for (const f of PARTS) if (o[f]) o[f] = Array.isArray(o[f]) ? o[f].map(fix) : fix(o[f]);
+  return [...done].map(a => [a, use.get(a)]);
+}
+export async function officialKo(s, g, kr) {
+  const pick = x => Object.fromEntries(PARTS.map(f => [f, x?.[f] ?? (f === 'title' || f === 'summary' ? '' : [])])), F = flat(kr);
+  const prompt = `"ko" below is a Korean summary of an official notice of the game "${g.name}". It was translated from the English notice, so many Korean names in it are made up. The official Korean version of the same notice is given after it.
+Find every name and game term in "ko" (characters, skills, items, skins, sets, places, modes, events, currencies, systems, quests) that the official Korean version writes differently. "en" is the same summary in English and has the right English names; use it to find which official Korean name belongs to which.
+Answer with JSON only: {"fix":[{"from":"the name exactly as it is written in ko","to":"the name exactly as it is written in the official Korean version"}]}
+"from" and "to" are only the name itself, without quotation marks and without the particle after it. "to" must be copied letter by letter from the official Korean version. Leave out names that are already right, ordinary words, whole sentences, and names that the official Korean version does not have. If nothing is wrong, answer {"fix":[]}.
+
+Summary:
+${JSON.stringify({ ko: pick(s.ko), en: pick(s.en) })}
+
+Official Korean version:
+${kr.slice(0, 15000)}`;
+  const r = await gemini(prompt, undefined, { schema: { type: 'OBJECT', properties: { fix: { type: 'ARRAY', items: { type: 'OBJECT', properties: { from: { type: 'STRING' }, to: { type: 'STRING' } }, required: ['from', 'to'] } } }, required: ['fix'] } });
+  const list = (r?.fix || []).map(x => [x.from, x.to]), done = swapNames(s.ko, list, kr); console.log('  공식 한국어판 이름', list.length, '→ 바꿈', done.length, done.slice(0, 8).map(x => x.join('→')).join(', ')); return done;
+}
+export async function summarize(g, n, body, en = '', kr = '') {   // en = 같은 글의 공식 영어판(english.mjs, 없으면 ''), kr = 스팀에 따로 있는 공식 한국어판
   n = { ...n, appid: g.appid };
   const terms = termsOf(g.appid), src = n.title + '\n' + body;
   const hits = terms.length ? found(terms, src, g.appid) : [];
@@ -362,6 +400,7 @@ export async function summarize(g, n, body, en = '') {   // en = 같은 글의 �
     if (chk.length) console.log('  남은 문제(chk):', chk.join(' / '));
   }
   if (s?.isPatch && en && s.en?.title && !await worldwide(s, g, n, en, hits)) { console.log('  영어판 없이 다시'); if (!QUOTA_OUT) { const o = await ask(promptOf(g, n, body, hits)).catch(() => null); for (const L of ['ja', 'zh', 'pt']) if (o?.[L]?.title) s[L] = o[L]; } }
+  if (s?.isPatch && kr && s.ko?.title) await officialKo(s, g, kr).catch(e => console.error('  공식 한국어판 대조 실패', e.message));   // 실패해도 글은 그대로 올림
   if (s?.isPatch) await unmix(s, g.name);
   return { s, chk };
 }

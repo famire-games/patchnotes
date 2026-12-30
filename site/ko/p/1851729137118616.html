@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>영광의 토큰 상자 오류 수정 – 이터널 리턴 패치노트</title>
-<meta name="description" content="영광의 토큰 상자에서 획득한 시즌 파편 팩이 정상적으로 열리지 않던 문제가 수정되었습니다. 수정 전 상자를 열어 보상을 받지 못한 플레이어는 로비 내 메뉴를 통해 미수령 보상을 획득할 수 있습니다.">
+<title>글로리 토큰 박스 오류 수정 – 이터널 리턴 패치노트</title>
+<meta name="description" content="글로리 토큰 박스에서 획득한 시즌 조각팩이 정상적으로 열리지 않던 문제가 수정되었습니다. 수정 전 상자를 열어 보상을 받지 못한 플레이어는 로비 내 메뉴를 통해 미수령 보상을 획득할 수 있습니다.">
 <link rel="canonical" href="https://patchworkgg.com/ko/p/1851729137118616">
 <link rel="alternate" hreflang="en" href="https://patchworkgg.com/p/1851729137118616">
 <link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/p/1851729137118616">
@@ -12,10 +12,10 @@
 <link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/p/1851729137118616">
 <link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/p/1851729137118616">
 <link rel="alternate" hreflang="x-default" href="https://patchworkgg.com/p/1851729137118616">
-<meta property="og:title" content="영광의 토큰 상자 오류 수정 – 이터널 리턴 패치노트"><meta property="og:description" content="영광의 토큰 상자에서 획득한 시즌 파편 팩이 정상적으로 열리지 않던 문제가 수정되었습니다. 수정 전 상자를 열어 보상을 받지 못한 플레이어는 로비 내 메뉴를 통해 미수령 보상을 획득할 수 있습니다."><meta property="og:type" content="article"><meta property="og:site_name" content="Patchwork"><meta property="og:image" content="https://patchworkgg.com/og.png">
+<meta property="og:title" content="글로리 토큰 박스 오류 수정 – 이터널 리턴 패치노트"><meta property="og:description" content="글로리 토큰 박스에서 획득한 시즌 조각팩이 정상적으로 열리지 않던 문제가 수정되었습니다. 수정 전 상자를 열어 보상을 받지 못한 플레이어는 로비 내 메뉴를 통해 미수령 보상을 획득할 수 있습니다."><meta property="og:type" content="article"><meta property="og:site_name" content="Patchwork"><meta property="og:image" content="https://patchworkgg.com/og.png">
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Patchwork" href="https://patchworkgg.com/ko/feed.xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"영광의 토큰 상자 오류 수정","datePublished":"2026-12-11T09:46:58.000Z","description":"영광의 토큰 상자에서 획득한 시즌 파편 팩이 정상적으로 열리지 않던 문제가 수정되었습니다. 수정 전 상자를 열어 보상을 받지 못한 플레이어는 로비 내 메뉴를 통해 미수령 보상을 획득할 수 있습니다.","about":{"@type":"VideoGame","name":"이터널 리턴"},"publisher":{"@type":"Organization","name":"Patchwork"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"글로리 토큰 박스 오류 수정","datePublished":"2026-12-11T09:46:58.000Z","description":"글로리 토큰 박스에서 획득한 시즌 조각팩이 정상적으로 열리지 않던 문제가 수정되었습니다. 수정 전 상자를 열어 보상을 받지 못한 플레이어는 로비 내 메뉴를 통해 미수령 보상을 획득할 수 있습니다.","about":{"@type":"VideoGame","name":"이터널 리턴"},"publisher":{"@type":"Organization","name":"Patchwork"}}</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2407147539092560" crossorigin="anonymous"></script>
 <style>:root{--bg:#0f1115;--card:#171a21;--line:#262a33;--tx:#e6e8ec;--mute:#8a909c;--acc:#5aa9ff;--up:#4cc38a;--down:#ef6b6b}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.7 system-ui,"Malgun Gothic",sans-serif}
@@ -29,9 +29,9 @@ h2{font-size:16px;margin:24px 0 6px}.up{color:var(--up)}.down{color:var(--down)}
 <body>
 <header><div class="wrap top"><a href="/?lang=ko">Patch<b>work</b></a><span class="lg"><a href="/p/1851729137118616">EN</a><a href="/ja/p/1851729137118616">JA</a><a href="/zh/p/1851729137118616">ZH</a><a href="/pt/p/1851729137118616">PT</a></span></div></header>
 <main class="wrap"><div class="meta"><a href="/ko/g/steam-1049590">이터널 리턴</a> · <time datetime="2026-12-11T09:46:58.000Z">2026년 12월 11일</time></div>
-<h1>영광의 토큰 상자 오류 수정</h1>
+<h1>글로리 토큰 박스 오류 수정</h1>
 
-<p>영광의 토큰 상자에서 획득한 시즌 파편 팩이 정상적으로 열리지 않던 문제가 수정되었습니다. 수정 전 상자를 열어 보상을 받지 못한 플레이어는 로비 내 메뉴를 통해 미수령 보상을 획득할 수 있습니다.</p><h2 class="">주요 변경</h2><ul><li>영광의 토큰 상자 오류 수정 완료</li><li>시즌 파편 팩이 정상적으로 개봉되도록 조치</li><li>로비 메뉴에서 미수령 보상 수령 가능</li></ul><h2 class="">버그 수정</h2><ul><li>영광의 토큰 상자에서 시즌 파편 팩이 수령 보상으로 저장되던 문제 수정</li></ul>
+<p>글로리 토큰 박스에서 획득한 시즌 조각팩이 정상적으로 열리지 않던 문제가 수정되었습니다. 수정 전 상자를 열어 보상을 받지 못한 플레이어는 로비 내 메뉴를 통해 미수령 보상을 획득할 수 있습니다.</p><h2 class="">주요 변경</h2><ul><li>글로리 토큰 박스 오류 수정 완료</li><li>시즌 조각팩이 정상적으로 개봉되도록 조치</li><li>로비 메뉴에서 미수령 보상 수령 가능</li></ul><h2 class="">버그 수정</h2><ul><li>글로리 토큰 박스에서 시즌 조각팩이 수령 보상으로 저장되던 문제 수정</li></ul>
 <a class="btn" href="/?lang=ko&p=1851729137118616">Patchwork에서 평가·댓글 보기</a>
 <p class="meta">공식 공지 원문: <a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137118616" rel="nofollow noopener" target="_blank">Glory Token Boxes: Season Fragment Packs Now Open Normally</a></p></main>
 <script>window.LANG="ko"</script><script src="/i18n.js"></script><script src="/foot.js"></script><script>try{navigator.sendBeacon('https://patchnotes-tick.famire-patchnotes.workers.dev/hit',JSON.stringify({a:"1049590"}))}catch(e){}</script>
