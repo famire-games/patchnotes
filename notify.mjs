@@ -25,7 +25,7 @@ if (process.env.WAIT_DEPLOY === '1') {
   let ROLES = {}; try { ROLES = JSON.parse(fs.readFileSync(new URL('discord_roles.json', DIR), 'utf8')).roles || {}; } catch {}
   const news = fresh.map(g => db.items.find(i => i.gid === g)).filter(Boolean).slice(0, 25);
   const PIDd = i => String(i.gid || i.url).replace(/[\/.#$\[\]]/g, '_').slice(0, 500);
-  const day = t => t ? new Date(t * 1000).toISOString().slice(0, 10) : '?';
+  const day = t => t ? new Date(t * 1000).toISOString().slice(0, 10) : '';
   const embed = i => ({
     title: (`[${i.game}] ${i.title}`).slice(0, 250),
     url: i.full?.ko ? 'https://patchworkgg.com/ko/p/' + PIDd(i).replace(/[^A-Za-z0-9_-]/g, '_').slice(0, 120) : 'https://patchworkgg.com/?lang=ko&p=' + encodeURIComponent(PIDd(i)),

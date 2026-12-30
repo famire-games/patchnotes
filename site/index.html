@@ -208,8 +208,8 @@ function openDrawer(){$('drawer').classList.add('open');$('shade').classList.add
 function closeDrawer(){$('drawer').classList.remove('open');$('shade').classList.remove('open')}
 // 점검 글: "11/28 UTC 02:00~06:00 (약 4시간) 동안 점검 예상"
 function MT(i){const m=i.maint;if(!m)return'';const f=t=>new Date(t*1000).toISOString().slice(11,16),s=new Date(m.s*1000);
- const d=(s.getUTCMonth()+1)+'/'+s.getUTCDate(),h=m.e?Math.round((m.e-m.s)/360)/10:'?';return T('maint_line',d,f(m.s),m.e?f(m.e):'?',h)}
-const fdt=t=>t?new Date(t*1000).toLocaleDateString(LOC,{month:'short',day:'numeric'}):'?';
+ const d=(s.getUTCMonth()+1)+'/'+s.getUTCDate(),h=Math.round((m.e-m.s)/360)/10;return m.e?T('maint_line',d,f(m.s),f(m.e),h):T('maint_from',d,f(m.s))}
+const fdt=t=>t?new Date(t*1000).toLocaleDateString(LOC,{month:'short',day:'numeric',...(t%86400===0||t%86400>=86340)&&{timeZone:'UTC'}}):'';
 // 전체 정리(한국어만): 공식 공지의 항목을 빠짐없이 옮긴 목록 /full/<글>.json — 누르면 그때 읽어 옴
 const FILEF=i=>String(i.gid||i.url).replace(/[\/.#$\[\]]/g,'_').slice(0,500).replace(/[^A-Za-z0-9_-]/g,'_').slice(0,120);
 const FTREE=a=>{let h='',d=-1;for(const x of a){const t=x.replace(/^\t+/,''),k=Math.min(x.length-t.length,d+1);h+=k>d?'<ul>':'</li>'+'</ul></li>'.repeat(d-k);h+='<li>'+esc(t);d=k}return h+'</li></ul>'.repeat(d+1)};

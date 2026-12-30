@@ -16,9 +16,11 @@ export function clean(s) {
 
 // 무료 한도(429)가 다 차면 그날은 더 부르지 않음 (헛도는 시간 줄이기)
 let QUOTA_OUT = false;
+export const quotaOut = () => QUOTA_OUT;   // 한도나 크레딧이 없어서 못 한 것은 글 탓이 아니므로 실패로 세지 않게
 export const usage = {};   // 모델별 { n 번, i 넣은 토큰, o 나온 토큰(생각 포함) } — 실행 끝에 적어 둠(비용 확인용)
 // schema = 답 모양(있으면 그 모양으로만 답함 → JSON 이 깨지지 않음), think = 'low' 면 생각을 짧게(빠르고 쌈)
-export async function gemini(prompt, models = MODELS, { schema, think } = {}) {
+// images = [{ mimeType, data(base64) }] 를 글 앞에 붙임
+export async function gemini(prompt, models = MODELS, { schema, think, images = [] } = {}) {
   if (QUOTA_OUT) throw new Error('quota out');
   let last, q429 = 0;
   for (const m of models) for (let k = 0; k < 2; k++) {
@@ -26,13 +28,14 @@ export async function gemini(prompt, models = MODELS, { schema, think } = {}) {
       const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`, {
         method: 'POST', signal: AbortSignal.timeout(120000),
         headers: { 'x-goog-api-key': KEY, 'content-type': 'application/json' },
-        body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: prompt }] }],
+        body: JSON.stringify({ contents: [{ role: 'user', parts: [...images.map(d => ({ inlineData: d })), { text: prompt }] }],
           generationConfig: { responseMimeType: 'application/json', temperature: 0.3, ...(schema && { responseSchema: schema }), ...(think && { thinkingConfig: { thinkingLevel: think } }) } }) });
+      if (r.status === 402) { QUOTA_OUT = true; console.error('Gemini 크레딧이 바닥남 — 충전하면 다음 실행부터 이어서 함'); throw new Error('quota out'); }
       if (!r.ok) { if (r.status === 429) q429++; throw new Error(m + ' ' + r.status); }
       const j = await r.json(), u = j.usageMetadata || {}, c = usage[m] = usage[m] || { n: 0, i: 0, o: 0 };
       c.n++; c.i += u.promptTokenCount || 0; c.o += (u.candidatesTokenCount || 0) + (u.thoughtsTokenCount || 0);
       return JSON.parse(j.candidates[0].content.parts.map(p => p.text || '').join(''));
-    } catch (e) { last = e; await sleep(3000); }
+    } catch (e) { if (QUOTA_OUT) throw e; last = e; await sleep(3000); }
   }
   if (q429 >= models.length * 2) { QUOTA_OUT = true; console.error('Gemini 한도 소진 — 나머지는 다음 실행에서'); }
   throw last;
@@ -160,18 +163,117 @@ export function fixDates(i) {
   return JSON.stringify([i.maint, i.ev, i.coupons]) !== was;
 }
 
+// ===== 점검 시각 =====
+// AI 는 원문에 적힌 시각과 시간대만 그대로 뽑고, UTC 로 바꾸는 것은 여기서 함 (AI 가 바꾸면 PT · UTC+8 을 자주 틀렸음)
+const AREA = { P: ['America/Los_Angeles', -8], M: ['America/Denver', -7], C: ['America/Chicago', -6], E: ['America/New_York', -5], CE: ['Europe/Paris', 1], EE: ['Europe/Helsinki', 2], UK: ['Europe/London', 0], AU: ['Australia/Sydney', 10] };
+const FIXED = { UTC: 0, GMT: 0, Z: 0, KST: 9, JST: 9, SGT: 8, HKT: 8, PHT: 8, WIB: 7, ICT: 7, MSK: 3, TRT: 3, BRT: -3, ART: -3, PET: -5 };
+const NAMED = [[/pacific/i, 'P'], [/mountain/i, 'M'], [/central europ/i, 'CE'], [/eastern europ/i, 'EE'], [/central/i, 'C'], [/eastern/i, 'E'], [/korea|한국/i, 9], [/japan|日本/i, 9], [/china|beijing|北京/i, 8], [/singapore/i, 8], [/turk|istanbul/i, 3], [/brazil|brasil/i, -3], [/peru/i, -5]];
+// 시간대 글 → UTC 와의 차이(시간) 후보들. t = 그 시각(서머타임을 따지려고). 모르면 []
+//   PST · CET 처럼 적은 것은 여름에 그 고장 시각(서머타임)일 수도, 글자 그대로 표준시일 수도 있어 둘 다 돌려줌(앞의 것 = 그 고장 시각)
+export function zoneHours(z, t) {
+  z = String(z || '').normalize('NFKC').replace(/[\u2212\u2013\u2014]/g, '-').trim(); if (!z) return [];
+  const m = z.match(/(?:UTC|GMT)?\s*([+-])\s*(\d{1,2})(?::?([0-5]\d))?(?!\d)/i); if (m && +m[2] <= 14) return [(m[1] === '-' ? -1 : 1) * (+m[2] + (+m[3] || 0) / 60)];
+  let a = null, w; for (w of z.toUpperCase().match(/[A-Z]+/g) || []) {
+    if (w in FIXED) return [FIXED[w]];
+    const k = w.match(/^([PMCE])[SD]?T$/)?.[1] || (/^CES?T$/.test(w) ? 'CE' : /^EES?T$/.test(w) ? 'EE' : w === 'BST' ? 'UK' : /^AE[SD]?T$/.test(w) ? 'AU' : ''); if (k) { a = k; break; }
+  }
+  if (a === null) { w = ''; for (const [r, v] of NAMED) if (r.test(z)) { a = v; break; } }
+  if (a === null) return []; if (typeof a === 'number') return [a];
+  const o = new Intl.DateTimeFormat('en-US', { timeZone: AREA[a][0], timeZoneName: 'longOffset' }).formatToParts(new Date(t)).find(p => p.type === 'timeZoneName').value.match(/([+-])(\d+):(\d+)/);
+  const local = o ? (o[1] === '-' ? -1 : 1) * (+o[2] + o[3] / 60) : 0, std = /^([PMCE]|AE)ST$|^CET$|^EET$/.test(w) ? AREA[a][1] : /^([PMCE]|AE)DT$|^CEST$|^EEST$|^BST$/.test(w) ? AREA[a][1] + 1 : local;
+  return [...new Set([local, std])];
+}
+// AI 가 적은 시간대가 원문에 정말 있나 (한국 시간이라고 적힌 글에 UTC 라고 답하곤 함)
+export function zoneIn(z, src) {
+  z = String(z || '').normalize('NFKC').replace(/[\u2212\u2013\u2014]/g, '-'); const t = src.normalize('NFKC').replace(/[\u2212\u2013\u2014]/g, '-'), m = z.match(/([+-])\s*0?(\d{1,2})/);
+  if (m) return new RegExp('\\' + m[1] + '\\s*0?' + m[2] + '(?!\\d)').test(t) || m[1] === '+' && m[2] === '8' && /\bCST\b|beijing|北京/i.test(t) || +m[2] === 0 && /\b(?:UTC|GMT)\b/.test(t);
+  if (/\b(?:UTC|GMT)\b/i.test(z)) return /\b(?:UTC|GMT)\b|\d Z\b|\dZ\b/i.test(t);
+  return (z.match(/[A-Za-z]{2,}|[가-힣]{2,}|[\u3040-\u30ff\u4e00-\u9fff]{2,}/g) || []).some(w => t.toLowerCase().includes(w.toLowerCase()));
+}
+// 원문에 적힌 하루 중 시각(분) 모음: 21:00 · 9 PM · 3-7 PM · 오전 9시 30분 · 0900 UTC · midnight. 오전 · 오후가 안 적힌 12시 이하는 둘 다 넣음
+export function timesIn(src) {
+  const S = new Set(), t = src.normalize('NFKC'), PM = /p|오후|午後|下午|낮|저녁|밤/i, AM = /a|오전|午前|上午|새벽|아침/i;
+  const add = (h, m, ap) => { h = +h; m = +m || 0; if (h > 24 || m > 59) return; if (ap && h <= 12 && (PM.test(ap) || AM.test(ap))) S.add((h % 12 + (PM.test(ap) ? 12 : 0)) * 60 + m); else { S.add(h % 24 * 60 + m); if (h <= 12) S.add((h + 12) % 24 * 60 + m); } };
+  const KO = '(오전|오후|午前|午後|上午|下午|새벽|아침|낮|저녁|밤)?\\s*', EN = '([ap]\\.?\\s?m\\b)?';
+  for (const m of t.matchAll(new RegExp(KO + '(\\d{1,2})\\s*:\\s*([0-5]\\d)(?:\\s*:\\s*[0-5]\\d)?\\s*' + EN, 'gi'))) add(m[2], m[3], m[4] || m[1]);
+  for (const m of t.matchAll(/(\d{1,2})(?::([0-5]\d))?\s*(?:-|\u2013|~|to|until)\s*\d{1,2}(?::[0-5]\d)?\s*([ap]\.?m\b)/gi)) add(m[1], m[2], m[3]);
+  for (const m of t.matchAll(/(\d{1,2})\s*([ap]\.?m\b)/gi)) add(m[1], 0, m[2]);
+  for (const m of t.matchAll(new RegExp(KO + '(\\d{1,2})\\s*(?:시|時|点)(?!간|間)\\s*(?:(\\d{1,2})\\s*(?:분|分)|(반|半))?', 'g'))) add(m[2], m[4] ? 30 : m[3], m[1]);
+  for (const m of t.matchAll(/\b([01]\d|2[0-4])([0-5]\d)\s*(?:UTC|GMT)\b/gi)) add(m[1], m[2]);
+  if (/\bmidnight\b|자정/i.test(t)) S.add(0); if (/\bnoon\b|정오/i.test(t)) S.add(720);
+  return S;
+}
+// 이벤트 · 쿠폰 날짜: 적힌 날짜(와 시각 · 시간대) → UTC ISO. 날짜만 있거나 시간대를 모르면 그날 낮 12시(UTC)로 적어, 어느 나라에서 봐도 같은 날짜로 보이게 함(쿠폰은 그날 끝)
+export function dayUTC(v, zone, src, date, last = false) {
+  const r = String(v || '').match(/(?:(\d{4}|\d{2})\s*[-/.]\s*)?(\d{1,2})\s*[-/.]\s*(\d{1,2})(?!\d)(?:[T ]+(\d{1,2}):(\d{2}))?/); if (!r || +r[2] > 12 || +r[3] > 31) return null; if (r[1]?.length === 2) r[1] = '20' + r[1];
+  const at = (date || Date.now() / 1000) * 1000, Y = new Date(at).getUTCFullYear(), y = +r[1] || [Y - 1, Y, Y + 1].sort((a, b) => Math.abs(Date.UTC(a, r[2] - 1, r[3]) - at) - Math.abs(Date.UTC(b, r[2] - 1, r[3]) - at))[0], d = Date.UTC(y, r[2] - 1, r[3]);
+  if (r[4] !== undefined && timesIn(src).has(r[4] % 24 * 60 + +r[5])) {
+    const t = d + (+r[4] * 60 + +r[5]) * 6e4; let z = zoneIn(zone, src) ? zoneHours(zone, t) : []; if (!z.length && (src.match(/[가-힣]/g) || []).length > 20 && !/server|서버/i.test(zone || '')) z = [9];
+    if (z.length) return new Date(t - z[0] * 36e5).toISOString();
+  }
+  return new Date(d + (last ? 864e5 - 1000 : 432e5)).toISOString();
+}
+// AI 가 뽑은 { times: [{ start, end, zone }], hours } → { start, end } (UTC ISO). date = 글을 올린 때(초)
+//   같은 점검을 여러 시간대로 적은 글이 많음 → 시간대마다 UTC 로 바꿔 보고 가장 많이 맞는 시각을 씀(제목 21:00 EST, 본문은 EST 20:00 · PET 20:00 · Turkey 04:00 같은 글)
+//   원문에 없는 시각이거나 시간대를 모르면 null (한국어 원문에 시간대가 없으면 한국 시간)
+export function maintUTC(m, src, date) {
+  if (!m || !/maintenance|down ?time|offline|servers?\b|realms?\b|inaccessible|점검|서버|접속.{0,8}(?:불가|제한|어려)|メンテ|サーバ|维护|服务器/i.test(src)) return null;   // 점검 얘기가 아예 없는 글(매칭 설정 변경 등)
+  const H = 36e5, T = timesIn(src), ko = (src.match(/[가-힣]/g) || []).length > 20, votes = new Map(), Y = new Date((date || Date.now() / 1000) * 1000).getUTCFullYear();
+  // 해는 자주 잘못 적음(2022 · 2030) → 글을 올린 날에서 가장 가까운 해로
+  const wall = v => { const r = String(v || '').match(/(?:\d{4}\s*[-/.]\s*)?(\d{1,2})\s*[-/.]\s*(\d{1,2})[T ]+(\d{1,2}):(\d{2})/); if (!r) return null; const at = date ? date * 1000 : Date.now(); return { min: r[3] % 24 * 60 + +r[4], t: [Y - 1, Y, Y + 1].map(y => Date.UTC(y, r[1] - 1, r[2], r[3], r[4])).sort((a, b) => Math.abs(a - at) - Math.abs(b - at))[0] }; };
+  for (const x of (Array.isArray(m?.times) ? m.times : []).slice(0, 12)) {
+    const a = wall(x?.start); if (!a || !T.has(a.min)) continue;
+    let zs = zoneIn(x.zone, src) ? zoneHours(x.zone, a.t) : []; if (!zs.length && ko && !/server|서버/i.test(x.zone || '')) zs = [9];
+    const c = String(x.end || '').match(/(\d{1,2}):(\d{2})/), b = wall(x.end); let e = null;
+    if (c && T.has(c[1] % 24 * 60 + +c[2])) { e = b && b.t > a.t && b.t - a.t <= 72 * H ? b.t : Math.floor(a.t / 864e5) * 864e5 + (+c[1] * 60 + +c[2]) * 6e4; if (e <= a.t) e += 864e5; }
+    for (const z of zs) { const k = a.t - z * H, v = votes.get(k) || { n: 0, e: null }; v.n++; if (v.e === null && e !== null) v.e = e - z * H; votes.set(k, v); }
+  }
+  const best = [...votes].sort((a, b) => b[1].n - a[1].n)[0]; if (!best) return null;
+  const s = best[0], e = best[1].e ?? (+m.hours > 0 && m.hours <= 72 ? s + m.hours * H : null);
+  if (date && (e ?? s + 12 * H) < date * 1000 - 864e5) return null;   // 글보다 하루 넘게 먼저 끝난 점검(지난 공지 글귀가 그대로 남은 것)
+  return { start: new Date(s).toISOString(), end: e === null ? null : new Date(e).toISOString() };
+}
+
+// ===== 다른 나라 글자가 섞인 말 =====
+// 일본어 요약 속 한글, "어nihilation" 같은 깨진 낱말이 든 말만 골라 다시 씀(그 말 하나만 물어서 쌈). 그래도 남으면 그대로 둠
+const MIXED = { ko: /[가-힣][a-z]{2,}|[\u3041-\u3096\u30a1-\u30fa]/, en: /[가-힣\u3041-\u3096\u30a1-\u30fa\u4e00-\u9fff]/, ja: /[가-힣]/, zh: /[가-힣\u3041-\u3096\u30a1-\u30fa]/, pt: /[가-힣\u3041-\u3096\u30a1-\u30fa\u4e00-\u9fff]/ };
+const LNAME = { ko: 'Korean', en: 'English', ja: 'Japanese', zh: 'Simplified Chinese', pt: 'Brazilian Portuguese' };
+const PARTS = ['title', 'summary', 'highlights', 'buffs', 'nerfs', 'fixes'];
+export const mixed = (o, L) => PARTS.flatMap(f => [o?.[f]].flat()).some(x => typeof x === 'string' && MIXED[L].test(x));
+export async function unmix(s, game) {
+  for (const L of L5) for (let t = 0; t < 2 && s[L]?.title && mixed(s[L], L); t++) try {   // 한 번 고쳐 보고, 그래도 남으면 다른 말에서 새로 옮김
+    const base = L === 'en' || mixed(s.en, 'en') ? 'ko' : 'en', pick = x => Object.fromEntries(PARTS.map(f => [f, x?.[f] ?? (f === 'title' || f === 'summary' ? '' : [])])), o = pick(t ? s[base] : s[L]);
+    const rule = `same keys, same number of items in the same order, same meaning and numbers. Use the official ${LNAME[L]} names of the game, characters and items; if you do not know one, write it ${L === 'ja' ? 'in katakana or in English letters' : L === 'ko' ? '한글로' : 'in English letters'}. ${L === 'ko' ? '' : 'Never write Korean letters. '}Answer with JSON only.`;
+    const r = await gemini(t ? `Translate this patch-notes summary for the game "${game}" into natural ${LNAME[L]}: ${rule}\n\n${JSON.stringify(o)}` : `This JSON is the ${LNAME[L]} version of a patch-notes summary for the game "${game}", but some words were left in another language or script. Write it again completely in natural ${LNAME[L]}: ${rule}
+
+${LNAME[L]} version to correct:
+${JSON.stringify(o)}
+
+${LNAME[base]} version for reference:
+${JSON.stringify(pick(s[base]))}`, undefined, { think: 'low' });
+    if (r?.title && r.summary && !mixed(r, L) && PARTS.slice(2).every(f => (r[f] || []).length === o[f].length)) { s[L] = r; console.log('  섞인 글자 고침:', L); }
+    else console.log('  섞인 글자가 남음:', L);
+  } catch (e) { console.error('  섞인 글자 고치기 실패', L, e.message); }
+  return s;
+}
+
 // ===== 요약 한 건 =====
 export function promptOf(g, n, body, hits = []) {
   const F = '{"title":"short title: the version number or date first if there is one, then the main change","summary":"2-3 sentence summary","highlights":["key changes, max 6"],"buffs":["buffs, [] if none"],"nerfs":["nerfs, [] if none"],"fixes":["bug fixes, max 5"]}';
   return `Below is the official patch announcement for the game "${g.name}". Summarize it for gamers.
-Never invent anything not in the source. If it is neither patch/update content, a server maintenance/downtime notice, an in-game event/sale/giveaway, nor a coupon/redeem-code announcement, isPatch=false.
-If it announces an in-game event, sale, giveaway or limited-time campaign, set "event" to its period in UTC ISO 8601 ({"start":"...","end":"..."}, either null if unknown); otherwise "event":null.
-If it contains coupon / redeem / gift codes, list every code exactly as written in "coupons": [{"code":"EXACTCODE","expires":"UTC ISO 8601 or null","reward":{"ko":"","en":"","ja":"","zh":"","pt":""}}] (reward = short description of what it gives, per language); otherwise "coupons":[]. Never make up codes.
-If it announces server maintenance or downtime, set "maint" to the scheduled window converted to UTC ISO 8601 ({"start":"2026-01-31T02:00:00Z","end":"2026-01-31T06:00:00Z"}, end null if unknown); otherwise "maint":null. For a maintenance notice, the title should say it is maintenance and the summary should say when and what is affected.
+Never invent anything not in the source.
+First decide "post": does this belong on a patch-notes site?
+post=true if it contains any of these: patch notes, an update, a hotfix, balance or system changes (released or scheduled), or a list of known issues; a server maintenance or downtime notice, even a short one that lists no changes; a new season, expansion or DLC with new playable content; an in-game event, limited-time mode, login event or in-game collaboration that players can take part in; a coupon / redeem / gift code, also when it is only a reminder.
+post=false if it is only: a sale or discount, an offer of items, cosmetics or bundles, merchandise, esports, streams, Twitch drops, contests, award votes, lists of winners or banned players, trailers and teasers, surveys, community news, or a developer diary without concrete changes.
+If it announces an in-game event, giveaway or limited-time campaign, set "event" to its period: {"start":"YYYY-MM-DD HH:MM","end":"YYYY-MM-DD HH:MM","zone":"UTC"}. Copy the dates and times exactly as the source writes them (24-hour clock) and never convert them to another time zone; leave out HH:MM if the source gives only a date; start or end is null if it is not given; "zone" is the time zone written with them, null if none is written. The release date of an update, season or DLC is not an event. Otherwise "event":null.
+If it contains coupon / redeem / gift codes, list every code exactly as written in "coupons": [{"code":"EXACTCODE","expires":"YYYY-MM-DD HH:MM copied as written, or null","zone":"the time zone written with it, or null","reward":{"ko":"","en":"","ja":"","zh":"","pt":""}}] (reward = short description of what it gives, per language); otherwise "coupons":[]. Never make up codes.
+If it announces server maintenance or downtime and states the time of day it starts, set "maint" to {"times":[{"start":"YYYY-MM-DD HH:MM","end":"YYYY-MM-DD HH:MM","zone":"UTC"}],"hours":null}. Copy the times exactly as the source writes them (24-hour clock) and never convert them to another time zone. "end" is null if no end time is given. "zone" is the time zone written with that time (UTC, UTC+8, PT, PST, EST, CET, KST, Turkey ...; write CST as UTC+8 if it means China), null if none is written. If the source lists the same maintenance in several time zones, or the title and the text give different times, add one entry to "times" for each of them. "hours" is the expected length in hours if the source gives a length instead of an end time, else null. If there are several maintenances, use the first one that belongs to this announcement (the PC one if platforms differ). Otherwise "maint":null, also when the source gives only a date without a time of day, or when it is a hotfix or a setting change applied without server maintenance. For a maintenance notice, the title should say it is maintenance and the summary should say when and what is affected.
 Write the same summary in 5 languages: ko (Korean), en (English), ja (Japanese), zh (Simplified Chinese), pt (Brazilian Portuguese).
-Use each language's official/common names for the game, characters and items. Copy every number exactly as the source gives it. If the source gives a date without a year, do not write a year (in ISO fields use the year that fits the posting date).
+Use each language's official/common names for the game, characters and items. Copy every number exactly as the source gives it. If the source gives a date without a year, do not write a year (in date fields use the year that fits the posting date). Write times of day with the time zone the source gives; do not convert them.
+If the source title names an edition, server or platform (WoW: Forever, Classic, PTB, test server, console, mobile ...), keep it in the title.
+If the source includes a Korean version of the notice, use its exact wording for all names and terms in "ko".
 ${glossaryText(hits)}${HOUSE[g.appid] ? `Korean terms for this game (English = Korean): ${HOUSE[g.appid]}${newNames(g.appid)}\n` : ''}Answer with JSON only:
-{"isPatch":bool,"maint":null,"event":null,"coupons":[],"ko":${F},"en":${F},"ja":${F},"zh":${F},"pt":${F}}
+{"post":bool,"maint":null,"event":null,"coupons":[],"ko":${F},"en":${F},"ja":${F},"zh":${F},"pt":${F}}
 
 Title: ${n.title}
 Posted: ${n.date ? new Date(n.date * 1000).toISOString().slice(0, 10) : 'unknown'}
@@ -185,17 +287,25 @@ export async function summarize(g, n, body) {
   const terms = termsOf(g.appid), src = n.title + '\n' + body;
   const hits = terms.length ? found(terms, src, g.appid) : [];
   const prompt = promptOf(g, n, body, hits);
-  let s = await gemini(prompt), chk = s?.isPatch ? problems(s, src, terms, hits, n) : [];
+  const ask = async p => { const s = await gemini(p); if (s) { s.isPatch = !!(s.post ?? s.isPatch); s.maint = s.maint ? maintUTC(s.maint, src, n.date) : null;
+    if (s.event) { const z = s.event.zone; s.event = { start: dayUTC(s.event.start, z, src, n.date), end: dayUTC(s.event.end, z, src, n.date) }; if (!s.event.start && !s.event.end) s.event = null; }
+    for (const c of Array.isArray(s.coupons) ? s.coupons : []) c.expires = dayUTC(c.expires, c.zone, src, n.date, true); } return s; };
+  let s = await ask(prompt);
+  // 점검 공지 · 쿠폰 번호가 든 글을 가끔 아니라고 답함 → 알려 주고 한 번 더 물음
+  const must = /maintenance|downtime|점검|メンテナンス|维护/i.test(n.title) ? 'a server maintenance notice' : /(?:coupon|redeem|gift|promo)\w*\s+code\s*[:：]\s*[A-Z0-9]{4}/i.test(body) ? 'an announcement with a coupon code' : '';
+  if (s && !s.isPatch && must) { console.log('  다시 물음:', must); await sleep(1500); s = await ask(prompt + `\n\nThis is ${must}, so "post" must be true. Answer with the complete JSON.`); }
+  let chk = s?.isPatch ? problems(s, src, terms, hits, n) : [];
   if (hits.length) console.log('  이름표', hits.length, '개');
   if (chk.length) {
     console.log('  대조 → 다시 요약:', chk.join(' / '));
     try {
       await sleep(1500);
-      const s2 = await gemini(prompt + `\n\nYour previous answer had these problems:\n- ${chk.join('\n- ')}\nFix them and answer with the complete JSON again. Use only numbers that are written in the source. For game terms, use the official names listed above, and only for terms that really appear in the source.`);
+      const s2 = await ask(prompt + `\n\nYour previous answer had these problems:\n- ${chk.join('\n- ')}\nFix them and answer with the complete JSON again. Use only numbers that are written in the source. For game terms, use the official names listed above, and only for terms that really appear in the source.`);
       const c2 = s2?.isPatch ? problems(s2, src, terms, hits, n) : null;
-      if (c2 && c2.length <= chk.length) { s = s2; chk = c2; }
+      if (c2 && c2.length <= chk.length) { if (!s.maint) s2.maint = null; s = s2; chk = c2; }
     } catch (e) { console.error('  다시 요약 실패', e.message); }
     if (chk.length) console.log('  남은 문제(chk):', chk.join(' / '));
   }
+  if (s?.isPatch) await unmix(s, g.name);
   return { s, chk };
 }
