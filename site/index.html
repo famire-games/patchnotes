@@ -339,7 +339,7 @@ $('list').onclick=e=>{const t=e.target.closest('.tile');if(t){hit(shown[+t.datas
 // 이 언어 글만 담긴 가벼운 목록(build_pages.mjs 가 만듦). 못 읽으면 다섯 언어가 다 든 data.json
 fetch('/d/'+LANG+'.json').then(r=>{if(!r.ok)throw r.status;return r.json()}).catch(()=>fetch('/data.json').then(r=>r.json())).then(d=>{
  items=d.items.sort((a,b)=>b.date-a.date); ICONS=d.icons||{}; NAMES=window.NAMES=d.names||{};
- items.forEach(i=>{i._d=new Date(i.date*1000).toLocaleDateString('sv');i._k=dayKey(i.date);const x=TX(i);i._s=[i.game,GN(i.game),x.title,i.origTitle,x.summary,...(x.highlights||[]),...(x.buffs||[]),...(x.nerfs||[]),...(x.fixes||[])].join(' ').toLowerCase()});
+ items.forEach(i=>{i._d=new Date(i.date*1000).toLocaleDateString('sv');i._k=dayKey(i.date);const x=TX(i);i._s=[i.game,GN(i.game),(NAMES[i.game]||{}).en||'',x.title,i.origTitle,x.summary,...(x.highlights||[]),...(x.buffs||[]),...(x.nerfs||[]),...(x.fixes||[])].join(' ').toLowerCase()});
  $('upd').textContent=T('updated')+new Date(d.updated).toLocaleString(LOC);
  const P=new URLSearchParams(location.search);
  if(P.get('game'))setGame(P.get('game'));

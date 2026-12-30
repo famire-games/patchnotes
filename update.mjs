@@ -380,7 +380,7 @@ for (const { g, n } of candidates.slice(0, MAX_NEW)) {
     console.log('요약', g.name, '-', n.title);
     const en = await englishOf(g, n); if (en) console.log('  공식 영어판', en.length + '자');   // english.mjs: 한국어로 읽은 글은 영어판의 이름을 그대로 쓰게
     const K = !en && typeof g.appid === 'number' && (body.match(/[가-힣]/g) || []).length < 40 && await koreanOf(g.appid, n.date), kr = K ? clean(K.headline + '\n' + K.body) : '';   // 스팀에 공식 한국어판이 따로 있으면 그 이름을 씀
-    const { s, chk } = await summarize(g, n, body, en, (kr.match(/[가-힣]/g) || []).length > 80 ? kr : '');   // summ.mjs: 공식 이름표 + 원문 대조(문제 있으면 한 번 다시)
+    const { s, chk } = await summarize({ ...g, names: db.names?.[g.name] }, n, body, en, (kr.match(/[가-힣]/g) || []).length > 80 ? kr : '');   // summ.mjs: 공식 이름표 + 원문 대조(문제 있으면 한 번 다시)
     if (!s.isPatch) { skip(n.gid); continue; }
     const pick = o => ({ title: o?.title || '', summary: o?.summary || '', highlights: o?.highlights || [], buffs: o?.buffs || [], nerfs: o?.nerfs || [], fixes: o?.fixes || [] });
     const ko = pick(s.ko || s.en), i18n = {};
@@ -466,6 +466,19 @@ const NAMES = {
   '우마무스메': { en: 'Umamusume: Pretty Derby', ja: 'ウマ娘 プリティーダービー', zh: '赛马娘' }, '판타시 스타 온라인 2 뉴 제네시스': { en: 'Phantasy Star Online 2 New Genesis', ja: 'ファンタシースターオンライン2 ニュージェネシス' }, '작혼: 리치 마작': { en: 'Mahjong Soul', ja: '雀魂 -じゃんたま-', zh: '雀魂', pt: 'Mahjong Soul' },
   '포켓몬 챔피언스': { en: 'Pokémon Champions', ja: 'ポケモンチャンピオンズ', zh: '宝可梦冠军' },
 };
+// 스팀 상점에 영어 이름만 있는 게임의 공식 일본어 · 중국어 이름 (상점 소개 글 · 현지 서비스 이름). 없으면 AI 가 지어냄: "Once Human → 元梦之星(다른 게임)", "New Genesis → ニューヨークジェネシス"
+const MORE = {
+  '소울마스크': { zh: '灵魂面甲' }, '새티스팩토리': { zh: '幸福工厂' }, '메카라시': { zh: '钢岚' }, '듀엣 나이트 어비스': { ja: 'デュエットナイトアビス', zh: '二重螺旋' }, '명조: 워더링 웨이브': { ja: '鳴潮', zh: '鸣潮' },
+  '월드 오브 탱크': { zh: '坦克世界' }, '월드 오브 워쉽': { zh: '战舰世界' }, '팀 포트리스 2': { zh: '军团要塞 2' }, '이스케이프 프롬 타르코프': { zh: '逃离塔科夫' }, '마운트 앤 블레이드 II: 배너로드': { zh: '骑马与砍杀2：霸主' },
+  '러시안 피싱 4': { zh: '俄罗斯钓鱼4' }, '팩토리오': { zh: '异星工厂' }, '레일로드 온라인': { zh: '铁路在线' }, '데드락': { zh: '异锁' }, '에픽세븐': { zh: '第七史诗' }, '배틀그라운드': { zh: '绝地求生' }, '에이펙스 레전드': { zh: 'Apex 英雄' },
+  '카운터 스트라이크 2': { zh: '反恐精英2' }, '발로란트': { zh: '无畏契约' }, '패스 오브 엑자일': { zh: '流放之路' }, '패스 오브 엑자일 2': { zh: '流放之路 2' }, '몬스터 헌터 와일즈': { zh: '怪物猎人 荒野' }, '몬스터 헌터 라이즈': { zh: '怪物猎人 崛起' },
+  '스트리트 파이터 6': { ja: 'ストリートファイター6', zh: '街头霸王6' }, '로켓 리그': { ja: 'ロケットリーグ', zh: '火箭联盟' }, '유로 트럭 시뮬레이터 2': { zh: '欧洲卡车模拟 2' }, '하츠 오브 아이언 IV': { zh: '钢铁雄心4' }, '퍼니싱: 그레이 레이븐': { zh: '战双帕弥什' },
+  '파이널 판타지 XIV': { ja: 'ファイナルファンタジーXIV', zh: '最终幻想14' }, '소녀전선2: 망명': { zh: '少女前线2：追放' }, '스노우 브레이크: 포비든 존': { zh: '尘白禁区' }, '스트리노바': { zh: '卡拉彼丘' }, '테라리아': { ja: 'テラリア', zh: '泰拉瑞亚' }, '스타듀 밸리': { zh: '星露谷物语' },
+  '로스트아크 (스팀 글로벌판)': { zh: '命运方舟' }, '카트라이더 러쉬플러스': { ja: 'カートライダー ラッシュプラス', zh: '跑跑卡丁车官方竞速版' }, '구스구스덕': { zh: '鹅鸭杀' }, '파밍 시뮬레이터 25': { ja: 'ファーミングシミュレーター 25', zh: '模拟农场 25' }, '씨 오브 시브즈': { ja: 'Sea of Thieves', zh: '盗贼之海' },
+  '그랑블루 판타지 리링크': { zh: '碧蓝幻想 Relink' }, '그랑블루 판타지 버서스 라이징': { ja: 'グランブルーファンタジーヴァーサス -ライジング-', zh: '碧蓝幻想 Versus -RISING-' }, '우마무스메 프리티 더비': { ja: 'ウマ娘 プリティーダービー', zh: '赛马娘' }, '메이플스토리M': { ja: 'メイプルストーリーM' },
+  '크로스아웃': { ja: 'Crossout', zh: '创世战车' }, '다잉 라이트 2': { ja: 'Dying Light 2 Stay Human', zh: '消逝的光芒2 人与仁之战' }, '위쳐 3: 와일드 헌트': { ja: 'ウィッチャー3 ワイルドハント', zh: '巫师3：狂猎' }, '팰월드': { ja: 'パルワールド', zh: '幻兽帕鲁' }, '매너 로드': { ja: 'Manor Lords', zh: '庄园领主' },
+  '헬다이버즈 2': { zh: '绝地潜兵2' }, '데이브 더 다이버': { zh: '潜水员戴夫' }, '페스모포비아': { zh: '恐鬼症' }, '고스트러너 2': { zh: '幽灵行者2' }, '시티즈: 스카이라인 II': { zh: '都市：天际线 II' }, '스마이트 2': { zh: '神之浩劫2' }, '다잉 라이트: 더 비스트': { zh: '消逝的光芒：困兽' },
+};
 db.names = db.names || {};
 for (const [k, v] of Object.entries(NAMES)) db.names[k] = { pt: v.en, ja: v.en, zh: v.en, ...v };
 for (const g of MODE === 'full' ? games : []) if (!db.names[g.name]?.en) try {
@@ -474,11 +487,12 @@ for (const g of MODE === 'full' ? games : []) if (!db.names[g.name]?.en) try {
     const j = await (await fetch(`https://store.steampowered.com/api/appdetails?appids=${g.appid}&filters=basic&l=${sl}&cc=us`)).json();
     let nm = j[g.appid]?.data?.name;
     if (!nm) nm = (await (await fetch(`https://store.steampowered.com/api/appdetails?appids=${g.appid}&filters=basic&l=${sl}&cc=jp`)).json())[g.appid]?.data?.name; // 미국에서 안 파는 게임
-    if (nm) o[L] = nm.replace(/[™®]/g, '').trim();
+    if (nm) o[L] = nm.replace(/[™®《》]/g, '').trim();
     await sleep(1600); // 스토어 API 는 5분에 약 200번까지
   }
   if (o.en) db.names[g.name] = o;
 } catch (e) { console.error('이름 실패', g.name, e.message); }
+for (const [k, v] of Object.entries(MORE)) if (db.names[k]?.en) Object.assign(db.names[k], v);
 // 스팀 공식 헤더 그림 주소 (새 게임은 주소 형식이 달라서 스토어 API 로 확인, 한 번만)
 db.icons = db.icons || {};
 for (const g of MODE === 'full' ? games : []) if (!db.icons[g.appid]) try {

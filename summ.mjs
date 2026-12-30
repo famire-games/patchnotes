@@ -265,11 +265,11 @@ const LOOK = { А: 'A', В: 'B', Е: 'E', К: 'K', М: 'M', Н: 'H', О: 'O', Р
 const LNAME = { ko: 'Korean', en: 'English', ja: 'Japanese', zh: 'Simplified Chinese', pt: 'Brazilian Portuguese' };
 const PARTS = ['title', 'summary', 'highlights', 'buffs', 'nerfs', 'fixes'];
 export const mixed = (o, L) => PARTS.flatMap(f => [o?.[f]].flat()).some(x => typeof x === 'string' && MIXED[L].test(x));
-export async function unmix(s, game) {
+export async function unmix(s, game, names) {
   for (const L of L5) for (const f of PARTS) if (s[L]?.[f]) s[L][f] = Array.isArray(s[L][f]) ? s[L][f].map(sameLook) : sameLook(s[L][f]);
   for (const L of L5) for (let t = 0; t < 2 && s[L]?.title && mixed(s[L], L); t++) try {   // 한 번 고쳐 보고, 그래도 남으면 다른 말에서 새로 옮김
     const base = L === 'en' || mixed(s.en, 'en') ? 'ko' : 'en', pick = x => Object.fromEntries(PARTS.map(f => [f, x?.[f] ?? (f === 'title' || f === 'summary' ? '' : [])])), o = pick(t ? s[base] : s[L]);
-    const rule = `same keys, same number of items in the same order, same meaning and numbers. Use the official ${LNAME[L]} names of the game, characters and items; if you do not know one, write it ${L === 'ja' ? 'in katakana or in English letters' : L === 'ko' ? '한글로' : 'in English letters'}. ${L === 'ko' ? '' : 'Never write Korean letters. '}Answer with JSON only.`;
+    const rule = `same keys, same number of items in the same order, same meaning and numbers. Use the official ${LNAME[L]} names of the game, characters and items; if you do not know one, write it ${L === 'ja' ? 'in katakana or in English letters' : L === 'ko' ? '한글로' : 'in English letters'}. ${L === 'ko' ? '' : 'Never write Korean letters. '}${callIt(names, [L]).trim()} Answer with JSON only.`;
     const r = await gemini(t ? `Translate this patch-notes summary for the game "${game}" into natural ${LNAME[L]}: ${rule}\n\n${JSON.stringify(o)}` : `This JSON is the ${LNAME[L]} version of a patch-notes summary for the game "${game}", but some words were left in another language or script. Write it again completely in natural ${LNAME[L]}: ${rule}
 
 ${LNAME[L]} version to correct:
@@ -284,6 +284,9 @@ ${JSON.stringify(pick(s[base]))}`, undefined, { think: 'low' });
 }
 
 // ===== 요약 한 건 =====
+// 게임 이름을 제멋대로 옮기지 않게 공식 이름을 알려 줌 (update.mjs 가 g.names 로 넘김)
+// 스팀 글은 원문이 영어라 영어 · 포르투갈어 이름은 원문에서 그대로 옴 → 일본어 · 중국어만
+const callIt = (names, langs, steam) => { const a = langs.filter(L => (steam ? /ja|zh/ : /en|ja|zh|pt/).test(L) && (names?.[L] || names?.en)).map(L => `"${names[L] || names.en}" in ${L}`); return a.length ? ` The game itself is called ${a.join(', ')}; never translate its name yourself.` : ''; };
 export function promptOf(g, n, body, hits = [], langs = ['ko', 'en', 'ja', 'zh', 'pt']) {
   const F = '{"title":"short title: the version number or date first if there is one, then the main change","summary":"2-3 sentence summary","highlights":["key changes, max 6"],"buffs":["buffs, [] if none"],"nerfs":["nerfs, [] if none"],"fixes":["bug fixes, max 5"]}';
   return `Below is the official patch announcement for the game "${g.name}". Summarize it for gamers.
@@ -295,7 +298,7 @@ If it announces an in-game event, giveaway or limited-time campaign, set "event"
 If it contains coupon / redeem / gift codes, list every code exactly as written in "coupons": [{"code":"EXACTCODE","expires":"YYYY-MM-DD HH:MM copied as written, or null","zone":"the time zone written with it, or null","reward":{"ko":"","en":"","ja":"","zh":"","pt":""}}] (reward = short description of what it gives, per language); otherwise "coupons":[]. Never make up codes.
 If it announces server maintenance or downtime and states the time of day it starts, set "maint" to {"times":[{"start":"YYYY-MM-DD HH:MM","end":"YYYY-MM-DD HH:MM","zone":"UTC"}],"hours":null}. Copy the times exactly as the source writes them (24-hour clock) and never convert them to another time zone. "end" is null if no end time is given. "zone" is the time zone written with that time (UTC, UTC+8, PT, PST, EST, CET, KST, Turkey ...; write CST as UTC+8 if it means China), null if none is written. If the source lists the same maintenance in several time zones, or the title and the text give different times, add one entry to "times" for each of them. "hours" is the expected length in hours if the source gives a length instead of an end time, else null. If there are several maintenances, use the first one that belongs to this announcement (the PC one if platforms differ). Otherwise "maint":null, also when the source gives only a date without a time of day, or when it is a hotfix or a setting change applied without server maintenance. For a maintenance notice, the title should say it is maintenance and the summary should say when and what is affected.
 Write the same summary in ${langs.length} languages: ${langs.map(L => `${L} (${LNAME[L]})`).join(', ')}.
-Use each language's official/common names for the game, characters and items. Copy every number exactly as the source gives it. If the source gives a date without a year, do not write a year (in date fields use the year that fits the posting date). Write times of day with the time zone the source gives; do not convert them.
+Use each language's official/common names for the game, characters and items.${callIt(g.names, langs, typeof g.appid === 'number')} Copy every number exactly as the source gives it. If the source gives a date without a year, do not write a year (in date fields use the year that fits the posting date). Write times of day with the time zone the source gives; do not convert them.
 If the source title names an edition, server or platform (WoW: Forever, Classic, PTB, test server, console, mobile ...), keep it in the title.
 If the source includes a Korean version of the notice, use its exact wording for all names and terms in "ko".
 ${glossaryText(hits)}${HOUSE[g.appid] ? `Korean terms for this game (English = Korean): ${HOUSE[g.appid]}${newNames(g.appid)}\n` : ''}Answer with JSON only:
@@ -316,7 +319,7 @@ export async function worldwide(s, g, n, en, hits = []) {
   const prompt = `Below is a summary of an official patch notice for the game "${g.name}" in Korean ("ko") and English ("en"). The English was translated from Korean, so many names in it are wrong. The official English version of the same notice is given after it.
 Write the summary again in 4 languages: en (English), ja (Japanese), zh (Simplified Chinese), pt (Brazilian Portuguese).
 en: for each line find the passage of the official English version it is about, and write every name and term (characters, skills, items, sets, bosses, places, modes, events, features) exactly as it is written there. Change nothing else.${odd.length ? ` The official version does not have these words of the current "en", so check each of them: ${odd.join(', ')}.` : ''}
-ja, zh, pt: translate the corrected English, not the Korean, with all ordinary words (in the title too) in that language. Use the game's official names in that language; if you do not know one, keep the English name. Never write a Korean word by its sound.
+ja, zh, pt: translate the corrected English, not the Korean, with all ordinary words (in the title too) in that language. Use the game's official names in that language; if you do not know one, keep the English name. Never write a Korean word by its sound.${callIt(g.names, ['ja', 'zh', 'pt'])}
 In every language keep the same number of items in the same order, every number and all details; add nothing and leave nothing out. Write dates in en and pt the way the official English version writes them.
 ${glossaryText(hits)}Answer with JSON only: {"en":${F},"ja":${F},"zh":${F},"pt":${F}}
 
@@ -401,6 +404,6 @@ export async function summarize(g, n, body, en = '', kr = '') {   // en = 같은
   }
   if (s?.isPatch && en && s.en?.title && !await worldwide(s, g, n, en, hits)) { console.log('  영어판 없이 다시'); if (!QUOTA_OUT) { const o = await ask(promptOf(g, n, body, hits)).catch(() => null); for (const L of ['ja', 'zh', 'pt']) if (o?.[L]?.title) s[L] = o[L]; } }
   if (s?.isPatch && kr && s.ko?.title) await officialKo(s, g, kr).catch(e => console.error('  공식 한국어판 대조 실패', e.message));   // 실패해도 글은 그대로 올림
-  if (s?.isPatch) await unmix(s, g.name);
+  if (s?.isPatch) await unmix(s, g.name, g.names);
   return { s, chk };
 }

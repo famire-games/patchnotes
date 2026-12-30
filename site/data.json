@@ -28,7 +28,7 @@
    "i18n": {
     "en": {
      "title": "[Update] Weekend Content 「Tasty Table Time」 Regular Season Open",
-     "summary": "The regular season of the weekend content 'Tasty Table Time' is opening in Trickcal Revive. Apostles will act as guests making dishes to become the best chefs in Elias, and rewards will now be given based on accumulated sales points rather than rankings. Check out the event schedule and new chef tier rewards starting from January.",
+     "summary": "The regular season of the weekend content 'Tasty Table Time' is opening in Trickcal. Apostles will act as guests making dishes to become the best chefs in Elias, and rewards will now be given based on accumulated sales points rather than rankings. Check out the event schedule and new chef tier rewards starting from January.",
      "highlights": [
       "Requirement: Clear Mild 3-7 to activate",
       "Event Period: 01/01 (Fri) 12:00 ~ 01/04 (Mon) 04:00",
@@ -43,9 +43,9 @@
     },
     "ja": {
      "title": "[アップデート] 週末コンテンツ「Tasty Table Time」レギュラーシーズン開催のご案内",
-     "summary": "トリックカル リバイブの週末コンテンツ「Tasty Table Time」レギュラーシーズンが始まります。使徒のお客様の注文に合わせて料理を作り、営業累積スコアに応じた等級別報酬を獲得できます。今シーズンからはランキング報酬から累積スコア制のシェフ等級報酬に変更されます。",
+     "summary": "Trickcalの週末コンテンツ「Tasty Table Time」レギュラーシーズンが始まります。使徒のお客様の注文に合わせて料理を作り、営業累積スコアに応じた等級別報酬を獲得できます。今シーズンからはランキング報酬から累積スコア制のシェフ等級報酬に変更されます。",
      "highlights": [
-      "進行条件：スパイシー（または甘口）3-7クリアで有効化",
+      "進行条件：甘口3-7クリアで有効化",
       "進行期間：01/01(金) 12:00 ～ 01/04(月) 04:00",
       "報酬獲得方式の変更：ランキング報酬から営業累積スコアに応じたシェフ等級報酬に変更",
       "シェフ等級の新設：皿洗い担当、一人前のスーシェフ、モシュランシェフ等級を追加",
@@ -58,9 +58,9 @@
     },
     "zh": {
      "title": "[更新] 周末内容「美味餐桌时间」常规赛季开启",
-     "summary": "《Trickcal Revive》周末内容“美味餐桌时间”常规赛季即将开启。使徒们将作为制作料理的客人，向成为埃利亚斯最伟大厨师的目标发起挑战；现在奖励将根据累计销售额积分发放，而非根据排名发放。请确认1月开始的活动日程及全新厨师段位奖励。",
+     "summary": "《Trickcal》周末内容“美味餐桌时间”常规赛季即将开启。使徒们将作为制作料理的客人，向成为埃利亚斯最伟大厨师的目标发起挑战；现在奖励将根据累计销售额积分发放，而非根据排名发放。请确认1月开始的活动日程及全新厨师段位奖励。",
      "highlights": [
-      "参与条件：通关 Mild 3-7 后激活",
+      "参与条件：通关清淡口味 3-7 后激活",
       "活动时间：01/01 (周五) 12:00 ~ 01/04 (周一) 04:00",
       "奖励系统调整：从基于排名的奖励变更为根据累计销售积分发放的厨师段位奖励",
       "新增厨师段位：新增洗碗工、称职的副主厨、Moshlin Chef",
@@ -73,7 +73,7 @@
     },
     "pt": {
      "title": "[Atualização] Abertura da Temporada Regular do Conteúdo de Fim de Semana 「Tasty Table Time」",
-     "summary": "A temporada regular do conteúdo de fim de semana 'Tasty Table Time' está abrindo em Trickcal Revive. Os jogadores ajudarão a gerenciar o restaurante fazendo pratos para os apóstolos e ganharão recompensas com base na pontuação acumulada de vendas. A partir desta temporada, o sistema de recompensa foi alterado de ranking para pontuação acumulada de vendas por tiers de chef.",
+     "summary": "A temporada regular do conteúdo de fim de semana 'Tasty Table Time' está abrindo em Trickcal. Os jogadores ajudarão a gerenciar o restaurante fazendo pratos para os apóstolos e ganharão recompensas com base na pontuação acumulada de vendas. A partir desta temporada, o sistema de recompensa foi alterado de ranking para pontuação acumulada de vendas por tiers de chef.",
      "highlights": [
       "Condição: Concluir o estágio 3-7 do modo suave para ativar",
       "Período do Evento: 01/01 (Sex) 12:00 ~ 01/04 (Seg) 04:00",
@@ -116,7 +116,7 @@
    "i18n": {
     "en": {
      "title": "December 31 (Thu) Scheduled Update Details",
-     "summary": "Trickcal Re:Dive is updating on Thursday, December 31 with new theme theaters, Arle's pick-up, and various content expansions. Updates include changes to Clone Factory rewards, pet errand region changes, Arena revamp and new season, and level cap increases for Apostles and skills.",
+     "summary": "Trickcal is updating on Thursday, December 31 with new theme theaters, Arle's pick-up, and various content expansions. Updates include changes to Clone Factory rewards, pet errand region changes, Arena revamp and new season, and level cap increases for Apostles and skills.",
      "highlights": [
       "Changed Clone Factory reward Apostle certificates",
       "Weekday Farm pet errand region changed to 'Witch Kingdom'",
@@ -135,11 +135,11 @@
     },
     "ja": {
      "title": "12月31日(木)アップデート予定内容のご案内",
-     "summary": "トリックスカル：リバイブは12月31日(木)のアップデートを通じて、新しいテーマ劇場やアリエルピックアップなど、様々なイベントやコンテンツ拡張を実施します。クローンファクトリー報酬の変更、ペットおつかい地域の改編、PvPの改編および新シーズン開始、使徒やスキルの最大レベル拡張などが適用されます。",
+     "summary": "Trickcalは12月31日(木)のアップデートを通じて、新しいテーマ劇場やアリエルピックアップなど、様々なイベントやコンテンツ拡張を実施します。クローンファクトリー報酬の変更、ペットおつかい地域の改編、PvPの改編および新シーズン開始、使徒やスキルの最大レベル拡張などが適用されます。",
      "highlights": [
       "クローンファクトリー報酬の使徒証明書リストの変更",
       "平日の農場ペットのおつかい地域が「魔女王国」に変更",
-      "PvP勝者のジョパムチェ新規レギュラーシーズン開始、エルダインデッキ制限の撤廃、高学年スキルの使用が可能に",
+      "アリーナの新レギュラーシーズン開始、エルダインのデッキ制限撤廃、高学年スキルが使用可能に",
       "集まれ使徒の最大レベル拡張（99 → 200レベル）",
       "使徒スキルの最大レベル拡張（13 → 15レベル）",
       "新規「ジョパムチェ」フォント選択機能の追加とシュガーフリーダンジョンが15段階に拡張"
@@ -154,11 +154,11 @@
     },
     "zh": {
      "title": "12月31日（周四）更新预计内容公告",
-     "summary": "Trickcal Re:Dive 将于12月31日（周四）通过更新进行全新主题剧场、阿丽尔UP招募等各种活动及内容扩展。更新内容包括克隆工厂奖励信物变更、宠物差遣地区改版、pvp优胜者之战新赛季开启、全体使徒及技能等级上限扩展等。",
+     "summary": "Trickcal 将于12月31日（周四）通过更新进行全新主题剧场、阿丽尔UP招募等各种活动及内容扩展。更新内容包括克隆工厂奖励信物变更、宠物差遣地区改版、竞技场新赛季开启、全体使徒及技能等级上限扩展等。",
      "highlights": [
       "克隆工厂奖励使徒信物列表变更",
       "平日农场宠物差遣地区变更为“魔女王国”",
-      "pvp优胜者之战全新正规赛季开启，解除伊甸园队伍限制并可使用高年级技能",
+      "竞技场全新正规赛季开启，解除 Eldain 队伍限制，并可使用高年级技能",
       "聚集吧使徒最大等级扩展（99级 → 200级）",
       "使徒技能最大等级扩展（13级 → 15级）",
       "新增字体自定义功能及无糖地下城扩展至15阶段"
@@ -173,7 +173,7 @@
     },
     "pt": {
      "title": "Detalhes da Atualização Agendada de 31 de Dezembro (Qui)",
-     "summary": "Trickcal Re:Dive trará uma atualização na quinta-feira, 31 de dezembro, com novos teatros temáticos, o pick-up da Arle e várias expansões de conteúdo. As atualizações incluem mudanças nas recompensas da Fábrica de Clones, alterações na região de recados de pets, reformulação da Arena com nova temporada, e aumento no limite de nível para Apóstolos e habilidades.",
+     "summary": "Trickcal trará uma atualização na quinta-feira, 31 de dezembro, com novos teatros temáticos, o pick-up da Arle e várias expansões de conteúdo. As atualizações incluem mudanças nas recompensas da Fábrica de Clones, alterações na região de recados de pets, reformulação da Arena com nova temporada, e aumento no limite de nível para Apóstolos e habilidades.",
      "highlights": [
       "Alteração nos certificados de Apóstolos de recompensa da Fábrica de Clones",
       "Região de recados de pets da Fazenda dos Dias de Semana alterada para 'Reino das Bruxas'",
@@ -283,7 +283,7 @@
     },
     "zh": {
      "title": "3.2.4版本更新公告",
-     "summary": "《元梦之星》/《Once Human》发布3.2.4版本更新，推出全新单人PvE挑战模式“未知裂隙”，并对部分武器和模组进行了战斗平衡性调整。同时上线了自定义服务器事件系统、优化了家园建造体验并修复了多项已知问题。",
+     "summary": "《七日世界》/《Once Human》发布3.2.4版本更新，推出全新单人PvE挑战模式“未知裂隙”，并对部分武器和模组进行了战斗平衡性调整。同时上线了自定义服务器事件系统、优化了家园建造体验并修复了多项已知问题。",
      "highlights": [
       "推出全新单人PvE挑战模式“未知裂隙”，包含100个关卡",
       "调整HAMR-白鹮、MPS7-外层空间、ACS12-烈火起搏器等武器的战斗机制",
@@ -460,8 +460,8 @@
      ]
     },
     "zh": {
-     "title": "魂之面 1.0 更新补丁 #29：错误修复",
-     "summary": "《魂之面》1.0 更新补丁 #29 现已发布。为了确保正常游戏，请更新您的游戏客户端。",
+     "title": "灵魂面甲 1.0 更新补丁 #29：错误修复",
+     "summary": "《灵魂面甲》1.0 更新补丁 #29 现已发布。为了确保正常游戏，请更新您的游戏客户端。",
      "highlights": [
       "包含客户端更新"
      ],
@@ -1418,7 +1418,7 @@
     },
     "zh": {
      "title": "12/31(周四)不进行例行维护的通知",
-     "summary": "原定于12月31日(周四)进行的FC在线例行维护将不予进行。请在游戏时予以参考。",
+     "summary": "原定于12月31日(周四)进行的FC Online例行维护将不予进行。请在游戏时予以参考。",
      "highlights": [
       "12/31(周四)不进行例行维护"
      ],
@@ -3269,8 +3269,8 @@
      ]
     },
     "zh": {
-     "title": "魂之面 1.0 更新补丁 #28",
-     "summary": "《魂之面》1.0 版本更新补丁 #28 已发布。为了正常进行游戏，请更新您的游戏客户端。",
+     "title": "灵魂面甲 1.0 更新补丁 #28",
+     "summary": "《灵魂面甲》1.0 版本更新补丁 #28 已发布。为了正常进行游戏，请更新您的游戏客户端。",
      "highlights": [
       "包含客户端更新"
      ],
@@ -4344,7 +4344,7 @@
    "i18n": {
     "en": {
      "title": "December 24 (Thu) Update Notice",
-     "summary": "Trickcal Re:Dive's December 24 update introduces the new Elias Frontier regular season and Main Story Season 4 Chapter 1. Additionally, Clone Factory reward lists have been updated, various convenience features and apostle stories were improved, and new packages and theme outfits are on sale.",
+     "summary": "Trickcal's December 24 update introduces the new Elias Frontier regular season and Main Story Season 4 Chapter 1. Additionally, Clone Factory reward lists have been updated, various convenience features and apostle stories were improved, and new packages and theme outfits are on sale.",
      "highlights": [
       "Elias Frontier December regular season begins",
       "Main Story Season 4 Chapter 1 (Episodes 8-14) added",
@@ -4364,7 +4364,7 @@
     },
     "ja": {
      "title": "12月24日(木)アップデートのご案内",
-     "summary": "トリカルリバイブの12月24日アップデートにより、エリアスフロンティアレギュラーシーズンが開始され、メインストーリーシーズン4第1章が追加されました。さらにクローンファクトリーの報酬証書リスト変更、各種利便性および使徒の改善、新規パッケージやテーマ私服の割引販売が行われます。",
+     "summary": "Trickcalの12月24日アップデートにより、エリアスフロンティアレギュラーシーズンが開始され、メインストーリーシーズン4第1章が追加されました。さらにクローンファクトリーの報酬証書リスト変更、各種利便性および使徒の改善、新規パッケージやテーマ私服の割引販売が行われます。",
      "highlights": [
       "エリアスフロンティア12月レギュラーシーズン開幕",
       "メインストーリーシーズン4第1章（エピソード8～14話）追加",
@@ -4384,7 +4384,7 @@
     },
     "zh": {
      "title": "12月24日(周四)更新公告",
-     "summary": "《Trickcal Re:Dive》12月24日更新带来了埃利亚斯前线常规赛季的开启以及主线剧情第四季第1章。此外，克隆工厂奖励证明书列表已更新，优化了使徒剧情及各项便利性功能，并上架了全新礼包与主题便服折扣活动。",
+     "summary": "《Trickcal》12月24日更新带来了埃利亚斯前线常规赛季的开启以及主线剧情第四季第1章。此外，克隆工厂奖励证明书列表已更新，优化了使徒剧情及各项便利性功能，并上架了全新礼包与主题便服折扣活动。",
      "highlights": [
       "埃利亚斯前线12月常规赛季开启",
       "新增主线剧情第四季第1章（第8~14话）",
@@ -4404,7 +4404,7 @@
     },
     "pt": {
      "title": "Aviso de Atualização de 24 de Dezembro (Qui)",
-     "summary": "A atualização de 24 de dezembro de Trickcal Re:Dive traz o início da temporada regular da Fronteira de Elias e o Capítulo 1 da Temporada 4 da história principal. Além disso, a lista de recompensas do Clone Factory foi alterada, histórias de apóstolos e recursos de conveniência foram melhorados, e novos pacotes e roupas temáticas estão em promoção.",
+     "summary": "A atualização de 24 de dezembro de Trickcal traz o início da temporada regular da Fronteira de Elias e o Capítulo 1 da Temporada 4 da história principal. Além disso, a lista de recompensas do Clone Factory foi alterada, histórias de apóstolos e recursos de conveniência foram melhorados, e novos pacotes e roupas temáticas estão em promoção.",
      "highlights": [
       "Início da temporada regular de dezembro da Fronteira de Elias",
       "Adição do Capítulo 1 (Episódios 8 a 14) da História Principal da Temporada 4",
@@ -4557,7 +4557,7 @@
     },
     "zh": {
      "title": "3.2.3 版本bug修复（12月23日）",
-     "summary": "元梦之星/Once Human发布3.2.3版本更新，修复了多项游戏内bug，并提升了圣诞活动装饰的每周获取上限。相关优化改善了玩家的游戏体验。",
+     "summary": "七日世界/Once Human发布3.2.3版本更新，修复了多项游戏内bug，并提升了圣诞活动装饰的每周获取上限。相关优化改善了玩家的游戏体验。",
      "highlights": [
       "修复了在【深渊群岛】剧本中玩家被意外传送到活动岛附近的问题",
       "修复了使用【圣诞外观自选补给箱】时无法查看已拥有外观的问题",
@@ -5050,7 +5050,7 @@
     },
     "zh": {
      "title": "12/22 服务器维护与更新公告",
-     "summary": "《梦幻之星Online2 新世界》将于2026年12月23日 02:00至08:00（UTC）进行服务器维护。维护期间将无法登录游戏，本次更新包含创造空间搜索规格调整以及多项bug修复。",
+     "summary": "《梦幻之星Online2 New Genesis》将于2026年12月23日 02:00至08:00（UTC）进行服务器维护。维护期间将无法登录游戏，本次更新包含创造空间搜索规格调整以及多项bug修复。",
      "highlights": [
       "更改创造空间/同盟空间除按名称搜索外的其他搜索冷却时间规格",
       "修复首领敌人维诺吉亚、维诺吉亚·维拉、泽菲托·维诺吉亚部分攻击未正确命中的bug",
@@ -5808,7 +5808,7 @@
     },
     "zh": {
      "title": "12/23(周三) 更新公告",
-     "summary": "《洛奇移动版》（Mabinogi Mobile）12月23日更新带来了全新活动任务、职业与符文平衡性调整、副本战利品变更以及多项错误修复。",
+     "summary": "《洛奇Mobile》（Mabinogi Mobile）12月23日更新带来了全新活动任务、职业与符文平衡性调整、副本战利品变更以及多项错误修复。",
      "highlights": [
       "添加了通过科尔汉NPC“盖伦”进行的4个“山丘上的灯火活动”任务及每日重复任务",
       "骑士类“骑士团召集”技能伤害增加156%，其余主动及被动技能伤害增加5%",
@@ -6070,7 +6070,7 @@
     },
     "ja": {
      "title": "The First Descendant 年末イベントのご案内",
-     "summary": "『ザ・ファースト・デセンダント』にて、ホリデーダイスラン、年末休日ベネフィットブースト、きらめくホリデーショップなどの年末イベントが開催されます。ミッションを達成してダイスやきらめくトークンを集め、様々な報酬を手に入れましょう。",
+     "summary": "『ザ・ファースト・ディセンダント』にて、ホリデーダイスラン、年末休日ベネフィットブースト、きらめくホリデーショップなどの年末イベントが開催されます。ミッションを達成してダイスやきらめくトークンを集め、様々な報酬を手に入れましょう。",
      "highlights": [
       "ホリデーダイスランイベントの開催",
       "年末休日ベネフィットブーストで超越武器獲得ブーストが向上",
@@ -6663,7 +6663,7 @@
     },
     "zh": {
      "title": "服务器重启与游戏更新通知",
-     "summary": "俄视垂钓4将进行服务器重启与游戏 client 更新。维护预计将持续约 6 小时。",
+     "summary": "俄罗斯钓鱼4将进行服务器重启与游戏客户端更新。维护预计将持续约 6 小时。",
      "highlights": [
       "服务器重启与客户端更新",
       "预计耗时：约 6 小时"
@@ -6753,7 +6753,7 @@
     },
     "zh": {
      "title": "12月21日小更新",
-     "summary": "《交叉共斯》发布了小更新，修复了装甲车转向轮角度、芬里尔冷冻加农炮以及黑帮车库中的相关漏洞。同时优化了圣诞日历的动画效果并实现了礼品计时器的实时更新。",
+     "summary": "《创世战车》发布了小更新，修复了装甲车转向轮角度、芬里尔冷冻加农炮以及黑帮车库中的相关漏洞。同时优化了圣诞日历的动画效果并实现了礼品计时器的实时更新。",
      "highlights": [
       "修复了装甲车前部或后部安装转向轮时转向角会改变的漏洞",
       "修复了“芬里尔”冷冻加农炮的碰撞模型",
@@ -6958,7 +6958,7 @@
     },
     "zh": {
      "title": "12/22(周二) 更新详情公告",
-     "summary": "碧蓝档案12月22日更新推出了泳装霞、萌、吹雪、圣娅、莲实的招募与复刻，并更新了主线剧情第2部奥德赛篇第1章后半部分。同时将开启“盛夏天空的许诺”复刻活动、综合战术考试以及大决战等内容。",
+     "summary": "蔚蓝档案12月22日更新推出了泳装霞、萌、吹雪、圣娅、莲实的招募与复刻，并更新了主线剧情第2部奥德赛篇第1章后半部分。同时将开启“盛夏天空的许诺”复刻活动、综合战术考试以及大决战等内容。",
      "highlights": [
       "泳装霞、萌、吹雪、圣娅、莲实 PickUp 招募与复刻",
       "主线剧情第2部奥德赛篇第1章“映入瞳孔的地平线”后半部（第9~14话）更新",
@@ -7445,10 +7445,10 @@
      "fixes": []
     },
     "zh": {
-     "title": "特别星期日枫之谷活动",
-     "summary": "枫之谷中正在进行特别星期日枫之谷活动。请查看活动期间的各种福利。",
+     "title": "特别星期日冒险岛活动",
+     "summary": "冒险岛中正在进行特别星期日冒险岛活动。请查看活动期间的各种福利。",
      "highlights": [
-      "进行特别星期日枫之谷活动"
+      "进行特别星期日冒险岛活动"
      ],
      "buffs": [],
      "nerfs": [],
@@ -9433,7 +9433,7 @@
     },
     "ja": {
      "title": "The First Descendant ホットフィックス 1.4.12bのお知らせ",
-     "summary": "『ザ・ファースト・ディセンダン-ト』ホットフィックス 1.4.12bが適用されました。本パッチはクライアントのダウンロードなしで適用されます。",
+     "summary": "『ザ・ファースト・ディセンダント』ホットフィックス 1.4.12bが適用されました。本パッチはクライアントのダウンロードなしで適用されます。",
      "highlights": [
       "クライアント更新なしのパッチ適用",
       "ウィンターパスの不具合修正"
@@ -9817,7 +9817,7 @@
     },
     "ja": {
      "title": "The First Descendant パッチ1.4.12アップデート案内",
-     "summary": "『ザ・ファースト・デセンダンツ』パッチ1.4.12が適用され、新しい「ウィンターパス」イベントパスやショップ商品が追加されました。また、「ホリデーダイスラン」などのイベント開催に加え、コロシアム-Aや試練の改善、バグ修正が行われています。",
+     "summary": "『ザ・ファースト・ディセンダント』パッチ1.4.12が適用され、新しい「ウィンターパス」イベントパスやショップ商品が追加されました。また、「ホリデーダイスラン」などのイベント開催に加え、コロシアム-Aや試練の改善、バグ修正が行われています。",
      "highlights": [
       "新イベントパス「ウィンターパス」を追加（期間：2026-12-16 23:00 ～ 2027-01-20 22:59 PST）",
       "新イベント「ホリデーダイスラン」および「スパークリングホリデーショップ」を追加",
@@ -10022,7 +10022,7 @@
      "highlights": [
       "商城上架美国队长和冬兵“复仇者联盟：末日”主题礼包",
       "开启杰夫的冬日泼水节与全新模式“通往末日之路”",
-      "完成活动任务即可免费获得夜魔侠（注：此处原文为夜行者Nightcrawler）“复仇者联盟：末日”外观",
+      "完成活动任务即可免费获得夜行者“复仇者联盟：末日”外观",
       "开启包含雷神“复仇者联盟：末日”外观等奖励的Twitch掉宝活动",
       "修复了朱莉碧、浩克、罗格等英雄的相关问题"
      ],
@@ -12451,7 +12451,7 @@
     },
     "ja": {
      "title": "「虹の麓で」大型アップデートのお知らせ",
-     "summary": "『メカアラスシ』の「虹の麓で」大型アップデートでは、新パイロット「戦部ワタル」やST「龍王丸」などの期間限定登場をはじめ、新武器、バックパック、メダル交換機能、闘技場のBANモードなどが実装されます。",
+     "summary": "『メカラシ』の「虹の麓で」大型アップデートでは、新パイロット「戦部ワタル」やST「龍王丸」などの期間限定登場をはじめ、新武器、バックパック、メダル交換機能、闘技場のBANモードなどが実装されます。",
      "highlights": [
       "新パイロット「戦部ワタル」および新ST「龍王丸」などが期間限定SPで登場",
       "S+武器2種、SS武器2種、SSバックパック2種が新たに追加",
@@ -12760,7 +12760,7 @@
     },
     "ja": {
      "title": "12月17日アップデートおよびメンテナンスのお知らせ",
-     "summary": "ウルフトゥーム：リブートは12月17日にメンテナンスとアップデートを実施します。新マップ「イズミール」や新モード「キャプテンモード」に加え、ジンジャーブレッド武器などの新アイテムが多数追加されます。",
+     "summary": "ウルフチーム：リブートは12月17日にメンテナンスとアップデートを実施します。新マップ「イズミール」や新モード「キャプテンモード」に加え、ジンジャーブレッド武器などの新アイテムが多数追加されます。",
      "highlights": [
       "新マップ「イズミール - 破壊モード」の追加",
       "新モード「キャプテンモード」の追加（チームデスマッチベース、キャプテン撃破で5ポイント獲得）",
@@ -12774,7 +12774,7 @@
     },
     "zh": {
      "title": "12月17日更新及维护公告",
-     "summary": "《狼队：重启》将于12月17日进行维护与更新。本次更新带来了全新地图“伊兹密尔”、全新模式“队长模式”以及姜饼武器、恶棍系列角色等丰富的新道具。",
+     "summary": "《Wolfteam: Reboot》将于12月17日进行维护与更新。本次更新带来了全新地图“伊兹密尔”、全新模式“队长模式”以及姜饼武器、恶棍系列角色等丰富的新道具。",
      "highlights": [
       "添加新地图：伊兹密尔 - 破坏模式",
       "添加新模式：队长模式（基于团队死斗，击杀敌方队长可获得5分）",
@@ -12828,8 +12828,8 @@
    "fixes": [],
    "i18n": {
     "en": {
-     "title": "Trickcal Revive Playground Regular Season Open",
-     "summary": "The regular season for the weekend content 'Playground' is opening in Trickcal Revive. Starting this season, the reward acquisition method has been changed from victory counts to play points, alongside various rules and fixes.",
+     "title": "Trickcal Playground Regular Season Open",
+     "summary": "The regular season for the weekend content 'Playground' is opening in Trickcal. Starting this season, the reward acquisition method has been changed from victory counts to play points, alongside various rules and fixes.",
      "highlights": [
       "Playground Regular Season: Dec 18, 12:00 ~ Dec 21, 03:59 UTC (Reward claim until Dec 24, 10:59 UTC)",
       "Apostles fixed to ★5, level 100, skill level 7, gear rank 12 and +5 enhancement",
@@ -12856,8 +12856,8 @@
      "fixes": []
     },
     "zh": {
-     "title": "Trickcal Revive 游乐场常规赛季开启",
-     "summary": "《Trickcal Revive》周末内容“游乐场”常规赛季即将开启。从本赛季开始，奖励获取方式由胜利次数变更为游乐积分，并应用了多项规则调整。",
+     "title": "Trickcal 游乐场常规赛季开启",
+     "summary": "《Trickcal》周末内容“游乐场”常规赛季即将开启。从本赛季开始，奖励获取方式由胜利次数变更为游乐积分，并应用了多项规则调整。",
      "highlights": [
       "游乐场常规赛季时间：12月18日 12:00 ~ 12月21日 03:59（领奖至12月24日 10:59）",
       "使徒属性固定（★5、100级、技能7级、装备12阶及+5强化）",
@@ -12870,8 +12870,8 @@
      "fixes": []
     },
     "pt": {
-     "title": "Abertura da Temporada Regular do Parquinho em Trickcal Revive",
-     "summary": "A temporada regular do conteúdo de fim de semana 'Parquinho' começou em Trickcal Revive. A partir desta temporada, o método de obtenção de recompensas foi alterado de contagem de vitórias para pontos de jogo, junto com várias regras.",
+     "title": "Abertura da Temporada Regular do Parquinho em Trickcal",
+     "summary": "A temporada regular do conteúdo de fim de semana 'Parquinho' começou em Trickcal. A partir desta temporada, o método de obtenção de recompensas foi alterado de contagem de vitórias para pontos de jogo, junto com várias regras.",
      "highlights": [
       "Período da Temporada Regular do Parquinho: 18/12 12:00 ~ 21/12 03:59 (Resgate de recompensas até 24/12 10:59)",
       "Apóstolos fixados em ★5, nível 100, habilidades nível 7, ranque de equipamento 12 e +5 de refinamento",
@@ -12958,7 +12958,7 @@
     },
     "zh": {
      "title": "12月17日更新公告",
-     "summary": "《Trickcal Re:Dive》12月17日更新推出了全新主题剧场、可丽饼（入迷）PICKUP、全新副星以及平日农场宠物差遣地区的更改。同时优化了伊德的时装特效，并修复了多项游戏内Bug。",
+     "summary": "《Trickcal》12月17日更新推出了全新主题剧场、可丽饼（入迷）PICKUP、全新副星以及平日农场宠物差遣地区的更改。同时优化了伊德的时装特效，并修复了多项游戏内Bug。",
      "highlights": [
       "平日农场宠物差遣地区变更为“兽人村”",
       "新增8种唱片及全新副星",
@@ -12978,7 +12978,7 @@
     },
     "pt": {
      "title": "Aviso de Atualização de 17 de Dezembro",
-     "summary": "A atualização de 17 de dezembro de Trickcal Re:Dive traz um novo teatro temático, o banner de Crepe (Encantada), novas histórias paralelas e a mudança da área de recados de pets para a 'Vila das Feras'. Várias correções de bugs e melhorias visuais também foram aplicadas.",
+     "summary": "A atualização de 17 de dezembro de Trickcal traz um novo teatro temático, o banner de Crepe (Encantada), novas histórias paralelas e a mudança da área de recados de pets para a 'Vila das Feras'. Várias correções de bugs e melhorias visuais também foram aplicadas.",
      "highlights": [
       "Área de recados de pets alterada para a 'Vila das Feras'",
       "Adicionados 8 novos álbuns e novos conteúdos",
@@ -13255,8 +13255,8 @@
      "fixes": []
     },
     "zh": {
-     "title": "12月17日(周四)洛奇手游更新公告",
-     "summary": "《洛奇手游》迎来了大规模更新，追加了新地区“格兰”、新副本“霜之谷”、新团队副本“克拉特亚”以及伦达深渊新区域。同时开启了冬季活动与各种全新任务。",
+     "title": "12月17日(周四)洛奇Mobile更新公告",
+     "summary": "《洛奇Mobile》迎来了大规模更新，追加了新地区“格兰”、新副本“霜之谷”、新团队副本“克拉特亚”以及伦达深渊新区域。同时开启了冬季活动与各种全新任务。",
      "highlights": [
       "追加新地区“格兰”及新副本“霜之谷”",
       "追加新团队副本“克拉特亚”",
@@ -15046,7 +15046,7 @@
     },
     "zh": {
      "title": "12月15日服务器维护及更新公告",
-     "summary": "《梦幻之星Online2 新世界》将进行服务器维护，兑换商店中已追加新道具。维护期间将无法登录游戏，部分付费服务的有效期限也将延长。",
+     "summary": "《梦幻之星Online2 New Genesis》将进行服务器维护，兑换商店中已追加新道具。维护期间将无法登录游戏，部分付费服务的有效期限也将延长。",
      "highlights": [
       "兑换商店的ARCS记录徽章商品列表中追加新道具",
       "追加 Hextra Almati 以及 Twaalv 系列 Almati 道具",
@@ -17089,8 +17089,8 @@
      "fixes": []
     },
     "ja": {
-     "title": "ザ・ファースト・デセンダント 12月10日アップデート案内",
-     "summary": "ザ・ファースト・デセンダントの12月10日アップデートでは、新規3v3チーム戦コンテンツ「コロセウム-A」、初の超越等級近接武器「雷鳴」、ネルのリバランス、近接戦闘の改善などが実装されました。",
+     "title": "ザ・ファースト・ディセンダント 12月10日アップデート案内",
+     "summary": "ザ・ファースト・ディセンダントの12月10日アップデートでは、新規3v3チーム戦コンテンツ「コロセウム-A」、初の超越等級近接武器「雷鳴」、ネルのリバランス、近接戦闘の改善などが実装されました。",
      "highlights": [
       "新規3v3チーム戦コンテンツ「コロセウム-A」を追加",
       "初の超越等級近接武器「雷鳴」を追加",
@@ -17440,24 +17440,24 @@
     },
     "ja": {
      "title": "WoW: Forever ホットフィックス（2026年12月11日）",
-     "summary": "『ワールド・オブ・Warcraft: フォーエバー』にハンターの罠に関する不具合修正、地下深窟やヒジャブの頂などのレイドダンジョン難易度調整、PvP報酬の変更が適用されました。",
+     "summary": "『ワールド・オブ・ウォークラフト: フォーエバー』にハンターの罠に関する不具合修正、地下深窟やハイジャル山頂などのレイドダンジョン難易度調整、PvP報酬の変更が適用されました。",
      "highlights": [
       "ハンターの爆発の罠と冷気の罠の重複および命中に関する不具合を修正",
-      "地下深窟とヒジャブの頂の全敵の近接攻撃力が25%減少",
-      " Warsong Gulch (戦歌峡谷) の旗獲得時の名誉ポイントが180点に増加（従来80点）"
+      "地下深窟とハイジャル山頂の全敵の近接攻撃力が25%減少",
+      "Warsong Gulch (戦歌峡谷) の旗獲得時の名誉ポイントが180点に増加（従来80点）"
      ],
      "buffs": [
-      "ヒジャブの頂のフロスト・ジャイアントの連発アイス・アローの攻撃力が20%増加"
+      "ハイジャル山頂のフロスト・ジャイアントの連発アイス・アローの攻撃力が20%増加"
      ],
      "nerfs": [
       "地下深窟の敵とボスの生命力および攻撃力を全般的に減少",
-      "ヒジャブの頂の敵とボスの生命力および攻撃力を減少",
-      "ロードレオン廃墟のグール・ペストの効果が減少"
+      "ハイジャル山頂の敵とボスの生命力および攻撃力を減少",
+      "ロードロン廃墟のグール・ペストの効果が減少"
      ],
      "fixes": [
       "ハンターの爆発の罠が対象に命中しないことがある問題を修正",
-      "コールドロアの石筍の隆起が同じプレイヤーに2回命中する問題を修正",
-      "勇気の記章の固有装備制限が正常に適用されない問題を修正"
+      "Chillhowlの石筍の隆起が同じプレイヤーに2回命中する問題を修正",
+      "Draconic Infused Emblemの固有装備制限が正しく適用されない問題を修正"
      ]
     },
     "zh": {
@@ -17479,29 +17479,29 @@
      "fixes": [
       "修复了猎人爆炸陷阱有时未能命中目标的问题",
       "修复了寒吼的石笋隆起会连续两次击中同一玩家的问题",
-      "修复了勇气纹章唯一装备限制未能正确应用的问题"
+      "修复了 Draconic Infused Emblem 的装备唯一限制未能正确应用的问题"
      ]
     },
     "pt": {
      "title": "WoW: Forever – Correções (10 de dezembro de 2026)",
-     "summary": "Correções ao vivo para World of Warcraft: Forever trazem correções de bugs de armadilhas de Caçador, ajustes de dificuldade em masmorras de raide como Profundezas do Núcleo e Monte Hyjal, e atualizações em recompensas de PvP e missões.",
+     "summary": "Correções ao vivo para World of Warcraft: Forever trazem correções de bugs de armadilhas de Caçador, ajustes de dificuldade em masmorras de raide como Barrow Deeps e Monte Hyjal, e atualizações em recompensas de PvP e missões.",
      "highlights": [
       "Corrigidos problemas de acúmulo e acerto das Armadilhas Explosivas e de Gelo do Caçador",
-      "Reduzido o dano de ataque corpo a corpo de todos os inimigos nas Profundezas do Núcleo e Monte Hyjal em 25%",
+      "Reduzido o dano de ataque corpo a corpo de todos os inimigos em Barrow Deeps e Monte Hyjal em 25%",
       "Aumentado os pontos de honra ao capturar uma bandeira no Desfiladeiro Warsong para 180 (eram 80)"
      ],
      "buffs": [
       "Aumentado o dano da Flecha de Gelo em Salva do Gigante de Gelo do Monte Hyjal em 20%"
      ],
      "nerfs": [
-      "Reduzida a vida e o dano de inimigos e chefes nas Profundezas do Núcleo",
+      "Reduzida a vida e o dano de inimigos e chefes em Barrow Deeps",
       "Reduzida a vida e o dano de inimigos e chefes no Monte Hyjal",
       "Reduzida a eficácia da Peste de Carniçal nas Ruínas de Lordaeron"
      ],
      "fixes": [
       "Corrigido um problema em que a Armadilha Explosiva do Caçador ocasionalmente não acertava o alvo",
-      "Corrigido um problema em que a Súbita de EstalagMite de Rugifrio atingia o mesmo jogador duas vezes",
-      "Corrigido o limite de equipar único do Emblem of Valor"
+      "Corrigido um problema em que o Stalagmite Upheaval de Chillhowl atingia o mesmo jogador duas vezes",
+      "Corrigido o limite de equipar único do Draconic Infused Emblem"
      ]
     }
    }
@@ -19424,7 +19424,7 @@
     },
     "zh": {
      "title": "12月10日 3.2.2 漏洞修复",
-     "summary": "《元梦之星》/《Once Human》发布3.2.2补丁，修复了剧本荣誉任务积分未正常发放及移动端跑车外观导致闪退等问题。此外，自定义服务器家具摆放及旧物资工作台拆除等问题也将得到修复。",
+     "summary": "《七日世界》/《Once Human》发布3.2.2补丁，修复了剧本荣誉任务积分未正常发放及移动端跑车外观导致闪退等问题。此外，自定义服务器家具摆放及旧物资工作台拆除等问题也将得到修复。",
      "highlights": [
       "修复剧本荣誉任务积分未计入问题并通过邮件发放补偿",
       "[移动端] 修复使用 Cyan Ripple Mirage 跑车外观导致游戏闪退的问题",
@@ -19601,8 +19601,8 @@
      ]
     },
     "ja": {
-     "title": "アノ 117: パックス ロマナ パッチ 3.0.2",
-     "summary": "『アノ 117: パックス ロマナ』のパッチ 3.0.2が配信されました。ピラミッド完成報酬の調整、AIの挙動改善、多数のバグおよびクラッシュの修正が行われています。",
+     "title": "アノ117：パクス・ロマーナ パッチ 3.0.2",
+     "summary": "『アノ117：パクス・ロマーナ』のパッチ 3.0.2が配信されました。ピラミッド完成報酬の調整、AIの挙動改善、多数のバグおよびクラッシュの修正が行われています。",
      "highlights": [
       "ピラミッド完成時に全地域の島で永続的な信仰バフを付与",
       "PS5のメモリ使用量を改善し、大規模セーブデータでのクラッシュを軽減",
@@ -19961,7 +19961,7 @@
     },
     "ja": {
      "title": "ウィンター・ソルジャー結集作戦および各種イベントのご案内",
-     "summary": "『ザ・ファースト・デセンダンツ』のアップデート後、様々なインゲームイベントが開催されます。毎日ログインして、イネスの「ウィンター・ソルジャー・コスチューム」スキンや結晶化の触媒などの報酬を獲得しましょう。また、コロシアム-Aシーズンコンテンツやネルの成長ミッションも登場します。",
+     "summary": "『ザ・ファースト・ディセンダント』のアップデート後、様々なインゲームイベントが開催されます。毎日ログインして、イネスの「ウィンター・ソルジャー・コスチューム」スキンや結晶化の触媒などの報酬を獲得しましょう。また、コロシアム-Aシーズンコンテンツやネルの成長ミッションも登場します。",
      "highlights": [
       "最大49日間に及ぶ「ウィンター・ソルジャー結集作戦」出席イベントの開催",
       "イネスの「ウィンター・ソルジャー・コスチューム」やネルメイク「フロスト・ローズ」を入手可能",
@@ -20033,8 +20033,8 @@
      "fixes": []
     },
     "ja": {
-     "title": "ザ・ファースト・ディセンダンツ アップデート 1.4.11",
-     "summary": "『ザ・ファースト・ディセンダンツ』アップデート1.4.11では、新コンテンツ「コロシアム-A」およびシーズンコンテンツシステムが追加されました。「コロシアム-A」は3対3のチーム戦（PvPvE）モードで、基地の制圧やコロッサスへの変身などを駆使して戦います。",
+     "title": "ザ・ファースト・ディセンダント アップデート 1.4.11",
+     "summary": "『ザ・ファースト・ディセンダント』アップデート1.4.11では、新コンテンツ「コロシアム-A」およびシーズンコンテンツシステムが追加されました。「コロシアム-A」は3対3のチーム戦（PvPvE）モードで、基地の制圧やコロッサスへの変身などを駆使して戦います。",
      "highlights": [
       "新コンテンツ「コロシアム-A」（3v3 PvPvEモード）を追加",
       "コロッサス変身、拠点制圧、高価値個体の排除などの戦闘要素",
@@ -21213,7 +21213,7 @@
    "i18n": {
     "en": {
      "title": "Dec 10 Update Notice",
-     "summary": "The Dec 10 update for Trickcal Revive introduces a new Dimension Clash season with stage extensions, a new Pangchu Tour season, Main Story Season 4 Chapter 1, and various improvements. Auto-battle features have been improved and Ricotta's skill effects have been updated.",
+     "summary": "The Dec 10 update for Trickcal introduces a new Dimension Clash season with stage extensions, a new Pangchu Tour season, Main Story Season 4 Chapter 1, and various improvements. Auto-battle features have been improved and Ricotta's skill effects have been updated.",
      "highlights": [
       "New Dimension Clash [Vivacious] season and expansion up to stage 30",
       "New Pangchu Tour season and addition of Personality Caves",
@@ -21233,7 +21233,7 @@
     },
     "ja": {
      "title": "12月10日アップデートのご案内",
-     "summary": "トリカルリバイブの12月10日アップデートにて、次元大衝突の新シーズンおよびステージ拡張、ぱんちゅツアーズの新シーズン、メインストーリーシーズン4チャプター1などが追加されます。オートバトル機能の改善やリコッタのエフェクト修正が行われます。",
+     "summary": "Trickcalの12月10日アップデートにて、次元大衝突の新シーズンおよびステージ拡張、ぱんちゅツアーズの新シーズン、メインストーリーシーズン4チャプター1などが追加されます。オートバトル機能の改善やリコッタのエフェクト修正が行われます。",
      "highlights": [
       "次元大衝突の新シーズン「活発」およびステージ30段階までの拡張",
       "ぱんちゅツアーズの新シーズンおよび性格洞窟の追加",
@@ -21253,7 +21253,7 @@
     },
     "zh": {
      "title": "12月10日更新公告",
-     "summary": "《Trickcal Revive》12月10日更新将推出次元大冲突新赛季及关卡扩展、胖啾之旅新赛季、主线剧情第四季第一章等内容。同时优化了自动战斗功能并调整了里科塔的技能特效。",
+     "summary": "《Trickcal》12月10日更新将推出次元大冲突新赛季及关卡扩展、胖啾之旅新赛季、主线剧情第四季第一章等内容。同时优化了自动战斗功能并调整了里科塔的技能特效。",
      "highlights": [
       "次元大冲突新赛季[活泼]及关卡扩展至30阶段",
       "胖啾之旅新赛季及性格洞窟添加",
@@ -21273,7 +21273,7 @@
     },
     "pt": {
      "title": "Aviso de Atualização (10/12)",
-     "summary": "A atualização de 10 de dezembro de Trickcal Revive traz uma nova temporada do Confronto Dimensional com expansão de estágios, nova temporada do Tour da Pangchu, Capítulo 1 da Temporada 4 da História Principal e muito mais. A batalha automática foi aprimorada e os efeitos de Ricotta foram ajustados.",
+     "summary": "A atualização de 10 de dezembro de Trickcal traz uma nova temporada do Confronto Dimensional com expansão de estágios, nova temporada do Tour da Pangchu, Capítulo 1 da Temporada 4 da História Principal e muito mais. A batalha automática foi aprimorada e os efeitos de Ricotta foram ajustados.",
      "highlights": [
       "Nova temporada do Confronto Dimensional [Vivaz] e expansão até o estágio 30",
       "Nova temporada do Tour da Pangchu e adição de Cavernas de Personalidade",
@@ -21886,8 +21886,8 @@
      ]
     },
     "ja": {
-     "title": "チーム要塞 2 スミスマス 2026 アップデート",
-     "summary": "チーム要塞 2に「スミスマス 2026」イベントが到来しました。5つの新しいコミュニティマップ、冬のコスメティックケース、新しい挑発やアンユージュアル効果が追加され、様々な不具合修正とQoLの改善が行われました。",
+     "title": "チームフォートレス 2 スミスマス 2026 アップデート",
+     "summary": "チームフォートレス 2に「スミスマス 2026」イベントが到来しました。5つの新しいコミュニティマップ、冬のコスメティックケース、新しい挑発やアンユージュアル効果が追加され、様々な不具合修正とQoLの改善が行われました。",
      "highlights": [
       "スミスマス 2026イベント開催、プレイした全員にプレゼントの靴下を配布",
       "新しいコミュニティマップ5種を追加（Permafrost、Sawtoothなど）",
@@ -23041,7 +23041,7 @@
     },
     "zh": {
      "title": "“湮灭之翼”大型更新",
-     "summary": "《地狱潜者2》迎来了宏大的“湮灭之翼”更新，自动化机器人大举入侵超级地球超级都市。本次更新带来了全新敌人、行星防御加农炮、都市重制、全新终端小游戏、战术腰带以及新战争债券。",
+     "summary": "《绝地潜兵2》迎来了宏大的“湮灭之翼”更新，自动化机器人大举入侵超级地球超级都市。本次更新带来了全新敌人、行星防御加农炮、都市重制、全新终端小游戏、战术腰带以及新战争债券。",
      "highlights": [
       "自动化机器人舰队入侵超级都市，新增攻城巡洋舰和自主扫射机等敌人",
       "加入使用行星防御加农炮的全新“击落舰队航母”任务",
@@ -23116,8 +23116,8 @@
      ]
     },
     "ja": {
-     "title": "ファスマフォビア v0.21.0.0 12月アップデートパッチノート",
-     "summary": "ファスマフォビアの2026年最後のアップデートでは、「42 Edgefield Road」のリワーク、新コスチュームを含むプレイヤーキャラクターのビジュアルアップデート、そして季節限定イベント「Winter's Jest」が実装されました。多数のバグ修正も含まれています。",
+     "title": "ファスモフォビア v0.21.0.0 12月アップデートパッチノート",
+     "summary": "ファスモフォビアの2026年最後のアップデートでは、「42 Edgefield Road」のリワーク、新コスチュームを含むプレイヤーキャラクターのビジュアルアップデート、そして季節限定イベント「Winter's Jest」が実装されました。多数のバグ修正も含まれています。",
      "highlights": [
       "「42 Edgefield Road」マップの完全リワーク",
       "新コスチュームやUIを追加したプレイヤーキャラクターのビジュアル大型アップデート",
@@ -23449,8 +23449,8 @@
      ]
     },
     "zh": {
-     "title": "《战神机器人》12.6 更新说明",
-     "summary": "《战神机器人》12.6 版本更新带来了全新的机器人、泰坦、武器、无人机和机师。伴随“冬至”活动的开启，游戏还加入了多项新内容并修复了若干技术问题。",
+     "title": "《War Robots》12.6 更新说明",
+     "summary": "《War Robots》12.6 版本更新带来了全新的机器人、泰坦、武器、无人机和机师。伴随“冬至”活动的开启，游戏还加入了多项新内容并修复了若干技术问题。",
      "highlights": [
       "新增机器人“阿斯特拉”及武器“阿尼玛”",
       "新增泰坦“欧凡”及武器“瘴气”",
@@ -24452,7 +24452,7 @@
     },
     "zh": {
      "title": "3.2.2 漏洞修复（12月5日）",
-     "summary": "这是《Once Human》（元梦之星/绝区零等依实际官方译名，此处使用原名 Once Human）3.2.2 版本的漏洞修复公告。修复了背包物品排序异常及特定武器效果异常的问题。",
+     "summary": "这是《七日世界》3.2.2 版本的漏洞修复公告。修复了背包物品排序异常及特定武器效果异常的问题。",
      "highlights": [
       "修复背包物品排序错误",
       "修复 [MPS7 - Outer Space] 武器效果错误"
@@ -27258,7 +27258,7 @@
     },
     "zh": {
      "title": "12月2日补丁说明",
-     "summary": "《骑士精神Online》（Knight Online）服务器维护与更新已完成。开启了罗纳克土地莱卡翁活动，结束了鲁普斯活动，并对系统和界面进行了优化调整。",
+     "summary": "《骑士在线》（Knight Online）服务器维护与更新已完成。开启了罗纳克土地莱卡翁活动，结束了鲁普斯活动，并对系统和界面进行了优化调整。",
      "highlights": [
       "开启罗纳克土地莱卡翁活动（4周，Boss每3小时刷新）",
       "开启12月排名活动",
@@ -28532,7 +28532,7 @@
      "fixes": []
     },
     "zh": {
-     "title": "《战地之王》冰封前线赛季更新",
+     "title": "《战争前线》冰封前线赛季更新",
      "summary": "冰封前线赛季现已上线，带来了全新的战斗通行证、排位赛、PvE任务、声誉系统以及多项武器和装备平衡性调整。",
      "highlights": [
       "全新“冰封前线”赛季与战斗通行证发布",
@@ -28771,7 +28771,7 @@
    "i18n": {
     "en": {
      "title": "Grow Grow! Power Tower! Regular Season Open",
-     "summary": "The regular season for the weekend content 「Grow Grow! Power Tower!」 in Trickcal Revive has begun. Stack Apostles in real-time matches against other Saviors and earn various rewards.",
+     "summary": "The regular season for the weekend content 「Grow Grow! Power Tower!」 in Trickcal has begun. Stack Apostles in real-time matches against other Saviors and earn various rewards.",
      "highlights": [
       "Unlocked upon clearing Mild 1-10",
       "Event Period: 12/04 (Fri) 12:00 ~ 12/07 (Mon) 03:59",
@@ -28786,7 +28786,7 @@
     },
     "ja": {
      "title": "すくすく！パワータワー！レギュラーシーズンオープン",
-     "summary": "トリカルリバイブの週末コンテンツ「すくすく！パワータワー！」レギュラーシーズンが開催されます。他の教主様とリアルタイムでマッチングして使徒を積み上げる対決を楽しんで報酬を獲得しましょう。",
+     "summary": "Trickcalの週末コンテンツ「すくすく！パワータワー！」レギュラーシーズンが開催されます。他の教主様とリアルタイムでマッチングして使徒を積み上げる対決を楽しんで報酬を獲得しましょう。",
      "highlights": [
       "マイルド1-10クリアでコンテンツ解放",
       "開催期間：12/04(金) 12:00 ～ 12/07(月) 03:59",
@@ -28801,7 +28801,7 @@
     },
     "zh": {
      "title": "茁壮成长！力量之塔！常规赛季开启",
-     "summary": "《Trickcal Revive》周末内容「茁壮成长！力量之塔！」常规赛季现已开启。与其他教主进行实时匹配，堆叠使徒展开精彩对决并赢取各种奖励吧。",
+     "summary": "《Trickcal》周末内容「茁壮成长！力量之塔！」常规赛季现已开启。与其他教主进行实时匹配，堆叠使徒展开精彩对决并赢取各种奖励吧。",
      "highlights": [
       "通关温和难度 1-10 后解锁内容",
       "进行期间：12/04(周五) 12:00 ~ 12/07(周一) 03:59",
@@ -28816,7 +28816,7 @@
     },
     "pt": {
      "title": "Abertura da Temporada Regular da Torre de Poder Cresce Cresce!",
-     "summary": "A temporada regular do conteúdo de fim de semana 「Torre de Poder Cresce Cresce!」 em Trickcal Revive foi aberta. Empilhe Apóstolos em partidas em tempo real contra outros Salvadores e obtenha várias recompensas.",
+     "summary": "A temporada regular do conteúdo de fim de semana 「Torre de Poder Cresce Cresce!」 em Trickcal foi aberta. Empilhe Apóstolos em partidas em tempo real contra outros Salvadores e obtenha várias recompensas.",
      "highlights": [
       "Desbloqueado ao concluir o modo Suave 1-10",
       "Período do evento: 04/12 (Sex) 12:00 ~ 07/12 (Seg) 03:59",
@@ -28857,7 +28857,7 @@
    "i18n": {
     "en": {
      "title": "Dec 3 (Thu) Update Notice",
-     "summary": "The Trickcal Revive update on December 3 introduces the Fairy Kingdom as the new Pet Errand region and starts a new regular season for the PvP Arena. It also opens Worlds 45 and 46, adds new Asides, and updates the Apostle Interview to Murphy.",
+     "summary": "The Trickcal update on December 3 introduces the Fairy Kingdom as the new Pet Errand region and starts a new regular season for the PvP Arena. It also opens Worlds 45 and 46, adds new Asides, and updates the Apostle Interview to Murphy.",
      "highlights": [
       "Pet Errand region changed to 'Fairy Kingdom'",
       "New PvP Arena season starts (Elldain deck limit removed, High-grade skills usable)",
@@ -28874,7 +28874,7 @@
     },
     "ja": {
      "title": "12月3日(木)アップデートのご案内",
-     "summary": "「Trickcal（トリックカル リバイブ）」の12月3日アップデートでは、平日の農場のペットお使いエリアが「妖精王国」に変更され、PvPアリーナの新規レギュラーシーズンが開始されます。また、侵略ワールド45・46の開放やマーフィの使徒面談、新規アサイドなどが追加されます。",
+     "summary": "「Trickcal」の12月3日アップデートでは、平日の農場のペットお使いエリアが「妖精王国」に変更され、PvPアリーナの新規レギュラーシーズンが開始されます。また、侵略ワールド45・46の開放やマーフィの使徒面談、新規アサイドなどが追加されます。",
      "highlights": [
       "平日の農場のペットお使いエリアが「妖精王国」に変更",
       "PvPアリーナの新レギュラーシーズン開始（エルダイン編成制限解除、高学年スキル使用可能）",
@@ -28891,7 +28891,7 @@
     },
     "zh": {
      "title": "12月3日(木)更新公告",
-     "summary": "在《Trickcal Revive》12月3日的更新中，平日农场的宠物跑腿地区变更为“妖精王国”，并且开启了PvP竞技场的新常规赛季。此外，还开放了侵略第45、46关卡，更新了墨菲使徒面试及新增阿赛德等内容。",
+     "summary": "在《Trickcal》12月3日的更新中，平日农场的宠物跑腿地区变更为“妖精王国”，并且开启了PvP竞技场的新常规赛季。此外，还开放了侵略第45、46关卡，更新了墨菲使徒面试及新增阿赛德等内容。",
      "highlights": [
       "平日农场宠物跑腿地区变更为“妖精王国”",
       "PvP竞技场开启新常规赛季（取消爱尔琳队伍限制，可使用高年级技能）",
@@ -28908,7 +28908,7 @@
     },
     "pt": {
      "title": "Aviso de Atualização (03/12)",
-     "summary": "A atualização de Trickcal Revive em 3 de dezembro traz a região do Reino das Fadas para as Missões de Pet na Fazenda dos Dias de Semana e inicia uma nova temporada regular na Arena PvP. Além disso, abre os Mundos 45 e 46, adiciona novos Asides e atualiza a Entrevista de Apóstolo para Murphy.",
+     "summary": "A atualização de Trickcal em 3 de dezembro traz a região do Reino das Fadas para as Missões de Pet na Fazenda dos Dias de Semana e inicia uma nova temporada regular na Arena PvP. Além disso, abre os Mundos 45 e 46, adiciona novos Asides e atualiza a Entrevista de Apóstolo para Murphy.",
      "highlights": [
       "Região de Missão de Pet alterada para o 'Reino das Fadas'",
       "Início da nova temporada da Arena PvP (limite de deck de Elldain removido e uso de habilidades avançadas)",
@@ -29313,8 +29313,8 @@
      ]
     },
     "ja": {
-     "title": "チームファイイト・タクティクス パッチ19.1ノート",
-     "summary": "『チームファイイト・タクティクス』パッチ19.1では、新セット「プリズムツアー」がリリースされ、94体のチャンピオンとアンロックシステムが復活します。また、ツアーコレクション、シグナル機能、アイテムやシステムの大型調整が行われました。",
+     "title": "チームファイト タクティクス パッチ19.1ノート",
+     "summary": "『チームファイト タクティクス』パッチ19.1では、新セット「プリズムツアー」がリリースされ、94体のチャンピオンとアンロックシステムが復活します。また、ツアーコレクション、シグナル機能、アイテムやシステムの大型調整が行われました。",
      "highlights": [
       "新セット「プリズムツアー」開幕（94体のチャンピオンとアンロックシステム）",
       "自分だけの空間を飾る「ツアーコレクション」の追加",
@@ -29548,7 +29548,7 @@
     },
     "zh": {
      "title": "2026 节日庆典活动与补丁",
-     "summary": "《满意加》现已开启 FICS*MAS 节日活动，活动时间为 12 月 1 日至 1 月 18 日。玩家可以在 HUB 终端附近通过 FICS*MAS 日历收集奖励，用于建造专属的节日主题建筑和生产线。此外，本次更新还修复了往年已完成日历的玩家今年无法获得奖励的问题。",
+     "summary": "《幸福工厂》现已开启 FICS*MAS 节日活动，活动时间为 12 月 1 日至 1 月 18 日。玩家可以在 HUB 终端附近通过 FICS*MAS 日历收集奖励，用于建造专属的节日主题建筑和生产线。此外，本次更新还修复了往年已完成日历的玩家今年无法获得奖励的问题。",
      "highlights": [
       "FICS*MAS 活动时间：12 月 1 日至 1 月 18 日",
       "在 HUB 终端附近的日历领取每日奖励",
@@ -30118,8 +30118,8 @@
      "fixes": []
     },
     "ja": {
-     "title": "フェスモフォビア 12月アップデートのお知らせ",
-     "summary": "フェスモフォビアの今年最後となるアップデートが12月8日に配信され、エッジフィールドロード42番地のリワーク、プレイヤーキャラクターのビジュアルアップデート、そして「ウィンターズ・ジェスト」イベントが開催されます。",
+     "title": "ファスモフォビア 12月アップデートのお知らせ",
+     "summary": "ファスモフォビアの今年最後となるアップデートが12月8日に配信され、エッジフィールドロード42番地のリワーク、プレイヤーキャラクターのビジュアルアップデート、そして「ウィンターズ・ジェスト」イベントが開催されます。",
      "highlights": [
       "42 Edgefield Road（エッジフィールドロード42番地）マップのリワーク",
       "50種類の新しい装飾アイテムを追加したプレイヤーキャラクターのビジュアルアップデート",
@@ -30568,7 +30568,7 @@
     },
     "ja": {
      "title": "12/1 メンテナンスおよびアップデートのお知らせ",
-     "summary": "『ファンタシースターオンライン2 ニューヨークジェネシス』のサーバーメンテナンスが2026年12月1日23:00から12月2日08:00（UTC）まで実施され、期間中はログインやイベントの利用ができなくなります。今回のアップデートでは、敵やクエストの調整、ストレージやクリエイティブスペースの機能改善、各種不具合の修正が行われます。",
+     "summary": "『ファンタシースターオンライン2 ニュージェネシス』のサーバーメンテナンスが2026年12月1日23:00から12月2日08:00（UTC）まで実施され、期間中はログインやイベントの利用ができなくなります。今回のアップデートでは、敵やクエストの調整、ストレージやクリエイティブスペースの機能改善、各種不具合の修正が行われます。",
      "highlights": [
       "ナックル Photon Artの説明文調整およびエネミーの索敵範囲・ダウン時の弱点攻撃しやすさの調整",
       "ARKS訓練センターの改修（モバイルキャノンALR設置、4人パーティ対応など）",
@@ -30588,7 +30588,7 @@
     },
     "zh": {
      "title": "12/1 服务器维护与更新公告",
-     "summary": "《梦幻之星Online2：新起源》将于2026年12月1日23:00至12月2日08:00（UTC）进行服务器维护，维护期间将无法登录游戏及参与相关活动。本次更新包含敌人与任务调整、仓库及创意空间功能优化，以及多项错误修复。",
+     "summary": "《梦幻之星Online2 New Genesis》将于2026年12月1日23:00至12月2日08:00（UTC）进行服务器维护，维护期间将无法登录游戏及参与相关活动。本次更新包含敌人与任务调整、仓库及创意空间功能优化，以及多项错误修复。",
      "highlights": [
       "调整拳套Photon Art说明及敌人的搜索范围与击倒弱点判定",
       "ARKS训练中心任务调整，新增Mobile Cannon ALR设备与4人组队支持",
@@ -30649,7 +30649,7 @@
    "i18n": {
     "en": {
      "title": "Update 44.2: Map Service Report and Rotation",
-     "summary": "Battlegrounds has released the map preference report and rotation plan for Update 44.2. Map rotations update every Wednesday for PC and every Thursday for Console. Ranked matches will feature Erangel, Miramar, Taego, and Rondo at 25% each for the entire season.",
+     "summary": "PUBG has released the map preference report and rotation plan for Update 44.2. Map rotations update every Wednesday for PC and every Thursday for Console. Ranked matches will feature Erangel, Miramar, Taego, and Rondo at 25% each for the entire season.",
      "highlights": [
       "Update 44.2 regional map rotation revealed",
       "PC map changes every Wednesday, Console every Thursday",
@@ -33537,7 +33537,7 @@
     },
     "ja": {
      "title": "12月パッチ計画と年末のライブ配信",
-     "summary": "アノ117: パックス・ロマナの最近のホットフィックス適用について案内し、専門家の修正、PS5のクラッシュ、PCシェーダー、ライバルの問題を修正する追加パッチが12月10日に予定されています。また同日には年末のライブ配信も行われます。",
+     "summary": "アノ117：パクス・ロマーナの最近のホットフィックス適用について案内し、専門家の修正、PS5のクラッシュ、PCシェーダー、ライバルの問題を修正する追加パッチが12月10日に予定されています。また同日には年末のライブ配信も行われます。",
      "highlights": [
       "見えない装飾物と港湾エリア建設問題に対処するホットフィックスを配信済み",
       "12月10日に追加パッチを予定",
@@ -33655,8 +33655,8 @@
      ]
     },
     "zh": {
-     "title": "《城市：天际线 II》免费更新与补丁概览",
-     "summary": "《城市：天际线 II》即将迎来包含全新建筑工具、休闲模拟重做、环境升级及多项修复的大型免费更新。玩家将体验到全新的栅栏、地面材质、生物群系以及公共交通优化。",
+     "title": "《都市：天际线 II》免费更新与补丁概览",
+     "summary": "《都市：天际线 II》即将迎来包含全新建筑工具、休闲模拟重做、环境升级及多项修复的大型免费更新。玩家将体验到全新的栅栏、地面材质、生物群系以及公共交通优化。",
      "highlights": [
       "新增带有游客容量、吸引力数值及新通知的休闲模拟系统",
       "新增可对齐道路并自定义颜色的栅栏，以及砖块、混凝土等全新地面材质",
@@ -36046,7 +36046,7 @@
    "i18n": {
     "en": {
      "title": "November 26 Update Notice",
-     "summary": "Regular maintenance update notice for Trickcal Re:Dive on November 26. Introduces Dimension Clash 2.0 BETA season and Main Story bonus chapters, PC client support, and various quality-of-life improvements.",
+     "summary": "Regular maintenance update notice for Trickcal on November 26. Introduces Dimension Clash 2.0 BETA season and Main Story bonus chapters, PC client support, and various quality-of-life improvements.",
      "highlights": [
       "Dimension Clash 2.0 BETA Season [Cool] begins",
       "Main Story Season 3 and Season 1 Bonus Chapter episodes added",
@@ -36378,7 +36378,7 @@
     },
     "zh": {
      "title": "11月25日服务器维护公告",
-     "summary": "战地之王（Warface）将进行服务器维护。请注意，在维护期间将无法登录游戏。",
+     "summary": "《战争前线》将进行服务器维护。请注意，在维护期间将无法登录游戏。",
      "highlights": [
       "进行服务器例行维护"
      ],
@@ -38580,7 +38580,7 @@
     },
     "zh": {
      "title": "3.2.1 漏洞修复（11月20日）",
-     "summary": "《元梦之星》/《Once Human》11月20日更新降低了达到周上限后不和谐尘埃的获取惩罚，调整了回音之战的周副本奖励限制，并提高了共鸣宝箱的掉落率以及修复了多项错误。",
+     "summary": "《七日世界》/《Once Human》11月20日更新降低了达到周上限后不和谐尘埃的获取惩罚，调整了回音之战的周副本奖励限制，并提高了共鸣宝箱的掉落率以及修复了多项错误。",
      "highlights": [
       "将达到周上限后不和谐尘埃的获取惩罚从 95% 降低至 60%",
       "调整回音之战的每周首领副本奖励限制为 80 次（普通和困难难度共享，每周一早上 6:00 重置）",
@@ -38661,8 +38661,8 @@
      ]
     },
     "ja": {
-     "title": "アノ117：パクス・ロマナ - ホットフィックス 3.0.1.1",
-     "summary": "『アノ117：パクス・ロマナ』のホットフィックス 3.0.1.1が全プラットフォームで配信開始されました。装飾品に関する2つの特定の問題に対処しています。",
+     "title": "アノ117：パクス・ロマーナ - ホットフィックス 3.0.1.1",
+     "summary": "『アノ117：パクス・ロマーナ』のホットフィックス 3.0.1.1が全プラットフォームで配信開始されました。装飾品に関する2つの特定の問題に対処しています。",
      "highlights": [
       "名誉の殿堂でアンロックした一部の装飾品が表示されない問題を修正",
       "一部の装飾品を港の水上に配置できてしまう問題を修正",
@@ -38757,7 +38757,7 @@
     },
     "zh": {
      "title": "新开发者博客与即将到来的更新",
-     "summary": "跨战(Crossout)最新的开发者博客公布了黎明之子的全新传说级激光霰弹枪“革律翁”和传说级轻型驾驶舱“珀耳塞福涅”。此外还预告了“短路”乱斗的重做、受夺旗机制启用的全新乱斗模式，以及仓库和工作台界面的优化。",
+     "summary": "《创世战车》最新的开发者博客公布了黎明之子的全新传说级激光霰弹枪“革律翁”和传说级轻型驾驶舱“珀耳塞福涅”。此外还预告了“短路”乱斗的重做、受夺旗机制启用的全新乱斗模式，以及仓库和工作台界面的优化。",
      "highlights": [
       "推出传说级激光霰弹枪“革律翁”",
       "推出传说级轻型驾驶舱“珀耳塞福涅”",
@@ -39057,7 +39057,7 @@
     },
     "ja": {
      "title": "アップデート 1.5.1 ホットフィックス配信",
-     "summary": "『シド マイヤーの文明VII』の安定性とパフォーマンスを改善するホットフィックスが配信されました。ネットワーク共有へのセーブエラー、カスタムマップサイズモッドのクラッシュ、マルチプレイヤーロビーの問題などが修正されました。",
+     "summary": "『シドマイヤーズ シヴィライゼーション VII』の安定性とパフォーマンスを改善するホットフィックスが配信されました。ネットワーク共有へのセーブエラー、カスタムマップサイズモッドのクラッシュ、マルチプレイヤーロビーの問題などが修正されました。",
      "highlights": [
       "ネットワーク共有セーブエラーの修正",
       "カスタムマップサイズモッドのクラッシュ修正",
@@ -39509,7 +39509,7 @@
     },
     "zh": {
      "title": "11月19日 3.2.1 版本bug修复",
-     "summary": "《元梦之星》/《Once Human》发布3.2.1版本更新，修复了碎弹纪念模块弹药恢复量、物资工作台参数等问题，并澄清[混搭站立动作]功能延期至12月2日(PT)上线。",
+     "summary": "《七日世界》/《Once Human》发布3.2.1版本更新，修复了碎弹纪念模块弹药恢复量、物资工作台参数等问题，并澄清[混搭站立动作]功能延期至12月2日(PT)上线。",
      "highlights": [
       "[混搭站立动作]功能上线时间更正并延期至12月2日(PT)",
       "修复了碎弹纪念模块恢复错误弹药量的问题",
@@ -40776,7 +40776,7 @@
      ]
     },
     "ja": {
-     "title": "『アノ 117: パックス ロマーナ』パッチ3.0.1",
+     "title": "『アノ117：パクス・ロマーナ』パッチ3.0.1",
      "summary": "パッチ3.0.1では、アエギュプトゥス北部の島々における沿岸スペースの拡張や、穀物庫バフの重複削除などのバランス調整が行われました。PS5やPCでのメモリリークやクラッシュ、大規模集落におけるフレームレート低下などの重大な問題も修正されています。さらに、専門家やUIに関する不具合が多数解消されました。",
      "highlights": [
       "アエギュプトゥス北部3島の港湾建設用沿岸スペースを拡張",
@@ -42401,7 +42401,7 @@
     },
     "zh": {
      "title": "11月17日服务器维护及漏洞修复公告",
-     "summary": "《梦幻之星Online2 新纪元》(PSO2 NEW GENESIS ver.2) 将进行服务器维护，期间将无法登录游戏及参与相关活动。维护期间将延长高级套装及各类仓库等道具的使用期限，并修复光子弓及达里奥·鲁迪安战等相关漏洞。",
+     "summary": "《梦幻之星Online2 New Genesis》(PSO2 NEW GENESIS ver.2) 将进行服务器维护，期间将无法登录游戏及参与相关活动。维护期间将延长高级套装及各类仓库等道具的使用期限，并修复光子弓及达里奥·鲁迪安战等相关漏洞。",
      "highlights": [
       "维护期间无法登录游戏及参与活动",
       "高级套装及仓库等道具的到期时间将延长维护时长",
@@ -42521,7 +42521,7 @@
      "fixes": []
     },
     "ja": {
-     "title": "The First Descendant（ザ・ファースト・デセンダント）11.17アップデートイベント案内",
+     "title": "The First Descendant（ザ・ファースト・ディセンダント）11.17アップデートイベント案内",
      "summary": "11.17アップデート後に開始される様々なインゲームイベントの情報が案内されました。絶対零度医療支援のログインチェック、新継承者「モネット」の成長ミッション、ビエストーリークエスト連動ミッションなどに参加して様々な報酬を獲得できます。一部イベントミッションの要件文言が修正されました。",
      "highlights": [
       "絶対零度医療支援ログインでビエッサの医療支援スキンや成長アイテムを獲得",
@@ -43596,8 +43596,8 @@
      ]
     },
     "ja": {
-     "title": "インフィニティニッキ バージョン2.11パッチノート",
-     "summary": "インフィニティニッキのバージョン2.11「時間に紡がれた物語」では、衣装、家具、イベント関連の不具合やモバイル端末でのエラーが修正されました。また、全プレイヤーにダイヤの補填が配布されます。",
+     "title": "インフィニティニキ バージョン2.11パッチノート",
+     "summary": "インフィニティニキのバージョン2.11「時間に紡がれた物語」では、衣装、家具、イベント関連の不具合やモバイル端末でのエラーが修正されました。また、全プレイヤーにダイヤの補填が配布されます。",
      "highlights": [
       "バージョン2.11「時間に紡がれた物語」開催中",
       "「星々の中の冒険」「ミラビルオープンデー」イベントの不具合修正",
@@ -44007,7 +44007,7 @@
     },
     "ja": {
      "title": "11月12日アップデート",
-     "summary": "デルタフォスの11月12日アップデートでは、マルテロのバランス調整、S12運命の契約の難易度緩和、ゼニス・ポートの戦場バランス調整、および各種不具合の修正が行われました。",
+     "summary": "デルタフォースの11月12日アップデートでは、マルテロのバランス調整、S12運命の契約の難易度緩和、ゼニス・ポートの戦場バランス調整、および各種不具合の修正が行われました。",
      "highlights": [
       "マルテロのスモークヘイローのサウンド減衰とカメラ回転音の調整",
       "S12運命の契約「エキスパートハンドラー」の復帰難易度調整",
@@ -44421,8 +44421,8 @@
      ]
     },
     "zh": {
-     "title": "魂之假面 1.0 更新补丁 #25",
-     "summary": "《魂之假面》1.0 版本发布了更新补丁 #25。本次更新需要更新客户端，移除了部分万灵节外观与特殊能力，调整了科技树需求，并允许野生驴参与战斗，同时修复了多项bug。",
+     "title": "灵魂面甲 1.0 更新补丁 #25",
+     "summary": "《灵魂面甲》1.0 版本发布了更新补丁 #25。本次更新需要更新客户端，移除了部分万灵节外观与特殊能力，调整了科技树需求，并允许野生驴参与战斗，同时修复了多项bug。",
      "highlights": [
       "移除了低级野蛮人营地的万灵节皮肤状态",
       "移除了精英BOSS的万灵节特殊能力",
@@ -44952,7 +44952,7 @@
    "i18n": {
     "en": {
      "title": "November 12 Update Guide",
-     "summary": "Through regular maintenance on November 12, Trickcal Re:Dive kicks off a new season of Elias Frontier and adds a Main Story Season 3 bonus chapter along with new [Outing] content. Additionally, Trickcal Notes BETA team composition and card purchase preset sharing features have been introduced, alongside various quality-of-life improvements and bug fixes.",
+     "summary": "Through regular maintenance on November 12, Trickcal kicks off a new season of Elias Frontier and adds a Main Story Season 3 bonus chapter along with new [Outing] content. Additionally, Trickcal Notes BETA team composition and card purchase preset sharing features have been introduced, alongside various quality-of-life improvements and bug fixes.",
      "highlights": [
       "Started Elias Frontier November regular season (changed boss and authority lists)",
       "Added Main Story Season 3 bonus chapters (Episodes 1-6)",
@@ -45280,7 +45280,7 @@
     },
     "zh": {
      "title": "服务器维护公告（11月11日）",
-     "summary": "战地之王将进行服务器维护。维护期间将无法访问游戏。",
+     "summary": "战争前线将进行服务器维护。维护期间将无法访问游戏。",
      "highlights": [
       "进行服务器维护"
      ],
@@ -47304,7 +47304,7 @@
     },
     "zh": {
      "title": "更新 1.8.1：Embody Immerse 游戏包现已上线",
-     "summary": "《消逝的光芒：野兽》现已加入由 Embody 推出的个性化 360° 空间音频功能。该功能可增强方向音效，帮助玩家精准定位周围的感染者，并提供 14 天免费试用。",
+     "summary": "《消逝的光芒：困兽》现已加入由 Embody 推出的个性化 360° 空间音频功能。该功能可增强方向音效，帮助玩家精准定位周围的感染者，并提供 14 天免费试用。",
      "highlights": [
       "新增 Embody 的 Immerse 游戏包",
       "提供针对个人耳部优化的 360° 空间音频",
@@ -47450,7 +47450,7 @@
     },
     "ja": {
      "title": "Anno 117: Pax Romana – アップデート 3.0",
-     "summary": "『Anno 117: Pax Romana（アノ117: パックス・ロマナ）』のアップデート3.0およびDLC「Dawn of the Delta」が配信開始されました。スタンプモードの追加、統計画面のタブ拡張、バランス調整、多数のバグ修正が含まれています。",
+     "summary": "『Anno 117: Pax Romana（アノ117：パクス・ロマーナ）』のアップデート3.0およびDLC「Dawn of the Delta」が配信開始されました。スタンプモードの追加、統計画面のタブ拡張、バランス調整、多数のバグ修正が含まれています。",
      "highlights": [
       "スタンプモードの追加：お気に入りの居住地や生産レイアウトを保存・整理可能",
       "統計画面にストレージタブとアイテム/専門家タブを追加",
@@ -47859,8 +47859,8 @@
      ]
     },
     "zh": {
-     "title": "魂之世界 1.0 更新补丁 #23",
-     "summary": "《魂之世界》1.0 更新补丁 #23 已发布，需更新客户端以正常进行游戏。本次更新移除了万寿菊吊灯的族人维护需求，并修复了多项游戏问题。",
+     "title": "灵魂面甲 1.0 更新补丁 #23",
+     "summary": "《灵魂面甲》1.0 更新补丁 #23 已发布，需更新客户端以正常进行游戏。本次更新移除了万寿菊吊灯的族人维护需求，并修复了多项游戏问题。",
      "highlights": [
       "万寿菊吊灯不再需要族人进行维护。",
       "新增了将各种建筑升级为雕刻石制建筑的选项。",
@@ -48502,7 +48502,7 @@
     },
     "zh": {
      "title": "11/3 服务器维护与更新公告",
-     "summary": "《梦幻之星Online2 新世界》将于2026年11月4日 02:00 至 08:00 (UTC) 进行服务器维护。维护期间将无法登录游戏，本次更新包含追加“爱庇斯·艾莉妮”系列武器、Decem防具IV、决斗方块天梯积分重置以及AC商店上新等内容。",
+     "summary": "《梦幻之星Online2 New Genesis》将于2026年11月4日 02:00 至 08:00 (UTC) 进行服务器维护。维护期间将无法登录游戏，本次更新包含追加“爱庇斯·艾莉妮”系列武器、Decem防具IV、决斗方块天梯积分重置以及AC商店上新等内容。",
      "highlights": [
       "维护期间无法登录游戏及参与活动",
       "追加Epith Eirini系列武器与Decem Armor IV防具",
@@ -48556,7 +48556,7 @@
    "i18n": {
     "en": {
      "title": "WWElias Regular Season Open",
-     "summary": "The regular season of Trickcal Re:Dive's weekend content, WWElias, has begun. High Priests can predict and cheer for winning match teams to earn rewards. The content unlocks upon clearing Mild 4-10.",
+     "summary": "The regular season of Trickcal's weekend content, WWElias, has begun. High Priests can predict and cheer for winning match teams to earn rewards. The content unlocks upon clearing Mild 4-10.",
      "highlights": [
       "Weekend content WWElias regular season runs (11/6 - 11/8)",
       "Unlocks upon clearing Mild 4-10",
@@ -51546,7 +51546,7 @@
    "i18n": {
     "en": {
      "title": "October 29 Update Details",
-     "summary": "The October 29 update for Trickcal Re:Dive introduces a new Dimension Clash season and changes to the group assignment method, alongside the main story and the re-release theater. Additionally, convenience improvements and various bug fixes have been applied.",
+     "summary": "The October 29 update for Trickcal introduces a new Dimension Clash season and changes to the group assignment method, alongside the main story and the re-release theater. Additionally, convenience improvements and various bug fixes have been applied.",
      "highlights": [
       "Dimension Clash [Madness] season started and group assignment system revamped",
       "Added Main Story Season 3 Chapter 8 and Season 1 Bonus Chapter",
@@ -51877,8 +51877,8 @@
      ]
     },
     "zh": {
-     "title": "魂之 máscara 1.0 更新补丁 #22",
-     "summary": "魂之 máscara 1.0 更新补丁 #22 已发布。请更新游戏客户端以正常进行游戏。",
+     "title": "灵魂面甲 1.0 更新补丁 #22",
+     "summary": "灵魂面甲 1.0 更新补丁 #22 已发布。请更新游戏客户端以正常进行游戏。",
      "highlights": [
       "为新角色在雨林中增加了两个获取羊驼的位置提示",
       "大幅削弱了万圣节NPC特殊能力的力量"
@@ -52770,7 +52770,7 @@
    "i18n": {
     "en": {
      "title": "Hall of Art 'Seline's Cheeky Invitation' Open",
-     "summary": "Trickcal Re:Dive opens the second Hall of Art content, 'Seline's Cheeky Invitation'. Apostles can vote for their preferred theme theater to earn rewards and enjoy a rerun of the theme theater that takes 1st place.",
+     "summary": "Trickcal opens the second Hall of Art content, 'Seline's Cheeky Invitation'. Apostles can vote for their preferred theme theater to earn rewards and enjoy a rerun of the theme theater that takes 1st place.",
      "highlights": [
       "Hall of Art Season 2 content 'Seline's Cheeky Invitation' opens",
       "Vote for the theme theater you want to see again",
@@ -53369,7 +53369,7 @@
     },
     "ja": {
      "title": "メンテナンスのお知らせ：10月21日",
-     "summary": "ウルフトーム：リブートはWindowsセキュリティアップデートのため、定期メンテナンスを実施します。メンテナンス中はゲームへのアクセスが制限されます。",
+     "summary": "ウルフチーム：リブートはWindowsセキュリティアップデートのため、定期メンテナンスを実施します。メンテナンス中はゲームへのアクセスが制限されます。",
      "highlights": [
       "Windowsセキュリティアップデートの実施"
      ],
@@ -53379,7 +53379,7 @@
     },
     "zh": {
      "title": "维护公告：10月21日",
-     "summary": "《狼队：重启》将进行定期维护以执行Windows安全更新。维护期间将无法访问游戏。",
+     "summary": "《Wolfteam: Reboot》将进行定期维护以执行Windows安全更新。维护期间将无法访问游戏。",
      "highlights": [
       "执行Windows安全更新"
      ],
@@ -53910,7 +53910,7 @@
     },
     "ja": {
      "title": "アセンデッド・テロス＆11周年記念イベント – パッチ11.00",
-     "summary": "ベクトルが主催する華やかなガラとともにブロルフラ11周年記念イベントが開幕し、新スキン「アセンデッド・テロス」や多数の報酬が登場しました。さらに、BCX 2026に向けた最終バランス調整や実験的機能、チンファ＆バオバオのトーナメント解禁が実装されています。",
+     "summary": "ベクトルが主催する華やかなガラとともにブロウルハラ11周年記念イベントが開幕し、新スキン「アセンデッド・テロス」や多数の報酬が登場しました。さらに、BCX 2026に向けた最終バランス調整や実験的機能、チンファ＆バオバオのトーナメント解禁が実装されています。",
      "highlights": [
       "ベクトル主催の11周年記念ガラ・イベントとイベントセンターの開催",
       "新スキン「アセンデッド・テロス」および記念アイテムの追加",
@@ -54317,8 +54317,8 @@
      ]
     },
     "zh": {
-     "title": "《满意工厂》v1.2.4.1 更新修复",
-     "summary": "《满意工厂》v1.2.4.1 补丁重新启用了音频路由以支持音频MOD，更新了Wwise版本，并修复了多项严重的崩溃和Bug。重点修复了加载存档时标牌变空白以及控制台音频卡死的问题。",
+     "title": "《幸福工厂》v1.2.4.1 更新修复",
+     "summary": "《幸福工厂》v1.2.4.1 补丁重新启用了音频路由以支持音频MOD，更新了Wwise版本，并修复了多项严重的崩溃和Bug。重点修复了加载存档时标牌变空白以及控制台音频卡死的问题。",
      "highlights": [
       "重新启用音频路由和Metasound以支持音频MOD",
       "将内部Wwise版本更新至2025.1.6",
@@ -56188,7 +56188,7 @@
     },
     "zh": {
      "title": "9月29日更新公告",
-     "summary": "《狼队：重启》将于9月29日进行更新，推出全新的武器、背包和每月宝箱道具。同时优化了游戏系统，为通行证弹窗增加了“今日不再显示”选项。",
+     "summary": "《Wolfteam: Reboot》将于9月29日进行更新，推出全新的武器、背包和每月宝箱道具。同时优化了游戏系统，为通行证弹窗增加了“今日不再显示”选项。",
      "highlights": [
       "新增3款龙系列武器 (AKEI-47, KAR 98K, MK-7G)",
       "新增“CHICK_BACKPACK”背包",
@@ -56692,7 +56692,7 @@
     },
     "zh": {
      "title": "War Robots 12.4 更新说明",
-     "summary": "《战神机器人》12.4版本更新推出了全新机器人“Dedopali”、武器系列“Iaraghi”、新无人机“Prena”，以及终极版（Ultimate）机甲和武器。同时还加入了新机师并修复了多项技术漏洞。",
+     "summary": "《War Robots》12.4版本更新推出了全新机器人“Dedopali”、武器系列“Iaraghi”、新无人机“Prena”，以及终极版（Ultimate）机甲和武器。同时还加入了新机师并修复了多项技术漏洞。",
      "highlights": [
       "新增机器人“Dedopali”及“Iaraghi”武器系列",
       "新增无人机“Prena”",
@@ -57945,7 +57945,7 @@
     },
     "zh": {
      "title": "9/15 服务器维护与BUG修复公告",
-     "summary": "《梦幻之星Online2 新纪元 ver.2》将进行服务器维护。维护期间将无法登录游戏，并修复主线剧情及饰品相关BUG。同时，高级套装及各类限时道具的使用期限将根据维护时长进行延长。",
+     "summary": "《梦幻之星Online2 New Genesis ver.2》将进行服务器维护。维护期间将无法登录游戏，并修复主线剧情及饰品相关BUG。同时，高级套装及各类限时道具的使用期限将根据维护时长进行延长。",
      "highlights": [
       "修复主线剧情第9章任务无法推进BUG",
       "修复掉落及奖励窗口树状图展开异常问题",
@@ -58423,8 +58423,8 @@
      "fixes": []
     },
     "zh": {
-     "title": "《双相回音》“乐园的第二十二只白兔”版本更新",
-     "summary": "《双相回音》推出了“乐园的第二十二只白兔”版本更新，带来了全新的剧情任务、区域、角色和武器。新增了火属性角色法尔西以及梦中的少年/少女，并开放了全新的魔神楔石与丰富活动。",
+     "title": "《二重螺旋》“乐园的第二十二只白兔”版本更新",
+     "summary": "《二重螺旋》推出了“乐园的第二十二只白兔”版本更新，带来了全新的剧情任务、区域、角色和武器。新增了火属性角色法尔西以及梦中的少年/少女，并开放了全新的魔神楔石与丰富活动。",
      "highlights": [
       "新增主线剧情：暮光篇 第二章《乐园的第二十二只白兔》",
       "新增全新区域“阿尔卡诺山”及相关地图",
@@ -58553,7 +58553,7 @@
     },
     "zh": {
      "title": "乐园的第22只白兔",
-     "summary": "《双相回音》全新版本“乐园的第22只白兔”现已推出。本次更新开放了全新区域阿尔卡诺山，推出了全新焰属性角色法尔茜，以及多款新武器、剧情和版本活动。",
+     "summary": "《二重螺旋》全新版本“乐园的第22只白兔”现已推出。本次更新开放了全新区域阿尔卡诺山，推出了全新焰属性角色法尔茜，以及多款新武器、剧情和版本活动。",
      "highlights": [
       "开放全新区域“阿尔卡诺山”及相关区域",
       "新增全新焰属性角色“法尔茜”",
@@ -59191,7 +59191,7 @@
     },
     "ja": {
      "title": "9月1日 サーバーメンテナンスおよびアップデートのお知らせ",
-     "summary": "『ファンタシースターオンライン2 ニューステラ』のサーバーメンテナンスが実施され、アイテムトレーダーに新しい交換ショップが追加されます。メンテナンス中はゲームにログインできず、各種プレミアムセットや倉庫の有効期限が延長されます。",
+     "summary": "『ファンタシースターオンライン2 ニュージェネシス』のサーバーメンテナンスが実施され、アイテムトレーダーに新しい交換ショップが追加されます。メンテナンス中はゲームにログインできず、各種プレミアムセットや倉庫の有効期限が延長されます。",
      "highlights": [
       "アイテムトレーダーに「キンズ武器強化（特殊能力移植）」と「レヴァレンズ武器交換」を追加",
       "プレミアムセットや各種ストレージの有効期限をメンテナンス時間分延長",
@@ -59203,7 +59203,7 @@
     },
     "zh": {
      "title": "9月1日服务器维护与更新公告",
-     "summary": "《梦幻之星Online2 新恩典》将进行服务器维护，并在道具商人的交换商店中新增内容。维护期间玩家将无法登录游戏，同时各项高级套装及仓库的有效时间将进行相应延长。",
+     "summary": "《梦幻之星Online2 New Genesis》将进行服务器维护，并在道具商人的交换商店中新增内容。维护期间玩家将无法登录游戏，同时各项高级套装及仓库的有效时间将进行相应延长。",
      "highlights": [
       "道具商人处新增金兹武器强化（附加能力移植）与莱瓦伦兹武器交换商店",
       "高级套装及各类仓库的到期时间将延长维护时长",
@@ -60357,7 +60357,7 @@
     },
     "zh": {
      "title": "8月20日更新公告",
-     "summary": "《狼队：重启》将于8月20日进行更新，推出全新的海盗主题武器、纹身、贴纸和刮刮乐宝箱。此外，本次更新还包含了重启服务器、修复小错误以及优化能量道具槽的便捷功能。",
+     "summary": "《Wolfteam: Reboot》将于8月20日进行更新，推出全新的海盗主题武器、纹身、贴纸和刮刮乐宝箱。此外，本次更新还包含了重启服务器、修复小错误以及优化能量道具槽的便捷功能。",
      "highlights": [
       "新增 1911 SE PIRATE、AER-15 PIRATE、EM-32 PIRATE 武器",
       "新增 PIRATE 主题纹身（B、L、R）及套装道具",
@@ -60703,7 +60703,7 @@
     },
     "zh": {
      "title": "8/18 服务器维护公告",
-     "summary": "《梦幻之星Online2 新恩典》将进行服务器维护。维护期间将无法登录游戏，同时道具实验室的兑换强化材料中将新增特殊能力胶囊。",
+     "summary": "《梦幻之星Online2 New Genesis》将进行服务器维护。维护期间将无法登录游戏，同时道具实验室的兑换强化材料中将新增特殊能力胶囊。",
      "highlights": [
       "道具实验室的兑换强化材料新增 C/Emis Halphinale",
       "高级套装及各项仓库的使用期限将延长维护时长"
@@ -61105,7 +61105,7 @@
      ]
     },
     "zh": {
-     "title": "战神机器人 12.3 更新",
+     "title": "War Robots 12.3 更新",
      "summary": "全新活动“太阳、海洋与钢铁”将于 8 月 11 日开启，推出新机器人 Fang、泰坦 Sirocco 以及全新武器和机师。本次更新还重做装备界面并修复了多项技术问题。",
      "highlights": [
       "加入新机器人 Fang 及武器 Harmattan",
@@ -61629,8 +61629,8 @@
      ]
     },
     "ja": {
-     "title": "ポケットモンスター チャンピオンズ Ver. 1.1.5",
-     "summary": "『ポケットモンスター チャンピオンズ』Ver. 1.1.5アップデートが2026年8月4日に配信されました。いくつかの問題が修正されました。",
+     "title": "ポケモンチャンピオンズ Ver. 1.1.5",
+     "summary": "『ポケモンチャンピオンズ』Ver. 1.1.5アップデートが2026年8月4日に配信されました。いくつかの問題が修正されました。",
      "highlights": [
       "Ver. 1.1.5アップデート配信",
       "いくつかの問題を修正"
@@ -62470,7 +62470,7 @@
     },
     "ja": {
      "title": "7/28 サーバーメンテナンスのお知らせ",
-     "summary": "『ファンタシースターオンライン2 ニューヨークジェネシス』ver.2のサーバーメンテナンスを実施いたします。メンテナンス中はログインやキャンペーン等の利用ができなくなりますが、対象期間中に有効期限を迎えるプレミアムセットや各種倉庫などの利用期間が延長されます。また、アンケートのお礼としてスタージェムが配布されます。",
+     "summary": "『ファンタシースターオンライン2 ニュージェネシス』ver.2のサーバーメンテナンスを実施いたします。メンテナンス中はログインやキャンペーン等の利用ができなくなりますが、対象期間中に有効期限を迎えるプレミアムセットや各種倉庫などの利用期間が延長されます。また、アンケートのお礼としてスタージェムが配布されます。",
      "highlights": [
       "7月28日19:00から7月29日1:00（PDT）までサーバーメンテナンスを実施",
       "メンテナンス中はログインおよびイベント利用不可",
@@ -62483,7 +62483,7 @@
     },
     "zh": {
      "title": "7/28 服务器维护公告",
-     "summary": "《梦幻之星Online2 新世界》ver.2将进行服务器维护。维护期间将无法登录游戏及参与活动，维护期间到期的高级套装、各类仓库等道具的使用期限将会延长。同时，问卷调查奖励也将发放给符合条件的玩家。",
+     "summary": "《梦幻之星Online2 New Genesis》ver.2将进行服务器维护。维护期间将无法登录游戏及参与活动，维护期间到期的高级套装、各类仓库等道具的使用期限将会延长。同时，问卷调查奖励也将发放给符合条件的玩家。",
      "highlights": [
       "维护时间：2026年7月28日 19:00 至 7月29日 1:00 (PDT)",
       "维护期间无法登录及参与相关活动",
@@ -62562,7 +62562,7 @@
     },
     "zh": {
      "title": "7月28日【乐园序曲】版本更新说明",
-     "summary": "《双相回音》将于7月28日进行【乐园序曲】版本更新，推出全新水属性角色“艾达”、全新武器、密函轮换，以及多项全新剧情任务与活动。",
+     "summary": "《二重螺旋》将于7月28日进行【乐园序曲】版本更新，推出全新水属性角色“艾达”、全新武器、密函轮换，以及多项全新剧情任务与活动。",
      "highlights": [
       "新增水属性角色“艾达”及多款新武器",
       "新增5个支线任务及相关剧情",
@@ -62822,7 +62822,7 @@
     },
     "zh": {
      "title": "7月23日更新公告",
-     "summary": "《狼队：重启》（Wolfteam: Reboot）将于7月23日进行更新。本次更新带来了全新的Shogun武器套装、角色、系统优化以及错误修复。",
+     "summary": "《Wolfteam: Reboot》将于7月23日进行更新。本次更新带来了全新的Shogun武器套装、角色、系统优化以及错误修复。",
      "highlights": [
       "新增AEPC-9 SHOGUN、DHS-D2 SHOGUN、PEACEMAKER SHOGUN武器",
       "新增纹身、贴纸以及角色（Ruslan Ionov - Camo、Kyle Worker - Camo）",
@@ -63433,8 +63433,8 @@
      ]
     },
     "ja": {
-     "title": "ポケットモンスター チャンピオンズ Ver. 1.1.4アップデート",
-     "summary": "『ポケットモンスター チャンピオンズ』Ver. 1.1.4アップデートが2026年7月7日に配信されました。本アップデートにより、いくつかの問題が修正されました。",
+     "title": "ポケモンチャンピオンズ Ver. 1.1.4アップデート",
+     "summary": "『ポケモンチャンピオンズ』Ver. 1.1.4アップデートが2026年7月7日に配信されました。本アップデートにより、いくつかの問題が修正されました。",
      "highlights": [
       "Ver. 1.1.4アップデートの配信",
       "いくつかの問題の修正"
@@ -63712,8 +63712,8 @@
      "fixes": []
     },
     "zh": {
-     "title": "战神机器人 12.2 更新说明",
-     "summary": "战神机器人 12.2 版本更新带来了“世界铁杯”活动，推出了全新可自我升级的机器人“火神”、Lumen 系列能量武器、Lar 无人机以及终极版穆罗梅茨。在战斗中不断进化并主宰战场。",
+     "title": "War Robots 12.2 更新说明",
+     "summary": "War Robots 12.2 版本更新带来了“世界铁杯”活动，推出了全新可自我升级的机器人“火神”、Lumen 系列能量武器、Lar 无人机以及终极版穆罗梅茨。在战斗中不断进化并主宰战场。",
      "highlights": [
       "新增机器人“火神”及 Lumen 武器（轻/中/重）",
       "新增无人机 Lar 以及终极版穆罗梅茨、布拉瓦、基斯滕",
@@ -63950,8 +63950,8 @@
      "fixes": []
     },
     "zh": {
-     "title": "6月25日 狼队：重装上阵 更新",
-     "summary": "狼队：重装上阵即将推出更新，包含全新武器套装、MAYA纹身系列以及全新的个人战地图“红屋营地”。此外，地雷现已开启公开销售并重启了服务器。",
+     "title": "6月25日 Wolfteam: Reboot 更新",
+     "summary": "Wolfteam: Reboot即将推出更新，包含全新武器套装、MAYA纹身系列以及全新的个人战地图“红屋营地”。此外，地雷现已开启公开销售并重启了服务器。",
      "highlights": [
       "新增武器：ELWRCI M6A2 MAYA、EM-14 MAYA、MK-5 EG MAYA",
       "新增地图：红屋营地（仅限个人战模式）",
@@ -64307,8 +64307,8 @@
      ]
     },
     "ja": {
-     "title": "ポケットモンスター チャンピオンズ Ver. 1.1.0アップデート",
-     "summary": "『ポケットモンスター チャンピオンズ』Ver. 1.1.0アップデートが配信されました。レギュレーションセットM-B用のポケモンと持ち物が追加されました。また、バトル中の演出やネットワーク関連の問題が修正されました。",
+     "title": "ポケモンチャンピオンズ Ver. 1.1.0アップデート",
+     "summary": "『ポケモンチャンピオンズ』Ver. 1.1.0アップデートが配信されました。レギュレーションセットM-B用のポケモンと持ち物が追加されました。また、バトル中の演出やネットワーク関連の問題が修正されました。",
      "highlights": [
       "レギュレーションセットM-B用のポケモンと持ち物の追加",
       "バトル中のビジュアルの修正",
@@ -64639,8 +64639,8 @@
      "fixes": []
     },
     "zh": {
-     "title": "《机动战队》大型年度版本“余震”更新维护公告",
-     "summary": "《机动战队》将进行大型年度版本“余震”更新维护，期间服务器将无法登录。本次更新带来了全新机师罗莎与ST厄里倪斯等限时SP内容，扩展了清剿行动与武装征服玩法，并开启了丰富多彩的限时主题活动。",
+     "title": "《钢岚》大型年度版本“余震”更新维护公告",
+     "summary": "《钢岚》将进行大型年度版本“余震”更新维护，期间服务器将无法登录。本次更新带来了全新机师罗莎与ST厄里倪斯等限时SP内容，扩展了清剿行动与武装征服玩法，并开启了丰富多彩的限时主题活动。",
      "highlights": [
       "新增限定机师罗莎与ST厄里倪斯及多项限时SP招募与采购",
       "清剿行动新增“新星爆发”关卡，武装征服新增“野火”关卡组",
@@ -64974,8 +64974,8 @@
      ]
     },
     "zh": {
-     "title": "战神机器人 12.1 版本更新说明",
-     "summary": "《战神机器人》12.1版本更新现已上线，带来了全新机器人“修格斯”、远程武器、无人机、母舰以及终极版“犀牛”。此外，不稳定导管模块得到了更新，并修复了多项技术问题。",
+     "title": "War Robots 12.1 版本更新说明",
+     "summary": "《War Robots》12.1版本更新现已上线，带来了全新机器人“修格斯”、远程武器、无人机、母舰以及终极版“犀牛”。此外，不稳定导管模块得到了更新，并修复了多项技术问题。",
      "highlights": [
       "推出新机器人“修格斯”及武器（武尼、乌尔哈格、尚塔克）",
       "新增终极版“犀牛”、“毒素”、“毒液”",
@@ -65139,7 +65139,7 @@
     },
     "zh": {
      "title": "5月21日更新公告",
-     "summary": "《狼队：重启》（WolfTeam: Reboot）将于5月21日进行更新与维护。本次更新新增了全球杯武器系列与月度宝箱，重启了混战模式服务器，并修复了邮箱页面跳转的问题。",
+     "summary": "《Wolfteam: Reboot》将于5月21日进行更新与维护。本次更新新增了全球杯武器系列与月度宝箱，重启了混战模式服务器，并修复了邮箱页面跳转的问题。",
      "highlights": [
       "新增 EM4A1 Global Cup、KAR 98K Global Cup、MAGNUM G Global Cup 武器",
       "新增 Slot - (Ani) 2026 Global Cup",
@@ -65562,8 +65562,8 @@
      ]
     },
     "ja": {
-     "title": "ポケットモンスター チャンピオンズ Ver. 1.0.3アップデート",
-     "summary": "『ポケットモンスター チャンピオンズ』Ver. 1.0.3アップデートが配信されました。やどりぎのタネの状態説明文の修正や、バトル中の技選択不能不具合などが修正されました。",
+     "title": "ポケモンチャンピオンズ Ver. 1.0.3アップデート",
+     "summary": "『ポケモンチャンピオンズ』Ver. 1.0.3アップデートが配信されました。やどりぎのタネの状態説明文の修正や、バトル中の技選択不能不具合などが修正されました。",
      "highlights": [
       "「やどりぎのタネ」の状態説明文を修正",
       "チュートリアル中の特定ポケモンの性別表示を修正",
@@ -65854,8 +65854,8 @@
      ]
     },
     "zh": {
-     "title": "战神机器人 12.0 更新说明",
-     "summary": "《战神机器人》12.0版本更新已上线，推出了全新机器人“维克托”、泰坦“开拓者”、无人机“张量”以及多种新武器和机师。此外，主机库迎来了画面重制，并修复了多项技术问题。",
+     "title": "War Robots 12.0 更新说明",
+     "summary": "《War Robots》12.0版本更新已上线，推出了全新机器人“维克托”、泰坦“开拓者”、无人机“张量”以及多种新武器和机师。此外，主机库迎来了画面重制，并修复了多项技术问题。",
      "highlights": [
       "新增机器人“维克托”及喷火器武器（摄氏、华氏、开尔文）",
       "新增泰坦“开拓者”及泰坦激光武器（熔炉、火炬）",
@@ -66489,7 +66489,7 @@
      ]
     },
     "zh": {
-     "title": "战神机器人 11.8 更新",
+     "title": "War Robots 11.8 更新",
      "summary": "全新活动“雇佣兵小镇”即将开启，推出新机器人“阿纳克索”、新武器、新无人机“迈娅”以及终极雷文纳特配置。同时，对多款机器人、泰坦、武器和无人机进行了平衡性调整与技术修复。",
      "highlights": [
       "新增机器人“阿纳克索”及武器“维罗斯”、“马凯拉”、“巴赛琉斯”",
@@ -66598,7 +66598,7 @@
     },
     "zh": {
      "title": "[No Way Out] 大型更新公告",
-     "summary": "《重装战姬》迎来了[No Way Out]大型更新。本次更新推出了全新机师、ST、武器、背包、关卡扩展以及多项限时活动。",
+     "summary": "《钢岚》迎来了[No Way Out]大型更新。本次更新推出了全新机师、ST、武器、背包、关卡扩展以及多项限时活动。",
      "highlights": [
       "限时推出全新机师与ST（卡莎、卡米拉、古姆西亚伊、亚瑟、埃里萨等）",
       "新增S+及SS武器（Mountains - B II、Blaze Howl - B、西夫里、迦具土）",
@@ -67020,7 +67020,7 @@
    "i18n": {
     "en": {
      "title": "[Epoch of Ascension] Major Update Announcement",
-     "summary": "Mecharas launches a major update featuring new crossover pilots, STs, weapons, and extensive events. Server maintenance will take place with Solid Arashium x500 provided as compensation.",
+     "summary": "Mecharashi launches a major update featuring new crossover pilots, STs, weapons, and extensive events. Server maintenance will take place with Solid Arashium x500 provided as compensation.",
      "highlights": [
       "New crossover pilots Asuka, Rei, Shinji, and respective STs added",
       "New S+ and SS weapons introduced",
@@ -67059,7 +67059,7 @@
     },
     "pt": {
      "title": "Anúncio de Grande Atualização: Epoch of Ascension",
-     "summary": "Mecharas traz uma grande atualização com novos pilotos de crossover, STs, armas e eventos abrangentes. A manutenção do servidor ocorrerá com a compensação de Arashium Sólido x500.",
+     "summary": "Mecharashi traz uma grande atualização com novos pilotos de crossover, STs, armas e eventos abrangentes. A manutenção do servidor ocorrerá com a compensação de Arashium Sólido x500.",
      "highlights": [
       "Novos pilotos de crossover Asuka, Rei, Shinji e STs adicionados",
       "Novas armas S+ e SS introduzidas",
@@ -69379,7 +69379,7 @@
    }
   }
  ],
- "updated": 1798617733664,
+ "updated": 1798618214450,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
@@ -69507,7 +69507,7 @@
   "발로란트": {
    "pt": "VALORANT",
    "ja": "VALORANT",
-   "zh": "VALORANT",
+   "zh": "无畏契约",
    "en": "VALORANT"
   },
   "오버워치": {
@@ -69542,14 +69542,14 @@
   },
   "메이플스토리M": {
    "pt": "MapleStory M",
-   "ja": "MapleStory M",
+   "ja": "メイプルストーリーM",
    "zh": "MapleStory M",
    "en": "MapleStory M"
   },
   "카트라이더 러쉬플러스": {
    "pt": "KartRider Rush+",
-   "ja": "KartRider Rush+",
-   "zh": "KartRider Rush+",
+   "ja": "カートライダー ラッシュプラス",
+   "zh": "跑跑卡丁车官方竞速版",
    "en": "KartRider Rush+"
   },
   "메이플스토리 월드": {
@@ -69621,7 +69621,7 @@
   "카운터 스트라이크 2": {
    "en": "Counter-Strike 2",
    "ja": "Counter-Strike 2",
-   "zh": "Counter-Strike 2",
+   "zh": "反恐精英2",
    "pt": "Counter-Strike 2"
   },
   "도타 2": {
@@ -69633,13 +69633,13 @@
   "배틀그라운드": {
    "en": "PUBG: BATTLEGROUNDS",
    "ja": "PUBG: BATTLEGROUNDS",
-   "zh": "PUBG: BATTLEGROUNDS",
+   "zh": "绝地求生",
    "pt": "PUBG: BATTLEGROUNDS"
   },
   "에이펙스 레전드": {
    "en": "Apex Legends",
    "ja": "エーペックスレジェンズ",
-   "zh": "Apex Legends",
+   "zh": "Apex 英雄",
    "pt": "Apex Legends"
   },
   "러스트": {
@@ -69668,14 +69668,14 @@
   },
   "팰월드": {
    "en": "Palworld",
-   "ja": "Palworld / パルワールド",
-   "zh": "Palworld / 幻兽帕鲁",
+   "ja": "パルワールド",
+   "zh": "幻兽帕鲁",
    "pt": "Palworld"
   },
   "헬다이버즈 2": {
    "en": "HELLDIVERS 2",
    "ja": "HELLDIVERS 2",
-   "zh": "HELLDIVERS 绝地潜兵2",
+   "zh": "绝地潜兵2",
    "pt": "HELLDIVERS 2"
   },
   "레지던트 이블 4": {
@@ -69699,7 +69699,7 @@
   "팀 포트리스 2": {
    "en": "Team Fortress 2",
    "ja": "Team Fortress 2",
-   "zh": "Team Fortress 2",
+   "zh": "军团要塞 2",
    "pt": "Team Fortress 2"
   },
   "콜 오브 듀티": {
@@ -69711,19 +69711,19 @@
   "몬스터 헌터 와일즈": {
    "en": "Monster Hunter Wilds",
    "ja": "モンスターハンターワイルズ",
-   "zh": "Monster Hunter Wilds",
+   "zh": "怪物猎人 荒野",
    "pt": "Monster Hunter Wilds"
   },
   "테라리아": {
    "en": "Terraria",
-   "ja": "Terraria",
-   "zh": "Terraria",
+   "ja": "テラリア",
+   "zh": "泰拉瑞亚",
    "pt": "Terraria"
   },
   "스타듀 밸리": {
    "en": "Stardew Valley",
    "ja": "Stardew Valley",
-   "zh": "Stardew Valley",
+   "zh": "星露谷物语",
    "pt": "Stardew Valley"
   },
   "발헤임": {
@@ -69735,7 +69735,7 @@
   "로스트아크 (스팀 글로벌판)": {
    "en": "Lost Ark",
    "ja": "Lost Ark",
-   "zh": "Lost Ark",
+   "zh": "命运方舟",
    "pt": "Lost Ark"
   },
   "마블 라이벌즈": {
@@ -69752,8 +69752,8 @@
   },
   "로켓 리그": {
    "en": "Rocket League",
-   "ja": "Rocket League",
-   "zh": "Rocket League",
+   "ja": "ロケットリーグ",
+   "zh": "火箭联盟",
    "pt": "Rocket League"
   },
   "레인보우 식스 시즈": {
@@ -69765,19 +69765,19 @@
   "패스 오브 엑자일": {
    "en": "Path of Exile",
    "ja": "Path of Exile",
-   "zh": "Path of Exile",
+   "zh": "流放之路",
    "pt": "Path of Exile"
   },
   "패스 오브 엑자일 2": {
    "en": "Path of Exile 2",
    "ja": "Path of Exile 2",
-   "zh": "Path of Exile 2",
+   "zh": "流放之路 2",
    "pt": "Path of Exile 2"
   },
   "페스모포비아": {
    "en": "Phasmophobia",
    "ja": "Phasmophobia",
-   "zh": "Phasmophobia 恐鬼症",
+   "zh": "恐鬼症",
    "pt": "Phasmophobia"
   },
   "리썰 컴퍼니": {
@@ -69812,8 +69812,8 @@
   },
   "명조: 워더링 웨이브": {
    "en": "Wuthering Waves",
-   "ja": "Wuthering Waves",
-   "zh": "Wuthering Waves",
+   "ja": "鳴潮",
+   "zh": "鸣潮",
    "pt": "Wuthering Waves"
   },
   "젠레스 존 제로": {
@@ -69831,25 +69831,25 @@
   "에픽세븐": {
    "en": "Epic Seven",
    "ja": "エピックセブン",
-   "zh": "Epic Seven",
+   "zh": "第七史诗",
    "pt": "Epic Seven"
   },
   "퍼니싱: 그레이 레이븐": {
    "en": "Punishing: Gray Raven",
    "ja": "パニシング：グレイレイヴン",
-   "zh": "Punishing: Gray Raven",
+   "zh": "战双帕弥什",
    "pt": "Punishing: Gray Raven"
   },
   "스노우 브레이크: 포비든 존": {
    "en": "Snowbreak: Containment Zone",
    "ja": "スノウブレイク：禁域降臨",
-   "zh": "Snowbreak: Containment Zone",
+   "zh": "尘白禁区",
    "pt": "Snowbreak: Containment Zone"
   },
   "스트리노바": {
    "en": "Strinova",
    "ja": "Strinova",
-   "zh": "Strinova",
+   "zh": "卡拉彼丘",
    "pt": "Strinova"
   },
   "퍼스트 디센던트": {
@@ -69867,7 +69867,7 @@
   "데이브 더 다이버": {
    "en": "DAVE THE DIVER",
    "ja": "デイヴ・ザ・ダイバー",
-   "zh": "潜水员戴夫 DAVE THE DIVER",
+   "zh": "潜水员戴夫",
    "pt": "DAVE THE DIVER"
   },
   "데드 바이 데이라이트": {
@@ -69891,7 +69891,7 @@
   "데드락": {
    "en": "Deadlock",
    "ja": "Deadlock",
-   "zh": "Deadlock",
+   "zh": "异锁",
    "pt": "Deadlock"
   },
   "시드 마이어의 문명 VII": {
@@ -69902,8 +69902,8 @@
   },
   "씨 오브 시브즈": {
    "en": "Sea of Thieves: 2026 Edition",
-   "ja": "Sea of Thieves: 2026 Edition",
-   "zh": "Sea of Thieves: 2026 Edition",
+   "ja": "Sea of Thieves",
+   "zh": "盗贼之海",
    "pt": "Sea of Thieves: 2026 Edition"
   },
   "돈스타브 투게더": {
@@ -69914,24 +69914,38 @@
   },
   "우마무스메 프리티 더비": {
    "en": "Umamusume: Pretty Derby",
-   "ja": "Umamusume: Pretty Derby"
+   "ja": "ウマ娘 プリティーダービー",
+   "zh": "赛马娘",
+   "pt": "Umamusume: Pretty Derby"
   },
   "파이널 판타지 XIV": {
-   "en": "FINAL FANTASY XIV Online"
+   "en": "FINAL FANTASY XIV Online",
+   "ja": "ファイナルファンタジーXIV",
+   "zh": "最终幻想14",
+   "pt": "FINAL FANTASY XIV Online"
   },
   "소울마스크": {
-   "en": "Soulmask"
+   "en": "Soulmask",
+   "zh": "灵魂面甲",
+   "ja": "Soulmask",
+   "pt": "Soulmask"
   },
   "새티스팩토리": {
-   "en": "Satisfactory"
+   "en": "Satisfactory",
+   "zh": "幸福工厂",
+   "ja": "Satisfactory",
+   "pt": "Satisfactory"
   },
   "마운트 앤 블레이드 II: 배너로드": {
-   "en": "Mount & Blade II: Bannerlord"
+   "en": "Mount & Blade II: Bannerlord",
+   "zh": "骑马与砍杀2：霸主",
+   "ja": "Mount & Blade II: Bannerlord",
+   "pt": "Mount & Blade II: Bannerlord"
   },
   "몬스터 헌터 라이즈": {
    "en": "MONSTER HUNTER RISE",
    "ja": "モンスターハンターライズ",
-   "zh": "MONSTER HUNTER RISE",
+   "zh": "怪物猎人 崛起",
    "pt": "MONSTER HUNTER RISE"
   },
   "연운십육성 (Where Winds Meet)": {
@@ -69967,13 +69981,13 @@
   "구스구스덕": {
    "en": "Goose Goose Duck",
    "ja": "Goose Goose Duck",
-   "zh": "Goose Goose Duck",
+   "zh": "鹅鸭杀",
    "pt": "Goose Goose Duck"
   },
   "듀엣 나이트 어비스": {
    "en": "Duet Night Abyss",
-   "ja": "Duet Night Abyss",
-   "zh": "Duet Night Abyss",
+   "ja": "デュエットナイトアビス",
+   "zh": "二重螺旋",
    "pt": "Duet Night Abyss"
   },
   "팬텀 블레이드 제로": {
@@ -69985,7 +69999,7 @@
   "메카라시": {
    "en": "Mecharashi",
    "ja": "Mecharashi",
-   "zh": "Mecharashi",
+   "zh": "钢岚",
    "pt": "Mecharashi"
   },
   "알비온 온라인": {
@@ -70003,7 +70017,7 @@
   "스마이트 2": {
    "en": "SMITE 2",
    "ja": "SMITE 2",
-   "zh": "《神之浩劫2》",
+   "zh": "神之浩劫2",
    "pt": "SMITE 2"
   },
   "eFootball": {
@@ -70015,7 +70029,7 @@
   "유로 트럭 시뮬레이터 2": {
    "en": "Euro Truck Simulator 2",
    "ja": "Euro Truck Simulator 2",
-   "zh": "Euro Truck Simulator 2",
+   "zh": "欧洲卡车模拟 2",
    "pt": "Euro Truck Simulator 2"
   },
   "배틀필드 6": {
@@ -70051,19 +70065,19 @@
   "월드 오브 탱크": {
    "en": "World of Tanks",
    "ja": "World of Tanks",
-   "zh": "World of Tanks",
+   "zh": "坦克世界",
    "pt": "World of Tanks"
   },
   "이스케이프 프롬 타르코프": {
    "en": "Escape from Tarkov",
    "ja": "Escape from Tarkov",
-   "zh": "Escape from Tarkov",
+   "zh": "逃离塔科夫",
    "pt": "Escape from Tarkov"
   },
   "크로스아웃": {
    "en": "Crossout Remastered",
-   "ja": "Crossout Remastered",
-   "zh": "创世战车：重制版",
+   "ja": "Crossout",
+   "zh": "创世战车",
    "pt": "Crossout Remastered"
   },
   "워페이스": {
@@ -70075,13 +70089,13 @@
   "월드 오브 워쉽": {
    "en": "World of Warships",
    "ja": "World of Warships",
-   "zh": "World of Warships",
+   "zh": "战舰世界",
    "pt": "World of Warships"
   },
   "러시안 피싱 4": {
    "en": "Russian Fishing 4",
    "ja": "Russian Fishing 4",
-   "zh": "Russian Fishing 4",
+   "zh": "俄罗斯钓鱼4",
    "pt": "Russian Fishing 4"
   },
   "워 로봇": {
@@ -70092,8 +70106,8 @@
   },
   "파밍 시뮬레이터 25": {
    "en": "Farming Simulator 25",
-   "ja": "Farming Simulator 25",
-   "zh": "Farming Simulator 25",
+   "ja": "ファーミングシミュレーター 25",
+   "zh": "模拟农场 25",
    "pt": "Farming Simulator 25"
   },
   "아노 117: 팍스 로마나": {
@@ -70105,7 +70119,7 @@
   "시티즈: 스카이라인 II": {
    "en": "Cities: Skylines II",
    "ja": "Cities: Skylines II",
-   "zh": "《都市：天际线2》",
+   "zh": "都市：天际线 II",
    "pt": "Cities: Skylines II"
   },
   "X4: 파운데이션": {
@@ -70123,19 +70137,19 @@
   "레일로드 온라인": {
    "en": "Railroads Online",
    "ja": "Railroads Online",
-   "zh": "Railroads Online",
+   "zh": "铁路在线",
    "pt": "Railroads Online"
   },
   "팩토리오": {
    "en": "Factorio",
    "ja": "Factorio",
-   "zh": "Factorio",
+   "zh": "异星工厂",
    "pt": "Factorio"
   },
   "하츠 오브 아이언 IV": {
    "en": "Hearts of Iron IV",
    "ja": "Hearts of Iron IV",
-   "zh": "Hearts of Iron IV",
+   "zh": "钢铁雄心4",
    "pt": "Hearts of Iron IV"
   },
   "나이트 온라인": {
@@ -70158,26 +70172,26 @@
   },
   "매너 로드": {
    "en": "Manor Lords",
-   "ja": "Manor Lords マナー・ロード",
-   "zh": "庄园领主 Manor Lords",
+   "ja": "Manor Lords",
+   "zh": "庄园领主",
    "pt": "Manor Lords"
   },
   "위쳐 3: 와일드 헌트": {
    "en": "The Witcher 3: Wild Hunt — Remastered",
-   "ja": "ウィッチャー３　ワイルドハント　リマスター",
-   "zh": "巫师3：狂猎 — 重制版",
+   "ja": "ウィッチャー3 ワイルドハント",
+   "zh": "巫师3：狂猎",
    "pt": "The Witcher 3: Wild Hunt — Remastered"
   },
   "다잉 라이트 2": {
    "en": "Dying Light 2 Stay Human: Reloaded Edition",
-   "ja": "Dying Light 2 Stay Human: Reloaded Edition",
-   "zh": "消逝的光芒2: 重装上阵版",
+   "ja": "Dying Light 2 Stay Human",
+   "zh": "消逝的光芒2 人与仁之战",
    "pt": "Dying Light 2 Stay Human: Reloaded Edition"
   },
   "다잉 라이트: 더 비스트": {
    "en": "Dying Light: The Beast",
    "ja": "Dying Light: The Beast",
-   "zh": "《消逝的光芒：困兽》",
+   "zh": "消逝的光芒：困兽",
    "pt": "Dying Light: The Beast"
   },
   "하우스 플리퍼 2": {
@@ -70207,13 +70221,13 @@
   "고스트러너 2": {
    "en": "Ghostrunner 2",
    "ja": "Ghostrunner 2",
-   "zh": "幽灵行者 2（Ghostrunner 2）",
+   "zh": "幽灵行者2",
    "pt": "Ghostrunner 2"
   },
   "소녀전선2: 망명": {
    "en": "GIRLS' FRONTLINE 2: EXILIUM",
    "ja": "ドールズフロントライン2：エクシリウム",
-   "zh": "GIRLS' FRONTLINE 2: EXILIUM",
+   "zh": "少女前线2：追放",
    "pt": "GIRLS' FRONTLINE 2: EXILIUM"
   },
   "철권 8": {
@@ -70224,14 +70238,14 @@
   },
   "스트리트 파이터 6": {
    "en": "Street Fighter 6",
-   "ja": "Street Fighter 6",
-   "zh": "Street Fighter 6",
+   "ja": "ストリートファイター6",
+   "zh": "街头霸王6",
    "pt": "Street Fighter 6"
   },
   "그랑블루 판타지 리링크": {
    "en": "Granblue Fantasy: Relink",
    "ja": "GRANBLUE FANTASY: Relink",
-   "zh": "Granblue Fantasy: Relink",
+   "zh": "碧蓝幻想 Relink",
    "pt": "Granblue Fantasy: Relink"
   },
   "드래곤볼 스파킹! 제로": {
@@ -70242,8 +70256,8 @@
   },
   "그랑블루 판타지 버서스 라이징": {
    "en": "Granblue Fantasy Versus: Rising",
-   "ja": "Granblue Fantasy Versus: Rising",
-   "zh": "Granblue Fantasy Versus: Rising",
+   "ja": "グランブルーファンタジーヴァーサス -ライジング-",
+   "zh": "碧蓝幻想 Versus -RISING-",
    "pt": "Granblue Fantasy Versus: Rising"
   },
   "판타시 스타 온라인 2 뉴 제네시스": {

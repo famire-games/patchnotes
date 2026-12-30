@@ -167,7 +167,7 @@ for (const L of LANGS) {
   const one = ({ i18n, chk, mod, manual, split, koOnly, ...i }) => { const t = L === 'ko' ? i : i18n?.[L] || i18n?.en || i, src = SRC({ ...i, i18n, koOnly }, L); i.url = src.url; i.origTitle = src.name;
     for (const k of ['title', 'summary', 'highlights', 'buffs', 'nerfs', 'fixes']) i[k] = t[k] ?? (k === 'title' || k === 'summary' ? '' : []);
     if (L !== 'ko') delete i.full; if (i.coupons) i.coupons = i.coupons.map(c => ({ ...c, reward: { [L]: c.reward[L] || c.reward.en || c.reward.ko || '' } })); return i; };
-  out(`/d/${L}.json`, `{"updated":${db.updated || 0},"icons":${JSON.stringify(db.icons || {})},"names":${JSON.stringify(L === 'ko' ? {} : Object.fromEntries(Object.entries(db.names || {}).map(([g, n]) => [g, { [L]: n[L] || n.en }])))},"items":[\n${items.map(i => JSON.stringify(one(i))).join(',\n')}\n]}\n`);
+  out(`/d/${L}.json`, `{"updated":${db.updated || 0},"icons":${JSON.stringify(db.icons || {})},"names":${JSON.stringify(Object.fromEntries(Object.entries(db.names || {}).map(([g, n]) => [g, L === 'ko' || !n[L] || n[L] === n.en ? { en: n.en } : { en: n.en, [L]: n[L] }])))},"items":[\n${items.map(i => JSON.stringify(one(i))).join(',\n')}\n]}\n`);
 }
 // 배포 확인용 작은 파일 (notify.mjs 가 이 값이 바뀌면 사이트에 새 글이 올라갔다고 봄)
 fs.writeFileSync(new URL('ver.json', DIR), JSON.stringify({ updated: db.updated || 0, n: items.length }));
