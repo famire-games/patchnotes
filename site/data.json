@@ -1,6 +1,198 @@
 {
  "items": [
   {
+   "gid": "trickcal:8642235",
+   "appid": "trickcal",
+   "game": "트릭컬 리바이브",
+   "date": 1798617671,
+   "url": "https://game.naver.com/lounge/Trickcal/board/detail/8642235",
+   "origTitle": "[업데이트] 주말 콘텐츠「Tasty Table Time」 정규 시즌 오픈 안내",
+   "ev": {
+    "s": 1798772400,
+    "e": 1799002800
+   },
+   "img": "https://nng-phinf.pstatic.net/MjAyNjEyMzBfMjYy/MDAxNzk4NjE1NjA5MjA3.Yo9RQ4Qb3wa9BbwqVUDJT7ChTqlCY7VIeiglFNlBnLkg.TpZYmA7tSRowkym3T-m1P5h02vHtgbyiX0xd4f90AXQg.PNG/2_2.png",
+   "title": "[업데이트] 주말 콘텐츠「Tasty Table Time」 정규 시즌 오픈 안내",
+   "summary": "트릭컬 리바이브의 주말 콘텐츠 'Tasty Table Time' 정규 시즌이 시작됩니다. 교주님들은 사도 손님들의 주문에 맞춰 요리를 만들고 서빙하여 영업 누적 점수에 따른 등급별 보상을 획득할 수 있습니다. 이번 시즌부터는 랭킹 순위 보상 대신 누적 점수 기반의 셰프 등급 보상 체계로 변경됩니다.",
+   "highlights": [
+    "진행 조건: 순한맛 3-7 클리어 시 활성화",
+    "진행 기간: 01/01(금) 12:00 ~ 01/04(월) 04:00",
+    "보상 방식 변경: 랭킹 차등 보상에서 영업 누적 점수에 따른 셰프 등급 보상으로 변경",
+    "셰프 등급 신설: 설거지 담당, 어엿한 수셰프, 모슐랭 셰프 등급 추가",
+    "모슐랭 셰프 달성 시 레스토랭 마스터 이름 꾸미기 획득 가능",
+    "Google Play Games PC 클라이언트 전용 키보드 조작 지원"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "[Update] Weekend Content 「Tasty Table Time」 Regular Season Open",
+     "summary": "The regular season of the weekend content 'Tasty Table Time' is opening in Trickcal Revive. Apostles will act as guests making dishes to become the best chefs in Elias, and rewards will now be given based on accumulated sales points rather than rankings. Check out the event schedule and new chef tier rewards starting from January.",
+     "highlights": [
+      "Requirement: Clear Mild 3-7 to activate",
+      "Event Period: 01/01 (Fri) 12:00 ~ 01/04 (Mon) 04:00",
+      "Reward System Change: Shifted from ranking-based rewards to accumulated sales score chef tier rewards",
+      "New Chef Tiers: Dishwasher, Competent Sous Chef, and Moshlin Chef added",
+      "Reach Moshlin Chef to obtain the Restaurant Master name decoration",
+      "PC keyboard controls supported via Google Play Games PC client"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "[アップデート] 週末コンテンツ「Tasty Table Time」レギュラーシーズン開催のご案内",
+     "summary": "トリックカル リバイブの週末コンテンツ「Tasty Table Time」レギュラーシーズンが始まります。使徒のお客様の注文に合わせて料理を作り、営業累積スコアに応じた等級別報酬を獲得できます。今シーズンからはランキング報酬から累積スコア制のシェフ等級報酬に変更されます。",
+     "highlights": [
+      "進行条件：スパイシー（または甘口）3-7クリアで有効化",
+      "進行期間：01/01(金) 12:00 ～ 01/04(月) 04:00",
+      "報酬獲得方式の変更：ランキング報酬から営業累積スコアに応じたシェフ等級報酬に変更",
+      "シェフ等級の新設：皿洗い担当、一人前のスーシェフ、モシュランシェフ等級を追加",
+      "モシュランシェフ達成時にレストランマスター名前飾りを獲得可能",
+      "Google Play Games PCクライアントでのキーボード操作に対応"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "[更新] 周末内容「美味餐桌时间」常规赛季开启",
+     "summary": "《Trickcal Revive》周末内容“美味餐桌时间”常规赛季即将开启。使徒们将作为制作料理的客人，向成为埃利亚斯最伟大厨师的目标发起挑战；现在奖励将根据累计销售额积分发放，而非根据排名发放。请确认1月开始的活动日程及全新厨师段位奖励。",
+     "highlights": [
+      "参与条件：通关 Mild 3-7 后激活",
+      "活动时间：01/01 (周五) 12:00 ~ 01/04 (周一) 04:00",
+      "奖励系统调整：从基于排名的奖励变更为根据累计销售积分发放的厨师段位奖励",
+      "新增厨师段位：新增洗碗工、称职的副主厨、Moshlin Chef",
+      "达成 Moshlin Chef 即可获得餐厅大师称号装饰",
+      "通过 Google Play Games PC 客户端支持 PC 键盘操作"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "[Atualização] Abertura da Temporada Regular do Conteúdo de Fim de Semana 「Tasty Table Time」",
+     "summary": "A temporada regular do conteúdo de fim de semana 'Tasty Table Time' está abrindo em Trickcal Revive. Os jogadores ajudarão a gerenciar o restaurante fazendo pratos para os apóstolos e ganharão recompensas com base na pontuação acumulada de vendas. A partir desta temporada, o sistema de recompensa foi alterado de ranking para pontuação acumulada de vendas por tiers de chef.",
+     "highlights": [
+      "Condição: Concluir o estágio 3-7 do modo suave para ativar",
+      "Período do Evento: 01/01 (Sex) 12:00 ~ 01/04 (Seg) 04:00",
+      "Mudança na Recompensa: De recompensa por ranking para tiers de chef baseados em pontuação acumulada",
+      "Novos Tiers de Chef: Adicionados Auxiliar de Lavagem, Sous Chef Competente e Chef Moshlin",
+      "Alcançar o tier Chef Moshlin concede a decoração de nome Mestre do Restaurante",
+      "Suporte a controles de teclado via cliente para PC do Google Play Games"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
+   "gid": "trickcal:8642228",
+   "appid": "trickcal",
+   "game": "트릭컬 리바이브",
+   "date": 1798617635,
+   "url": "https://game.naver.com/lounge/Trickcal/board/detail/8642228",
+   "origTitle": "[업데이트] 12월 31일(목) 업데이트 예정 내역 안내",
+   "img": "https://nng-phinf.pstatic.net/MjAyNjEyMzBfMTQy/MDAxNzk4NjE1MzU0NjMw.g8KUsjCE3Nb-V_QrSABLCqsHf5-qy9abC3WyZ6Hisggg.mEI_qC3vRUSfXLkVq91K443djA4iGetvwUL7svf6xAsg.PNG/2_2.png",
+   "title": "12월 31일(목) 업데이트 예정 내역 안내",
+   "summary": "트릭컬 리바이브가 12월 31일(목) 업데이트를 통해 신규 테마극장과 아르엘 픽업 등 다양한 이벤트와 콘텐츠 확장을 진행합니다. 클론 팩토리 보상 사도 증명서 목록 변경, 펫 심부름 지역 개편, 승자의 줘팸터 개편 및 신규 시즌 시작, 모여라 사도 및 스킬 최대 레벨 확장 등이 적용됩니다.",
+   "highlights": [
+    "클론 팩토리 보상 사도 증명서 목록 변경",
+    "평일 농장 펫 심부름 지역이 '마녀 왕국'으로 변경",
+    "승자의 줘팸터 신규 정규 시즌 시작 및 엘다인 덱 제한 폐지, 고학년 스킬 사용 가능",
+    "모여라 사도 최대 레벨 확장 (99 → 200레벨)",
+    "사도 스킬 최대 레벨 확장 (13 → 15레벨)",
+    "신규 줘팸체 고르기 기능 및 슈가 프리 던전 15단계 확장"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "리츠 사도의 강화 공격이 특정 상황에서 비정상 동작하는 현상 수정",
+    "미로 사도 [뽀드득 첫걸음] 사복 착용 중 상호작용 시 일부 모션이 비정상적으로 노출되는 현상 수정",
+    "일부 스토리 연출이 어색한 현상 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "December 31 (Thu) Scheduled Update Details",
+     "summary": "Trickcal Re:Dive is updating on Thursday, December 31 with new theme theaters, Arle's pick-up, and various content expansions. Updates include changes to Clone Factory rewards, pet errand region changes, Arena revamp and new season, and level cap increases for Apostles and skills.",
+     "highlights": [
+      "Changed Clone Factory reward Apostle certificates",
+      "Weekday Farm pet errand region changed to 'Witch Kingdom'",
+      "Arena new regular season starts, removing Eldain deck limits and enabling High-Grade skills",
+      "Gather Apostles max level expanded (99 -> 200)",
+      "Apostle skill max level expanded (13 -> 15)",
+      "Added 'Jopam-che' font customization and expanded Sugar Free Dungeon to stage 15"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed an issue where Ritz's enhanced attack operated abnormally in certain situations",
+      "Fixed an issue where some motions displayed abnormally during interactions while Miro was wearing the [Squishy First Step] casual outfit",
+      "Fixed awkward storytelling direction in some stories"
+     ]
+    },
+    "ja": {
+     "title": "12月31日(木)アップデート予定内容のご案内",
+     "summary": "トリックスカル：リバイブは12月31日(木)のアップデートを通じて、新しいテーマ劇場やアリエルピックアップなど、様々なイベントやコンテンツ拡張を実施します。クローンファクトリー報酬の変更、ペットおつかい地域の改編、PvPの改編および新シーズン開始、使徒やスキルの最大レベル拡張などが適用されます。",
+     "highlights": [
+      "クローンファクトリー報酬の使徒証明書リストの変更",
+      "平日の農場ペットのおつかい地域が「魔女王国」に変更",
+      "PvP勝者のジョパムチェ新規レギュラーシーズン開始、エルダインデッキ制限の撤廃、高学年スキルの使用が可能に",
+      "集まれ使徒の最大レベル拡張（99 → 200レベル）",
+      "使徒スキルの最大レベル拡張（13 → 15レベル）",
+      "新規「ジョパムチェ」フォント選択機能の追加とシュガーフリーダンジョンが15段階に拡張"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "リツの強化攻撃が特定の状況で異常動作する現象を修正",
+      "ミロの[もちもち一歩]私服着用中のインタラクション時に一部モーションが異常に露出する現象を修正",
+      "一部のストーリー演出が不自然な現象を修正"
+     ]
+    },
+    "zh": {
+     "title": "12月31日（周四）更新预计内容公告",
+     "summary": "Trickcal Re:Dive 将于12月31日（周四）通过更新进行全新主题剧场、阿丽尔UP招募等各种活动及内容扩展。更新内容包括克隆工厂奖励信物变更、宠物差遣地区改版、pvp优胜者之战新赛季开启、全体使徒及技能等级上限扩展等。",
+     "highlights": [
+      "克隆工厂奖励使徒信物列表变更",
+      "平日农场宠物差遣地区变更为“魔女王国”",
+      "pvp优胜者之战全新正规赛季开启，解除伊甸园队伍限制并可使用高年级技能",
+      "聚集吧使徒最大等级扩展（99级 → 200级）",
+      "使徒技能最大等级扩展（13级 → 15级）",
+      "新增字体自定义功能及无糖地下城扩展至15阶段"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了莉兹的强化攻击在特定情况下异常运作的现象",
+      "修复了米罗穿着[滑溜溜的第一步]便服进行互动时部分动作异常显示的现象",
+      "修复了部分剧情演出显得生硬的现象"
+     ]
+    },
+    "pt": {
+     "title": "Detalhes da Atualização Agendada de 31 de Dezembro (Qui)",
+     "summary": "Trickcal Re:Dive trará uma atualização na quinta-feira, 31 de dezembro, com novos teatros temáticos, o pick-up da Arle e várias expansões de conteúdo. As atualizações incluem mudanças nas recompensas da Fábrica de Clones, alterações na região de recados de pets, reformulação da Arena com nova temporada, e aumento no limite de nível para Apóstolos e habilidades.",
+     "highlights": [
+      "Alteração nos certificados de Apóstolos de recompensa da Fábrica de Clones",
+      "Região de recados de pets da Fazenda dos Dias de Semana alterada para 'Reino das Bruxas'",
+      "Início da nova temporada regular da Arena, remoção do limite de baralho Eldain e liberação de habilidades do último ano",
+      "Expansão do nível máximo de Reúnam-se, Apóstolos (99 -> nível 200)",
+      "Expansão do nível máximo das habilidades dos Apóstolos (13 -> nível 15)",
+      "Adição da função de escolha de fonte de texto e expansão da Masmorra Sem Açúcar para o estágio 15"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um problema em que o ataque aprimorado de Ritz funcionava de forma anormal em certas situações",
+      "Corrigido um problema em que algumas animações eram exibidas incorretamente durante interações enquanto Miro usava a roupa casual [Primeiro Passo Fofinho]",
+      "Corrigida a direção de enredo estranha em algumas histórias"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463777065",
    "appid": 2139460,
    "game": "원스 휴먼",
@@ -69187,7 +69379,7 @@
    }
   }
  ],
- "updated": 1798617416027,
+ "updated": 1798617733664,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
