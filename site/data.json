@@ -1,6 +1,78 @@
 {
  "items": [
   {
+   "gid": "1852363463776626",
+   "appid": 4732690,
+   "game": "명일방주: 엔드필드",
+   "date": 1798597816,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463776626",
+   "origTitle": "Arknights: Endfield [The Pallid's End] Version DEV Comm",
+   "ev": {
+    "s": 1799280000,
+    "e": null
+   },
+   "title": "버전 2.0 [백색의 종말]: 개발자 통신",
+   "summary": "명일방주: 엔드필드 출시 1주년을 맞아 버전 2.0 [백색의 종말]이 2027년 1월 7일에 출시됩니다. 이번 업데이트를 통해 백악의 개척지(집소시아) 지역에서 새로운 모험의 장이 시작됩니다.",
+   "highlights": [
+    "출시 1주년 기념 버전 2.0 [백색의 종말] 공개",
+    "2027년 1월 7일 업데이트 예정",
+    "백악의 개척지(집소시아) 지역의 새로운 스토리 및 콘텐츠 추가"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Version 2.0 [The Pallid's End]: DEV Comm",
+     "summary": "As the 1st anniversary of Arknights: Endfield approaches, Version 2.0 [The Pallid's End] is scheduled to launch on Jan. 7, 2027. This update will open a brand-new chapter of the journey in the Cretaceous Frontiers (Gypsosia) region.",
+     "highlights": [
+      "Announcement of Version 2.0 [The Pallid's End] for the 1st anniversary",
+      "Scheduled to launch on Jan. 7, 2027",
+      "New chapter and content in the Cretaceous Frontiers (Gypsosia) region"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "Ver.2.0「白き終焉」：開発者通信",
+     "summary": "『アークナイツ：エンドフィールド』の正式リリースからまもなく1周年を迎え、2027年1月7日にVer.2.0「白き終焉」が実装されます。これにより、白亜のフロンティア（ジプソシア）エリアで新たな旅の章が始まります。",
+     "highlights": [
+      "1周年記念のVer.2.0「白き終焉」を発表",
+      "2027年1月7日にリリース予定",
+      "白亜のフロンティア（ジプソシア）エリアでの新しい冒険の追加"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "2.0版本【苍白终末】：开发组通信",
+     "summary": "《明方舟：终末地》即将迎来上线一周年，2.0版本【苍白终末】将于2027年1月7日正式推出。届时，一段全新的旅程将在白垩前线（吉普索西亚）地区拉开序幕。",
+     "highlights": [
+      "一周年2.0版本【苍白终末】公开",
+      "将于2027年1月7日上线",
+      "白垩前线（吉普索西亚）地区全新内容与篇章"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Versão 2.0 [O Fim Pálido]: Com. de Desenvolvimento",
+     "summary": "Com a proximidade do 1º aniversário de Arknights: Endfield, a Versão 2.0 [O Fim Pálido] será lançada em 7 de jan. de 2027. Com isso, um novo capítulo da jornada começará na região das Fronteiras Cretáceas (Gypsosia).",
+     "highlights": [
+      "Anúncio da Versão 2.0 [O Fim Pálido] para o 1º aniversário",
+      "Lançamento agendado para 7 de jan. de 2027",
+      "Novo capítulo e conteúdo na região das Fronteiras Cretáceas (Gypsosia)"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1852363463775880",
    "appid": 322330,
    "game": "돈스타브 투게더",
@@ -56651,7 +56723,7 @@
    }
   }
  ],
- "updated": 1798578141082,
+ "updated": 1798597910731,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
