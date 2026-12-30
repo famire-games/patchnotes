@@ -33433,8 +33433,8 @@
      "title": "13.2a Hotfix",
      "summary": "The Eternal Return 13.2a hotfix has been released. You can update by restarting the game client. This hotfix primarily addresses bugs such as UI and tooltip errors.",
      "highlights": [
-      "Meisa's subject records now display correctly",
-      "Meisa release collection's Oopsie icon and emoticon display correctly",
+      "Meissa's Test Subject Record now displays correctly",
+      "The Meissa Oopsie icon and emote images in Meissa's Release Collection now display correctly",
       "Collection reward popups now display the correct collection name",
       "Holy Water tooltip correctly displays defense increase values"
      ],
@@ -48385,7 +48385,7 @@
    "i18n": {
     "en": {
      "title": "Keep Up With Mitya! Event Results",
-     "summary": "The Genshin Impact 'Keep Up With Mitya!' event has concluded and results have been announced. Participants will receive rewards such as Guide to Kindling, Crystal Parasol Mushroom, and Energy Supplement, with a chance to win Primogems.",
+     "summary": "The Genshin Impact 'Keep Up With Mitya!' event has concluded and results have been announced. Participants will receive rewards such as Guide to Charity, Kristallfold, and \"Energy-Replenishing Meal\", with a chance to win Primogems.",
      "highlights": [
       "Keep Up With Mitya! event results announced",
       "Event rewards: Guide to Charity x3, Kristallfold x3, \"Energy-Replenishing Meal\" x3",
@@ -65319,12 +65319,12 @@
    "i18n": {
     "en": {
      "title": "Version 4.2 \"So Laughed the Masses\" Update",
-     "summary": "The Honkai: Star Rail Version 4.2 update brings the new Trailblaze Mission \"Planarcadia — So Laughed the Masses\" and new characters Silver Wolf LV.999, Evanescia, and Trailblazer (Elation). Additionally, content and system optimizations such as Currency War season expansion and Express Modification Encounters have been added.",
+     "summary": "The Honkai: Star Rail Version 4.2 update brings the new Trailblaze Mission \"Planarcadia — So Laughed the Masses\" and new characters Silver Wolf LV.999, Evanescia, and Trailblazer (Elation). Additionally, content and system optimizations such as the Currency Wars season expansion and the Express Renovation Escapade have been added.",
      "highlights": [
       "Added new Trailblaze Mission \"Planarcadia — So Laughed the Masses\"",
       "Added new 5-star characters Silver Wolf LV.999, 5-star Evanescia, and 5-star Trailblazer (Elation)",
       "Added new fields Seafeld City and Seafeld TV Tower",
-      "Expanded the \"Currency War • Zero-Sum Game\" season and integrated cycle scores",
+      "Expanded the \"Currency Wars: Zero-Sum Game\" season and integrated cycle scores",
       "Added the 'Express Renovation Escapade' (display and gaming areas in the Trailblazer's room, a Co-Op Party Car, etc.)",
       "Added Relic preset set saving feature and automatic consumable recovery feature"
      ],
@@ -69045,7 +69045,7 @@
    }
   }
  ],
- "updated": 1798612745062,
+ "updated": 1798613075377,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
