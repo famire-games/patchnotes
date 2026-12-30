@@ -37478,13 +37478,13 @@
    "manual": true,
    "i18n": {
     "en": {
-     "title": "Hearthstone 37.2 Patch Preview — Battlegrounds Season 15: Twisted Empire",
-     "summary": "Battlegrounds Season 15 begins on December 1 with the 37.2 patch. Three new keywords and two new heroes are added, the Timewarp Tavern returns, and Trinkets are removed for this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change)",
+     "title": "Hearthstone 37.2 Patch Preview — Battlegrounds Season 15: Warped Empire",
+     "summary": "Battlegrounds Season 15 begins on December 1 with the 37.2 patch. Three new keywords and two new heroes are added, the Timewarped Tavern returns, and Trinkets are removed for this season. A limited-time 2v2 Tavern Brawl will also be held. (Based on the official preview; final content is subject to change)",
      "highlights": [
-      "Battlegrounds Season 15 'Twisted Empire' begins December 1, Battlegrounds Rating reset",
-      "New Keywords: Sturdy (takes half damage when attacked), Quest (grants a one-time reward upon completion), Elemental Origin (Tavern Spells that synergize well with Elementals)",
-      "New Heroes: Eternus, Boss Vaneasa (Hero Power 'Sharpened Strategy')",
-      "Timewarp Tavern returns: Purchase special cards using Chronum on turns 6 and 9",
+      "Battlegrounds Season 15 'Warped Empire' begins December 1, Battlegrounds Rating reset",
+      "New Keywords: Resilient (takes half damage when attacked), Mission (grants a one-time reward upon completion), Elemental Invocation (Tavern spells that synergize well with Elementals)",
+      "New Heroes: Eternus, Vanessa the Ringleader (Hero Power 'Strategic Edge')",
+      "Timewarped Tavern returns: Purchase special cards using Chronum on turns 6 and 9",
       "Trinkets rotated out, Stealth keyword removed from bonus pool",
       "Limited-time 2v2 Tavern Brawl"
      ],
@@ -69045,7 +69045,7 @@
    }
   }
  ],
- "updated": 1798613198593,
+ "updated": 1798613238128,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
