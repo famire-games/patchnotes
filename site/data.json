@@ -1,6 +1,84 @@
 {
  "items": [
   {
+   "gid": "1852363463776708",
+   "appid": 1203220,
+   "game": "나라카: 블레이드포인트",
+   "date": 1798600351,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463776708",
+   "origTitle": "ALPENGLOW SEASON IS LIVE NOW! CHECK WHAT’S NEW THIS TIME",
+   "title": "알펜글로우 시즌 업데이트: 협객의 시련 및 신규 콘텐츠 출시",
+   "summary": "나라카: 블레이드포인트에 알펜글로우 시즌과 협객의 시련 업데이트가 적용되었습니다. 전장의 흐름을 바꿀 신규 메커니즘 '이동하는 암역'과 '꽃정령의 우물'이 추가되었으며, 나라카 x 소울랜드 콜라보레이션도 함께 시작됩니다.",
+   "highlights": [
+    "신규 전장 메커니즘 '이동하는 암역' 및 '꽃정령의 우물' 추가",
+    "신규 한정 매치 내 도전 '바람추적자 리더보드' 도입",
+    "나라카 x 소울랜드 콜라보레이션 진행",
+    "알펜글로우 시즌 보물 두루마리 및 리갈 보물 출시",
+    "관전 카메라 및 동맹 제안 시스템 개선"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Alpenglow Season Update: Herald's Trial and New Content Release",
+     "summary": "The Alpenglow Season and Herald's Trial update is now live in NARAKA: BLADEPOINT. Experience new match mechanics like Shifting Shadow Corruption and Bloom Spirit Wells, alongside the NARAKA x Soul Land crossover.",
+     "highlights": [
+      "Added new match mechanics Shifting Shadow Corruption and Bloom Spirit Well",
+      "Introduced Windchaser Leaderboard limited in-match challenge",
+      "NARAKA x Soul Land crossover event is now available",
+      "Released new Alpenglow Season Treasure Scroll and Regal Treasure",
+      "Optimized spectator camera, Rift Dealer marking, and alliance proposals"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "アルペングローシーズンアップデート：ヘラルドの試練と新コンテンツ登場",
+     "summary": "『NARAKA: BLADEPOINT』にアルペングローシーズンおよびヘラルドの試練アップデートが実装されました。戦局を変える新ギミック「移動する陰気な浸食」や「開花の精霊の井戸」が追加され、「NARAKA × 斗羅大陸」コラボも開催されます。",
+     "highlights": [
+      "新ギミック「移動する陰気な浸食」と「開花の精霊の井戸」を追加",
+      "新マッチ内限定チャレンジ「風追いのリーダーボード」を導入",
+      "『NARAKA × 斗羅大陸』コラボレーションを開催",
+      "新アルペングローシーズン宝物巻物およびリーガル宝物を実装",
+      "観戦カメラや裂け目の商人のマーキング、同盟提案システムを最適化"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "微光赛季更新：群雄试炼与全新内容上线",
+     "summary": "《永劫无间》现已推出微光赛季与群雄试炼更新。战场中加入了全新的“流转暗域”与“灵花井”机制，同时开启了《永劫无间》×《斗罗大陆》联动内容。",
+     "highlights": [
+      "新增战场机制“流转暗域”与“灵花井”",
+      "推出全新局内限时挑战“追风者排行榜”",
+      "正式开启《永劫无间》×《斗罗大陆》联动合作",
+      "上架全新微光赛季宝卷与玲珑宝箱",
+      "优化观战视角、裂隙商贩标记及结盟提议系统"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização da Temporada Alpenglow: Prova do Arauto e Novos Conteúdos",
+     "summary": "A atualização da Temporada Alpenglow e Prova do Arauto já está disponível em NARAKA: BLADEPOINT. Conheça as novas mecânicas de partida como Corrupção Sombria Deslocada e Poço do Espírito de Flores, além do crossover de NARAKA x Soul Land.",
+     "highlights": [
+      "Adicionadas as novas mecânicas de partida Corrupção Sombria Deslocada e Poço do Espírito de Flores",
+      "Introduzido o novo desafio de partida limitadas Tabela de Líderes Caçador de Ventos",
+      "Crossover NARAKA x Soul Land disponível agora",
+      "Lançamento do Pergaminho de Tesouro da Temporada Alpenglow e Tesouro Régio",
+      "Otimizações na câmera de espectador, marcação do Mercador da Fenda e propostas de aliança"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1852363463776670",
    "appid": 2646460,
    "game": "소울마스크",
@@ -74,6 +152,117 @@
       "Corrigido um problema onde membros da tribo designados para Implantação Rápida no modo solo apareciam em arquivos de salvamento",
       "Corrigido um problema onde a designação de membros da tribo causava o mau funcionamento da Implantação Rápida",
       "Corrigido um problema onde inimigos de invasão podiam nascer no subsolo"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1852363463776664",
+   "appid": 389430,
+   "game": "나이트 온라인",
+   "date": 1798599171,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463776664",
+   "origTitle": "[Patch Notes] December 29th 2026",
+   "maint": {
+    "s": 1798502400,
+    "e": null
+   },
+   "ev": {
+    "s": 1798502400,
+    "e": 1800921600
+   },
+   "title": "12월 29일 2026 패치 노트: 로바 보스 이벤트 및 시스템 변경 사항",
+   "summary": "2026년 12월 29일 패치를 통해 로바 보스 이벤트가 시작되었으며 리카오 보스 이벤트가 종료되었습니다. 또한 우룩 블레이드, 우룩 트론, 사티로스 몬스터의 리스폰 시간이 무작위로 조정되고 다양한 시스템 변경 및 버그가 수정되었습니다.",
+   "highlights": [
+    "로바 보스 이벤트 시작 (4주간 진행, 3시간마다 리스폰)",
+    "우룩 블레이드, 우룩 트론, 사티로스 몬스터 리스폰 시간 무작위 조정",
+    "Frog? Princess? 퀘스트 보상이 다라키 사령관의 휘장으로 변경",
+    "다크 나이트 크로스보우 스킬 설명 중 'Fear'가 'Melee Fear'로 수정",
+    "키보드 단축키 설정에 '가장 가까운 타겟 선택 2' 옵션 추가",
+    "킹 상태 캐릭터 전용 윙 오브 골드 이글 모델 업데이트"
+   ],
+   "buffs": [],
+   "nerfs": [
+    "케쿤, 케쿤 워리어, 케쿤 캡틴 몬스터의 드랍률 감소"
+   ],
+   "fixes": [
+    "신규 클랜 생성 시 잘못된 클랜 문장이 표시되던 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "December 29th 2026 Patch Notes: Lobo Boss Event and System Changes",
+     "summary": "The December 29th, 2026 patch introduces the Ronark Land Bowl Lobo Boss Event while ending the Lycaon Boss event. Various system updates include randomized respawn times for specific monsters, quest reward changes, and bug fixes.",
+     "highlights": [
+      "Ronark Land Bowl Lobo Boss Event started (4 weeks, spawns every 3 hours)",
+      "Respawn times of Uruk Blade, Uruk Tron, and Satiros monsters adjusted randomly",
+      "Frog? Princess? quest reward changed to Draki Commander's Insignia",
+      "Dark Knight Crossbow skill description updated from Fear to Melee Fear",
+      "Select Nearest Target 2 option added to keyboard shortcut settings",
+      "Wing of Gold Eagle model updated for King status characters"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "Drop rates of Kecoon, Kecoon Warrior, and Kecoon Captain monsters reduced"
+     ],
+     "fixes": [
+      "Fixed an issue where an incorrect clan emblem was displayed when creating a new clan"
+     ]
+    },
+    "ja": {
+     "title": "2026年12月29日パッチノート：ロボボスイベントとシステム変更",
+     "summary": "2026年12月29日のパッチにより、ロナル크 랜드 ボ울 ロボボスイベントが開始され、リカオンボスイベントが終了しました。ウ룩ブレイド、우룩트론、サ티로スモンスターの再出現時間がランダムに調整され、様々なシステム修正が行われました。",
+     "highlights": [
+      "ロナル크 랜드 ボ울 ロボボスイベント開始（4週間、3時間ごとにスポーン）",
+      "ウ룩ブレイド、우룩트론、サ티로스モンスターの再出現時間がランダムに変更",
+      "Frog? Princess? クエストの報酬がドラ키 コマンダーのインシグニアに変更",
+      "ダークナイトクロスボウのスキル説明の「Fear」を「Melee Fear」に変更",
+      "キーボードショートカット設定に「一番近いターゲットを選択 2」オプションを追加",
+      "キング状態キャラクターの「Wing of Gold Eagle」モデルを更新"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "ケ쿤、ケ쿤 워리어、ケ쿤 캡틴モンスターのドロップ率を減少"
+     ],
+     "fixes": [
+      "新しいクランを作成する際に誤ったクランエンブレムが表示される不具合を修正"
+     ]
+    },
+    "zh": {
+     "title": "2026年12月29日补丁说明：洛博Boss活动与系统变更",
+     "summary": "2026年12月29日更新推出了罗纳克土地碗洛博Boss活动，并结束了莱卡恩Boss活动。同时调整了乌鲁克刀锋、乌鲁克巨魔和萨蒂罗斯怪物的刷新时间，更改了部分任务奖励并修复了错误。",
+     "highlights": [
+      "罗纳克土地碗洛博Boss活动开启（为期4周，每3小时刷新一次）",
+      "乌鲁克刀锋、乌鲁克巨魔和萨蒂罗斯怪物的刷新时间调整为随机",
+      "Frog? Princess? 任务奖励更改为德拉基指挥官徽章",
+      "黑暗骑士十字弓技能描述中的“恐惧”更新为“近战恐惧”",
+      "键盘快捷键设置中添加了“选择最近目标 2”选项",
+      "更新了国王状态角色的“黄金之鹰之翼”模型"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "减少了凯昆、凯昆战士和凯昆队长怪物的掉落率"
+     ],
+     "fixes": [
+      "修复了创建新 clan 时显示错误 clan 徽章的问题"
+     ]
+    },
+    "pt": {
+     "title": "Notas do Patch de 29 de Dezembro de 2026: Evento do Chefe Lobo e Mudanças no Sistema",
+     "summary": "O patch de 29 de dezembro de 2026 traz o início do evento do Chefe Lobo em Ronark Land Bowl e o encerramento do evento do Chefe Lycaon. Várias atualizações de sistema foram aplicadas, incluindo tempos de reaparecimento aleatórios para monstros específicos e correções de bugs.",
+     "highlights": [
+      "Evento do Chefe Lobo em Ronark Land Bowl iniciado (4 semanas, reaparece a cada 3 horas)",
+      "Tempos de reaparecimento dos monstros Uruk Blade, Uruk Tron e Satiros ajustados para aleatórios",
+      "Recompensa da missão Frog? Princess? alterada para Insígnia do Comandante Draki",
+      "Descrição da habilidade Dark Knight Crossbow atualizada de Fear para Melee Fear",
+      "Opção Select Nearest Target 2 adicionada às configurações de atalhos de teclado",
+      "Modelo da Wing of Gold Eagle atualizado para personagens com status de Rei"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "Taxas de drop dos monstros Kecoon, Kecoon Warrior e Kecoon Captain reduzidas"
+     ],
+     "fixes": [
+      "Corrigido um problema em que um emblema de clã incorreto era exibido ao criar um novo clã"
      ]
     }
    }
@@ -56874,7 +57063,7 @@
    }
   }
  ],
- "updated": 1798599746924,
+ "updated": 1798600607023,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",

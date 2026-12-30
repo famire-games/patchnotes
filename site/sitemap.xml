@@ -1,13 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://patchworkgg.com/</loc><lastmod>2026-12-30T03:02:26.924Z</lastmod></url>
-  <url><loc>https://patchworkgg.com/board</loc><lastmod>2026-12-30T03:02:26.924Z</lastmod></url>
-  <url><loc>https://patchworkgg.com/about</loc><lastmod>2026-12-30T03:02:26.924Z</lastmod></url>
-  <url><loc>https://patchworkgg.com/info</loc><lastmod>2026-12-30T03:02:26.924Z</lastmod></url>
-  <url><loc>https://patchworkgg.com/lol</loc><lastmod>2026-12-30T03:02:26.924Z</lastmod></url>
-  <url><loc>https://patchworkgg.com/hs</loc><lastmod>2026-12-30T03:02:26.924Z</lastmod></url>
-  <url><loc>https://patchworkgg.com/pkc</loc><lastmod>2026-12-30T03:02:26.924Z</lastmod></url>
-  <url><loc>https://patchworkgg.com/privacy</loc><lastmod>2026-12-30T03:02:26.924Z</lastmod></url>
+  <url><loc>https://patchworkgg.com/</loc><lastmod>2026-12-30T03:16:47.023Z</lastmod></url>
+  <url><loc>https://patchworkgg.com/board</loc><lastmod>2026-12-30T03:16:47.023Z</lastmod></url>
+  <url><loc>https://patchworkgg.com/about</loc><lastmod>2026-12-30T03:16:47.023Z</lastmod></url>
+  <url><loc>https://patchworkgg.com/info</loc><lastmod>2026-12-30T03:16:47.023Z</lastmod></url>
+  <url><loc>https://patchworkgg.com/lol</loc><lastmod>2026-12-30T03:16:47.023Z</lastmod></url>
+  <url><loc>https://patchworkgg.com/hs</loc><lastmod>2026-12-30T03:16:47.023Z</lastmod></url>
+  <url><loc>https://patchworkgg.com/pkc</loc><lastmod>2026-12-30T03:16:47.023Z</lastmod></url>
+  <url><loc>https://patchworkgg.com/privacy</loc><lastmod>2026-12-30T03:16:47.023Z</lastmod></url>
+  <url><loc>https://patchworkgg.com/p/1852363463776708</loc><lastmod>2026-12-30T03:12:31.000Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/p/1852363463776708"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/p/1852363463776708"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/p/1852363463776708"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/p/1852363463776708"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/p/1852363463776708"/>
+  </url>
+  <url><loc>https://patchworkgg.com/ko/p/1852363463776708</loc><lastmod>2026-12-30T03:12:31.000Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/p/1852363463776708"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/p/1852363463776708"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/p/1852363463776708"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/p/1852363463776708"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/p/1852363463776708"/>
+  </url>
+  <url><loc>https://patchworkgg.com/ja/p/1852363463776708</loc><lastmod>2026-12-30T03:12:31.000Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/p/1852363463776708"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/p/1852363463776708"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/p/1852363463776708"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/p/1852363463776708"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/p/1852363463776708"/>
+  </url>
+  <url><loc>https://patchworkgg.com/zh/p/1852363463776708</loc><lastmod>2026-12-30T03:12:31.000Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/p/1852363463776708"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/p/1852363463776708"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/p/1852363463776708"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/p/1852363463776708"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/p/1852363463776708"/>
+  </url>
+  <url><loc>https://patchworkgg.com/pt/p/1852363463776708</loc><lastmod>2026-12-30T03:12:31.000Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/p/1852363463776708"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/p/1852363463776708"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/p/1852363463776708"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/p/1852363463776708"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/p/1852363463776708"/>
+  </url>
   <url><loc>https://patchworkgg.com/p/1852363463776670</loc><lastmod>2026-12-30T02:55:25.000Z</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/p/1852363463776670"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/p/1852363463776670"/>
@@ -42,6 +77,41 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/p/1852363463776670"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/p/1852363463776670"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/p/1852363463776670"/>
+  </url>
+  <url><loc>https://patchworkgg.com/p/1852363463776664</loc><lastmod>2026-12-30T02:52:51.000Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/p/1852363463776664"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/p/1852363463776664"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/p/1852363463776664"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/p/1852363463776664"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/p/1852363463776664"/>
+  </url>
+  <url><loc>https://patchworkgg.com/ko/p/1852363463776664</loc><lastmod>2026-12-30T02:52:51.000Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/p/1852363463776664"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/p/1852363463776664"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/p/1852363463776664"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/p/1852363463776664"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/p/1852363463776664"/>
+  </url>
+  <url><loc>https://patchworkgg.com/ja/p/1852363463776664</loc><lastmod>2026-12-30T02:52:51.000Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/p/1852363463776664"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/p/1852363463776664"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/p/1852363463776664"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/p/1852363463776664"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/p/1852363463776664"/>
+  </url>
+  <url><loc>https://patchworkgg.com/zh/p/1852363463776664</loc><lastmod>2026-12-30T02:52:51.000Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/p/1852363463776664"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/p/1852363463776664"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/p/1852363463776664"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/p/1852363463776664"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/p/1852363463776664"/>
+  </url>
+  <url><loc>https://patchworkgg.com/pt/p/1852363463776664</loc><lastmod>2026-12-30T02:52:51.000Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/p/1852363463776664"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/p/1852363463776664"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/p/1852363463776664"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/p/1852363463776664"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/p/1852363463776664"/>
   </url>
   <url><loc>https://patchworkgg.com/p/1852363463776626</loc><lastmod>2026-12-30T02:30:16.000Z</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/p/1852363463776626"/>
@@ -18071,6 +18141,41 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/p/hsr_114240"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/p/hsr_114240"/>
   </url>
+  <url><loc>https://patchworkgg.com/g/steam-1203220</loc><lastmod>2026-12-30T03:12:31.000Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/g/steam-1203220"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/g/steam-1203220"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/g/steam-1203220"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/g/steam-1203220"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/g/steam-1203220"/>
+  </url>
+  <url><loc>https://patchworkgg.com/ko/g/steam-1203220</loc><lastmod>2026-12-30T03:12:31.000Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/g/steam-1203220"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/g/steam-1203220"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/g/steam-1203220"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/g/steam-1203220"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/g/steam-1203220"/>
+  </url>
+  <url><loc>https://patchworkgg.com/ja/g/steam-1203220</loc><lastmod>2026-12-30T03:12:31.000Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/g/steam-1203220"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/g/steam-1203220"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/g/steam-1203220"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/g/steam-1203220"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/g/steam-1203220"/>
+  </url>
+  <url><loc>https://patchworkgg.com/zh/g/steam-1203220</loc><lastmod>2026-12-30T03:12:31.000Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/g/steam-1203220"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/g/steam-1203220"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/g/steam-1203220"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/g/steam-1203220"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/g/steam-1203220"/>
+  </url>
+  <url><loc>https://patchworkgg.com/pt/g/steam-1203220</loc><lastmod>2026-12-30T03:12:31.000Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/g/steam-1203220"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/g/steam-1203220"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/g/steam-1203220"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/g/steam-1203220"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/g/steam-1203220"/>
+  </url>
   <url><loc>https://patchworkgg.com/g/steam-2646460</loc><lastmod>2026-12-30T02:55:25.000Z</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/g/steam-2646460"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/g/steam-2646460"/>
@@ -18105,6 +18210,41 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/g/steam-2646460"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/g/steam-2646460"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/g/steam-2646460"/>
+  </url>
+  <url><loc>https://patchworkgg.com/g/steam-389430</loc><lastmod>2026-12-30T02:52:51.000Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/g/steam-389430"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/g/steam-389430"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/g/steam-389430"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/g/steam-389430"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/g/steam-389430"/>
+  </url>
+  <url><loc>https://patchworkgg.com/ko/g/steam-389430</loc><lastmod>2026-12-30T02:52:51.000Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/g/steam-389430"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/g/steam-389430"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/g/steam-389430"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/g/steam-389430"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/g/steam-389430"/>
+  </url>
+  <url><loc>https://patchworkgg.com/ja/g/steam-389430</loc><lastmod>2026-12-30T02:52:51.000Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/g/steam-389430"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/g/steam-389430"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/g/steam-389430"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/g/steam-389430"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/g/steam-389430"/>
+  </url>
+  <url><loc>https://patchworkgg.com/zh/g/steam-389430</loc><lastmod>2026-12-30T02:52:51.000Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/g/steam-389430"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/g/steam-389430"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/g/steam-389430"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/g/steam-389430"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/g/steam-389430"/>
+  </url>
+  <url><loc>https://patchworkgg.com/pt/g/steam-389430</loc><lastmod>2026-12-30T02:52:51.000Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/g/steam-389430"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/g/steam-389430"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/g/steam-389430"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/g/steam-389430"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/g/steam-389430"/>
   </url>
   <url><loc>https://patchworkgg.com/g/steam-4732690</loc><lastmod>2026-12-30T02:30:16.000Z</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/g/steam-4732690"/>
@@ -18245,41 +18385,6 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/g/steam-236390"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/g/steam-236390"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/g/steam-236390"/>
-  </url>
-  <url><loc>https://patchworkgg.com/g/steam-1203220</loc><lastmod>2026-12-29T15:36:30.000Z</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/g/steam-1203220"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/g/steam-1203220"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/g/steam-1203220"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/g/steam-1203220"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/g/steam-1203220"/>
-  </url>
-  <url><loc>https://patchworkgg.com/ko/g/steam-1203220</loc><lastmod>2026-12-29T15:36:30.000Z</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/g/steam-1203220"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/g/steam-1203220"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/g/steam-1203220"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/g/steam-1203220"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/g/steam-1203220"/>
-  </url>
-  <url><loc>https://patchworkgg.com/ja/g/steam-1203220</loc><lastmod>2026-12-29T15:36:30.000Z</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/g/steam-1203220"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/g/steam-1203220"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/g/steam-1203220"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/g/steam-1203220"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/g/steam-1203220"/>
-  </url>
-  <url><loc>https://patchworkgg.com/zh/g/steam-1203220</loc><lastmod>2026-12-29T15:36:30.000Z</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/g/steam-1203220"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/g/steam-1203220"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/g/steam-1203220"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/g/steam-1203220"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/g/steam-1203220"/>
-  </url>
-  <url><loc>https://patchworkgg.com/pt/g/steam-1203220</loc><lastmod>2026-12-29T15:36:30.000Z</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/g/steam-1203220"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/g/steam-1203220"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/g/steam-1203220"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/g/steam-1203220"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/g/steam-1203220"/>
   </url>
   <url><loc>https://patchworkgg.com/g/steam-5019180</loc><lastmod>2026-12-29T10:30:27.000Z</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/g/steam-5019180"/>
@@ -19575,41 +19680,6 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/g/steam-3164330"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/g/steam-3164330"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/g/steam-3164330"/>
-  </url>
-  <url><loc>https://patchworkgg.com/g/steam-389430</loc><lastmod>2026-12-17T03:17:32.000Z</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/g/steam-389430"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/g/steam-389430"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/g/steam-389430"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/g/steam-389430"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/g/steam-389430"/>
-  </url>
-  <url><loc>https://patchworkgg.com/ko/g/steam-389430</loc><lastmod>2026-12-17T03:17:32.000Z</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/g/steam-389430"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/g/steam-389430"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/g/steam-389430"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/g/steam-389430"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/g/steam-389430"/>
-  </url>
-  <url><loc>https://patchworkgg.com/ja/g/steam-389430</loc><lastmod>2026-12-17T03:17:32.000Z</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/g/steam-389430"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/g/steam-389430"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/g/steam-389430"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/g/steam-389430"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/g/steam-389430"/>
-  </url>
-  <url><loc>https://patchworkgg.com/zh/g/steam-389430</loc><lastmod>2026-12-17T03:17:32.000Z</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/g/steam-389430"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/g/steam-389430"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/g/steam-389430"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/g/steam-389430"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/g/steam-389430"/>
-  </url>
-  <url><loc>https://patchworkgg.com/pt/g/steam-389430</loc><lastmod>2026-12-17T03:17:32.000Z</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/g/steam-389430"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/g/steam-389430"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/g/steam-389430"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/g/steam-389430"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/g/steam-389430"/>
   </url>
   <url><loc>https://patchworkgg.com/g/steam-4125930</loc><lastmod>2026-12-17T01:29:52.000Z</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/g/steam-4125930"/>
@@ -21966,35 +22036,35 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/g/steam-2144740"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/g/steam-2144740"/>
   </url>
-  <url><loc>https://patchworkgg.com/games</loc><lastmod>2026-12-30T02:55:25.000Z</lastmod>
+  <url><loc>https://patchworkgg.com/games</loc><lastmod>2026-12-30T03:12:31.000Z</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/games"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/games"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/games"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/games"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/games"/>
   </url>
-  <url><loc>https://patchworkgg.com/ko/games</loc><lastmod>2026-12-30T02:55:25.000Z</lastmod>
+  <url><loc>https://patchworkgg.com/ko/games</loc><lastmod>2026-12-30T03:12:31.000Z</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/games"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/games"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/games"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/games"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/games"/>
   </url>
-  <url><loc>https://patchworkgg.com/ja/games</loc><lastmod>2026-12-30T02:55:25.000Z</lastmod>
+  <url><loc>https://patchworkgg.com/ja/games</loc><lastmod>2026-12-30T03:12:31.000Z</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/games"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/games"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/games"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/games"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/games"/>
   </url>
-  <url><loc>https://patchworkgg.com/zh/games</loc><lastmod>2026-12-30T02:55:25.000Z</lastmod>
+  <url><loc>https://patchworkgg.com/zh/games</loc><lastmod>2026-12-30T03:12:31.000Z</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/games"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/games"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/games"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://patchworkgg.com/zh/games"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://patchworkgg.com/pt/games"/>
   </url>
-  <url><loc>https://patchworkgg.com/pt/games</loc><lastmod>2026-12-30T02:55:25.000Z</lastmod>
+  <url><loc>https://patchworkgg.com/pt/games</loc><lastmod>2026-12-30T03:12:31.000Z</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://patchworkgg.com/games"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://patchworkgg.com/ko/games"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://patchworkgg.com/ja/games"/>
