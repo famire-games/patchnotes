@@ -205,7 +205,7 @@ export function timesIn(src) {
 }
 // 이벤트 · 쿠폰 날짜: 적힌 날짜(와 시각 · 시간대) → UTC ISO. 날짜만 있거나 시간대를 모르면 그날 낮 12시(UTC)로 적어, 어느 나라에서 봐도 같은 날짜로 보이게 함(쿠폰은 그날 끝)
 export function dayUTC(v, zone, src, date, last = false) {
-  const r = String(v || '').match(/(?:(\d{4}|\d{2})\s*[-/.]\s*)?(\d{1,2})\s*[-/.]\s*(\d{1,2})(?!\d)(?:[T ]+(\d{1,2}):(\d{2}))?/); if (!r || +r[2] > 12 || +r[3] > 31) return null; if (r[1]?.length === 2) r[1] = '20' + r[1];
+  const r = String(v || '').match(/(?:(\d{4}|\d{2})\s*[-/.]\s*)?(\d{1,2})\s*[-/.]\s*(\d{1,2})(?!\d)(?:[T ]+(\d{1,2}):(\d{2}))?/); if (!r || +r[2] > 12 || +r[3] > 31) return null; if (r[1]?.length === 2) r[1] = '20' + r[1]; else if (r[1] && !String(src).includes(r[1])) r[1] = ''; // 원문에 없는 해는 지어낸 것 → 올린 날에서 가까운 해
   const at = (date || Date.now() / 1000) * 1000, Y = new Date(at).getUTCFullYear(), y = +r[1] || [Y - 1, Y, Y + 1].sort((a, b) => Math.abs(Date.UTC(a, r[2] - 1, r[3]) - at) - Math.abs(Date.UTC(b, r[2] - 1, r[3]) - at))[0], d = Date.UTC(y, r[2] - 1, r[3]);
   if (r[4] !== undefined && timesIn(src).has(r[4] % 24 * 60 + +r[5])) {
     const t = d + (+r[4] * 60 + +r[5]) * 6e4; let z = zoneIn(zone, src) ? zoneHours(zone, t) : []; if (!z.length && (src.match(/[가-힣]/g) || []).length > 20 && !/server|서버/i.test(zone || '')) z = [9];
