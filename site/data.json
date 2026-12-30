@@ -1,6 +1,105 @@
 {
  "items": [
   {
+   "gid": "mabinogimobile:3614339",
+   "appid": "mabinogimobile",
+   "game": "마비노기 모바일",
+   "date": 1798621200,
+   "url": "https://forum.nexon.com/mabinogimobile/board_view?board=4559&thread=3614339",
+   "origTitle": "12/31(목) 업데이트 노트",
+   "img": "https://dszw1qtcnsa5e.cloudfront.net/community/20260623/1198e421-8b5a-4772-a5b2-410f8e0d39eb/%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8.png",
+   "title": "12/31(목) 업데이트 노트",
+   "summary": "12월 31일(목) 마비노기 모바일 업데이트를 통해 클래스 및 룬 밸런스가 조정되고 다양한 버그와 편의성이 개선되었습니다. 신년 맞이 신규 이벤트와 상품들이 추가되었습니다.",
+   "highlights": [
+    "'방어구 룬: 강철 갑각'의 폭발 조건이 '용의 문장' 지속시간 종료 시점으로 변경되었습니다.",
+    "신년 맞이 소원 해돋이, 운세 보고 가라냥, 출석, 마족 토벌 미션 이벤트가 추가되었습니다.",
+    "서버 이전 신청권 및 신규 패키지 상품이 추가되었습니다."
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "크라테야 전투 중 '어둠의 손아귀' 사용 시 화면 끊김 현상을 수정했습니다.",
+    "거인의 무덤에서 '놀 정예 전사'가 다시 나타나지 않던 임무 완료 불가 현상을 수정했습니다.",
+    "후드 코트 착용 시 피부 그래픽이 뚫고 나오는 현상을 수정했습니다.",
+    "모험가 키우기 모드 활성화 상태에서 메인 퀘스트 진행 시 검은 화면이 지속되던 현상을 수정했습니다.",
+    "'잠긴 미스틱 다이스' 개봉 시 잘못된 희귀도의 열쇠가 획득되던 현상을 수정했습니다."
+   ],
+   "i18n": {
+    "en": {
+     "title": "12/31(Thu) Update Notes",
+     "summary": "The Mabinogi Mobile update on Thursday, December 31 brings class and rune adjustments, bug fixes, and quality-of-life improvements. New New Year's events and products have also been added.",
+     "highlights": [
+      "The 'Armor Rune: Steel Carapace' explosion condition was changed to only trigger when 'Dragon Crest' ends.",
+      "New Year's celebration events such as the Wish Sunrise, Fortune Telling, Attendance, and Ashen Subjugation Mission events were added.",
+      "Server transfer tickets and new package items were added."
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed an intermittent screen stuttering or freezing issue when using 'Grasp of Darkness' during crateya battles.",
+      "Fixed an issue where the 'Gnoll Elite Warrior' in Giant's Tomb did not reappear, preventing mission completion.",
+      "Fixed a graphic glitch where skin poked through the hood and collar when wearing the Clement Iber Hooded Coat.",
+      "Fixed an issue where the screen remained black and progress was blocked during some main quests with Growing Adventurer mode active.",
+      "Fixed an issue where opening 'Locked Mystic Dice' granted keys of the wrong rarity."
+     ]
+    },
+    "ja": {
+     "title": "12/31(木) アップデートノート",
+     "summary": "12月31日(木)のMabinogi Mobileアップデートにて、クラスおよびルーンの調整、各種バグ修正、利便性の改善が行われました。新年を迎える新規イベントや商品も追加されています。",
+     "highlights": [
+      "「防具ルーン: 鋼鉄甲殻」の爆発条件が「竜の紋章」の持続時間終了時にのみ爆発するように変更されました。",
+      "新年を記念した願いの日の出、お告げを見るニャン、出席、魔族討伐ミッションイベントが追加されました。",
+      "サーバー移動申請券および新規パッケージ商品が追加されました。"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "クラテヤ戦闘進行時、「闇の手」スキルを使用すると断続的に画面が途切れたり停止する現象を修正しました。",
+      "巨人の墓で「コボルドエリート戦士」が断続的に再出現せず、任務を完了できなかった現象を修正しました。",
+      "フードコート着用時に皮膚グラフィックがフードと襟を突き抜けて表示される現象を修正しました。",
+      "冒険者育成モードを有効にしたまま一部メインクエストを進めると、黒い画面が続きゲーム進行が不可能になる現象を修正しました。",
+      "「ロックされたミスティックダイス」開封時、高級レアリティの「ミスティックダイスの鍵」が獲得される現象を修正しました。"
+     ]
+    },
+    "zh": {
+     "title": "12/31(周四) 更新公告",
+     "summary": "在12月31日（周四）的Mabinogi Mobile更新中，调整了职业与符文平衡，修复了多项Bug并进行了优化。同时推出了迎新年全新活动及商品。",
+     "highlights": [
+      "“防具符文：钢铁甲壳”的爆炸条件变更为仅在“龙之纹章”持续时间结束时才会爆炸。",
+      "新增了迎新年祈愿日出、看运势喵、签到、魔族讨伐任务等活动。",
+      "新增了服务器转移申请券及全新礼包商品。"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了在克拉特亚战斗中进行时，使用“黑暗之手”技能会导致画面间歇性卡顿或停止的现象。",
+      "修复了巨人坟墓中的“狗头人精英战士”间歇性不再出现而导致无法完成任务的现象。",
+      "修复了穿戴风衣外套时皮肤模型穿透帽兜和衣领的现象。",
+      "修复了开启冒险者培养模式进行部分主线任务时，黑屏持续导致游戏无法进行的现象。",
+      "修复了开启“上锁的神秘骰子”时错误获得高级稀有度“神秘骰子钥匙”的现象。"
+     ]
+    },
+    "pt": {
+     "title": "Notas de Atualização de 31/12 (Qui)",
+     "summary": "A atualização de Mabinogi Mobile na quinta-feira, 31 de dezembro, traz ajustes de classes e runas, correções de bugs e melhorias de qualidade de vida. Novos eventos e pacotes de Ano Novo também foram adicionados.",
+     "highlights": [
+      "A condição de explosão da 'Runa de Armadura: Carapaça de Aço' foi alterada para explodir apenas quando a duração de 'Brasão do Dragão' terminar.",
+      "Novos eventos de Ano Novo foram adicionados, incluindo o nascer do sol dos desejos, leitura de sorte, presença e missões de subjugação de demônios.",
+      "Foram adicionados o tíquete de transferência de servidor e novos pacotes de itens."
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um problema intermitente de travamento ou engasgo na tela ao usar a habilidade 'Guerra das Trevas' nas batalhas de Crateya.",
+      "Corrigido um problema onde o 'Guerreiro de Elite Gnoll' no Túmulo dos Gigantes não reaparecia, impedindo a conclusão da missão.",
+      "Corrigido um erro gráfico em que a pele atravessava o capuz e a gola ao usar o casaco com capuz.",
+      "Corrigido um problema onde a tela ficava preta continuamente e impedia o progresso ao avançar em certas missões principais com o modo de Crescimento de Aventureiro ativo.",
+      "Corrigido um problema onde a abertura de 'Dado Místico Trancado' concedia chaves com raridade incorreta."
+     ]
+    }
+   }
+  },
+  {
    "gid": "trickcal:8642235",
    "appid": "trickcal",
    "game": "트릭컬 리바이브",
@@ -69379,7 +69478,7 @@
    }
   }
  ],
- "updated": 1798618214450,
+ "updated": 1798621351231,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
