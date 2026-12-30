@@ -1,6 +1,109 @@
 {
  "items": [
   {
+   "gid": "1852363463777782",
+   "appid": 261550,
+   "game": "마운트 앤 블레이드 II: 배너로드",
+   "date": 1798629953,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463777782",
+   "origTitle": "Patch Notes - WS v1.3.8 / BL v1.5.8",
+   "title": "패치 노트 - WS v1.3.8 / BL v1.5.8",
+   "summary": "Mount & Blade II: Bannerlord의 새로운 패치 v1.3.8 및 v1.5.8이 모든 플랫폼에 배포되었습니다. 이번 업데이트는 War Sails 확장팩의 퀘스트 및 정책 관련 버그 수정과 함께, 모드 충돌 경고 개선, 전투 AI 수정, 그리고 다양한 버그 및 충돌 현상을 해결합니다.",
+   "highlights": [
+    "War Sails 확장팩 퀘스트 및 정책 오류 수정",
+    "모드 버전 불일치 충돌 시 경고 메시지 추가",
+    "돌격 명령 시 유닛 이동 및 속도 개선",
+    "포위 공격 관련 방어군 AI 버그 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "\"Free the Sea Hounds\" 퀘스트 완료 불가 현상 수정",
+    "플레이어 소유 선박의 돛이 영구적으로 파괴되던 버그 수정",
+    "사망 후 상속자 선택 불가 현상 수정",
+    "전투 장소 검사 중 발생하던 충돌 수정",
+    "최신 인텔 프로세서 장착 기기에서 전투 중 발생하던 충돌 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Patch Notes - WS v1.3.8 / BL v1.5.8",
+     "summary": "A new patch for Mount & Blade II: Bannerlord (WS v1.3.8 / BL v1.5.8) is now live across all platforms. This update introduces expansion-specific fixes for War Sails, base game quality-of-life improvements like mod-mismatch warnings, and numerous bug and crash fixes.",
+     "highlights": [
+      "Fixed War Sails expansion specific quest and policy bugs",
+      "Improved mod version mismatch crash handling with warning messages",
+      "Fixed charge order behavior and speed for close units",
+      "Fixed siege defender party AI retraction bug"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed a bug preventing the \"Free the Sea Hounds\" quest completion",
+      "Fixed a bug causing permanent destruction of ship sails after fire damage",
+      "Fixed a bug preventing heir selection after death",
+      "Fixed a crash that occurred when inspecting battle sites",
+      "Fixed a crash on newer Intel processors during battles and animated scenes"
+     ]
+    },
+    "ja": {
+     "title": "パッチノート - WS v1.3.8 / BL v1.5.8",
+     "summary": "Mount & Blade II: Bannerlordの新しいパッチv1.3.8およびv1.5.8が全プラットフォームで配信開始されました。このアップデートでは、「War Sails」拡張パックの不具合修正をはじめ、モッド競合時の警告機能の改善や、多数のバグおよびクラッシュの修正が行われています。",
+     "highlights": [
+      "「War Sails」拡張パックのクエストおよび政策の不具合を修正",
+      "モッドのバージョン不一致によるクラッシュ時の警告表示を追加",
+      "接近時の突撃命令に関するユニットの挙動と速度を改善",
+      "包囲戦の防御側部隊のAIの不具合を修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "「Free the Sea Hounds」クエストが完了できない不具合を修正",
+      "炎ダメージ後にプレイヤー所有の船の帆が永久に破壊される不具合を修正",
+      "死亡後の後継者選択ができなくなる不具合を修正",
+      "戦闘現場の調査時に発生するクラッシュを修正",
+      "一部の新しいIntel製プロセッサーでの戦闘中のクラッシュを修正"
+     ]
+    },
+    "zh": {
+     "title": "更新说明 - WS v1.3.8 / BL v1.5.8",
+     "summary": "《骑马与砍杀2：霸主》现已发布全新补丁 v1.3.8 / v1.5.8。本次更新包含了“战帆”扩展包专属的修复内容、模组不匹配警告优化、部队冲锋行为调整，以及大量的游戏错误和崩溃修复。",
+     "highlights": [
+      "修复“战帆”扩展包中的任务与政策相关错误",
+      "优化模组版本不匹配导致崩溃时的警告提示",
+      "修复敌军靠近时冲锋命令的部队移动速度与行为",
+      "修复围城防守方部队的AI撤退逻辑错误"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复“Free the Sea Hounds”任务无法完成的错误",
+      "修复战舰风帆被火烧毁后永久损毁的错误",
+      "修复角色死后无法选择继承人的错误",
+      "修复调查战场遗迹时发生的崩溃",
+      "修复在较新英特尔处理器上进行战斗时发生的崩溃"
+     ]
+    },
+    "pt": {
+     "title": "Notas da Atualização - WS v1.3.8 / BL v1.5.8",
+     "summary": "Uma nova atualização para Mount & Blade II: Bannerlord (WS v1.3.8 / BL v1.5.8) já está disponível em todas as plataformas. Esta atualização traz correções específicas para a expansão War Sails, melhorias de base como avisos para mods incompatíveis e diversas correções de bugs e falhas.",
+     "highlights": [
+      "Corrigidos bugs de missões e políticas da expansão War Sails",
+      "Melhorado o sistema de aviso para falhas de incompatibilidade de mods",
+      "Corrigido o comportamento e velocidade de ordens de carga com unidades próximas",
+      "Corrigido bug de recuo da IA de defensores em cercos"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido bug que impedia a conclusão da missão \"Free the Sea Hounds\"",
+      "Corrigido bug que destruía permanentemente as velas de navios após dano por fogo",
+      "Corrigido bug que impedia a seleção de herdeiro após a morte",
+      "Corrigido travamento ao inspecionar locais de batalha",
+      "Corrigido travamento em processadores Intel mais novos durante batalhas"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463777534",
    "appid": 3308670,
    "game": "소녀전선2: 망명",
@@ -69560,7 +69663,7 @@
    }
   }
  ],
- "updated": 1798624915218,
+ "updated": 1798632145737,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
