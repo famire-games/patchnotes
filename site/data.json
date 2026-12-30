@@ -1,6 +1,147 @@
 {
  "items": [
   {
+   "gid": "1852363463777065",
+   "appid": 2139460,
+   "game": "원스 휴먼",
+   "date": 1798614261,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463777065",
+   "origTitle": "Version 3.2.4 Update Announcement (December 30 PT)",
+   "maint": {
+    "s": 1798671600,
+    "e": 1798678800
+   },
+   "ev": {
+    "s": 1798718400,
+    "e": 1799928000
+   },
+   "title": "버전 3.2.4 업데이트 안내",
+   "summary": "원스 휴먼 버전 3.2.4 업데이트가 적용되어 신규 솔로 PvE 챌린지 모드 '미지의 균열'이 추가되고, 무기 및 모드 전투 밸런스가 조정되었습니다. 또한 커스텀 서버 이벤트 시스템, 건축 편의성 개선, 다양한 버그 수정 등이 함께 이루어졌습니다.",
+   "highlights": [
+    "신규 솔로 PvE 챌린지 모드 '미지의 균열' 추가",
+    "HAMR - 브라미니, MPS7 - 아우터 스페이스, ACS12 - 파이로클라즘 스타터 무기 밸런스 조정",
+    "모드 '안정 속의 속도' HP 임계값 90%에서 70%로 완화",
+    "커스텀 서버 신규 이벤트 시스템 및 룰 업데이트 도입",
+    "영지 건축 비행 모드 카메라 범위 및 상호작용 개선"
+   ],
+   "buffs": [
+    "HAMR - 브라미니의 도탄 확률 90%로 증가 및 35% 도탄 피해 보너스 추가",
+    "MPS7 - 아우터 스페이스의 번개 소환 방식 개편 및 충격 원소 피해 보너스 증가",
+    "ACS12 - 파이로클라즘 스타터의 용의 숨결 탄환 기본 적용 및 이동 속도 버프 추가",
+    "모드 '안정 속의 속도' 추가 피해 발동 HP 임계값 70%로 완화"
+   ],
+   "nerfs": [],
+   "fixes": [
+    "영지 건설 시 재료가 충분함에도 부족하다고 표시되던 문제 수정",
+    "오염 지대에서 차량 조작이 간헐적으로 반응하지 않던 문제 수정",
+    "일부 환경물에 접근 시 자동 획득이 예기치 않게 작동하던 문제 수정",
+    "보안관(Securement Silo - ALPHA) 던전의 알파 적 경로 탐색 문제 수정",
+    "채팅 패널 상호작용이 간헐적으로 실패하던 문제 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Version 3.2.4 Update Announcement",
+     "summary": "The Version 3.2.4 update for Once Human introduces the new solo PvE challenge mode 'Unknown Rift', combat balance adjustments for several weapons and a mod, and a new event system for custom servers. It also brings territory building improvements, custom dye support for more fashion items, and various bug fixes.",
+     "highlights": [
+      "Introduced 'Unknown Rift', a new solo PvE challenge mode with 100 stages.",
+      "Adjusted combat balance and mechanics for HAMR - Brahminy, MPS7 - Outer Space, and ACS12 - Pyroclasm Starter.",
+      "Lowered the HP threshold for the 'Slow and Steady' mod from 90% to 70%.",
+      "Launched a new Event System and updated rules for Custom Servers.",
+      "Improved Flight Mode and territory relocation features in Territory Construction."
+     ],
+     "buffs": [
+      "Increased HAMR - Brahminy bounce trigger chance to 90% and added a 35% Bounce DMG bonus.",
+      "Improved MPS7 - Outer Space lightning summons and increased Shock Elemental DMG bonus to +60%.",
+      "ACS12 - Pyroclasm Starter now uses Dragon's Breath Rounds by default with splash damage and grants movement speed upon picking up Deviant Particles.",
+      "Lowered 'Slow and Steady' Mod HP threshold to 70% for extra damage."
+     ],
+     "nerfs": [],
+     "fixes": [
+      "Fixed an issue where building would occasionally show an insufficient materials message despite having enough.",
+      "Fixed an issue where vehicle controls could become unresponsive in Pollution Zones in some cases.",
+      "Fixed an issue where Auto Take would trigger unexpectedly near certain environment objects.",
+      "Fixed pathfinding issues with the Alpha in the 'Securement Silo - ALPHA' dungeon.",
+      "Fixed an issue where chat panel interactions could fail in some cases."
+     ]
+    },
+    "ja": {
+     "title": "バージョン3.2.4アップデートのお知らせ",
+     "summary": "『Once Human（ワンズヒューマン）』のバージョン3.2.4アップデートでは、新ソロPvE挑戦モード「未知の亀裂」の実装、武器やMODの戦闘バランス調整、カスタムサーバーの新イベントシステム導入が行われます。さらに、建築機能の改善や多数の不具合修正も含まれています。",
+     "highlights": [
+      "新ソロPvE挑戦モード「未知の亀裂」を追加",
+      "HAMR - ブラミニー、MPS7 - アウター・スペース、ACS12 - パイロクラズムスターターの戦闘バランス調整",
+      "MOD「緩慢だが確実」の追加ダメージ発動HPしきい値を90%から70%に緩和",
+      "カスタムサーバーに新しいイベントシステムとルール設定を追加",
+      "領地建築の飛行モードにおけるカメラ範囲やグリッドスナップの改善"
+     ],
+     "buffs": [
+      "HAMR - ブラミニーのバウンド発生確率を90%に引き上げ、35%のバウンドダメージボーナスを追加",
+      "MPS7 - アウター・スペースの雷召喚方式を改修し、ショック元素ダメージボーナスを強化",
+      "ACS12 - パイロクラズムスターターがデフォルトで竜の息吹弾を使用し、移動速度ボーナスを獲得可能に",
+      "MOD「緩慢だが確実」の追加ダメージ発動条件のHPしきい値を70%に緩和"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "十分な材料があるにもかかわらず、建築時に材料不足と表示されることがある問題を修正",
+      "汚染エリアで車両の操作が効かなくなることがある問題を修正",
+      "特定の環境物に近づいた際、自動取得が予期せず作動する問題を修正",
+      "「収容シロ - ALPHA」のアルファの経路探索に関する問題を修正",
+      "チャットパネルでのインタラクションが失敗する場合がある問題を修正"
+     ]
+    },
+    "zh": {
+     "title": "3.2.4版本更新公告",
+     "summary": "《元梦之星》/《Once Human》发布3.2.4版本更新，推出全新单人PvE挑战模式“未知裂隙”，并对部分武器和模组进行了战斗平衡性调整。同时上线了自定义服务器事件系统、优化了家园建造体验并修复了多项已知问题。",
+     "highlights": [
+      "推出全新单人PvE挑战模式“未知裂隙”，包含100个关卡",
+      "调整HAMR-白鹮、MPS7-外层空间、ACS12-烈火起搏器等武器的战斗机制",
+      "将模组“稳扎稳打”的额外伤害触发生命值门槛从90%下调至70%",
+      "自定义服务器上线全新事件系统及规则更新",
+      "优化领地建造飞行模式的镜头范围及交互体验"
+     ],
+     "buffs": [
+      "HAMR-白鹮弹射触发几率提升至90%并增加35%弹射伤害加成",
+      "MPS7-外层空间优化雷击召唤机制并提升雷电元素伤害加成",
+      "ACS12-烈火起搏器默认使用龙息弹并新增溅射效果与移速加成",
+      "模组“稳扎稳打”触发额外伤害的生命值门槛降至70%"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "修复了建造时即使材料充足有时仍提示材料不足的问题",
+      "修复了在污染区中车辆操控有时会无响应的问题",
+      "修复了靠近某些环境物体时会自动拾取的问题",
+      "修复了“收容井-ALPHA”中首领寻路异常的问题",
+      "修复了聊天面板互动有时会失败的问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização da Versão 3.2.4",
+     "summary": "A atualização da Versão 3.2.4 de Once Human traz o novo modo de desafio PvE solo 'Fenda Desconhecida', ajustes de balanceamento de combate para armas e um mod, além de um novo sistema de eventos para servidores personalizados. A atualização também inclui melhorias na construção de territórios e diversascorreções de bugs.",
+     "highlights": [
+      "Adicionado o novo modo de desafio PvE solo 'Fenda Desconhecida' com 100 estágios.",
+      "Ajustes de balanceamento de combate para HAMR - Brahminy, MPS7 - Espaço Profundo e ACS12 - Iniciador de Piroclasmo.",
+      "Reduzido o limite de HP para o bônus de dano do mod 'Devagar e Sempre' de 90% para 70%.",
+      "Lançamento de um novo Sistema de Eventos e atualizações de regras para Servidores Personalizados.",
+      "Melhorias no modo de voo e na construção de territórios."
+     ],
+     "buffs": [
+      "Aumentada a chance de acionamento de Ricochete da HAMR - Brahminy para 90% e adicionado bônus de Dano de Ricochete.",
+      "Melhorada a invocação de relâmpagos da MPS7 - Espaço Profundo e aumentado o bônus de Dano Elemental de Choque.",
+      "ACS12 - Iniciador de Piroclasmo agora usa Munição Sopro de Dragão por padrão com dano em área e bônus de velocidade de movimento.",
+      "Reduzido o limite de HP do mod 'Devagar e Sempre' para 70%."
+     ],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um problema em que a construção ocasionalmente exibia mensagem de materiais insuficientes mesmo com recursos suficientes.",
+      "Corrigido um problema em que os controlos de veículos podiam parar de responder em Zonas de Poluição.",
+      "Corrigido um problema em que a Coleta Automática era acionada inesperadamente perto de certos objetos.",
+      "Corrigidos problemas de rota do Alfa na masmorra 'Silo de Contenção - ALFA'.",
+      "Corrigido um problema em que interações no painel de bate-papo podiam falhar."
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463776708",
    "appid": 1203220,
    "game": "나라카: 블레이드포인트",
@@ -69045,7 +69186,7 @@
    }
   }
  ],
- "updated": 1798613238128,
+ "updated": 1798615010888,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
