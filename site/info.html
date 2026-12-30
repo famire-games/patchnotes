@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Patchwork</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script src="i18n.js"></script>
 <style>
 :root{--bg:#0f1115;--card:#171a21;--line:#262a33;--tx:#e6e8ec;--mute:#8a909c;--acc:#5aa9ff}
@@ -23,7 +24,7 @@ h1{font-size:20px;margin:0;padding:14px 0}h1 a{color:inherit;text-decoration:non
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const game=new URLSearchParams(location.search).get('game')||'';
 
-fetch('data.json').then(r=>r.json()).then(d=>{
+fetch('/d/'+LANG+'.json').then(r=>{if(!r.ok)throw r.status;return r.json()}).catch(()=>fetch('/data.json').then(r=>r.json())).then(d=>{
  NAMES=window.NAMES=d.names||{};const gn=GN(game)||T('game');document.title=T('info_t',gn)+' — Patchwork';document.getElementById('pt').textContent=T('info_t',gn);
  const it=d.items.find(i=>i.game===game)||{};
  const img=it.img?it.img:it.appid==='pkc'?'':it.appid&&typeof it.appid==='number'?`https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/${it.appid}/header.jpg`:'';

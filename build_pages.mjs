@@ -8,11 +8,11 @@ const db = JSON.parse(fs.readFileSync(new URL('data.json', DIR)));
 const LANGS = ['en', 'ko', 'ja', 'zh', 'pt'];
 const HL = { en: 'en', ko: 'ko', ja: 'ja', zh: 'zh-Hans', pt: 'pt-BR' };
 const UI = {
-  en: { pn: 'Patch Notes', sum: 'Summary', hl: 'Key changes', buff: 'Buffs', nerf: 'Nerfs', fix: 'Bug fixes', src: 'Official announcement', open: 'Rate & discuss on Patchwork', all: 'All patch notes', latest: 'Latest {g} patch notes, summarized: buffs, nerfs and bug fixes at a glance.', home: 'Home' },
-  ko: { pn: '패치노트', sum: '요약', hl: '주요 변경', buff: '상향', nerf: '하향', fix: '버그 수정', src: '공식 공지 원문', open: 'Patchwork에서 평가·댓글 보기', all: '전체 패치노트', latest: '{g} 최신 패치노트 요약: 상향·하향·버그 수정을 한눈에.', home: '홈' },
-  ja: { pn: 'パッチノート', sum: '概要', hl: '主な変更', buff: '上方修正', nerf: '下方修正', fix: 'バグ修正', src: '公式告知', open: 'Patchworkで評価・コメント', all: 'すべてのパッチノート', latest: '{g}の最新パッチノート要約：上方・下方修正、バグ修正をひと目で。', home: 'ホーム' },
-  zh: { pn: '更新公告', sum: '摘要', hl: '主要改动', buff: '加强', nerf: '削弱', fix: '错误修复', src: '官方公告', open: '在 Patchwork 评分和讨论', all: '全部更新公告', latest: '{g} 最新更新公告摘要：加强、削弱与错误修复一目了然。', home: '首页' },
-  pt: { pn: 'Notas de atualização', sum: 'Resumo', hl: 'Principais mudanças', buff: 'Buffs', nerf: 'Nerfs', fix: 'Correções', src: 'Anúncio oficial', open: 'Avalie e comente no Patchwork', all: 'Todas as notas', latest: 'Últimas notas de atualização de {g} resumidas: buffs, nerfs e correções.', home: 'Início' },
+  en: { pn: 'Patch Notes', sum: 'Summary', hl: 'Key changes', buff: 'Buffs', nerf: 'Nerfs', fix: 'Bug fixes', cp: 'Coupon codes', src: 'Official announcement', open: 'Rate & discuss on Patchwork', all: 'All patch notes', latest: 'Latest {g} patch notes, summarized: buffs, nerfs and bug fixes at a glance.', home: 'Home' },
+  ko: { pn: '패치노트', sum: '요약', hl: '주요 변경', buff: '상향', nerf: '하향', fix: '버그 수정', cp: '쿠폰 코드', src: '공식 공지 원문', open: 'Patchwork에서 평가·댓글 보기', all: '전체 패치노트', latest: '{g} 최신 패치노트 요약: 상향·하향·버그 수정을 한눈에.', home: '홈' },
+  ja: { pn: 'パッチノート', sum: '概要', hl: '主な変更', buff: '上方修正', nerf: '下方修正', fix: 'バグ修正', cp: 'クーポンコード', src: '公式告知', open: 'Patchworkで評価・コメント', all: 'すべてのパッチノート', latest: '{g}の最新パッチノート要約：上方・下方修正、バグ修正をひと目で。', home: 'ホーム' },
+  zh: { pn: '更新公告', sum: '摘要', hl: '主要改动', buff: '加强', nerf: '削弱', fix: '错误修复', cp: '兑换码', src: '官方公告', open: '在 Patchwork 评分和讨论', all: '全部更新公告', latest: '{g} 最新更新公告摘要：加强、削弱与错误修复一目了然。', home: '首页' },
+  pt: { pn: 'Notas de atualização', sum: 'Resumo', hl: 'Principais mudanças', buff: 'Buffs', nerf: 'Nerfs', fix: 'Correções', cp: 'Códigos de cupom', src: 'Anúncio oficial', open: 'Avalie e comente no Patchwork', all: 'Todas as notas', latest: 'Últimas notas de atualização de {g} resumidas: buffs, nerfs e correções.', home: 'Início' },
 };
 const PID = i => String(i.gid || i.url).replace(/[\/.#$\[\]]/g, '_').slice(0, 500);
 const FILE = i => PID(i).replace(/[^A-Za-z0-9_-]/g, '_').slice(0, 120);
@@ -22,6 +22,9 @@ const GN = (g, L) => L === 'ko' ? g : (db.names?.[g]?.[L] || db.names?.[g]?.en |
 const gslug = i => String(typeof i.appid === 'number' ? 'steam-' + i.appid : i.appid).replace(/[^A-Za-z0-9_-]/g, '_');
 const pre = L => L === 'en' ? '' : '/' + L;
 const TX = (i, L) => L === 'ko' ? i : i.i18n?.[L];
+// 원문 링크: 한국어 공지를 읽은 글(와우 · 롤 · 원신 등)도 다른 언어 화면에서는 공식 영어 페이지로(주소만 다르고 글 번호가 같음, 2026-12-30 에 101개 전부 열리는 것 확인). 영어판이 없는 곳(넥슨 등)과 한국에만 올라온 글(koOnly)은 그대로
+const ENPAGE = /^(https:\/\/(?:(?:news|overwatch|hearthstone)\.blizzard|(?:www|teamfighttactics)\.leagueoflegends|playvalorant|(?:hsr|genshin)\.hoyoverse)\.com\/)(?:ko-kr|(ko))(?=\/)/;
+const SRC = (i, L) => { const m = L !== 'ko' && !i.koOnly && ENPAGE.exec(i.url); return m ? { url: i.url.replace(ENPAGE, m[2] ? '$1en' : '$1en-us'), name: TX(i, 'en')?.title || i.origTitle } : { url: i.url, name: i.origTitle }; };
 const langsOf = i => LANGS.filter(L => TX(i, L)?.title);
 const day = (t, L) => new Date(t * 1000).toLocaleDateString({ en: 'en-US', ko: 'ko-KR', ja: 'ja-JP', zh: 'zh-CN', pt: 'pt-BR' }[L], { year: 'numeric', month: 'long', day: 'numeric' });
 const iso = t => new Date(t * 1000).toISOString();
@@ -61,7 +64,8 @@ function page({ L, path, alts, title, desc, body, ld, img, app, css = '' }) {
 <meta name="description" content="${esc(desc).slice(0, 300)}">
 <link rel="canonical" href="${BASE}${pre(L)}${path}">
 ${links}
-<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc).slice(0, 300)}"><meta property="og:type" content="article">${img ? `<meta property="og:image" content="${esc(img)}">` : ''}
+<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc).slice(0, 300)}"><meta property="og:type" content="article"><meta property="og:site_name" content="Patchwork"><meta property="og:image" content="${esc(img || BASE + '/og.png')}">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Patchwork" href="${BASE}${pre(L)}/feed.xml">
 ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>` : ''}
 ${AD}
@@ -83,7 +87,9 @@ for (const L of LANGS) for (const d of ['p', 'g']) fs.rmSync(new URL(`.${pre(L)}
 const items = db.items.filter(i => i.title).sort((a, b) => b.date - a.date);
 const urls = []; // [path, alts, lastmod]
 let n = 0;
-const evd = (t, L) => t ? new Date(t * 1000).toLocaleDateString(L === 'ko' ? 'ko-KR' : L === 'ja' ? 'ja-JP' : L === 'zh' ? 'zh-CN' : L === 'pt' ? 'pt-BR' : 'en-US', { year: 'numeric', month: 'short', day: 'numeric' }) : '';
+// 이벤트 · 쿠폰 날짜: 첫 화면(보는 사람 시간)과 같게 그 언어를 쓰는 곳의 시간으로. 날짜만 있는 것(0시 · 23:59 UTC)은 적힌 날짜 그대로
+const ZONE = { ko: 'Asia/Seoul', ja: 'Asia/Tokyo', zh: 'Asia/Shanghai', pt: 'America/Sao_Paulo', en: 'UTC' };
+const evd = (t, L) => t ? new Date(t * 1000).toLocaleDateString(L === 'ko' ? 'ko-KR' : L === 'ja' ? 'ja-JP' : L === 'zh' ? 'zh-CN' : L === 'pt' ? 'pt-BR' : 'en-US', { year: 'numeric', month: 'short', day: 'numeric', timeZone: t % 86400 === 0 || t % 86400 >= 86340 ? 'UTC' : ZONE[L] }) : '';
 for (const i of items) {
   const alts = langsOf(i), path = `/p/${FILE(i)}`;
   for (const L of alts) {
@@ -93,10 +99,10 @@ for (const i of items) {
     const title = f ? `${nick && !t.title.includes(nick) ? nick + ' ' : ''}${t.title} (바뀐 점 전체 ${f.n}개) – ${g} ${U.pn}` : `${t.title} – ${g} ${U.pn}`;
     const body = `<div class="meta"><a href="${pre(L)}/g/${gslug(i)}">${esc(g)}</a> · <time datetime="${iso(i.date)}">${day(i.date, L)}</time></div>
 <h1>${esc(t.title)}</h1>${i.maint ? `<p class="meta"><b>UTC ${new Date(i.maint.s * 1000).toISOString().slice(0, 16).replace("T", " ")} ~${i.maint.e ? " " + new Date(i.maint.e * 1000).toISOString().slice(11, 16) : ""}</b></p>` : ""}${i.img ? `<img class="hero" src="${esc(i.img)}" alt="${esc(g)}" loading="lazy">` : ''}
-${i.ev ? `<p class="meta"><b>${evd(i.ev.s, L)} ~ ${evd(i.ev.e, L)}</b></p>` : ''}${i.coupons ? `<h2>🎁 Coupon codes</h2><ul>${i.coupons.map(c => `<li><b><code>${esc(c.code)}</code></b> ${esc(c.reward[L] || c.reward.en || '')}${c.exp ? ' (~' + evd(c.exp, L) + ')' : ''}</li>`).join('')}</ul>` : ''}
+${i.ev ? `<p class="meta"><b>${evd(i.ev.s, L)} ~ ${evd(i.ev.e, L)}</b></p>` : ''}${i.coupons ? `<h2>🎁 ${U.cp}</h2><ul>${i.coupons.map(c => `<li><b><code>${esc(c.code)}</code></b> ${esc(c.reward[L] || c.reward.en || '')}${c.exp ? ' (~' + evd(c.exp, L) + ')' : ''}</li>`).join('')}</ul>` : ''}
 <p>${esc(t.summary)}</p>${sec(U.hl, t.highlights)}${sec(U.buff, t.buffs, 'up')}${sec(U.nerf, t.nerfs, 'down')}${sec(U.fix, t.fixes)}${f ? fullHtml(f, i, `[${nick || g}] ${t.title} (바뀐 점 ${f.n}개 전체)`) : ''}
 <a class="btn" href="/?lang=${L}&p=${encodeURIComponent(PID(i))}">${U.open}</a>
-<p class="meta">${U.src}: <a href="${esc(i.url)}" rel="nofollow noopener" target="_blank">${esc(i.origTitle)}</a></p>`;
+<p class="meta">${U.src}: <a href="${esc(SRC(i, L).url)}" rel="nofollow noopener" target="_blank">${esc(SRC(i, L).name)}</a></p>`;
     outP(pre(L) + path, page({ L, path, alts, title, desc: t.summary, body, img: i.img, app: i.appid, css: f ? FULLCSS : '',
       ld: { '@context': 'https://schema.org', '@type': 'Article', headline: t.title.slice(0, 110), datePublished: iso(i.date), ...(i.mod && { dateModified: iso(i.mod) }), description: t.summary, about: { '@type': 'VideoGame', name: g }, ...(i.img && { image: i.img }), publisher: { '@type': 'Organization', name: 'Patchwork' } } }));
     n++;
@@ -155,6 +161,14 @@ ${urls.map(([p, a, m]) => ent(p, a, m)).join('\n')}
 </urlset>
 `);
 console.log('정적 페이지', n, '게임 목록', byGame.size, 'sitemap URL', urls.reduce((s, u) => s + u[1].length, 0) + fixed.length);
+// 첫 화면(index.html) · info.html 이 읽는 언어별 가벼운 목록 /d/<언어>.json: 그 언어 글만(없으면 영어 → 한국어).
+// data.json 은 다섯 언어가 다 들어 4MB(받는 양 1.3MB)라 처음 열 때 느림 → 1/4. 글 하나가 한 줄(겹친 커밋을 git 이 줄로 합침)
+for (const L of LANGS) {
+  const one = ({ i18n, chk, mod, manual, split, koOnly, ...i }) => { const t = L === 'ko' ? i : i18n?.[L] || i18n?.en || i, src = SRC({ ...i, i18n, koOnly }, L); i.url = src.url; i.origTitle = src.name;
+    for (const k of ['title', 'summary', 'highlights', 'buffs', 'nerfs', 'fixes']) i[k] = t[k] ?? (k === 'title' || k === 'summary' ? '' : []);
+    if (L !== 'ko') delete i.full; if (i.coupons) i.coupons = i.coupons.map(c => ({ ...c, reward: { [L]: c.reward[L] || c.reward.en || c.reward.ko || '' } })); return i; };
+  out(`/d/${L}.json`, `{"updated":${db.updated || 0},"icons":${JSON.stringify(db.icons || {})},"names":${JSON.stringify(L === 'ko' ? {} : Object.fromEntries(Object.entries(db.names || {}).map(([g, n]) => [g, { [L]: n[L] || n.en }])))},"items":[\n${items.map(i => JSON.stringify(one(i))).join(',\n')}\n]}\n`);
+}
 // 배포 확인용 작은 파일 (notify.mjs 가 이 값이 바뀌면 사이트에 새 글이 올라갔다고 봄)
 fs.writeFileSync(new URL('ver.json', DIR), JSON.stringify({ updated: db.updated || 0, n: items.length }));
 // 이번에 새로 생긴 주소(옛 sitemap 에 없던 것)만 IndexNow 로 Bing·네이버에 바로 알림 (Actions 에서만: INDEXNOW=1)

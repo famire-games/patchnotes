@@ -1,9 +1,11 @@
 // 글 하나 요약 (update.mjs 가 씀): 공식 이름표 → 프롬프트 → Gemini → 원문 대조 → 문제가 있으면 한 번 다시
 // ① 공식 이름표(glossary/*.json, glossary_build.mjs)에서 원문에 나온 이름만 골라 프롬프트에 붙임
+// ③ 한국어 공지를 읽는 게임(와우 · 하스스톤 · 롤 · 원신 등)은 공식 영어판(english.mjs)을 보고 이름을 바로잡음 → worldwide()
 // ② 요약 뒤 대조: 원문에 없는 숫자(패치 내용 줄) · 원문에 없는 공식 이름(다른 기술 이름 등으로 잘못 옮긴 것)
 //    → 문제를 알려 주고 한 번 다시 요약. 그래도 남으면 글은 그대로 올리고 chk 에 적어 둠(버리지 않음)
 import fs from 'node:fs';
 import { createHash } from 'node:crypto';
+import { strangeNames } from './english.mjs';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const KEY = process.env.GEMINI_API_KEY;
 const MODELS = (process.env.GEMINI_MODEL || 'gemini-flash-lite-latest,gemini-3.8-flash').split(',');
@@ -276,7 +278,7 @@ ${JSON.stringify(pick(s[base]))}`, undefined, { think: 'low' });
 }
 
 // ===== 요약 한 건 =====
-export function promptOf(g, n, body, hits = []) {
+export function promptOf(g, n, body, hits = [], langs = ['ko', 'en', 'ja', 'zh', 'pt']) {
   const F = '{"title":"short title: the version number or date first if there is one, then the main change","summary":"2-3 sentence summary","highlights":["key changes, max 6"],"buffs":["buffs, [] if none"],"nerfs":["nerfs, [] if none"],"fixes":["bug fixes, max 5"]}';
   return `Below is the official patch announcement for the game "${g.name}". Summarize it for gamers.
 Never invent anything not in the source.
@@ -286,12 +288,12 @@ post=false if it is only: a sale or discount, an offer of items, cosmetics or bu
 If it announces an in-game event, giveaway or limited-time campaign, set "event" to its period: {"start":"YYYY-MM-DD HH:MM","end":"YYYY-MM-DD HH:MM","zone":"UTC"}. Copy the dates and times exactly as the source writes them (24-hour clock) and never convert them to another time zone; leave out HH:MM if the source gives only a date; start or end is null if it is not given; "zone" is the time zone written with them, null if none is written. The release date of an update, season or DLC is not an event. Otherwise "event":null.
 If it contains coupon / redeem / gift codes, list every code exactly as written in "coupons": [{"code":"EXACTCODE","expires":"YYYY-MM-DD HH:MM copied as written, or null","zone":"the time zone written with it, or null","reward":{"ko":"","en":"","ja":"","zh":"","pt":""}}] (reward = short description of what it gives, per language); otherwise "coupons":[]. Never make up codes.
 If it announces server maintenance or downtime and states the time of day it starts, set "maint" to {"times":[{"start":"YYYY-MM-DD HH:MM","end":"YYYY-MM-DD HH:MM","zone":"UTC"}],"hours":null}. Copy the times exactly as the source writes them (24-hour clock) and never convert them to another time zone. "end" is null if no end time is given. "zone" is the time zone written with that time (UTC, UTC+8, PT, PST, EST, CET, KST, Turkey ...; write CST as UTC+8 if it means China), null if none is written. If the source lists the same maintenance in several time zones, or the title and the text give different times, add one entry to "times" for each of them. "hours" is the expected length in hours if the source gives a length instead of an end time, else null. If there are several maintenances, use the first one that belongs to this announcement (the PC one if platforms differ). Otherwise "maint":null, also when the source gives only a date without a time of day, or when it is a hotfix or a setting change applied without server maintenance. For a maintenance notice, the title should say it is maintenance and the summary should say when and what is affected.
-Write the same summary in 5 languages: ko (Korean), en (English), ja (Japanese), zh (Simplified Chinese), pt (Brazilian Portuguese).
+Write the same summary in ${langs.length} languages: ${langs.map(L => `${L} (${LNAME[L]})`).join(', ')}.
 Use each language's official/common names for the game, characters and items. Copy every number exactly as the source gives it. If the source gives a date without a year, do not write a year (in date fields use the year that fits the posting date). Write times of day with the time zone the source gives; do not convert them.
 If the source title names an edition, server or platform (WoW: Forever, Classic, PTB, test server, console, mobile ...), keep it in the title.
 If the source includes a Korean version of the notice, use its exact wording for all names and terms in "ko".
 ${glossaryText(hits)}${HOUSE[g.appid] ? `Korean terms for this game (English = Korean): ${HOUSE[g.appid]}${newNames(g.appid)}\n` : ''}Answer with JSON only:
-{"post":bool,"maint":null,"event":null,"coupons":[],"ko":${F},"en":${F},"ja":${F},"zh":${F},"pt":${F}}
+{"post":bool,"maint":null,"event":null,"coupons":[],${langs.map(L => `"${L}":${F}`).join(',')}}
 
 Title: ${n.title}
 Posted: ${n.date ? new Date(n.date * 1000).toISOString().slice(0, 10) : 'unknown'}
@@ -300,13 +302,48 @@ ${body}`;
 }
 // full.mjs 가 정해 둔 새 이름(공식 번역이 아직 없는 지도 · 캐릭터)도 같은 말로
 const newNames = a => { try { return Object.entries(JSON.parse(fs.readFileSync(new URL('glossary/new_names.json', import.meta.url), 'utf8'))[a] || {}).map(([e, k]) => `; ${e} = ${k}`).join(''); } catch { return ''; } };
-export async function summarize(g, n, body) {
+// 공식 영어판이 있는 글: 영어 요약의 이름을 영어판에 적힌 대로 바로잡고, 일본어 · 중국어 · 포르투갈어는 바로잡은 영어에서 옮김(한국어에서 옮기면 "포에버" → "ポエバー" 처럼 소리대로 적음)
+// 한 번에 다 시키면 요약이 짧아져서(2026-12-30 시험) 요약과 나눔. 줄 수가 달라지거나 두 번 다 실패하면 false → 예전 방식으로
+const KO_DAY = /(20\d\d)년 (\d{1,2})월 (\d{1,2})일/, EN_MON = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'], PT_MON = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
+export async function worldwide(s, g, n, en, hits = []) {
+  const pick = x => Object.fromEntries(PARTS.map(f => [f, x?.[f] ?? (f === 'title' || f === 'summary' ? '' : [])])), base = pick(s.en), odd = strangeNames(base, en, g.appid), F = '{"title":"","summary":"","highlights":[],"buffs":[],"nerfs":[],"fixes":[]}';
+  const prompt = `Below is a summary of an official patch notice for the game "${g.name}" in Korean ("ko") and English ("en"). The English was translated from Korean, so many names in it are wrong. The official English version of the same notice is given after it.
+Write the summary again in 4 languages: en (English), ja (Japanese), zh (Simplified Chinese), pt (Brazilian Portuguese).
+en: for each line find the passage of the official English version it is about, and write every name and term (characters, skills, items, sets, bosses, places, modes, events, features) exactly as it is written there. Change nothing else.${odd.length ? ` The official version does not have these words of the current "en", so check each of them: ${odd.join(', ')}.` : ''}
+ja, zh, pt: translate the corrected English, not the Korean, with all ordinary words (in the title too) in that language. Use the game's official names in that language; if you do not know one, keep the English name. Never write a Korean word by its sound.
+In every language keep the same number of items in the same order, every number and all details; add nothing and leave nothing out. Write dates in en and pt the way the official English version writes them.
+${glossaryText(hits)}Answer with JSON only: {"en":${F},"ja":${F},"zh":${F},"pt":${F}}
+
+Summary:
+${JSON.stringify({ ko: pick(s.ko), en: base })}
+
+Official English version:
+${en}`;
+  let best = null, bad = null;
+  for (let t = 0; t < 2; t++) try {
+    const r = await gemini(prompt + (bad ? `\n\nThese names in your previous "en" are not in the official English version: ${bad.join(', ')}. Find the right names there and use them (in ja, zh and pt too).` : ''));
+    const ok = ['en', 'ja', 'zh', 'pt'].every(L => r?.[L]?.title && r[L].summary && PARTS.slice(2).every(f => (r[L][f] || []).length === base[f].length)); if (!ok) { console.log('  영어판 대조: 줄 수가 달라 다시'); continue; }
+    const x = strangeNames(r.en, en, g.appid); if (!best || x.length < best.x.length) best = { r, x };
+    if (x.length < 2) break; bad = x.slice(0, 12); await sleep(1500);   // 하나쯤은 이름이 아닌 낱말일 때가 많음
+  } catch (e) { console.error('  영어판 대조 실패', e.message); if (QUOTA_OUT) break; await sleep(1500); }
+  if (!best) return false;
+  console.log('  영어판에 없는 이름', odd.length, '→', best.x.length, best.x.join(', '));
+  for (const L of ['en', 'ja', 'zh', 'pt']) s[L] = pick(best.r[L]);
+  // 미국 공지의 날짜는 한국보다 하루 빠름 → 영어 · 포르투갈어 글에 적힌 패치 날짜를 영어판과 같게
+  const a = n.title.match(KO_DAY), b = en.slice(0, 300).match(new RegExp(`(${EN_MON.join('|')}) (\\d{1,2}), (20\\d\\d)`));
+  if (a && b) { const k = +a[2] - 1, sub = (o, re, to) => { for (const f of PARTS) o[f] = Array.isArray(o[f]) ? o[f].map(x => x.replace(re, to)) : o[f].replace(re, to); };
+    for (const L of ['en', 'pt']) sub(s[L], new RegExp(`${EN_MON[k]} ${+a[3]}(?!\\d)(, ${a[1]})?`, 'g'), (m, y) => `${b[1]} ${b[2]}${y ? ', ' + b[3] : ''}`); sub(s.pt, new RegExp(`(?<!\\d)${+a[3]} de ${PT_MON[k]}( de ${a[1]})?`, 'gi'), (m, y) => `${b[2] === '1' ? '1º' : b[2]} de ${PT_MON[EN_MON.indexOf(b[1])]}${y ? ' de ' + b[3] : ''}`); }
+  return true;
+}
+export async function summarize(g, n, body, en = '') {   // en = 같은 글의 공식 영어판(english.mjs, 없으면 '')
   n = { ...n, appid: g.appid };
   const terms = termsOf(g.appid), src = n.title + '\n' + body;
   const hits = terms.length ? found(terms, src, g.appid) : [];
-  const prompt = promptOf(g, n, body, hits);
+  const prompt = promptOf(g, n, body, hits, en ? ['ko', 'en'] : undefined);
   const ask = async p => { const s = await gemini(p); if (s) { s.isPatch = !!(s.post ?? s.isPatch); s.maint = s.maint ? maintUTC(s.maint, src, n.date) : null;
     if (s.event) { const z = s.event.zone; s.event = { start: dayUTC(s.event.start, z, src, n.date), end: dayUTC(s.event.end, z, src, n.date) }; if (!s.event.start && !s.event.end) s.event = null; }
+    // 블리자드 게임은 한국 날짜가 미국보다 하루 뒤(미국 아침 = 한국 다음 날 새벽) → 시각이 안 적힌 날짜는 미국 아침 시각으로 적어 어느 나라에서 봐도 그 나라 공지와 같은 날짜로 보이게
+    if (s.event && en && /^(?:wow|d4|hs|hsbg|ow2)$/.test(g.appid)) for (const k of ['start', 'end']) if (/T12:00:00\.000Z$/.test(s.event[k] || '')) s.event[k] = new Date(Date.parse(s.event[k]) - 17 * 36e5).toISOString();
     for (const c of Array.isArray(s.coupons) ? s.coupons : []) c.expires = dayUTC(c.expires, c.zone, src, n.date, true); } return s; };
   let s = await ask(prompt);
   // 점검 공지 · 쿠폰 번호가 든 글을 가끔 아니라고 답함 → 알려 주고 한 번 더 물음
@@ -324,6 +361,7 @@ export async function summarize(g, n, body) {
     } catch (e) { console.error('  다시 요약 실패', e.message); }
     if (chk.length) console.log('  남은 문제(chk):', chk.join(' / '));
   }
+  if (s?.isPatch && en && s.en?.title && !await worldwide(s, g, n, en, hits)) { console.log('  영어판 없이 다시'); if (!QUOTA_OUT) { const o = await ask(promptOf(g, n, body, hits)).catch(() => null); for (const L of ['ja', 'zh', 'pt']) if (o?.[L]?.title) s[L] = o[L]; } }
   if (s?.isPatch) await unmix(s, g.name);
   return { s, chk };
 }

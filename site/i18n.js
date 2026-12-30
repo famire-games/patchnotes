@@ -5,6 +5,7 @@
   const qs = new URLSearchParams(location.search).get('lang');
   let L = LANGS[qs] ? qs : null;
   if (L) try { localStorage.setItem('lang', L); } catch (e) {}
+  if (!L && LANGS[window.LANG]) L = window.LANG;   // 글 하나짜리 페이지(/ko/p/… 등): 그 페이지의 언어 그대로
   if (!L) try { L = localStorage.getItem('lang'); } catch (e) {}
   if (!LANGS[L]) { const b = (navigator.language || 'en').slice(0, 2).toLowerCase(); L = LANGS[b] ? b : 'en'; }
   document.documentElement.lang = L;

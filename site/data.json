@@ -3488,8 +3488,8 @@
    "fixes": [],
    "i18n": {
     "en": {
-     "title": "December 9, 2026 Patch Notes - Addendum: Hero Balance Adjustments",
-     "summary": "The addendum for the December 9, 2026 Overwatch patch covers missed hero balance changes for both 5v5 and 6v6 modes. Adjustments were made to heroes including Orisa, D.Mon, Reinhardt, Wrecking Ball, Anran, Junkrat, Venture, and Illari.",
+     "title": "December 8, 2026 Patch Notes - Addendum: Hero Balance Adjustments",
+     "summary": "The addendum for the December 8, 2026 Overwatch patch covers missed hero balance changes for both 5v5 and 6v6 modes. Adjustments were made to heroes including Orisa, D.Mon, Reinhardt, Wrecking Ball, Anran, Junkrat, Venture, and Illari.",
      "highlights": [
       "Addendum updates for 5v5 and 6v6 hero balance",
       "Stat adjustments affecting Tank, Damage, and Support heroes"
@@ -3554,8 +3554,8 @@
      "fixes": []
     },
     "pt": {
-     "title": "Notas do Patch de 9 de dezembro de 2026 - Adendo: Ajustes de Equilíbrio de Heróis",
-     "summary": "O adendo do patch de 9 de dezembro de 2026 de Overwatch cobre alterações de equilíbrio de heróis para os modos 5v5 e 6v6. Foram feitos ajustes em heróis como Orisa, D.Mon, Reinhardt, Wrecking Ball, Anran, Junkrat, Venture e Illari.",
+     "title": "Notas do Patch de 8 de dezembro de 2026 - Adendo: Ajustes de Equilíbrio de Heróis",
+     "summary": "O adendo do patch de 8 de dezembro de 2026 de Overwatch cobre alterações de equilíbrio de heróis para os modos 5v5 e 6v6. Foram feitos ajustes em heróis como Orisa, D.Mon, Reinhardt, Wrecking Ball, Anran, Junkrat, Venture e Illari.",
      "highlights": [
       "Aplicação do adendo de equilíbrio de heróis para os modos 5v5 e 6v6",
       "Ajustes de estatísticas focados em enfraquecer heróis Tanque, Dano e Suporte"
@@ -6069,7 +6069,7 @@
    ],
    "i18n": {
     "en": {
-     "title": "World of Warcraft Hotfixes (December 22, 2026)",
+     "title": "World of Warcraft Hotfixes (December 21, 2026)",
      "summary": "World of Warcraft hotfixes address housing decor rotation, Nebulous Voidcaches, and Talebound bugs. They include fixes for item conversion and for potions converting to Alkahest after defeating the Storyteller.",
      "highlights": [
       "Fixed housing decoration rotation issue upon saving",
@@ -6123,7 +6123,7 @@
      ]
     },
     "pt": {
-     "title": "World of Warcraft – Correções (22 de dezembro de 2026)",
+     "title": "World of Warcraft – Correções (21 de dezembro de 2026)",
      "summary": "As correções ao vivo de World of Warcraft abordam problemas de rotação de decorações de habitação, aquisição de Núcleo do Vazio Nebuloso e erros em aventuras. As mudanças incluem melhorias na abertura de baús e conversão de equipamentos.",
      "highlights": [
       "Corrigido o problema de rotação de decorações de habitação ao salvar",
@@ -7404,7 +7404,7 @@
    ],
    "i18n": {
     "en": {
-     "title": "WoW: Forever Hotfixes (December 19, 2026)",
+     "title": "WoW: Forever Hotfixes (December 18, 2026)",
      "summary": "Camping buffs now persist when receiving overlapping external buffs, and several issues including Warrior's Iron Will and ranged attack power bonuses have been fixed. Multiple dungeon quest and loot distribution improvements have been applied alongside free Apprentice Riding training for level 40 Paladins and Warlocks.",
      "highlights": [
       "Camping buffs are no longer removed when overlapping external buffs are applied",
@@ -7461,7 +7461,7 @@
      ]
     },
     "pt": {
-     "title": "WoW: Forever – Correções (19 de dezembro de 2026)",
+     "title": "WoW: Forever – Correções (18 de dezembro de 2026)",
      "summary": "Os bônus de acampamento agora permanecem ativos ao receber efeitos externos semelhantes, e erros envolvendo a Vontade Férrea do Guerreiro e bônus de conjuntos foram corrigidos. Além disso, foram feitas melhorias de saque em masmorras e adicionada a opção de Aprendiz de Montaria gratuito para Paladinos e Bruxos de nível 40.",
      "highlights": [
       "Bônus de acampamento não são mais removidos ao receber bônus externos equivalentes",
@@ -8265,8 +8265,8 @@
    "url": "https://overwatch.blizzard.com/ko-kr/news/patch-notes/",
    "origTitle": "오버워치 패치 노트 - 2026년 12월 18일",
    "ev": {
-    "s": 1797984000,
-    "e": 1799193599
+    "s": 1797966000,
+    "e": 1799089200
    },
    "title": "오버워치 패치 노트 - 2026년 12월 18일",
    "summary": "오버워치 버그 수정 업데이트가 적용되었으며, 모든 리플레이 코드가 초기화되었습니다. 또한 12월 23일부터 즐거운 연말 이벤트가 시작되어 매일 도전 과제를 통해 전리품 상자를 획득할 수 있습니다. 6v6 모드의 밸런스 패치도 추후 공개될 예정입니다.",
@@ -8285,11 +8285,11 @@
    ],
    "i18n": {
     "en": {
-     "title": "Overwatch Patch Notes - December 18, 2026",
-     "summary": "A bug fix update has been released for Overwatch, clearing all replay codes. The Winter Wonderland event runs from December 23 to January 5, 2027, offering daily challenges and loot boxes. A 6v6 balance patch is also planned for the near future.",
+     "title": "Overwatch Patch Notes - December 17, 2026",
+     "summary": "A bug fix update has been released for Overwatch, clearing all replay codes. The Happy Holidays event runs from December 22 to January 4, 2027, offering daily challenges and loot boxes. A 6v6 balance patch is also planned for the near future.",
      "highlights": [
       "Bug fix update released and replay codes cleared",
-      "Winter Wonderland event announced (Dec 23 - Jan 5, 2027)",
+      "Happy Holidays event announced (Dec 22 - Jan 4, 2027)",
       "Upcoming 6v6 balance patch teased"
      ],
      "buffs": [],
@@ -8336,11 +8336,11 @@
      ]
     },
     "pt": {
-     "title": "Notas do Patch de Overwatch - 18 de dezembro de 2026",
-     "summary": "Uma atualização de correção de bugs foi lançada para Overwatch, limpando todos os códigos de replay. O evento de fim de ano acontecerá de 23 de dezembro a 5 de janeiro de 2027, oferecendo caixas de espólio através de desafios diários. Um patch de balanceamento para o modo 6v6 também foi anunciado para breve.",
+     "title": "Notas do Patch de Overwatch - 17 de dezembro de 2026",
+     "summary": "Uma atualização de correção de bugs foi lançada para Overwatch, limpando todos os códigos de replay. O evento de fim de ano acontecerá de 22 de dezembro a 4 de janeiro de 2027, oferecendo caixas de espólio através de desafios diários. Um patch de balanceamento para o modo 6v6 também foi anunciado para breve.",
      "highlights": [
       "Atualização de correção de bugs lançada e códigos de replay apagados",
-      "Anúncio do evento de fim de ano (23 de dez. a 5 de jan. de 2027)",
+      "Anúncio do evento de fim de ano (22 de dez. a 4 de jan. de 2027)",
       "Prévia de um futuro patch de balanceamento para o 6v6"
      ],
      "buffs": [],
@@ -8388,7 +8388,7 @@
    ],
    "i18n": {
     "en": {
-     "title": "WoW: Forever Hotfixes (December 18, 2026)",
+     "title": "WoW: Forever Hotfixes (December 17, 2026)",
      "summary": "Material acquisition for professions has been significantly improved, doubling herb yields and adding Black Lotus drop chances to high-level herbs. Winter Veil hats are now cosmetic, and multiple raid, class, and mount adjustments have been implemented.",
      "highlights": [
       "Average herb yield per node increased by 100%",
@@ -8466,7 +8466,7 @@
      ]
     },
     "pt": {
-     "title": "WoW: Forever – Correções (18 de dezembro de 2026)",
+     "title": "WoW: Forever – Correções (17 de dezembro de 2026)",
      "summary": "A obtenção de materiais de profissão foi significativamente melhorada, dobrando a coleta de ervas e adicionando chance de obter Lótus Preta em ervas de alto nível. Os chapéus do Véu de Inverno tornaram-se cosméticos, além de diversos ajustes em raides e montarias.",
      "highlights": [
       "Rendimento médio de coleta por nodo de erva aumentado em 100%",
@@ -10363,8 +10363,8 @@
    ],
    "i18n": {
     "en": {
-     "title": "WoW: Forever Hotfixes (December 17, 2026)",
-     "summary": "Hotfixes for World of Warcraft have been released on December 17, 2026. This update fixes an issue with the Warrior Enrage talent, significantly reduces the health and damage of enemies in The Barrow Deeps and Hyjal Summit, and resolves several progression issues with the quest 'In Dreams' in Western Plaguelands.",
+     "title": "WoW: Forever Hotfixes (December 16, 2026)",
+     "summary": "Hotfixes for World of Warcraft have been released on December 16, 2026. This update fixes an issue with the Warrior Enrage talent, significantly reduces the health and damage of enemies in The Barrow Deeps and Hyjal Summit, and resolves several progression issues with the quest 'In Dreams' in Western Plaguelands.",
      "highlights": [
       "Fixed Warrior Enrage talent damage bug",
       "Reduced health and damage of enemies in The Barrow Deeps and Hyjal Summit",
@@ -10423,8 +10423,8 @@
      ]
     },
     "pt": {
-     "title": "WoW: Forever – Correções (17 de dezembro de 2026)",
-     "summary": "Correções ao vivo de World of Warcraft foram lançadas em 17 de dezembro de 2026. Esta atualização corrige um problema com o talento Enurese/Enfurecer do Guerreiro, reduz significativamente a vida e o dano de inimigos nas Profundezas (Delves) e no Monte Hyjal, e resolve vários problemas de progressão de missões em 'O Sonho de Taelan' nas Pestilências Ocidentais.",
+     "title": "WoW: Forever – Correções (16 de dezembro de 2026)",
+     "summary": "Correções ao vivo de World of Warcraft foram lançadas em 16 de dezembro de 2026. Esta atualização corrige um problema com o talento Enurese/Enfurecer do Guerreiro, reduz significativamente a vida e o dano de inimigos nas Profundezas (Delves) e no Monte Hyjal, e resolve vários problemas de progressão de missões em 'O Sonho de Taelan' nas Pestilências Ocidentais.",
      "highlights": [
       "Corrigido bug do talento Enfurecer do Guerreiro",
       "Reduzida a vida e o dano de inimigos nas Profundezas e no Monte Hyjal",
@@ -13298,7 +13298,7 @@
    ],
    "i18n": {
     "en": {
-     "title": "World of Warcraft Hotfixes (December 16, 2026)",
+     "title": "World of Warcraft Hotfixes (December 15, 2026)",
      "summary": "World of Warcraft hotfixes bring buffs to Omnium Folio runes, fix the Nightfallen reputation reset issue, and introduce various improvements to Talebound and its encounters.",
      "highlights": [
       "Omnium Folio damage and healing rune effects increased by 200%",
@@ -13352,7 +13352,7 @@
      ]
     },
     "pt": {
-     "title": "World of Warcraft – Correções (16 de dezembro de 2026)",
+     "title": "World of Warcraft – Correções (15 de dezembro de 2026)",
      "summary": "As correções ao vivo de World of Warcraft trazem melhorias nas runas do Tomo de Ómnion, corrigem o problema de redefinição de reputação com os Caídos da Noite e trazem ajustes em Aventuras e encontros.",
      "highlights": [
       "Efeito das runas de ataque e cura do Tomo de Ómnion aumentado em 200%",
@@ -13407,7 +13407,7 @@
    ],
    "i18n": {
     "en": {
-     "title": "WoW: Forever Hotfixes (December 16, 2026)",
+     "title": "WoW: Forever Hotfixes (December 15, 2026)",
      "summary": "Healing capabilities for Paladins, Priests, and Shamans have received substantial buffs, alongside improvements to Warrior combat and PvP utility. Additionally, difficulty across dungeons and raids including The Barrow Deeps and Hyjal Summit has been tuned down, along with multiple bug fixes.",
      "highlights": [
       "Paladin Holy Shock and Priest Penance base healing increased by 100%",
@@ -13491,7 +13491,7 @@
      ]
     },
     "pt": {
-     "title": "WoW: Forever – Correções (16 de dezembro de 2026)",
+     "title": "WoW: Forever – Correções (15 de dezembro de 2026)",
      "summary": "O potencial de cura de Paladinos, Sacerdotes e Xamãs foi amplamente aprimorado, enquanto o Guerreiro recebeu melhorias em combate e JxJ. Além disso, diversas masmorras e raides, como Antro Subterrâneo e Monte Hyjal, tiveram suas dificuldades reduzidas junto a correções de bugs.",
      "highlights": [
       "Cura básica de Choque Sagrado (Paladino) e Penitência (Sacerdote) aumentada em 100%",
@@ -13763,7 +13763,7 @@
       "New Archon Quest Chapter VII Acts VII and VIII",
       "New enemies: Matrix of Eternally Transcendent Algorithms and Chimeric Shellspinner",
       "New weapons and Artifact sets",
-      "Genius Invokation TCG updates including new cards and Training Room"
+      "Genius Invokation TCG updates including new cards and The Forge Realm's Temper"
      ],
      "buffs": [],
      "nerfs": [],
@@ -14992,7 +14992,7 @@
    ],
    "i18n": {
     "en": {
-     "title": "WoW: Forever Hotfixes (December 15, 2026)",
+     "title": "WoW: Forever Hotfixes (December 14, 2026)",
      "summary": "Mage Frostbolt casts shorter than the maximum cast time now have a proportionally reduced chance to apply Winter's Chill. Raid loot from the Barrow Deeps, Hyjal Summit, and Onyxia's Lair received a slight stat increase, while Underdusk Frenzy melee damage was significantly nerfed. Several spell and quest interaction issues were also resolved.",
      "highlights": [
       "Mage Frostbolt Winter's Chill proc chance adjusted for faster casts",
@@ -15061,7 +15061,7 @@
      ]
     },
     "pt": {
-     "title": "WoW: Forever – Correções (15 de dezembro de 2026)",
+     "title": "WoW: Forever – Correções (14 de dezembro de 2026)",
      "summary": "O tempo de lançamento reduzido da Seta de Gelo do Mago agora diminui proporcionalmente a chance de aplicar Frio Invernal. Equipamentos saqueados em cavernas subterrâneas, no Pico Hyjal e no Covil de Onyxia tiveram atributos levemente melhorados, além de correções em feitiços e missões.",
      "highlights": [
       "Ajuste na chance de ativação de Frio Invernal da Seta de Gelo do Mago",
@@ -16170,7 +16170,7 @@
    ],
    "i18n": {
     "en": {
-     "title": "World of Warcraft Hotfixes (December 12, 2026)",
+     "title": "World of Warcraft Hotfixes (December 11, 2026)",
      "summary": "Hotfixes for World of Warcraft have been released. This update adjusts the Glass Cannon ability, decreases difficulty for normal modes across various dungeons, and resolves several bugs.",
      "highlights": [
       "Glass Cannon ability now reduces player's maximum barrier by 50%",
@@ -16224,7 +16224,7 @@
      ]
     },
     "pt": {
-     "title": "World of Warcraft – Correções (12 de dezembro de 2026)",
+     "title": "World of Warcraft – Correções (11 de dezembro de 2026)",
      "summary": "Foram lançadas correções ao vivo para World of Warcraft. Esta atualização ajusta a habilidade Canhão de Vidro, reduz a dificuldade do modo normal em várias masmorras e corrige diversos erros.",
      "highlights": [
       "Canhão de Vidro agora reduz a barreira máxima do jogador em 50%",
@@ -16276,7 +16276,7 @@
    ],
    "i18n": {
     "en": {
-     "title": "WoW: Forever Hotfixes (December 12, 2026)",
+     "title": "WoW: Forever Hotfixes (December 11, 2026)",
      "summary": "World of Warcraft has received hotfixes adjusting absorb and drain spells for lower levels, nerfing boss encounters in Hyjal Summit, and reducing crafting costs while increasing durations for Alchemy consumables. Additionally, rewards from Damaged Undermine Supply Crates have been improved.",
      "highlights": [
       "Increased absorb and drain effect values for Mage, Priest, and Warlock at lower levels",
@@ -16351,7 +16351,7 @@
      ]
     },
     "pt": {
-     "title": "WoW: Forever – Correções (12 de dezembro de 2026)",
+     "title": "WoW: Forever – Correções (11 de dezembro de 2026)",
      "summary": "World of Warcraft recebeu correções ao vivo ajustando feitiços de absorção e drenagem em níveis mais baixos, enfraquecendo chefes no Monte Hyjal e reduzindo custos de criação e aumentando a duração dos consumíveis de Alquimia. Além disso, as recompensas das Caixas de Suprimentos de Inframina Danificadas foram melhoradas.",
      "highlights": [
       "Aumento da eficácia dos feitiços de absorção e drenagem para Magos, Sacerdotes e Bruxs em níveis baixos",
@@ -17225,7 +17225,7 @@
    ],
    "i18n": {
     "en": {
-     "title": "WoW: Forever Hotfixes (December 11, 2026)",
+     "title": "WoW: Forever Hotfixes (December 10, 2026)",
      "summary": "Hotfixes for World of Warcraft: Forever address Hunter trap bugs, adjust difficulty in raids such as Barrow Deeps and Hyjal Summit, and update PvP honor rewards. Various bug fixes and adjustments for quests and enemies are also included.",
      "highlights": [
       "Fixed Hunter Explosive Trap and Frost Trap stacking and hit issues",
@@ -17291,7 +17291,7 @@
      ]
     },
     "pt": {
-     "title": "WoW: Forever – Correções (11 de dezembro de 2026)",
+     "title": "WoW: Forever – Correções (10 de dezembro de 2026)",
      "summary": "Correções ao vivo para World of Warcraft: Forever trazem correções de bugs de armadilhas de Caçador, ajustes de dificuldade em masmorras de raide como Profundezas do Núcleo e Monte Hyjal, e atualizações em recompensas de PvP e missões.",
      "highlights": [
       "Corrigidos problemas de acúmulo e acerto das Armadilhas Explosivas e de Gelo do Caçador",
@@ -20023,7 +20023,7 @@
    ],
    "i18n": {
     "en": {
-     "title": "World of Warcraft Hotfixes (December 10, 2026)",
+     "title": "World of Warcraft Hotfixes (December 9, 2026)",
      "summary": "Hotfixes have been released for World of Warcraft. They address an issue with an Omnium Folio quest, adjust the difficulty of Tales, buff several class abilities, and speed up earning Tales of Valor.",
      "highlights": [
       "Fixed an issue where the Omnium Folio quest \"Seeking Knowledge: Memories and Tales\" required exactly 40 Imprinted Tales, preventing completion",
@@ -20101,7 +20101,7 @@
      ]
     },
     "pt": {
-     "title": "World of Warcraft – Correções (10 de dezembro de 2026)",
+     "title": "World of Warcraft – Correções (9 de dezembro de 2026)",
      "summary": "Correções ao vivo foram aplicadas ao World of Warcraft. Elas corrigem um problema na missão do Tomo de Ómnium, ajustam a dificuldade do modo Lendas, melhoram habilidades de classes e aumentam a taxa de obtenção de Sagas.",
      "highlights": [
       "Corrigido um problema em que a missão do Tomo de Ómnium exigia exatamente 40 histórias inscritas, impedindo a conclusão",
@@ -20159,7 +20159,7 @@
    ],
    "i18n": {
     "en": {
-     "title": "WoW: Forever Hotfixes (December 10, 2026)",
+     "title": "WoW: Forever Hotfixes (December 9, 2026)",
      "summary": "Hotfixes for World of Warcraft have been released. Various adjustments and bug fixes have been made to dungeons, items and spells, professions, and quests.",
      "highlights": [
       "Changes applied to Stratholme and items",
@@ -20228,7 +20228,7 @@
      ]
     },
     "pt": {
-     "title": "WoW: Forever – Correções (10 de dezembro de 2026)",
+     "title": "WoW: Forever – Correções (9 de dezembro de 2026)",
      "summary": "Foram lançadas correções ao vivo para World of Warcraft. Várias alterações e correções de bugs foram implementadas em masmorras, itens e magias, profissões e missões.",
      "highlights": [
       "Alterações aplicadas em Stratholme e itens",
@@ -21196,8 +21196,8 @@
    "url": "https://overwatch.blizzard.com/ko-kr/news/patch-notes/",
    "origTitle": "오버워치 패치 노트 - 2026년 12월 9일",
    "ev": {
-    "s": 1796774400,
-    "e": 1799107200
+    "s": 1796756400,
+    "e": 1799089200
    },
    "title": "오버워치 6시즌: 그림자 추적 패치 노트",
    "summary": "신규 공격 영웅 허드슨이 참전하며 4주간 진행되는 6대6 역할 고정 경쟁전 미니 시즌과 환상의 겨울 수사 이벤트가 시작됩니다. 전반적인 기동성 특전과 빠른 근접 공격을 포함한 소규모 밀쳐내기 효과가 대폭 축소되었으며, 6대6 전용 독자 밸런스가 도입되었습니다.",
@@ -21232,7 +21232,7 @@
      "summary": "Season 6 introduces Hudson, a new high-mobility Damage hero, alongside a 4-week 6v6 Role Queue Competitive Mini-Season and the Winter Wonderland event. Minor knockbacks—including from Quick Melee—and perk mobility bonuses have been broadly trimmed, and separate hero balancing has been introduced for 6v6.",
      "highlights": [
       "New Damage hero Hudson added to the roster",
-      "4-week 6v6 Role Queue Competitive Mini-Season test (ends Jan 5)",
+      "4-week 6v6 Role Queue Competitive Mini-Season test (ends Jan 4)",
       "Winter Wonderland Investigation event & Mischief and Magic mode return",
       "Quick Melee knockback removed and wide reductions to displacement and mobility perks",
       "Separate balancing framework and health/damage retuning for 6v6",
@@ -21319,7 +21319,7 @@
      "summary": "A Temporada 6 traz o novo herói de Dano de alta mobilidade, Hudson, acompanhado por uma Mini-Temporada Competitiva 6v6 de 4 semanas e o evento Paraíso Congelado. Efeitos de repulsão—incluindo do Golpe Corpo a Corpo—e bônus de mobilidade de talentos foram amplamente reduzidos, além da estreia de um balanceamento separado para o 6v6.",
      "highlights": [
       "Novo herói de Dano 'Hudson' adicionado ao jogo",
-      "Mini-Temporada Competitiva 6v6 por Função de 4 semanas (termina em 5 de janeiro)",
+      "Mini-Temporada Competitiva 6v6 por Função de 4 semanas (termina em 4 de janeiro)",
       "Evento Investigação do Paraíso Congelado e retorno do modo Esconde-Esconde",
       "Repulsão do Golpe Corpo a Corpo removida e redução geral de repulsões e talentos de mobilidade",
       "Separação de balanceamento entre 5v5 e 6v6 com ajustes de vida, dano e cura",
@@ -21372,7 +21372,7 @@
    ],
    "i18n": {
     "en": {
-     "title": "World of Warcraft Hotfixes (December 9, 2026)",
+     "title": "World of Warcraft Hotfixes (December 8, 2026)",
      "summary": "World of Warcraft hotfixes have been released. Issues across dungeons and raids, housing, the Omnium Folio, and Talebound have been resolved.",
      "highlights": [
       "Fixed Gul'dan encounter progression block in The Nighthold",
@@ -21429,7 +21429,7 @@
      ]
     },
     "pt": {
-     "title": "World of Warcraft – Correções (9 de dezembro de 2026)",
+     "title": "World of Warcraft – Correções (8 de dezembro de 2026)",
      "summary": "Correções ao vivo de World of Warcraft foram lançadas. Vários problemas em masmorras e raides, habitação, Tomo do Ônium e aventuras foram corrigidos.",
      "highlights": [
       "Corrigido travamento de progresso no encontro com Gul'dan na Nuitorte",
@@ -21480,7 +21480,7 @@
    ],
    "i18n": {
     "en": {
-     "title": "WoW: Forever Hotfixes (December 9, 2026)",
+     "title": "WoW: Forever Hotfixes (December 8, 2026)",
      "summary": "World of Warcraft Forever has received hotfixes featuring pet and healing adjustments, profession revamps, and bug fixes.",
      "highlights": [
       "All pets' base health increased by 25% and auto attack damage reduced by 20%.",
@@ -21549,7 +21549,7 @@
      ]
     },
     "pt": {
-     "title": "WoW: Forever – Correções (9 de dezembro de 2026)",
+     "title": "WoW: Forever – Correções (8 de dezembro de 2026)",
      "summary": "World of Warcraft Forever recebeu correções ao vivo com ajustes em ajudantes e curas, reformulação de profissões e correções de bugs.",
      "highlights": [
       "A vida base de todos os lacaios foi aumentada em 25% e o dano de ataque automático foi reduzido em 20%.",
@@ -23564,7 +23564,7 @@
    ],
    "i18n": {
     "en": {
-     "title": "World of Warcraft Hotfixes (December 8, 2026)",
+     "title": "World of Warcraft Hotfixes (December 7, 2026)",
      "summary": "This update resolves issues with the Hunter Stable UI, Vantus Runes, and graphic settings under DirectX 11. It also includes fixes for Ula'tek on Mythic difficulty, the \"Bombing of Theramore\" scenario, and the Omnium Folio.",
      "highlights": [
       "Hunters with Animal Companion can now access the extra pet slot in the Stable UI",
@@ -23618,7 +23618,7 @@
      ]
     },
     "pt": {
-     "title": "World of Warcraft – Correções (8 de dezembro de 2026)",
+     "title": "World of Warcraft – Correções (7 de dezembro de 2026)",
      "summary": "Esta atualização corrige problemas na interface do estábulo de Caçadores, nas Runas de Vantus e em configurações gráficas no DirectX 11. Também foram implementadas correções para masmorras Míticas, cenários e o Grimório de Ómnium.",
      "highlights": [
       "Caçadores com Companheiro Animal agora podem usar o espaço extra de mascote no Estábulo",
@@ -23675,7 +23675,7 @@
    ],
    "i18n": {
     "en": {
-     "title": "WoW: Forever Hotfixes (December 8, 2026)",
+     "title": "WoW: Forever Hotfixes (December 7, 2026)",
      "summary": "Class balance adjustments and hotfixes have been applied to World of Warcraft: Forever. Adjustments were made to various class talents and abilities for Druids, Paladins, Priests, Rogues, and Shamans, along with bug fixes for dungeons, items, professions, and quests.",
      "highlights": [
       "Removed early development Priest and Hunter talents that should not have been accessible and refunded talent points.",
@@ -23765,7 +23765,7 @@
      ]
     },
     "pt": {
-     "title": "WoW: Forever – Correções (8 de dezembro de 2026)",
+     "title": "WoW: Forever – Correções (7 de dezembro de 2026)",
      "summary": "Ajustes de balanceamento de classe e correções ao vivo foram aplicados em World of Warcraft: Forever. Foram feitos ajustes em talentos e habilidades de Druidas, Paladinos, Sacerdotes, Ladinos e Xamãs, além de correções de bugs em masmorras, itens, profissões e missões.",
      "highlights": [
       "Remoção de talentos de Sacerdote e Caçador em estágio inicial de desenvolvimento que não deveriam estar acessíveis, com reembolso de pontos de talento.",
@@ -24659,7 +24659,7 @@
    ],
    "i18n": {
     "en": {
-     "title": "World of Warcraft Hotfixes (December 5, 2026)",
+     "title": "World of Warcraft Hotfixes (December 4, 2026)",
      "summary": "A new batch of hotfixes has been released for World of Warcraft. This update addresses issues with housing decorations, the Omnium Folio, quest progressions, faction reputations, and UI settings.",
      "highlights": [
       "Winter Veil Pine Tree decor can now be added to the Housing catalog.",
@@ -24710,7 +24710,7 @@
      ]
     },
     "pt": {
-     "title": "World of Warcraft – Correções (5 de dezembro de 2026)",
+     "title": "World of Warcraft – Correções (4 de dezembro de 2026)",
      "summary": "Novas correções ao vivo foram lançadas para World of Warcraft. Esta atualização resolve problemas com decorações de habitação, o Tomo de Omnilúcio, missões, redefinição de reputações e configurações de interface.",
      "highlights": [
       "A decoração de habitação Pinho do Véu de Inverno agora pode ser adicionada à lista de categorias de decorações.",
@@ -24760,7 +24760,7 @@
    ],
    "i18n": {
     "en": {
-     "title": "WoW: Forever Hotfixes (December 5, 2026)",
+     "title": "WoW: Forever Hotfixes (December 4, 2026)",
      "summary": "All Hunter specializations received broad damage nerfs to tone down their burst damage potential in PvP. In addition, an encounter in Blackmaw Hold has been adjusted and Reginald Windsor gained stun immunity during The Great Masquerade quest.",
      "highlights": [
       "Overall damage and PvP burst nerfs across all Hunter specs",
@@ -24832,7 +24832,7 @@
      ]
     },
     "pt": {
-     "title": "WoW: Forever – Correções (5 de dezembro de 2026)",
+     "title": "WoW: Forever – Correções (4 de dezembro de 2026)",
      "summary": "Todas as especializações de Caçador receberam reduções de dano para conter o potencial de dano explosivo no PvP. Além disso, uma habilidade na masmorra Forte Gorja Negra foi ajustada e Reginald Windsor agora é imune a atordoamento durante uma missão chave.",
      "highlights": [
       "Redução geral de dano e potencial de burst no PvP para Caçadores",
@@ -25434,7 +25434,7 @@
    ],
    "i18n": {
     "en": {
-     "title": "WoW: Forever Hotfixes (December 4, 2026)",
+     "title": "WoW: Forever Hotfixes (December 3, 2026)",
      "summary": "Various class talent and ability bugs have been resolved alongside dungeon and event adjustments. Updates also fix issues with Paladins, Rogues, Warlocks, and the Stranglethorn Fishing Extravaganza.",
      "highlights": [
       "Stratholme: Outer portcullis gates now open when Baron Rivendare dies or resets",
@@ -25491,7 +25491,7 @@
      ]
     },
     "pt": {
-     "title": "WoW: Forever – Correções (4 de dezembro de 2026)",
+     "title": "WoW: Forever – Correções (3 de dezembro de 2026)",
      "summary": "Vários erros de habilidades e talentos de classe foram corrigidos, além de ajustes em masmorras e eventos. Problemas afetando Paladinos, Ladinos e Bruxos foram solucionados.",
      "highlights": [
       "Stratholme: Os portões externos agora abrem quando o Barão Rivendare morre ou reinicia",
@@ -28938,7 +28938,7 @@
    ],
    "i18n": {
     "en": {
-     "title": "WoW: Forever Hotfixes (December 2, 2026)",
+     "title": "WoW: Forever Hotfixes (December 1, 2026)",
      "summary": "A hotfix has been applied to World of Warcraft: Forever, increasing player health and healing values while scaling up damage dealt by outdoor and high-level dungeon enemies. Various class bug fixes and profession material adjustments were also made.",
      "highlights": [
       "Health per point of Stamina above 20 increased to 15 (was 10)",
@@ -29016,7 +29016,7 @@
      ]
     },
     "pt": {
-     "title": "WoW: Forever – Correções (2 de dezembro de 2026)",
+     "title": "WoW: Forever – Correções (1º de dezembro de 2026)",
      "summary": "Uma atualização foi aplicada ao World of Warcraft, aumentando a vida e a cura dos jogadores, além de elevar o dano dos inimigos ao ar livre e em masmorras de nível alto. Diversas correções de bugs de classes e ajustes de materiais de profissão também foram feitos.",
      "highlights": [
       "Vida por ponto acima de 20 aumentada para 15 (eram 10)",
@@ -34659,7 +34659,7 @@
    ],
    "i18n": {
     "en": {
-     "title": "WoW: Forever Hotfixes (November 26, 2026)",
+     "title": "WoW: Forever Hotfixes (November 25, 2026)",
      "summary": "This update introduces a rework of Balance Druid talents and major structural and reward adjustments to Alterac Valley to encourage capturing objectives. Several class bug fixes have also been implemented, alongside the ability for Paladins and Warlocks to learn Journeyman Riding from their mount quests.",
      "highlights": [
       "Balance Druid talent adjustments and Moonkin Form now grants 10% Arcane and Nature spell damage",
@@ -34683,7 +34683,7 @@
       "Fixed Hunter and Warlock pet melee base attacks having 0% critical strike chance",
       "Fixed an issue where the final tick of Hurricane would not hit properly",
       "Fixed Paladin Exorcism not critically striking and Judgement refresh failures below 20 seconds",
-      "Fixed the Avatar of Hakkar not properly spawning in the Sunken Temple",
+      "Fixed the Avatar of Hakkar not properly spawning in The Temple of Atal'Hakkar",
       "Fixed Encrypted Twilight Texts not dropping for certain Silithus quests"
      ]
     },
@@ -34746,7 +34746,7 @@
      ]
     },
     "pt": {
-     "title": "WoW: Forever – Correções (26 de novembro de 2026)",
+     "title": "WoW: Forever – Correções (25 de novembro de 2026)",
      "summary": "Esta atualização traz reformulações nos talentos de Druida Equilíbrio e ajustes significativos no Vale Alterac para priorizar objetivos em vez de corridas aos chefes. Diversas correções de erros foram aplicadas a várias classes, e Paladinos e Bruxos agora aprendem Montaria de Aprendiz em suas missões.",
      "highlights": [
       "Ajustes nos talentos de Druida Equilíbrio e Forma de Umbracino agora concede 10% de dano de Arcano e Natureza",
@@ -36704,7 +36704,7 @@
    ],
    "i18n": {
     "en": {
-     "title": "WoW: Forever Hotfixes (November 24, 2026)",
+     "title": "WoW: Forever Hotfixes (November 23, 2026)",
      "summary": "Various class talent and set bonus issues have been resolved, alongside improvements to professions and dungeon loot. Bugged scaling for Darkmoon Faire buffs, Fengus' Ferocity, and weapon proc rates have also been corrected.",
      "highlights": [
       "Class bugs resolved for Druid, Priest, Warlock, and Warrior",
@@ -36788,7 +36788,7 @@
      ]
     },
     "pt": {
-     "title": "WoW: Forever – Correções (24 de novembro de 2026)",
+     "title": "WoW: Forever – Correções (23 de novembro de 2026)",
      "summary": "Diversos problemas com talentos de classe e bônus de conjunto foram corrigidos, além de ajustes em profissões e saques de masmorras. Os bônus de dano duplicados da Feira de Negraluna e de Ferocidade de Fengus também foram normalizados.",
      "highlights": [
       "Correções de habilidades e talentos para Druida, Sacerdote, Bruxo e Guerreiro",
@@ -37972,7 +37972,7 @@
    ],
    "i18n": {
     "en": {
-     "title": "WoW: Forever Hotfixes (November 21, 2026)",
+     "title": "WoW: Forever Hotfixes (November 20, 2026)",
      "summary": "Hourly dungeon reset limits have been reduced to 5, and the Stormshroud Armor set bonus was nerfed. Various class, quest, and dungeon issues have also been addressed.",
      "highlights": [
       "Dungeon instance resets per hour capped at 5 (down from 10)",
@@ -38047,7 +38047,7 @@
      ]
     },
     "pt": {
-     "title": "WoW: Forever – Correções (21 de novembro de 2026)",
+     "title": "WoW: Forever – Correções (20 de novembro de 2026)",
      "summary": "O limite de reinicialização de masmorras por hora foi reduzido para 5 e o bônus de conjunto da Armadura da Tempestade foi enfraquecido. Vários erros de classes, masmorras e missões também foram corrigidos.",
      "highlights": [
       "Reinicializações de masmorra por hora limitadas a 5 (eram 10)",
@@ -38676,7 +38676,7 @@
    ],
    "i18n": {
     "en": {
-     "title": "WoW: Forever Hotfixes (November 20, 2026)",
+     "title": "WoW: Forever Hotfixes (November 19, 2026)",
      "summary": "The Seed Hybridizer has been re-enabled with updated values and a chance of failure. This hotfix also addresses Retribution Paladin talent scaling, dungeon boss balance, and various quest, NPC, and racial trait bugs.",
      "highlights": [
       "Seed Hybridizer re-enabled with adjusted values, failure chance, and restrictions on rare herb seeds",
@@ -38751,7 +38751,7 @@
      ]
     },
     "pt": {
-     "title": "WoW: Forever – Correções (20 de novembro de 2026)",
+     "title": "WoW: Forever – Correções (19 de novembro de 2026)",
      "summary": "O Cruzador de Sementes foi reativado com valores ajustados e chance de falha. A atualização também corrige talentos do Paladino de Retribuição, reduz dano de chefe de masmorra e soluciona erros em missões e traços raciais.",
      "highlights": [
       "Cruzador de Sementes reativado com ajustes, chance de falha e bloqueio de sementes raras",
@@ -41360,7 +41360,7 @@
    ],
    "i18n": {
     "en": {
-     "title": "WoW: Forever Hotfixes (November 18, 2026)",
+     "title": "WoW: Forever Hotfixes (November 17, 2026)",
      "summary": "Upper Blackrock Spire enemy health and damage have been restored to intended difficulty levels. Paladin Soulforge Armor now grants Spell Power instead of Strength, and various improvements were made to Cozy Sleeping Bags, quests, and professions.",
      "highlights": [
       "Upper Blackrock Spire enemy health and damage restored to intended tuning",
@@ -41441,7 +41441,7 @@
      ]
     },
     "pt": {
-     "title": "WoW: Forever – Correções (18 de novembro de 2026)",
+     "title": "WoW: Forever – Correções (17 de novembro de 2026)",
      "summary": "A vida e o dano dos inimigos no Pico da Rocha Negra Superior foram ajustados para a dificuldade pretendida. A Armadura Forjalma do Paladino de Proteção agora concede Poder Mágico em vez de Força, e várias melhorias foram feitas no Saco de Dormir Confortável, missões e profissões.",
      "highlights": [
       "Vida e dano dos inimigos do Pico da Rocha Negra Superior corrigidos para o nível pretendido",
@@ -42585,7 +42585,7 @@
    "fixes": [],
    "i18n": {
     "en": {
-     "title": "Overwatch November 17 Hotfix Patch Notes",
+     "title": "Overwatch November 16 Hotfix Patch Notes",
      "summary": "A hotfix update has been deployed to Overwatch. Grouping restrictions for 6v6 Open Queue have been adjusted, and replay codes from the November 4 patch remain valid.",
      "highlights": [
       "Group wide-match threshold changes for 6v6 Open Queue"
@@ -42635,7 +42635,7 @@
    ],
    "i18n": {
     "en": {
-     "title": "WoW: Forever Hotfixes (November 17, 2026)",
+     "title": "WoW: Forever Hotfixes (November 16, 2026)",
      "summary": "This hotfix improves the Camping fishing rack and resolves numerous class bugs across Priests, Shamans, Warriors, and Rogues. It also implements dungeon adjustments, item changes, and quest fixes including removing experience from a repeatable quest.",
      "highlights": [
       "Camping fishing rack now grants bait to everyone and improves catches",
@@ -42722,7 +42722,7 @@
      ]
     },
     "pt": {
-     "title": "WoW: Forever – Correções (17 de novembro de 2026)",
+     "title": "WoW: Forever – Correções (16 de novembro de 2026)",
      "summary": "Esta atualização traz melhorias para o suporte de pesca de Acampamento e corrige diversos erros de classes como Sacerdote, Xamã, Guerreiro e Ladino. Também inclui ajustes em masmorras, itens e a remoção de EXP de uma missão repetível.",
      "highlights": [
       "Suporte de pesca de Acampamento agora oferece isca para todos",
@@ -46312,7 +46312,7 @@
    ],
    "i18n": {
     "en": {
-     "title": "World of Warcraft Hotfixes (November 7, 2026)",
+     "title": "World of Warcraft Hotfixes (November 6, 2026)",
      "summary": "These are the World of Warcraft hotfixes applied from late October to early November 2026. They include dungeon and raid difficulty adjustments, class balance patches, and bug fixes related to delves and labyrinths.",
      "highlights": [
       "Substantial reductions to key health and damage in Mythic and Heroic difficulties for The Venomous Abyss raid (Ula'tek; Vashnik, the Malignant; etc.)",
@@ -46687,7 +46687,7 @@
    ],
    "i18n": {
     "en": {
-     "title": "Overwatch Patch Notes - November 6, 2026",
+     "title": "Overwatch Patch Notes - November 5, 2026",
      "summary": "This hotfix increases Wrecking Ball's grapple release speed cap, and fixes issues related to previous Competitive Drive signatures, heroes, and the Stadium mode. Replay codes generated from the November 4 patch remain usable.",
      "highlights": [
       "Increased Wrecking Ball's base speed cap by 15% when releasing grapple",
@@ -48631,10 +48631,10 @@
    ],
    "i18n": {
     "en": {
-     "title": "Overwatch Patch Notes (November 4, 2026)",
-     "summary": "Including the 'Taking Reign' event starting November 4, the OWCS World Finals Cheer Rally and Junkrat's Loot Hunt are underway. The intentional teammate sabotage detection system has been improved, and a number of hero balance adjustments and Stadium mode updates have been applied.",
+     "title": "Overwatch Patch Notes (November 3, 2026)",
+     "summary": "Including the 'Taking Reign' event starting November 3, the OWCS World Finals Cheer Rally and Junkrat's Loot Hunt are underway. The intentional teammate sabotage detection system has been improved, and a number of hero balance adjustments and Stadium mode updates have been applied.",
      "highlights": [
-      "'Taking Reign' event runs from November 4 to December 8",
+      "'Taking Reign' event runs from November 3 to December 8",
       "Improved intentional teammate sabotage prevention tools and added thank you messages",
       "Large-scale balance adjustments for Tank, Damage, and Support heroes",
       "Re-applied Stadium competitive group composition restrictions",
@@ -49794,6 +49794,7 @@
     "e": 1797969540
    },
    "img": "https://fastcdn.hoyoverse.com/content-v2/hkrpg/167132/959159dd7ad2a2e333e9e21e4d68cd03_3772838674518836197.png",
+   "koOnly": 1,
    "title": "「환상의 쇼타임」 코스튬 뽑기 이벤트",
    "summary": "붕괴: 스타레일 4.7 버전에서 에이언즈★아하의 신규 코스튬 '별무리 로또'를 획득할 수 있는 뽑기 이벤트가 진행됩니다. 코스튬 초대장을 사용하여 코스튬, 등 장식, 명함, 채팅 말풍선 및 각종 아이템 보상을 획득할 수 있습니다.",
    "highlights": [
@@ -54042,9 +54043,9 @@
    "i18n": {
     "en": {
      "title": "Patch Notes 37.0",
-     "summary": "Releasing on October 14, Patch 37.0 kicks off the pre-release Tavern Brawl for the new expansion 'Reign of the Black Empire', updates the Arena season, introduces the Tavern Rewards system, and launches various in-game events. Furthermore, achievements have been renamed to 'Feats' and various bugs have been fixed.",
+     "summary": "Releasing on October 13, Patch 37.0 kicks off the pre-release Tavern Brawl for the new expansion 'Reign of the Black Empire', updates the Arena season, introduces the Tavern Rewards system, and launches various in-game events. Furthermore, achievements have been renamed to 'Feats' and various bugs have been fixed.",
      "highlights": [
-      "New expansion 'Reign of the Black Empire' launches on October 21 with a pre-release Tavern Brawl",
+      "New expansion 'Reign of the Black Empire' launches on October 20 with a pre-release Tavern Brawl",
       "Introduced 'Tavern Rewards' to grant extra bonuses upon Battle.net Shop purchases",
       "Introduced the 'Journey' journal system featuring stories, quests, and rewards",
       "Diablo crossover '30 Years of Terror' event and Tavern Brawl",
@@ -55487,8 +55488,8 @@
      "title": "Patch 36.6 Notes",
      "summary": "Alongside Hearthstone Patch 36.6, pre-purchasing for the new expansion 'Reign of the Black Empire' begins, and new content 'Black Market' and events will take place. Additionally, logging in grants a free M.O.T.H.E.R. Legendary card, Arena probability adjustments are made, and various bugs are fixed.",
      "highlights": [
-      "Started pre-purchasing for the new expansion 'Reign of the Black Empire' (releases October 21)",
-      "Ran new content 'Black Market' and added Bloodstone currency exchange system (September 16 – October 14)",
+      "Started pre-purchasing for the new expansion 'Reign of the Black Empire' (releases October 20)",
+      "Ran new content 'Black Market' and added Bloodstone currency exchange system (September 15 – October 13)",
       "Granted free M.O.T.H.E.R. Legendary card upon login",
       "Added 'The War of Old & New' event and new legendary chain quests",
       "Added new Hearthstone pet 'Mr. Bigglesworth' and Darkmoon Faire treasures",
@@ -59451,7 +59452,7 @@
       "Added new 5-star characters Robin • Summeretto (Remembrance: Wind) and Aventurine • Waveflair (Elation: Quantum)",
       "Added new Light Cones, cosmetics, and new maps (such as Astropolis Central District)",
       "Added new event \"Overdrive: Whirlwind Grand Prix\" and check-in event \"Gift of Odyssey\"",
-      "Added the [Dialogue Acceleration] feature to increase story dialogue speed",
+      "Added the \"Dialogue Speed-Up\" feature to increase story dialogue speed",
       "Updated the 'Voracity Corrosion' system and high-difficulty challenge content \"Anomaly Arbitration\""
      ],
      "buffs": [],
@@ -60693,7 +60694,7 @@
       "Added new characters 'Odette', 'Traveler (Cryo)', and 'Alyosha'",
       "Added the new elemental reaction 'Stellar Swirl' and the special weapon 'Exaiphanes Blade'",
       "Added new equipment (limited weapons, forged weapons, Battle Pass weapons, and 2 new artifact sets)",
-      "Introduced new content including 'Third-Person Shooter Combat Gameplay' and 'Ashen Pupil' quality-of-life features",
+      "Introduced new content including 'Third-Person Shooter Combat Gameplay' and 'Eye of Graeae' quality-of-life features",
       "Updated Spiral Abyss, Imaginarium Theater, and Genius Invokation TCG content"
      ],
      "buffs": [],
@@ -66479,7 +66480,7 @@
       "Fixed an issue where the target selection for extra attacks in character Feixiao's and enhanced Kafka's talents was abnormal under specific circumstances",
       "Fixed an issue where character Fu Xuan's Trace [Liuren, the Sexagenary] was abnormally applied multiple times to certain memosprites under specific circumstances",
       "Fixed an issue where the achievement \"Long Day's Journey Into Night\" could not be completed",
-      "Fixed an issue where some models of the pet \"Sarcastic Cat\" displayed abnormally"
+      "Fixed an issue where some models of the Warp Trotter \"Complainer\" displayed abnormally"
      ]
     }
    }
@@ -67024,7 +67025,7 @@
       "Fixed abnormal skill and effect behavior for characters such as Cyrene, Dan Heng • Permansor Terrae, and Cipher under specific circumstances",
       "Fixed upper limit errors for bonds and stacks of certain characters like Hyacine, Jade, and Feixiao in Currency Wars",
       "Fixed abnormal animation and combat perspective issues during Divergent Universe and mission progression",
-      "Fixed an issue where the achievement \"Just Trust Dan Heng!\" could not be unlocked",
+      "Fixed an issue where the achievement \"You Can Always Trust Dan Heng\" could not be unlocked",
       "Fixed and optimized multilingual dialogue, books, and system guides, including Korean voice lines and text"
      ]
     }
@@ -69186,7 +69187,7 @@
    }
   }
  ],
- "updated": 1798615010888,
+ "updated": 1798615339851,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",

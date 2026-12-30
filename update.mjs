@@ -10,6 +10,7 @@ import { gemini, clean, summarize, usage, fixDates, quotaOut } from './summ.mjs'
 import { duplicates } from './merge.mjs';
 import { makeFull, wantFull, saveNames } from './full.mjs';
 import { picsOf, readPics, koreanOf } from './pics.mjs';
+import { englishOf, EN_GAMES, inside, riotBody } from './english.mjs';
 const DIR = new URL('.', import.meta.url);
 const MODE = process.env.MODE === 'quick' ? 'quick' : 'full';
 const RESUM = (process.env.RESUM || '').split(',').map(s => s.trim()).filter(Boolean);
@@ -63,13 +64,6 @@ function dated(html, kind) {
   });
   return [...out.values()];
 }
-// 태그 하나의 안쪽만(글 본문 뒤에 딸려 오는 다른 글 목록을 뺌)
-function inside(html, mark) {
-  const i = html.indexOf(mark); if (i < 0) return html;
-  const re = /<\/?(?:div|section|article)\b[^>]*>/g, a = re.lastIndex = html.lastIndexOf('<', i); let d = 0, m;
-  while ((m = re.exec(html))) if (!(d += m[0][1] === '/' ? -1 : 1)) return html.slice(a, m.index);
-  return html.slice(a);
-}
 // 배틀그라운드: 스팀 글에는 그림과 링크만 있고 본문은 공식 홈페이지에 있음 → 링크를 따라가 한국어 본문을 읽음
 async function linkedText(g, n) {
   const p = g.appid === 578080 && clean(n.contents).length < 200 && n.contents.match(/pubg\.com\/(?:[a-z]{2}(?:-[a-z]{2,4})?\/)?((?:news|events\/notice)\/\d+)/)?.[1]; if (!p) return n;
@@ -116,7 +110,7 @@ for (const R of RIOT) try {
     if (had && (k || MODE !== 'full')) continue;   // 가장 새 글은 3시간마다 다시 읽어, 나중에 덧붙인 "10월 22일 업데이트" 를 따로 올림
     const h = await (await fetch(R.site + sl, { headers: { 'user-agent': 'Mozilla/5.0' } })).text();
     const date = Date.parse(h.match(/"datePublished":"([^"]+)"/)?.[1] || '') / 1000 || Date.now() / 1000;
-    const title = htmlText(h.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1] || sl), art = h.match(/<article[\s\S]*<\/article>/)?.[0] || h;
+    const title = htmlText(h.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1] || sl), art = riotBody(h);
     const img = h.match(/property="og:image" content="([^"]+)"/)?.[1] || h.match(/content="([^"]+)" property="og:image"/)?.[1] || '', g = { appid: R.appid, name: R.name };
     if (!had) candidates.push({ g, n: { gid, date, url: R.site + sl, title, contents: htmlText(art), img } });
     else for (const x of dated(art, 'riot')) {
@@ -357,7 +351,7 @@ candidates.sort((a, b) => b.n.date - a.n.date);
 }
 
 console.log('새 패치 후보', candidates.length, '→ 요약', Math.min(MAX_NEW, candidates.length));
-if (process.env.DRY) { for (const { g, n } of candidates) console.log(new Date(n.date * 1000 + 324e5).toISOString().slice(0, 16), g.name, '|', n.title, '|', n.gid, '|', clean(n.contents).length + '자', picsOf(n.contents).length + '장'); process.exit(0); }
+if (process.env.DRY) { for (const { g, n } of candidates) { const en = await englishOf(g, n); console.log(new Date(n.date * 1000 + 324e5).toISOString().slice(0, 16), g.name, '|', n.title, '|', n.gid, '|', clean(n.contents).length + '자', picsOf(n.contents).length + '장', en ? '| 영어판 ' + en.length + '자 ' + en.slice(0, 60).replace(/\n/g, ' / ') : ''); } process.exit(0); }
 
 let added = 0;
 // 요약할 게 없거나 패치 글이 아닌 것: 기억해 두고 다시 안 봄 (안 그러면 매번 같은 20개가 자리를 막음)
@@ -384,7 +378,8 @@ for (const { g, n } of candidates.slice(0, MAX_NEW)) {
   if (body.length < 80) { skip(n.gid); continue; }
   try {
     console.log('요약', g.name, '-', n.title);
-    const { s, chk } = await summarize(g, n, body);   // summ.mjs: 공식 이름표 + 원문 대조(문제 있으면 한 번 다시)
+    const en = await englishOf(g, n); if (en) console.log('  공식 영어판', en.length + '자');   // english.mjs: 한국어로 읽은 글은 영어판의 이름을 그대로 쓰게
+    const { s, chk } = await summarize(g, n, body, en);   // summ.mjs: 공식 이름표 + 원문 대조(문제 있으면 한 번 다시)
     if (!s.isPatch) { skip(n.gid); continue; }
     const pick = o => ({ title: o?.title || '', summary: o?.summary || '', highlights: o?.highlights || [], buffs: o?.buffs || [], nerfs: o?.nerfs || [], fixes: o?.fixes || [] });
     const ko = pick(s.ko || s.en), i18n = {};
@@ -392,7 +387,7 @@ for (const { g, n } of candidates.slice(0, MAX_NEW)) {
     const old = db.items.find(i => i.gid === n.gid);
     db.items = db.items.filter(i => i.gid !== n.gid);   // 다시 요약(RESUM)이면 옛 요약을 바꿈
     db.items.push({ ...(['hs', 'hsbg'].includes(g.appid) && { split: true }), gid: n.gid, appid: g.appid, game: g.name, date: n.date, url: n.url,
-      origTitle: n.title, ...(s.maint?.start && Date.parse(s.maint.start) && { maint: { s: Date.parse(s.maint.start) / 1000, e: Date.parse(s.maint.end) / 1000 || null } }), ...evOf(s), ...cpOf(s), img: (n.img || '').replace(/&amp;/g, '&') || undefined, ...ko, i18n,
+      origTitle: n.title, ...(s.maint?.start && Date.parse(s.maint.start) && { maint: { s: Date.parse(s.maint.start) / 1000, e: Date.parse(s.maint.end) / 1000 || null } }), ...evOf(s), ...cpOf(s), img: (n.img || '').replace(/&amp;/g, '&') || undefined, ...(!en && EN_GAMES.has(g.appid) && { koOnly: 1 }), ...ko, i18n,
       ...(old?.full && { full: old.full, mod: Math.round(Date.now() / 1000) }), ...(chk.length && { chk })});
     if (fixDates(db.items[db.items.length - 1])) console.log('  날짜 연도 바로잡음');
     added++; if (!RESUM.includes(n.gid) && n.date > Date.now() / 1000 - 7 * 86400) fresh.push(n.gid);   // 일주일 넘은 글은 알리지 않음
@@ -477,7 +472,8 @@ for (const g of MODE === 'full' ? games : []) if (!db.names[g.name]?.en) try {
   for (const [L, sl] of [['en', 'english'], ['ja', 'japanese'], ['zh', 'schinese'], ['pt', 'brazilian']]) {
     const j = await (await fetch(`https://store.steampowered.com/api/appdetails?appids=${g.appid}&filters=basic&l=${sl}&cc=us`)).json();
     let nm = j[g.appid]?.data?.name;
-    if (!nm) nm = (await (await fetch(`https://store.steampowered.com/api/appdetails?appids=${g.appid}&filters=basic&l=${sl}&cc=jp`)).json())[g.appid]?.data?.name; // 미국에서 안 파는 게임 if (nm) o[L] = nm.replace(/[™®]/g, '').trim();
+    if (!nm) nm = (await (await fetch(`https://store.steampowered.com/api/appdetails?appids=${g.appid}&filters=basic&l=${sl}&cc=jp`)).json())[g.appid]?.data?.name; // 미국에서 안 파는 게임
+    if (nm) o[L] = nm.replace(/[™®]/g, '').trim();
     await sleep(1600); // 스토어 API 는 5분에 약 200번까지
   }
   if (o.en) db.names[g.name] = o;
