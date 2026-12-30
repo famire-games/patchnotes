@@ -1,6 +1,88 @@
 {
  "items": [
   {
+   "gid": "1852363463777534",
+   "appid": 3308670,
+   "game": "소녀전선2: 망명",
+   "date": 1798624839,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463777534",
+   "origTitle": "GIRLS' FRONTLINE 2: EXILIUM｜Update Overview 12/31",
+   "ev": {
+    "s": 1798707600,
+    "e": 1801285140
+   },
+   "title": "12/31 업데이트 개요: 신규 이벤트 및 모집 안내",
+   "summary": "12월 31일 업데이트를 통해 '카나리아와 올리브 가지'를 비롯한 다양한 신규 이벤트와 출석 보상이 진행됩니다. 또한 세실리아, 미틸, 센타우레이시 등의 엘리트 인형 및 전용 무기 확률 업 모집이 시작됩니다.",
+   "highlights": [
+    "신규 이벤트 '카나리아와 올리브 가지' 및 '원정 일지' 개최",
+    "7일 출석 이벤트 '그윽한 송년회' 및 '파라 벨룸' 진행",
+    "세실리아, 미틸, 센타우레이시 타겟 조달 확률 업 실시",
+    "세실리아 신규 코스튬 '따듯한 티타임' 할인 판매",
+    "센타우레이시 신규 코스튬 '에이스 점원' 무료 획득 가능"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "12/31 Update Overview: New Events and Recruitment",
+     "summary": "The 12/31 update brings a variety of time-limited events such as 'Unbound Peacebringer' and login bonuses like 'Savor the Dawn'. Additionally, targeted procurement rate-ups for Elite Dolls like Cecilia, Mityl, and Centaureissi will be available.",
+     "highlights": [
+      "Time-limited event 'Unbound Peacebringer' and 'Voyage Logs' announced",
+      "7-day sign-in events 'Savor the Dawn' and 'Para Bellum'",
+      "Targeted Procurement rate-ups for Cecilia, Mityl, and Centaureissi",
+      "New outfit for Cecilia 'Soothing Respite' on limited-time discount",
+      "Centaureissi's new outfit 'Ace Barista' obtainable via collection tier"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "12/31 アップデート概要：新イベントと募集情報",
+     "summary": "12月31日のアップデートでは、期間限定イベント「呪縛のピースブリンガー」やログインボーナス「暁の味」などが開催されます。また、セシリア、ミティル、センチュレイシーなどのエリート人形および専用武器のピックアップ募集が実施されます。",
+     "highlights": [
+      "期間限定イベント「呪縛のピースブリンガー」「航海日誌」開催",
+      "7日間ログインイベント「暁の味」「パラ・ベラム」実施",
+      "セシリア、ミティル、センチュレイシーのターゲット調達ピックアップ開催",
+      "セシリアの新コスチューム「癒やしのひととき」が期間限定割引",
+      "センチュレイシーの新コスチューム「エースバリスタ」がコレクション段階で獲得可能"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "12/31 更新概述：新活动与定向采购",
+     "summary": "12月31日更新将带来“无拘和平使者”等限时活动及7日签到奖励。同时，塞西莉亚、米缇莉、托洛洛等精英人形及专属武器的定向采购概率提升活动也将同步开启。",
+     "highlights": [
+      "限时活动“无拘和平使者”与“航海日志”开启",
+      "7日签到活动“拂晓浅尝”与“贝罗姆之伞”上线",
+      "塞西莉亚、米缇莉、森托莉西定向采购概率提升",
+      "塞西莉亚全新外观“舒缓小憩”限时折扣",
+      "森托莉西全新外观“王牌咖啡师”通过收集档位免费获取"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Visão geral da atualização de 31/12: Novos eventos e recrutamento",
+     "summary": "A atualização de 31/12 traz vários eventos por tempo limitado, como 'Mensageiro da Paz Sem Amarras', além de bônus de login. Além disso, haverá taxas aumentadas de recrutamento direcionado para Bonecas de Elite como Cecilia, Mityl e Centaureissi.",
+     "highlights": [
+      "Evento por tempo limitado 'Mensageiro da Paz Sem Amarras' e 'Registros de Viagem'",
+      "Eventos de login de 7 dias 'Savor the Dawn' e 'Para Bellum'",
+      "Aumento de taxa no Recrutamento Direcionado para Cecilia, Mityl e Centaureissi",
+      "Novo traje de Cecilia 'Descanso Suave' com desconto por tempo limitado",
+      "Novo traje de Centaureissi 'Barista Ás' obtido através de nível de coleção"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "mabinogimobile:3614339",
    "appid": "mabinogimobile",
    "game": "마비노기 모바일",
@@ -69478,7 +69560,7 @@
    }
   }
  ],
- "updated": 1798621351231,
+ "updated": 1798624915218,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
