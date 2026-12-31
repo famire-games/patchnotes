@@ -1,6 +1,69 @@
 {
  "items": [
   {
+   "gid": "maplestory-ev:1454",
+   "appid": "maplestory",
+   "game": "메이플스토리",
+   "date": 1798938000,
+   "url": "https://maplestory.nexon.com/News/Event/1454",
+   "origTitle": "스페셜 썬데이 메이플",
+   "ev": {
+    "s": 1798977600,
+    "e": 1798977600
+   },
+   "img": "https://file.nexon.com/NxFile/download/FileDownloader.aspx?oidFile=4692843479934435958",
+   "title": "스페셜 썬데이 메이플 이벤트 안내",
+   "summary": "메이플스토리에서 스페셜 썬데이 메이플 이벤트가 진행됩니다. 이벤트 기간은 2027.01.03 (일)부터 2027.01.03 (일) 오후 11시59분까지입니다. 상세 내용은 공식 홈페이지의 이벤트 배너를 통해 확인할 수 있습니다.",
+   "highlights": [
+    "스페셜 썬데이 메이플 이벤트 진행"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Special Sunday Maple Event Notice",
+     "summary": "The Special Sunday Maple event is taking place in MapleStory. The event runs from 2027.01.03 (Sun) until 11:59 PM on 2027.01.03 (Sun). Details can be found on the event banner on the official website.",
+     "highlights": [
+      "Special Sunday Maple event held"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "スペシャルサンデーメイプルイベントのご案内",
+     "summary": "メイプルストーリーにてスペシャルサンデーメイプルイベントが開催されます。イベント期間は2027.01.03(日)から2027.01.03(日)午後11時59分までです。詳細は公式サイトのイベントバナーをご確認ください。",
+     "highlights": [
+      "スペシャルサンデーメイプルイベント開催"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "特别星期日冒险岛活动公告",
+     "summary": "冒险岛将进行特别星期日冒险岛活动。活动时间为2027.01.03（周日）至2027.01.03（周日）下午11时59分。详细内容可在官方网站的活动横幅中确认。",
+     "highlights": [
+      "举办特别星期日冒险岛活动"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Aviso do Evento Special Sunday Maple",
+     "summary": "O evento Special Sunday Maple está acontecendo no MapleStory. O período do evento é de 2027.01.03 (Dom) até as 23:59 de 2027.01.03 (Dom). Os detalhes podem ser conferidos no banner do evento no site oficial.",
+     "highlights": [
+      "Realização do evento Special Sunday Maple"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1852363463778598",
    "appid": 227300,
    "game": "유로 트럭 시뮬레이터 2",
@@ -69838,7 +69901,7 @@
    }
   }
  ],
- "updated": 1798648317680,
+ "updated": 1798678917217,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
