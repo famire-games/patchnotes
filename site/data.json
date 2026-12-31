@@ -64,6 +64,78 @@
    }
   },
   {
+   "gid": "1852363463780507",
+   "appid": 2507950,
+   "game": "델타 포스",
+   "date": 1798687832,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463780507",
+   "origTitle": "Don't Miss the New Year's Fireworks at Zero Dam",
+   "ev": {
+    "s": 1798693200,
+    "e": null
+   },
+   "title": "제로 댐 신년 불꽃놀이 이벤트 안내",
+   "summary": "제로 댐에서 약 5분간 진행되는 신년 불꽃놀이 이벤트가 개최됩니다. EST 기준 시간에 맞춰 제로 댐 작전(보통 또는 쉬움)에 입장하여 참여할 수 있습니다.",
+   "highlights": [
+    "제로 댐에서 진행되는 5분간의 신년 불꽃놀이 쇼",
+    "EST 시간대에 맞춘 일정 확인 필요",
+    "타즈를 통해 스카이로켓 획득 및 사용 가능"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "New Year's Fireworks at Zero Dam",
+     "summary": "A one-time, approximately 5-minute New Year's fireworks show is coming to Zero Dam. Players can join Operations on Easy or Normal mode according to the EST schedule to watch and participate with Skyrockets.",
+     "highlights": [
+      "One-time ~5-minute New Year's fireworks show at Zero Dam",
+      "Scheduled according to EST time zones",
+      "Obtain and use Skyrockets from Taj"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "ゼロダムでのニューイヤー花火大会",
+     "summary": "ゼロダムにて約5分間のニューイヤー花火ショーが1回限りのイベントとして開催されます。ESTのスケジュールに合わせて作戦（イージーまたはノーマル）に参加し、スカイロケットを使って楽しむことができます。",
+     "highlights": [
+      "ゼロダムでの約5分間の花火ショー",
+      "ESTタイムゾーンに基づくスケジュール",
+      "タズからスカイロケットを入手して使用可能"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "零号大坝新年烟花秀",
+     "summary": "零号大坝将举办一场约5分钟的限时新年烟花秀。玩家可根据EST时间表进入零号大坝（简单或普通模式）参与活动，并使用烟花道具。",
+     "highlights": [
+      "零号大坝约5分钟的新年烟花秀",
+      "根据EST时区安排日程",
+      "可从泰杰处获取并使用烟花道具"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Fogos de Artifício de Ano Novo na Barragem Zero",
+     "summary": "Um show de fogos de artifício de Ano Novo de aproximadamente 5 minutos acontecerá na Barragem Zero. Os jogadores podem entrar nas Operações (Fácil ou Normal) de acordo com o cronograma EST para participar e usar seus foguetes.",
+     "highlights": [
+      "Show de fogos de Ano Novo de ~5 minutos na Barragem Zero",
+      "Agendamento baseado no fuso horário EST",
+      "Obtenha e use foguetes com o Taj"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1852363463778598",
    "appid": 227300,
    "game": "유로 트럭 시뮬레이터 2",
@@ -69901,7 +69973,7 @@
    }
   }
  ],
- "updated": 1798678917217,
+ "updated": 1798689705885,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
