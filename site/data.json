@@ -64,6 +64,211 @@
    }
   },
   {
+   "gid": "nikke:e6df384eab187a4dd4a8fa5a81c28b42b8e0",
+   "appid": "nikke",
+   "game": "승리의 여신: 니케",
+   "date": 1798707605,
+   "url": "https://www.nikke-kr.com/newsdetail.html?content_id=e6df384eab187a4dd4a8fa5a81c28b42b8e0",
+   "origTitle": "12월 31일 업데이트 개선사항",
+   "img": "https://na-nikke-aws.playerinfinite.com/cms/nrft/feeds/pic/_e769e77c6e8b05496b5cf6bc8f651cbaa6818faf-900x506-ori_s_80_50_ori_q_80.jpeg",
+   "title": "12월 31일 업데이트 개선사항",
+   "summary": "12월 31일 업데이트 개선사항 안내입니다. 전투, 아레나, 시스템, 리듬게임 'TRACING THE STARS', PC 환경 등 다양한 부분의 오류 수정 및 편의성이 개선되었습니다.",
+   "highlights": [
+    "아레나에서 스쿼드의 빈 슬롯이 유지되며 니케가 순차적으로 재배치되도록 수정",
+    "전초기지 파견 게시판의 목록이 보상 및 파견 등급 순으로 정렬되도록 개선",
+    "일부 니케 및 애장품 스킬 설명 수정 (루드밀라, 앵커 : 이노센트 메이드 등)",
+    "장비 레벨업 시 강화된 장비 재료 사용 시 표시 오류 수정",
+    "리듬게임 'TRACING THE STARS' 설정 및 랭킹 관련 오류 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "아레나에서 풀 버스트 상태가 아닌 경우 라피 : 레드 후드 스킬2 유탄 폭발 타이밍 오류 수정",
+    "아레나에서 일부 슬롯을 비워 둔 상태로 전투 시작 시 빈 슬롯이 유지되는 현상 수정",
+    "특정 상황에서 인벤토리의 정렬 버튼이 반대로 동작하는 현상 수정",
+    "장비 레벨업 시 강화된 장비를 재료로 사용할 경우 비용이 실제보다 1 크게 표시되는 현상 수정",
+    "전투 중 블랙스미스의 코어가 파괴된 경우 아군의 자동 사격이 원활하지 않은 현상 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "December 31 Update Improvements",
+     "summary": "The December 31 update brings improvements and bug fixes to combat, arenas, system features, the rhythm game 'TRACING THE STARS', and the PC version.",
+     "highlights": [
+      "Fixed squad empty slots in the Arena so Nikkes are sequentially rearranged",
+      "Outpost dispatch board lists are now sorted by rewards and dispatch tier",
+      "Skill descriptions clarified for certain Nikkes and favorite items (Ludmilla, Anchor: Innocent Maid, etc.)",
+      "Fixed display issues with gear EXP and credit costs when using enhanced gear as material",
+      "Fixed issues in the rhythm game 'TRACING THE STARS' regarding settings and rankings"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed an issue where Rapi: Red Hood's Skill 2 explosive grenade triggered at unintended times outside of Full Burst in the Arena",
+      "Fixed an issue where empty squad slots remained when starting Arena battles with empty slots",
+      "Fixed an issue where inventory sort buttons occasionally worked in reverse",
+      "Fixed an issue where gear upgrade EXP and credit costs were displayed 1 higher than actual when using enhanced gear as material",
+      "Fixed an issue where auto-firing failed to function smoothly after Blacksmith's core was destroyed in combat"
+     ]
+    },
+    "ja": {
+     "title": "12月31日アップデートの改善事項",
+     "summary": "12月31日のアップデートにて、戦闘、アリーナ、システム、リズムゲーム「TRACING THE STARS」、PC環境などの不具合修正と改善が行われました。",
+     "highlights": [
+      "アリーナにて部隊の空きスロットを維持したまま戦闘を開始した場合、ニケが1番目のスロットから順に再配置されるように修正",
+      "前哨基地の派遣掲示板の派遣リストが報酬および派遣等級順に並び替わるように改善",
+      "一部のニケおよびお気に入りのアイテムのスキル説明文を調整（ルドミラ、アンカー：インノセントメイドなど）",
+      "装備レベルアップ時に強化済み装備を素材として使用した場合の予期せぬ表示不具合を修正",
+      "リズムゲーム「TRACING THE STARS」の設定およびランキング関連の不具合を修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "アリーナでフルバースト状態ではない場合、ラピ：レッドホードのスキル2「付着型榴弾」が意図しないタイミングで爆発する現象を修正",
+      "アリーナにて部隊の一部のスロットを空けた状態で戦闘を開始した際、空きスロットがそのまま維持される現象を修正",
+      "特定状況下でインベントリの並び替えボタンが逆に動作する現象を修正",
+      "装備レベルアップ時に強化された装備を素材として使用する場合、予想経験値およびクレジットコストが実際より1多く表示される現象を修正",
+      "戦闘中、ブラックスマスのコアが破壊された際、味方のオート射撃がスムーズに行われない現象を修正"
+     ]
+    },
+    "zh": {
+     "title": "12月31日更新优化内容",
+     "summary": "12月31日更新针对战斗、竞技场、系统、音游“TRACING THE STARS”以及PC端进行了多项优化与问题修复。",
+     "highlights": [
+      "修复了竞技场中编队留有空位时开始战斗会保持空位并按顺序重新部署妮姬的问题",
+      "优化了前哨基地派遣公告板的派遣列表，按奖励及派遣等级排序",
+      "修正了部分妮姬及珍爱物品的技能描述（露德米拉、安克：纯真女仆等）",
+      "修复了装备升级时使用已强化装备作为材料时的显示异常",
+      "修复了音游“TRACING THE STARS”中的设置与排行榜相关问题"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复了竞技场中未处于全爆裂状态时，拉毗：红莲的技能2“附着型榴弹”在非预期时机爆炸的问题",
+      "修复了竞技场中编队留有部分空位开始战斗时空位保持不变的问题",
+      "修复了特定情况下背包排序按钮反向运作的问题",
+      "修复了装备升级时使用强化装备作为材料，预期经验值与信用点消耗显示比实际多1的问题",
+      "修复了战斗中布莱克史密斯的核心被破坏后，我方自动射击不顺畅的问题"
+     ]
+    },
+    "pt": {
+     "title": "Melhorias da Atualização de 31 de Dezembro",
+     "summary": "A atualização de 31 de dezembro traz melhorias e correções de bugs para o combate, arenas, sistema, o jogo de ritmo 'TRACING THE STARS' e a versão para PC.",
+     "highlights": [
+      "Correção na Arena para que, ao iniciar com espaços vazios no esquadrão, as Nikkes sejam realocadas sequencialmente",
+      "A lista do mural de despacho do Posto Avançado agora é ordenada por recompensas e nível de despacho",
+      "Descrições de habilidades ajustadas para certas Nikkes e itens favoritos (Ludmilla, Anchor: Innocent Maid, etc.)",
+      "Correção de exibição de EXP e custos de créditos ao usar equipamentos aprimorados como material",
+      "Correções no jogo de ritmo 'TRACING THE STARS' em relação a configurações e ranqueamento"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido um problema na Arena onde a Habilidade 2 de Rapi: Red Hood explodia em momentos indesejados quando fora do Full Burst",
+      "Corrigido um problema onde espaços vazios do esquadrão eram mantidos ao iniciar batalhas na Arena",
+      "Corrigido um problema onde o botão de ordenação do inventário ocasionalmente funcionava ao contrário",
+      "Corrigido um problema em que os custos de EXP e créditos ao usar equipamentos aprimorados como material apareciam 1 a mais que o real",
+      "Corrigido um problema onde o tiro automático falhava após o núcleo do Blacksmith ser destruído em combate"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "1852363463781198",
+   "appid": 2073620,
+   "game": "아레나 브레이크아웃: 인피니트",
+   "date": 1798707596,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463781198",
+   "origTitle": "Season 8: Undercurrent — Our Biggest Update Yet!",
+   "maint": {
+    "s": 1799110800,
+    "e": 1799139600
+   },
+   "ev": {
+    "s": 1799150400,
+    "e": 1799668800
+   },
+   "title": "시즌 8: 언더커런트 업데이트",
+   "summary": "아레나 브레이크아웃: 인피니트 시즌 8 '언더커런트'가 시작되며 신규 맵 TV 스테이션: 랩과 베이 에라가 추가되었습니다. 새롭고 다양한 무기와 장비, 리코일 시스템 개편, 그리고 드래그 구출 기능이 도입되었습니다.",
+   "highlights": [
+    "신규 맵 'TV 스테이션: 랩' 및 '베이 에라' 추가",
+    "신규 무기 M1887 샷건 및 EVOLYS 경기관총 추가",
+    "새로운 리코일 시스템 및 무기별 고유 반동 패턴 도입",
+    "쓰러진 아군을 끌며 구출할 수 있는 '드래그 구출' 추가",
+    "최대 코엔 스택 한도가 1천만으로 증가"
+   ],
+   "buffs": [],
+   "nerfs": [
+    "노스리지 - 금지 구역 모드 일시 비활성화"
+   ],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Season 8: Undercurrent Update",
+     "summary": "Season 8 'Undercurrent' has arrived for Arena Breakout: Infinite, featuring new maps TV Station: Lab and Bay Area. The update introduces a new recoil system, drag rescue mechanics, brand-new weapons, and various quality-of-life improvements.",
+     "highlights": [
+      "Added new maps TV Station: Lab and Bay Area",
+      "Introduced new M1887 Shotgun and EVOLYS Light Machine Gun",
+      "Upgraded recoil system with unique patterns for weapons",
+      "Added Drag Rescue for battlefield healing mastery",
+      "Koen stack limit increased to 10 million"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "Temporarily disabled Northridge - Forbidden Zone mode"
+     ],
+     "fixes": []
+    },
+    "ja": {
+     "title": "シーズン8：アンダーカレント アップデート",
+     "summary": "Arena Breakout: Infiniteのシーズン8「アンダーカレント」が配信開始され、新マップ「TVステーション：ラボ」と「ベイエリア」が追加されました。新しい反 recoil システムやドラッグ救出、新武器などが実装されています。",
+     "highlights": [
+      "新マップ「TVステーション：ラボ」および「ベイエリア」を追加",
+      "新武器「M1887ショットガン」「EVOLYS軽機関銃」を追加",
+      "武器ごとに固有のパターンを持つ新しい反動システムにアップグレード",
+      "ダウンした味方を引きずりながら救出する「ドラッグ救出」を追加",
+      "Koenのスタック上限を1,000万に引き上げ"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "「ノースリッジ - 禁止ゾーン」モードを一時的に無効化"
+     ],
+     "fixes": []
+    },
+    "zh": {
+     "title": "暗区突围：无限 S8暗流涌动赛季更新",
+     "summary": "《暗区突围：无限》S8“暗流涌动”赛季现已上线，带来全新地图“电视台：实验室”与“海湾地区”。更新引入了全新的后坐力系统、拖拽救援机制以及多款新武器和装备。",
+     "highlights": [
+      "新增“电视台：实验室”与“海湾地区”两张新地图",
+      "新增M1887霰弹枪与EVOLYS轻机枪",
+      "升级后坐力系统，大多数武器拥有独特的后坐力模式",
+      "新增战场医疗精通“拖拽救援”功能",
+      "柯恩币单堆叠上限提升至1000万"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "暂时关闭【北部山区-禁区】模式"
+     ],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Temporada 8: Sobrecorrente Atualização",
+     "summary": "A Temporada 8 'Sobrecorrente' chegou ao Arena Breakout: Infinite, trazendo os novos mapas Estação de TV: Laboratório e Área da Baía. A atualização introduz um novo sistema de recuo, resgate por arrasto, novas armas e melhorias gerais.",
+     "highlights": [
+      "Adicionados os novos mapas Estação de TV: Laboratório e Área da Baía",
+      "Novas armas: Espingarda M1887 e Metralhadora Leve EVOLYS",
+      "Novo sistema de recuo com padrões exclusivos para as armas",
+      "Adicionado o Resgate por Arrasto para socorrer aliados caídos",
+      "Limite de pilha de Koen aumentado para 10 milhões"
+     ],
+     "buffs": [],
+     "nerfs": [
+      "Desativado temporariamente o modo [Northridge - Zona Proibida]"
+     ],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1852363463780838",
    "appid": 2767030,
    "game": "마블 라이벌즈",
@@ -70085,7 +70290,7 @@
    }
   }
  ],
- "updated": 1798698712293,
+ "updated": 1798707764354,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
