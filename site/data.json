@@ -64,6 +64,89 @@
    }
   },
   {
+   "gid": "1852363463781237",
+   "appid": 3889960,
+   "game": "워페이스",
+   "date": 1798707866,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463781237",
+   "origTitle": "Warface New Year Events Calendar 2027",
+   "title": "워페이스 새해 이벤트 캘린더 2027",
+   "summary": "워페이스에서 2027년 새해를 맞아 다양한 이벤트와 프로모션을 준비했습니다. 사이버 위저드 이벤트, 크리스마스 페어, 그리고 추가 보상 혜택을 만나보세요.",
+   "highlights": [
+    "사이버 위저드 이벤트에서 Goodwin 시리즈 및 골든 무기 획득",
+    "크리스마스 페어에서 도전 과제 완료 및 크리스마스 장식 수집",
+    "2027년 1월 11일 10:00 MSK까지 +50% XP 및 +25% WF$ 보너스",
+    "Steam 번들: 'Armed and Dangerous' DLC 무료 제공 및 'New Year Lights' DLC 출시"
+   ],
+   "buffs": [
+    "+50% XP 및 +25% WF$ 보너스 (2027년 1월 11일 10:00 MSK까지)"
+   ],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Warface New Year Events Calendar 2027",
+     "summary": "Warface presents a variety of New Year events and promotions for 2027. Enjoy the Cyber Wizard event, the Christmas Fair, and increased rewards during the holidays.",
+     "highlights": [
+      "Participate in the Cyber Wizard event to earn Black Market Coins, Goodwin weapons, and Golden Weapons",
+      "Take part in the Christmas Fair to collect Christmas Decorations and win prizes until January 22",
+      "Earn +50% XP and +25% WF$ until January 11, 10:00 MSK",
+      "Get the Armed and Dangerous DLC pack for free on Steam and check out the New Year Lights DLC"
+     ],
+     "buffs": [
+      "+50% XP and +25% WF$ until January 11, 10:00 MSK"
+     ],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "Warface 2027年新年イベントカレンダー",
+     "summary": "Warfaceは2027年の新年を記念して、さまざまなイベントやプロモーションを開催します。「サイバー・ウィザード」イベントや「クリスマス・フェア」、報酬ブーストをお楽しみください。",
+     "highlights": [
+      "「サイバー・ウィザード」イベントに参加してGoodwinシリーズやゴールデン武器を入手",
+      "1月22日まで開催される「クリスマス・フェア」でクリスマス飾りを集めて報酬と交換",
+      "1月11日 10:00 MSKまで+50% XPおよび+25% WF$のボーナス",
+      "Steamで「Armed and Dangerous」DLCパックが無料、および「New Year Lights」DLCが登場"
+     ],
+     "buffs": [
+      "+50% XPおよび+25% WF$のボーナス（1月11日 10:00 MSKまで）"
+     ],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "Warface 2027新年活动日历",
+     "summary": "Warface为您准备了丰富的2027新年活动与促销。快来参与“赛博巫师”活动、圣诞集市，并享受假期经验与货币加成。",
+     "highlights": [
+      "参与“赛博巫师”活动赢取黑市代币、Goodwin系列武器及黄金武器",
+      "参与圣诞集市收集圣诞装饰并在商店兑换奖励，活动持续至1月22日",
+      "截至1月11日 10:00 MSK享有 +50% XP 和 +25% WF$ 奖励加成",
+      "Steam礼包：“武装危险”DLC免费领取，“新年灯光”DLC同步推出"
+     ],
+     "buffs": [
+      "+50% XP 和 +25% WF$ 奖励加成（截至1月11日 10:00 MSK）"
+     ],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Calendário de Eventos de Ano Novo do Warface 2027",
+     "summary": "O Warface preparou diversas atividades e promoções de Ano Novo para 2027. Aproveite o evento Cyber Wizard, a Feira de Natal e bônus de recompensas durante as festas.",
+     "highlights": [
+      "Participe do evento Cyber Wizard para obter moedas do mercado negro, armas da série Goodwin e armas de ouro",
+      "Participe da Feira de Natal para coletar decorações e trocar por recompensas até 22 de janeiro",
+      "Ganhe +50% de XP e +25% de WF$ até 11 de janeiro, 10:00 MSK",
+      "Pacotes Steam: DLC 'Armed and Dangerous' gratuita e DLC 'New Year Lights' disponíveis"
+     ],
+     "buffs": [
+      "+50% de XP e +25% de WF$ até 11 de janeiro, 10:00 MSK"
+     ],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "nikke:e6df384eab187a4dd4a8fa5a81c28b42b8e0",
    "appid": "nikke",
    "game": "승리의 여신: 니케",
@@ -70290,7 +70373,7 @@
    }
   }
  ],
- "updated": 1798707764354,
+ "updated": 1798708611716,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
