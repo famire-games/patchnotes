@@ -64,6 +64,74 @@
    }
   },
   {
+   "gid": "1852363463781416",
+   "appid": 2073850,
+   "game": "더 파이널스",
+   "date": 1798711252,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463781416",
+   "origTitle": "Update 12.10.0",
+   "title": "업데이트 12.10.0: 상점 및 피즈웍스 서킷 이벤트",
+   "summary": "더 파이널스 업데이트 12.10.0에서는 ÖRF-Bit Breaker 세트가 상점에 추가되고, OSPUZE의 피즈웍스 서킷 이벤트가 진행됩니다. 또한 곧 Spark of Genius 세트도 출시될 예정입니다.",
+   "highlights": [
+    "ÖRF-Bit Breaker 세트 상점 출시",
+    "피즈웍스 서킷 이벤트 추가",
+    "Spark of Genius 세트 출시 예정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [],
+   "i18n": {
+    "en": {
+     "title": "Update 12.10.0: Store Items and Fizzworks Circuit Event",
+     "summary": "Update 12.10.0 brings the ÖRF-Bit Breaker set to the store and introduces the Fizzworks Circuit event from OSPUZE. Players can also look forward to the upcoming Spark of Genius set.",
+     "highlights": [
+      "Added the ÖRF-Bit Breaker Set to the store",
+      "Introduced the Fizzworks Circuit limited-time contracts",
+      "Announced the upcoming Spark of Genius Set"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "ja": {
+     "title": "アップデート 12.10.0: ストアおよびフィズワークス・サーキット",
+     "summary": "アップデート 12.10.0では、ストアにÖRF-Bit Breakerセットが登場し、OSPUZEによるフィズワークス・サーキットイベントが開催されます。さらに、SparkのGeniusセットも間もなく登場予定です。",
+     "highlights": [
+      "ÖRF-Bit Breakerセットがストアに登場",
+      "フィズワークス・サーキットの期間限定コントラクトを追加",
+      "Spark of Geniusセットがまもなく登場"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "zh": {
+     "title": "更新 12.10.0：商店与汽水工坊巡回赛活动",
+     "summary": "版本更新 12.10.0 为商城带来了 ÖRF-Bit Breaker 套装，并开启了 OSPUZE 的汽水工坊巡回赛活动。此外，“天才火花”套装也即将上线。",
+     "highlights": [
+      "商城上架 ÖRF-Bit Breaker 套装",
+      "推出汽水工坊巡回赛限时合约",
+      "“天才火花”套装即将推出"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    },
+    "pt": {
+     "title": "Atualização 12.10.0: Loja e Evento Circuito Fizzworks",
+     "summary": "A atualização 12.10.0 traz o conjunto ÖRF-Bit Breaker para a loja e apresenta o evento Circuito Fizzworks da OSPUZE. Os jogadores também podem aguardar pelo lançamento em breve do conjunto Spark of Genius.",
+     "highlights": [
+      "Conjunto ÖRF-Bit Breaker adicionado à loja",
+      "Contratos por tempo limitado do Circuito Fizzworks",
+      "Conjunto Spark of Genius disponível em breve"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": []
+    }
+   }
+  },
+  {
    "gid": "1852363463781237",
    "appid": 3889960,
    "game": "워페이스",
@@ -70373,7 +70441,7 @@
    }
   }
  ],
- "updated": 1798708611716,
+ "updated": 1798713114146,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
