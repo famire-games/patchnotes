@@ -64,6 +64,129 @@
    }
   },
   {
+   "gid": "1852363463781857",
+   "appid": 236390,
+   "game": "워 썬더",
+   "date": 1798721277,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463781857",
+   "origTitle": "Update 2.63.0.54",
+   "title": "업데이트 2.63.0.54: J-35 무장 개선 및 게임 내 수정 사항",
+   "summary": "최신 주요 업데이트 이후 J-35의 성능을 개선하기 위해 내부 무장창에 PL-15 미사일과 LD-8 대레이더 미사일이 추가되었습니다. 또한 RWR 수직 커버리지가 확대되었으며, 다양한 항공기 및 지상전 관련 버그들이 수정되었습니다.",
+   "highlights": [
+    "J-35 내부 무장창에 PL-15 미사일 최대 6발 탑재 가능",
+    "J-35 내부 및 외부 파일런에 LD-8 대레이더 미사일 최대 12발 탑재 가능",
+    "J-35 RWR 수직 커버리지 제한이 +/-45°에서 +/-90°로 증가",
+    "중거리 및 장거리 SAM 시스템의 수색 및 추적 레이더가 ESM 및 대레이더 미사일 탐색기 디스플레이에서 개별 식별되도록 변경",
+    "핵 에스컬레이션 모드에서 SAM 위치가 더 넓게 분산되고 시작 방향이 무작위화됨"
+   ],
+   "buffs": [
+    "J-35가 내부 무장창을 통해 PL-15 및 LD-8 미사일을 운용할 수 있게 되어 BVR 전투 능력이 향상되었습니다.",
+    "J-35의 RWR 수직 커버리지가 +/-90°로 확대되었습니다."
+   ],
+   "nerfs": [],
+   "fixes": [
+    "J-10A와 F-16A MLU가 합동 전투에서 공대공 미사일이나 보조 무장이 없이 스폰되던 버그 수정",
+    "지상전 스폰 화면에서 핵폭탄 운반기 관련 아이콘이 잘못 표시되던 버그 수정",
+    "Su-35S와 Su-30SM2가 발사한 미사일에 대해 음성 경고 시스템이 작동하지 않던 버그 수정",
+    "클랜전(Squadron Battles) 보상 창의 지역화 키 표시 오류 수정",
+    "일본 역사적 캠페인 'Second Wave' 미션의 전술 지도 아이콘 오류 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Update 2.63.0.54: J-35 Armament Enhancements and Bug Fixes",
+     "summary": "Following recent performance monitoring, the J-35 has received the capability to carry PL-15 and LD-8 missiles in its internal bays to improve BVR and combat flexibility. Additionally, RWR coverage has been increased, SAM radar designations on ESM have been updated, and various bug fixes have been implemented.",
+     "highlights": [
+      "J-35 can now carry up to six PL-15 missiles in its internal weapons bays",
+      "J-35 can now carry up to 12 LD-8 anti-radiation missiles (6 internal, 6 external)",
+      "J-35 RWR vertical coverage limits increased from +/-45° to +/-90°",
+      "Medium and long-range SAM search and tracking radars now have separate ESM designations",
+      "Nuclear Escalation SAM positions are now more widely dispersed and randomly oriented"
+     ],
+     "buffs": [
+      "J-35 improved BVR capabilities with the addition of PL-15 and LD-8 missiles",
+      "J-35 RWR vertical coverage expanded to +/-90°"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "Fixed a bug causing J-10A and F-16A MLU to spawn without missiles or secondary weapons in combined battles",
+      "Fixed Ground Battles spawn screen displaying previous nuclear bomb carriers incorrectly",
+      "Fixed RWR voice warning systems failing to alert pilots of incoming Su-35S and Su-30SM2 missiles",
+      "Fixed localization key bug in Squadron Battles previous season rewards display",
+      "Fixed tactical map icon bug in the 'Second Wave' mission of the Japanese historical campaign"
+     ]
+    },
+    "ja": {
+     "title": "アップデート 2.63.0.54: J-35の武装強化と各種修正",
+     "summary": "J-35の性能調整として、内部ウェポンベイにPL-15およびLD-8ミサイルが追加され、BVR戦闘能力が強化されました。さらに、RWRの垂直カバー率の拡大や、SAMレーダーの識別表示の分離、多数のバグ修正が行われました。",
+     "highlights": [
+      "J-35の内部ウェポンベイにPL-15ミサイルを最大6発搭載可能に",
+      "J-35にLD-8対レーダーミサイルが追加され、内外合わせて最大12発搭載可能に",
+      "J-35のRWRの垂直カバー制限が+/-45°から+/-90°に拡大",
+      "中・長距離SAMシステムの捜索および追跡レーダーがESMや対レーダーミサイルシーカーディスプレイ上で個別に指定されるように変更",
+      "核エスカレーションモードにおけるSAMの位置がより分散され、方向がランダム化"
+     ],
+     "buffs": [
+      "J-35にPL-15およびLD-8ミサイルが追加され、BVR戦闘能力が向上しました。",
+      "J-35のRWR垂直カバー率が+/-90°に拡大しました。"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "合同戦闘でJ-10AとF-16A MLUがミサイルや二次兵装なしで出撃してしまうバグを修正",
+      "地上戦のスポーン画面で以前の核爆弾搭載機が表示されてしまうバグを修正",
+      "Su-35SおよびSu-30SM2が発射したミサイルに対する音声警報システムの不具合を修正",
+      "部隊戦の報酬画面におけるローカライゼーションキー表示バグを修正",
+      "日本ヒストリカルキャンペーン「Second Wave」の戦術マップアイコン表示バグを修正"
+     ]
+    },
+    "zh": {
+     "title": "更新 2.63.0.54：J-35 武装增强与问题修复",
+     "summary": "基于近期表现监控，J-35战机现在可在内置弹舱中挂载PL-15和LD-8导弹，以提升其超视距作战能力。同时，雷达告警接收机（RWR）垂直覆盖范围扩大，中远程防空导弹雷达指示更明确，并修复了多项游戏漏洞。",
+     "highlights": [
+      "J-35 内置弹舱现可挂载最多六枚 PL-15 空对空导弹",
+      "J-35 现可挂载最多 12 枚 LD-8 反辐射导弹（6枚内置，6枚外挂）",
+      "J-35 的 RWR 垂直覆盖范围从 +/-45° 提升至 +/-90°",
+      "中远程防空系统的搜索和跟踪雷达在 ESM 和反辐射导弹导引头显示器上拥有独立代号",
+      "核升级模式中的防空导弹阵地现在更加分散且初始朝向随机"
+     ],
+     "buffs": [
+      "J-35 新增 PL-15 和 LD-8 导弹，显著提升了超视距作战与战术灵活性",
+      "J-35 的 RWR 垂直覆盖范围扩大至 +/-90°"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "修复了 J-10A 与 F-16A MLU 在联合作战中无导弹或副武器出生的错误",
+      "修复了地面战斗重生界面显示错误核弹载机图标的问题",
+      "修复了语音警告系统无法对苏-35S和苏-30SM2发射的导弹发出警报的错误",
+      "修复了军团战历史赛季奖励中显示本地化键值的错误",
+      "修复了日本历史战役“第二波”任务中战术地图图标显示错误的问题"
+     ]
+    },
+    "pt": {
+     "title": "Atualização 2.63.0.54: Melhorias de Armamento do J-35 e Correções",
+     "summary": "Após monitoramento de desempenho, o J-35 recebeu a capacidade de carregar mísseis PL-15 e LD-8 internamente para melhorar seu combate BVR. Além disso, a cobertura do RWR foi aumentada, as designações de radar SAM no ESM foram atualizadas e vários bugs foram corrigidos.",
+     "highlights": [
+      "O J-35 agora pode carregar até seis mísseis PL-15 em seus compartimentos internos",
+      "O J-35 agora pode carregar até 12 mísseis antirradiação LD-8 (6 internos e 6 externos)",
+      "Os limites de cobertura vertical do RWR do J-35 foram aumentados de +/-45° para +/-90°",
+      "Radares de busca e rastreamento de SAMs de médio e longo alcance agora possuem designações separadas no ESM",
+      "As posições dos SAMs no modo Escalada Nuclear agora estão mais dispersas e com orientação inicial aleatória"
+     ],
+     "buffs": [
+      "O J-35 teve suas capacidades BVR aprimoradas com a adição dos mísseis PL-15 e LD-8",
+      "A cobertura vertical do RWR do J-35 foi expandida para +/-90°"
+     ],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido bug que fazia o J-10A e o F-16A MLU nascerem sem mísseis ou armas secundárias em batalhas combinadas",
+      "Corrigida tela de renascimento em Batalhas Terrestres que exibia transportadores de bomba nuclear incorretos",
+      "Corrigido sistema de aviso de voz que falhava em alertar pilotos sobre mísseis do Su-35S e Su-30SM2",
+      "Corrigido bug de chave de localização na exibição de recompensas de temporadas anteriores de Batalhas de Esquadrão",
+      "Corrigido bug de ícone no mapa tático na missão 'Segunda Onda' da campanha histórica japonesa"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463781416",
    "appid": 2073850,
    "game": "더 파이널스",
@@ -70441,7 +70564,7 @@
    }
   }
  ],
- "updated": 1798713114146,
+ "updated": 1798723018203,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
