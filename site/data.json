@@ -64,6 +64,118 @@
    }
   },
   {
+   "gid": "1852363463780838",
+   "appid": 2767030,
+   "game": "마블 라이벌즈",
+   "date": 1798697340,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463780838",
+   "origTitle": "Marvel Rivals Version 20261231 Patch Notes",
+   "ev": {
+    "s": 1796349600,
+    "e": 1799978400
+   },
+   "title": "마블 라이벌즈 2026년 12월 31일 패치 노트",
+   "summary": "마블 라이벌즈가 2026년 12월 31일에 서버 중단 없는 패치를 진행합니다. 상점 신규 번들 추가, 축제 복각 이벤트 기간 연장, 타임스퀘어 신년 카운트다운 행사가 진행되며 영웅 및 시스템 오류가 수정되었습니다.",
+   "highlights": [
+    "페니 파커, 아이언 피스트, 피닉스 등의 신규 상점 번들 및 아이템 추가",
+    "축제 복각 이벤트 및 한정 상점 아이템 기간 2027년 1월 15일까지 연장",
+    "타임스퀘어 신년 볼 드롭 세레머니 및 신년 2027 타이틀 보상 지급",
+    "PC 버전 셰이더 캐시 감지 및 복구 시스템 전면 개편",
+    "미스터 판타스틱, 로키, 데드풀 등 영웅 버그 및 오류 수정"
+   ],
+   "buffs": [],
+   "nerfs": [],
+   "fixes": [
+    "미스터 판타스틱의 탄성 반사체 피해 미적용 및 궁극기 사용 중 부활 시 이동 속도 저하 현상 수정",
+    "로키의 의기양양한 에메랄드 의상 피격 판정 오류 수정",
+    "데드풀의 팀업 어빌리티 및 컷씬 카메라 고정 오류 수정",
+    "스톰의 신성한 하늘 의상 커스텀 파츠 분류 오류 수정",
+    "만티스의 시간의 조화 의상 MVP 정지 화면 오류 수정"
+   ],
+   "i18n": {
+    "en": {
+     "title": "Marvel Rivals Version 20261231 Patch Notes",
+     "summary": "Marvel Rivals releases a patch on December 31st, 2026, with no server downtime. This update brings new store bundles, an extension for the Festive Throwback event, a New Year's Ball Drop ceremony, and various bug fixes.",
+     "highlights": [
+      "New store bundles for Peni Parker, Iron Fist, Phoenix, and Jeff the Land Shark",
+      "Festive Throwback returning events and store items extended until January 15th, 2027",
+      "Times Square New Year's Ball Drop Ceremony with an in-game New Year 2027 Title reward",
+      "PC startup shader cache detection and recovery system rebuilt",
+      "Bug fixes for Mister Fantastic, Loki, Deadpool, Devil Dinosaur, and more"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Fixed Mister Fantastic's Reflexive Rubber projectile damage and ultimate respawn slow-mo bug",
+      "Fixed hitbox positioning for Loki's Envious Emerald costume",
+      "Fixed Deadpool camera lock and chimichanga team-up ability bug",
+      "Fixed custom parts categorization for Storm's Sacred Skies costume",
+      "Fixed Mantis MVP freeze-frame display for Chronal Harmony costume"
+     ]
+    },
+    "ja": {
+     "title": "マーベル・ライバルズ バージョン20261231パッチノート",
+     "summary": "マーベル・ライバルズは2026年12月31日にサーバーのダウンタイムなしでパッチを配信します。新ストアバンドルの追加、フェスティブ・スローバックイベントの期間延長、タイムズスクエアのカウントダウンイベントに加え、各種不具合が修正されます。",
+     "highlights": [
+      "ペニ・パーカー、アイアン・フィスト、フェニックス、ジェフ・ザ・ランド・シャークの新ストアバンドルを追加",
+      "フェスティブ・スローバックの復刻イベントおよび限定ストアアイテムの期間を2027年1月15日まで延長",
+      "タイムズスクエア新年カウントダウンセレモニーとゲーム内報酬の「新年 2027」タイトルの配布",
+      "PC版の起動時におけるシェーダーキャッシュ検出および復旧システムを刷新",
+      "ミスター・ファンタスティック、ロキ、デッドプール、デビル・ダイナソーなどの不具合を修正"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "ミスター・ファンタスティックの反射プロジェクタイルのダメージおよびアルティメット発動後のリスポーン時スローダウン不具合を修正",
+      "ロキの「羨望のエメラルド」コスチュームの判定位置異常を修正",
+      "デッドプールのカメラロックおよびチミチャンガ・チームアップアビリティの不具合を修正",
+      "ストームの「聖なる空」コスチュームのカスタムパーツ分類を修正",
+      "マンティスの「時空の調和」コスチュームのMVP静止画表示を修正"
+     ]
+    },
+    "zh": {
+     "title": "漫威争锋 20261231版本更新说明",
+     "summary": "《漫威争锋》将于2026年12月31日推出无需停机更新的补丁。本次更新带来了全新的商店捆绑包、节日返场活动延长、时代广场跨年倒计时仪式以及各项英雄和系统修复。",
+     "highlights": [
+      "推出潘妮·帕克、铁拳、凤凰等角色的全新商店捆绑包与外观",
+      "节日返场活动及限时商店道具延期至2027年1月15日",
+      "时代广场新年降球仪式及2027新年称号奖励",
+      "重构PC端着手着色器缓存检测与恢复系统",
+      "修复神奇先生、洛基、死侍等英雄的相关漏洞"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "修复神奇先生反射橡胶投射物伤害失效及复活后减速的异常",
+      "修复洛基“嫉妒翡翠”皮肤及变色款的判定框异常",
+      "修复死侍在特定情况下的镜头锁定及chimichanga组合技漏洞",
+      "修复暴风女“圣洁苍穹”皮肤自定义部件分类错误",
+      "修复螳螂女“时空和谐”默认配色MVP定格画面的显示错误"
+     ]
+    },
+    "pt": {
+     "title": "Marvel Rivals: Notas do Patch de 31 de dezembro de 2026",
+     "summary": "Marvel Rivals lança uma atualização sem tempo de inatividade em 31 de dezembro de 2026. A atualização traz novos pacotes na loja, a prorrogação do evento Retrospectiva Festiva, a cerimônia de Ano Novo na Times Square e diversas correções de bugs.",
+     "highlights": [
+      "Novos pacotes na loja para Peni Parker, Punho de Ferro, Fênix e Jeff, o Tubarão-Terrestre",
+      "Eventos da Retrospectiva Festiva e itens de loja limitados prorrogados até 15 de janeiro de 2027",
+      "Cerimônia de Queda da Bola de Ano Novo na Times Square com o Título de Ano Novo 2027",
+      "Sistema de detecção e recuperação de cache de shaders para PC reconstruído",
+      "Correções de bugs para Senhor Fantástico, Loki, Deadpool, Dinossauro Diabo e mais"
+     ],
+     "buffs": [],
+     "nerfs": [],
+     "fixes": [
+      "Corrigido problema de dano em projéteis refletidos e lentidão ao renascer do Senhor Fantástico",
+      "Corrigido posicionamento da caixa de colisão do traje Esmeralda Invejosa de Loki",
+      "Corrigido travamento de câmera e habilidade em equipe do Deadpool",
+      "Corrigido problema de categorização de peças personalizadas do traje Céus Sagrados de Tempestade",
+      "Corrigido display incorreto de MVP para a variante de cor padrão do traje Harmonia Cronal de Mantis"
+     ]
+    }
+   }
+  },
+  {
    "gid": "1852363463780507",
    "appid": 2507950,
    "game": "델타 포스",
@@ -69973,7 +70085,7 @@
    }
   }
  ],
- "updated": 1798689705885,
+ "updated": 1798698712293,
  "icons": {
   "440": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
   "570": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
